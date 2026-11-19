@@ -1,0 +1,319 @@
+{
+ "projectId": "r_A8blU2Y5",
+ "mountDir": "C:/Users/Asus/Documents/KinoProjects/r_A8blU2Y5",
+ "style": "edo",
+ "palette": "white",
+ "metro": {
+  "accent": "red+label",
+  "enemy": [
+   "North Korea"
+  ],
+  "labels": {
+   "6.3": "STOLEN",
+   "North Korea": "THE THIEF"
+  },
+  "layouts": [
+   {
+    "beats": [
+     "B05",
+     "B06",
+     "B07",
+     "B09"
+    ],
+    "use": [
+     "lower",
+     "row"
+    ],
+    "why": "June-October timeline: calm small story lines (L5 / L1)"
+   },
+   {
+    "beats": [
+     "B10",
+     "B11",
+     "B12",
+     "B13"
+    ],
+    "use": [
+     "stack-right",
+     "space"
+    ],
+    "why": "the heist night: words in negative space (L3 / L8)"
+   },
+   {
+    "match": "North Korea",
+    "use": [
+     "split",
+     "label"
+    ],
+    "why": "the thief: split to the edges when short (L4), else caps kicker + XL (L6)"
+   },
+   {
+    "beats": [
+     "B08"
+    ],
+    "use": [
+     "center"
+    ],
+    "slam": true,
+    "why": "punch: The test is the hack. (L7 slam)"
+   }
+  ]
+ },
+ "media": {
+  "kino/9a817d6d-024b-45b4-ba29-5502cd4aac60": {
+   "id": "9a817d6d-024b-45b4-ba29-5502cd4aac60",
+   "w": 1920,
+   "h": 1080
+  },
+  "kino/d4df2fb7-2b9a-4ec9-a03b-ac8aa9a33a08": {
+   "id": "d4df2fb7-2b9a-4ec9-a03b-ac8aa9a33a08",
+   "w": 1920,
+   "h": 1080
+  },
+  "kino/fd2233fb-d7d3-426f-96c7-236830313262": {
+   "id": "fd2233fb-d7d3-426f-96c7-236830313262",
+   "w": 1920,
+   "h": 1080
+  },
+  "kino/24a6688b-0a1b-4258-94e0-74891e0d109f": {
+   "id": "24a6688b-0a1b-4258-94e0-74891e0d109f",
+   "w": 1920,
+   "h": 1080
+  },
+  "kino/6217bc36-7656-4ad4-96e1-96e7985d1b53": {
+   "id": "6217bc36-7656-4ad4-96e1-96e7985d1b53",
+   "w": 1920,
+   "h": 1080
+  },
+  "kino/d9be1df6-bec1-44a2-9008-a93b741eb94f": {
+   "id": "d9be1df6-bec1-44a2-9008-a93b741eb94f",
+   "w": 1920,
+   "h": 1080
+  },
+  "kino/52ef807d-ddd4-4def-aa1b-2a297dc7bebe": {
+   "id": "52ef807d-ddd4-4def-aa1b-2a297dc7bebe",
+   "w": 854,
+   "h": 478
+  },
+  "kino/add64940-8d47-48b2-8774-e3ad71fe915f": {
+   "id": "add64940-8d47-48b2-8774-e3ad71fe915f",
+   "w": 1920,
+   "h": 1080
+  },
+  "05-receipts/pages/R02.png": {
+   "id": "65568fe2-1d4e-440b-9533-427e569f5a28",
+   "w": 1440,
+   "h": 1080
+  },
+  "05-receipts/pages/R01.png": {
+   "id": "029de86f-61e7-4e9e-9b80-7acef5c69cff",
+   "w": 1440,
+   "h": 1080
+  },
+  "05-receipts/pages/R03.png": {
+   "id": "d2e9d470-2c88-478a-9b93-6b7115d5a8e7",
+   "w": 1440,
+   "h": 1080
+  },
+  "raw/C_hutchins-recruiter-message.mp4": {
+   "id": "70065481-03d3-4c90-84b1-9460d957ce7c",
+   "w": 1920,
+   "h": 1080
+  },
+  "05-receipts/pages/R04.png": {
+   "id": "b84f30ca-9325-4b97-9ee6-705656f6e416",
+   "w": 1440,
+   "h": 1080
+  },
+  "raw/C_hutchins-assessment-repo.mp4": {
+   "id": "5be3dff0-86e5-4b4a-b8c1-a8f4e3a75360",
+   "w": 1920,
+   "h": 1080
+  },
+  "raw/C_hutchins-payload-running.mp4": {
+   "id": "f4173931-392e-48bd-b305-8f49f4177e1e",
+   "w": 1920,
+   "h": 1080
+  },
+  "raw/B_60min-claude-code-terminal.mp4": {
+   "id": "ce93362c-d0be-4a7e-be38-6a7307c33bc1",
+   "w": 1920,
+   "h": 1080
+  },
+  "05-receipts/pages/R05.png": {
+   "id": "ff60b15a-5544-4f51-be23-242424731f40",
+   "w": 1440,
+   "h": 1080
+  },
+  "raw/B_60ot-terminal-scroll.mp4": {
+   "id": "47be3fb9-e755-4bd1-88e4-2ae30ac54c10",
+   "w": 1920,
+   "h": 1080
+  },
+  "raw/B_xbow-exploit-code.mp4": {
+   "id": "916e5dce-f978-4ecb-8566-307546cf393f",
+   "w": 1920,
+   "h": 1080
+  },
+  "05-receipts/pages/R06.png": {
+   "id": "65568fe2-1d4e-440b-9533-427e569f5a28",
+   "w": 1440,
+   "h": 1080
+  },
+  "05-receipts/pages/R07.png": {
+   "id": "39e549a6-f90b-4a39-9adb-02cc200ba2c9",
+   "w": 1440,
+   "h": 1080
+  },
+  "05-receipts/pages/R09.png": {
+   "id": "fc5409a8-e83e-4af1-9e2a-298dd82c73ae",
+   "w": 1440,
+   "h": 1080
+  },
+  "raw/B_60min-anthropic-report.mp4": {
+   "id": "1d412c7a-d62f-410b-af52-1f3c1b75e6c5",
+   "w": 1920,
+   "h": 1080
+  },
+  "raw/B_xbow-traffic-map.mp4": {
+   "id": "01d3ac71-8111-4338-b624-e034a046202c",
+   "w": 1920,
+   "h": 1080
+  },
+  "raw/B_xbow-findings.mp4": {
+   "id": "dd9b29ea-970d-4fe6-9a67-38190e0879af",
+   "w": 1920,
+   "h": 1080
+  },
+  "raw/B_aixcc-orchestrator.mp4": {
+   "id": "577c4870-1d03-453b-99cd-433d7fca467e",
+   "w": 1920,
+   "h": 1080
+  },
+  "raw/B_taiwanplus-server-room.mp4": {
+   "id": "4a9d714e-41bf-451b-af33-a24bbe16dbe2",
+   "w": 1920,
+   "h": 1080
+  },
+  "05-receipts/pages/R10.png": {
+   "id": "27df703f-200e-49ea-a46c-7f981c1a589c",
+   "w": 1440,
+   "h": 1080
+  },
+  "05-receipts/pages/R11.png": {
+   "id": "70fd96ef-4281-460d-8edd-3d1068996432",
+   "w": 1440,
+   "h": 1080
+  },
+  "raw/D_bloomberg-bengaluru-aerial.mp4": {
+   "id": "ecef367c-7750-458f-883f-636325b66d7f",
+   "w": 1920,
+   "h": 1080
+  },
+  "raw/D_cdac-soc-analyst.mp4": {
+   "id": "ca1af031-9b02-4f36-a807-a8979ad84c20",
+   "w": 1920,
+   "h": 1080
+  },
+  "05-receipts/pages/R12.png": {
+   "id": "1373322c-a1f2-41ff-b896-8a838c4fa59e",
+   "w": 1440,
+   "h": 1080
+  },
+  "05-receipts/pages/R13.png": {
+   "id": "3d9c0234-72a1-4e3d-b450-772bbd933747",
+   "w": 1440,
+   "h": 1080
+  },
+  "raw/D_officechai-hcl-walkin-queue.mp4": {
+   "id": "f25b947e-4626-43bf-82b2-a8bedd7e8108",
+   "w": 1920,
+   "h": 1080
+  },
+  "raw/D_iitpatna-students-waiting.mp4": {
+   "id": "ff446367-61e4-427a-8226-455a127364ce",
+   "w": 1920,
+   "h": 1080
+  },
+  "raw/C_silentpush-fake-job-ad.mp4": {
+   "id": "37c3c0fc-810d-48fd-80db-4df336cb6a26",
+   "w": 1920,
+   "h": 1080
+  },
+  "raw/C_cbs-suspect-on-call.mp4": {
+   "id": "c10661b2-9e25-4483-ab0d-78ed5ebb34af",
+   "w": 1920,
+   "h": 1080
+  },
+  "05-receipts/pages/R14.png": {
+   "id": "8df2bdcb-5078-41ee-a95d-f82b85551964",
+   "w": 1440,
+   "h": 1080
+  },
+  "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav": {
+   "id": "d9caabb2-c102-4e95-b014-c650beb3319a",
+   "w": null,
+   "h": null
+  },
+  "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Sound Response - Trailer Impacts - From the Depth Hit.wav": {
+   "id": "035ee994-c06e-4e60-888c-79bc4ad6e175",
+   "w": null,
+   "h": null
+  },
+  "kino/7e292c0b-03c2-4c47-a1fb-537cf2ae1951": {
+   "id": "7e292c0b-03c2-4c47-a1fb-537cf2ae1951",
+   "w": 1920,
+   "h": 1080
+  },
+  "kino/c6820980-8236-4811-a94b-97e90b26ec5e": {
+   "id": "c6820980-8236-4811-a94b-97e90b26ec5e",
+   "w": 1920,
+   "h": 1080
+  },
+  "kino/e93ecc6f-948f-464a-9d3e-a794cad50622": {
+   "id": "e93ecc6f-948f-464a-9d3e-a794cad50622",
+   "w": 1920,
+   "h": 1080
+  },
+  "kino/d854fd2e-5eb2-4066-8fe7-48e481a75c7a": {
+   "id": "d854fd2e-5eb2-4066-8fe7-48e481a75c7a",
+   "w": 1920,
+   "h": 1080
+  },
+  "kino/3859d4ea-22b9-4a50-b3ea-489d1528b2b3": {
+   "id": "3859d4ea-22b9-4a50-b3ea-489d1528b2b3",
+   "w": 1920,
+   "h": 1080
+  },
+  "kino/4eb20fba-5c9a-4327-b4d2-d001411124da": {
+   "id": "4eb20fba-5c9a-4327-b4d2-d001411124da",
+   "w": 1920,
+   "h": 1080
+  },
+  "kino/4ba4b12e-8428-454c-b864-6ed0290b1928": {
+   "id": "4ba4b12e-8428-454c-b864-6ed0290b1928",
+   "w": 1440,
+   "h": 810
+  },
+  "kino/f020a6ae-05fa-4b87-87a5-15a54d80da38": {
+   "id": "f020a6ae-05fa-4b87-87a5-15a54d80da38",
+   "w": 1920,
+   "h": 1080
+  },
+  "raw/C_cbs-interviewers-call.mp4": {
+   "id": "b6176e87-e096-461e-8e6b-c0e1b1e121c6",
+   "w": 1920,
+   "h": 1080
+  },
+  "05-receipts/pages/R08.png": {
+   "id": "fd19e383-74fe-4d91-8b4e-ce5a2ac9bb57",
+   "w": 1440,
+   "h": 1080
+  }
+ },
+ "voMediaId": "0ff5107f-c2b2-4e69-b7d3-69c44ff860eb",
+ "voFrames": 2924,
+ "caps": {
+  "motion": "low"
+ }
+}

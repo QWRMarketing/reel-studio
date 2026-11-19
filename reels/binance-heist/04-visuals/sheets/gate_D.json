@@ -1,0 +1,74 @@
+[
+ {
+  "file": "raw/D_bloomberg-bengaluru-aerial.mp4",
+  "res": "1920x1080",
+  "dur": 2.2,
+  "blur": 4047,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.05,
+  "fit": null,
+  "verdict": "PASS",
+  "why": []
+ },
+ {
+  "file": "raw/D_bloomberg-wipro-hq.mp4",
+  "res": "1920x1080",
+  "dur": 2.0,
+  "blur": 6139,
+  "faces": 3,
+  "face_h": 0.08,
+  "textish": 0.31,
+  "fit": null,
+  "verdict": "PASS",
+  "why": []
+ },
+ {
+  "file": "raw/D_bloomberg-youth-phones.mp4",
+  "res": "1920x1080",
+  "dur": 1.8,
+  "blur": 1470,
+  "faces": 2,
+  "face_h": 0.18,
+  "textish": 0.01,
+  "fit": null,
+  "verdict": "PASS",
+  "why": []
+ },
+ {
+  "file": "raw/D_cdac-soc-analyst.mp4",
+  "res": "1920x1080",
+  "dur": 1.93,
+  "blur": 3003,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.57,
+  "fit": null,
+  "verdict": "PASS",
+  "why": []
+ },
+ {
+  "file": "raw/D_iitpatna-students-waiting.mp4",
+  "res": "1920x1080",
+  "dur": 2.63,
+  "blur": 1034,
+  "faces": 6,
+  "face_h": 0.13,
+  "textish": 0.12,
+  "fit": null,
+  "verdict": "PASS",
+  "why": []
+ },
+ {
+  "file": "raw/D_officechai-hcl-walkin-queue.mp4",
+  "res": "1920x1080",
+  "dur": 1.8,
+  "blur": 211,
+  "faces": 1,
+  "face_h": 0.06,
+  "textish": 0.01,
+  "fit": null,
+  "verdict": "PASS",
+  "why": []
+ }
+]

@@ -1,0 +1,484 @@
+[
+ {
+  "id": "B01",
+  "beat": "hook",
+  "text": "Your next phone costs more because of three companies.",
+  "facts": [
+   "F19"
+  ],
+  "visual": {
+   "mode": "receipt",
+   "want": "IDC headline 'The era of the cheap smartphone has ended' over a phone price tag; fast"
+  },
+  "type": {
+   "kind": "none"
+  },
+  "words": [
+   0,
+   8
+  ],
+  "start": 0.091,
+  "end": 2.693
+ },
+ {
+  "id": "B02",
+  "beat": "hook",
+  "text": "And two of them already pleaded guilty to fixing this exact price.",
+  "facts": [
+   "F3",
+   "F4"
+  ],
+  "visual": {
+   "mode": "receipt",
+   "want": "2005 news headline: Samsung pleads guilty in DRAM price-fixing case (Lift-out on 'pleads guilty')"
+  },
+  "type": {
+   "kind": "none"
+  },
+  "words": [
+   9,
+   20
+  ],
+  "start": 3.033,
+  "end": 6.176
+ },
+ {
+  "id": "B03",
+  "beat": "reveal",
+  "text": "That's Samsung, SK Hynix and Micron, and together they make 87% of the world's memory.",
+  "facts": [
+   "F1"
+  ],
+  "visual": {
+   "mode": "logo",
+   "want": "the three white wordmarks one per cut over clean-room fab footage, landing on a share split"
+  },
+  "type": {
+   "kind": "count",
+   "value": 87,
+   "unit": "% of the world's memory",
+   "from": 74
+  },
+  "words": [
+   21,
+   35
+  ],
+  "start": 6.536,
+  "end": 12.281
+ },
+ {
+  "id": "B04",
+  "beat": "reveal",
+  "text": "And honestly, this shortage might be the best thing that ever happened to them.",
+  "facts": [],
+  "visual": {
+   "mode": "metaphor-film",
+   "want": "money celebration in an office (The Wolf of Wall Street cheer, 1 s) then a counting machine"
+  },
+  "type": {
+   "kind": "none"
+  },
+  "words": [
+   36,
+   49
+  ],
+  "start": 12.521,
+  "end": 15.303
+ },
+ {
+  "id": "B05",
+  "beat": "framework",
+  "text": "I went through the old Justice Department files.",
+  "facts": [
+   "F2"
+  ],
+  "visual": {
+   "mode": "receipt",
+   "want": "DOJ press-release archive page from 2005–2007 scrolling, the seal"
+  },
+  "type": {
+   "kind": "none"
+  },
+  "words": [
+   50,
+   57
+  ],
+  "start": 15.563,
+  "end": 17.405
+ },
+ {
+  "id": "B06",
+  "beat": "story",
+  "text": "In 1999, they quietly agreed on prices for the memory going into Dells, Apples and HPs.",
+  "facts": [
+   "F2",
+   "F5"
+  ],
+  "visual": {
+   "mode": "archival",
+   "want": "late-90s computers: iMac G3, a Dell tower ad, office PCs; period chip-fab news footage"
+  },
+  "type": {
+   "kind": "year",
+   "value": 1999
+  },
+  "words": [
+   58,
+   73
+  ],
+  "start": 17.885,
+  "end": 23.208
+ },
+ {
+  "id": "B07",
+  "beat": "evidence",
+  "text": "Samsung paid $300 million, Hynix paid $185 million, and a Samsung executive got 14 months in prison.",
+  "facts": [
+   "F3",
+   "F4"
+  ],
+  "visual": {
+   "mode": "receipt",
+   "want": "DOJ release: Samsung agrees to plead guilty and pay $300 million (Lift-out); then a prison corridor"
+  },
+  "type": {
+   "kind": "money",
+   "value": 300,
+   "unit": "million",
+   "from": 255,
+   "prefix": "$"
+  },
+  "words": [
+   74,
+   90
+  ],
+  "start": 23.568,
+  "end": 31.451
+ },
+ {
+  "id": "B08",
+  "beat": "evidence",
+  "text": "Micron didn't pay a cent, because it went to the government first.",
+  "facts": [
+   "F6"
+  ],
+  "visual": {
+   "mode": "metaphor-film",
+   "want": "mob-film witness stand (Goodfellas: Henry Hill testifying, 1 s), then the Micron HQ sign"
+  },
+  "type": {
+   "kind": "none"
+  },
+  "words": [
+   91,
+   102
+  ],
+  "start": 31.712,
+  "end": 34.513
+ },
+ {
+  "id": "B09",
+  "beat": "pivot",
+  "text": "This time, nobody had to pick up the phone.",
+  "facts": [],
+  "visual": {
+   "mode": "slate",
+   "want": "black pivot slate, the line alone"
+  },
+  "type": {
+   "kind": "pivot"
+  },
+  "words": [
+   103,
+   111
+  ],
+  "start": 35.053,
+  "end": 37.174
+ },
+ {
+  "id": "B10",
+  "beat": "evidence",
+  "text": "AI runs on a special memory called HBM, which eats three times the factory space.",
+  "facts": [
+   "F9"
+  ],
+  "visual": {
+   "mode": "stock",
+   "want": "HBM stacks around an AI chip, a wafer being sliced"
+  },
+  "type": {
+   "kind": "count",
+   "value": 3,
+   "unit": "× the factory space",
+   "from": 2
+  },
+  "words": [
+   112,
+   126
+  ],
+  "start": 37.474,
+  "end": 42.977
+ },
+ {
+  "id": "B11",
+  "beat": "evidence",
+  "text": "So the factories went to AI, and Samsung called that \"managing its product mix.\"",
+  "facts": [
+   "F10",
+   "F12"
+  ],
+  "visual": {
+   "mode": "receipt",
+   "want": "Samsung Q3 2026 results release, Lift-out on 'managing its product mix, with a focus on AI products'"
+  },
+  "type": {
+   "kind": "none"
+  },
+  "words": [
+   127,
+   140
+  ],
+  "start": 43.317,
+  "end": 47.601
+ },
+ {
+  "id": "B12",
+  "beat": "evidence",
+  "text": "Micron even shut down Crucial, its brand for regular people, to free up memory for \"larger, strategic customers.\"",
+  "facts": [
+   "F11"
+  ],
+  "visual": {
+   "mode": "receipt",
+   "want": "Micron release 3 Dec 2025 'Micron Announces Exit from Crucial Consumer Business', Lift-out on 'larger, strategic customers'"
+  },
+  "type": {
+   "kind": "strike",
+   "value": "CRUCIAL"
+  },
+  "words": [
+   141,
+   158
+  ],
+  "start": 47.981,
+  "end": 54.267
+ },
+ {
+  "id": "B13",
+  "beat": "evidence",
+  "text": "That's not you.",
+  "facts": [],
+  "visual": {
+   "mode": "literal",
+   "want": "a regular person at a store shelf of RAM / a gamer at a desk, held for the beat"
+  },
+  "type": {
+   "kind": "none"
+  },
+  "words": [
+   159,
+   161
+  ],
+  "start": 54.627,
+  "end": 55.207
+ },
+ {
+  "id": "B14",
+  "beat": "evidence",
+  "text": "Regular memory ran short, and its wholesale price almost doubled in three months.",
+  "facts": [
+   "F13"
+  ],
+  "visual": {
+   "mode": "ui",
+   "want": "TrendForce price chart climbing; empty RAM shelves"
+  },
+  "type": {
+   "kind": "count",
+   "value": 98,
+   "unit": "% in 3 months",
+   "from": 80,
+   "prefix": "+"
+  },
+  "words": [
+   162,
+   174
+  ],
+  "start": 55.488,
+  "end": 59.491
+ },
+ {
+  "id": "B15",
+  "beat": "evidence",
+  "text": "That's why your Mac, your Switch and your next phone all got more expensive.",
+  "facts": [
+   "F19"
+  ],
+  "visual": {
+   "mode": "literal",
+   "want": "a MacBook, a Switch 2, a phone, each with a price tag ticking up; CNN 'Apple hikes the prices… because of memory chip shortage'"
+  },
+  "type": {
+   "kind": "none"
+  },
+  "words": [
+   175,
+   188
+  ],
+  "start": 59.831,
+  "end": 63.855
+ },
+ {
+  "id": "B16",
+  "beat": "evidence",
+  "text": "Meanwhile, SK Hynix kept 80 cents of every dollar it sold as profit.",
+  "facts": [
+   "F16"
+  ],
+  "visual": {
+   "mode": "literal",
+   "want": "SK hynix HQ / fab exterior, the Q3 2026 results page"
+  },
+  "type": {
+   "kind": "count",
+   "value": 80,
+   "unit": "cents of every $1",
+   "from": 60
+  },
+  "words": [
+   189,
+   201
+  ],
+  "start": 64.095,
+  "end": 68.379
+ },
+ {
+  "id": "B17",
+  "beat": "evidence",
+  "text": "In June, 17 people sued all three, saying the AI switch was cover to squeeze regular memory.",
+  "facts": [
+   "F7"
+  ],
+  "visual": {
+   "mode": "receipt",
+   "want": "Tom's Hardware headline on the 2026 class action, Lift-out on 'cover to curtail DDR3 and DDR4 production'; the docket"
+  },
+  "type": {
+   "kind": "none"
+  },
+  "words": [
+   202,
+   218
+  ],
+  "start": 68.619,
+  "end": 74.389
+ },
+ {
+  "id": "B18",
+  "beat": "turn",
+  "text": "To be fair, no government has accused them of anything, and the AI demand is very real.",
+  "facts": [
+   "F8",
+   "F22"
+  ],
+  "visual": {
+   "mode": "literal",
+   "want": "AI data-center halls being built, server racks (the demand is real)"
+  },
+  "type": {
+   "kind": "none"
+  },
+  "words": [
+   219,
+   235
+  ],
+  "start": 74.589,
+  "end": 79.377
+ },
+ {
+  "id": "B19",
+  "beat": "turn",
+  "text": "The last time someone sued, a court called it \"lawful, unchoreographed free-market behavior.\"",
+  "facts": [
+   "F23"
+  ],
+  "visual": {
+   "mode": "receipt",
+   "want": "Ninth Circuit 2022 opinion, Lift-out on 'lawful, unchoreographed free-market behavior'"
+  },
+  "type": {
+   "kind": "none"
+  },
+  "words": [
+   236,
+   248
+  ],
+  "start": 79.597,
+  "end": 85.126
+ },
+ {
+  "id": "B20",
+  "beat": "turn",
+  "text": "Then this week, the AI trade cracked, and Micron lost 17% in a single day.",
+  "facts": [
+   "F24"
+  ],
+  "visual": {
+   "mode": "ui",
+   "want": "red market screens 5 Nov 2026, Micron chart falling, Kospi circuit-breaker board"
+  },
+  "type": {
+   "kind": "count",
+   "value": 17,
+   "unit": "% in a day",
+   "from": 12,
+   "prefix": "−"
+  },
+  "words": [
+   249,
+   263
+  ],
+  "start": 85.347,
+  "end": 90.115
+ },
+ {
+  "id": "B21",
+  "beat": "cta",
+  "text": "So is this just supply and demand, or have we seen this movie before?",
+  "facts": [],
+  "visual": {
+   "mode": "receipt",
+   "want": "ANCHOR: the 2005 guilty-plea headline and the 2026 lawsuit headline side by side"
+  },
+  "type": {
+   "kind": "none"
+  },
+  "words": [
+   264,
+   277
+  ],
+  "start": 90.595,
+  "end": 94.021
+ },
+ {
+  "id": "B22",
+  "beat": "cta",
+  "text": "Send this to whoever just paid $450 for 32 gigs of RAM.",
+  "facts": [
+   "F15"
+  ],
+  "visual": {
+   "mode": "receipt",
+   "want": "the same split, the $450 RAM headline joins, held to the last frame"
+  },
+  "type": {
+   "kind": "none"
+  },
+  "words": [
+   278,
+   289
+  ],
+  "start": 94.341,
+  "end": 96.184
+ }
+]

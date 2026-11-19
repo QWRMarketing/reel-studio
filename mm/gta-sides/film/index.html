@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Map</title>
+<meta name="viewport" content="width=1920, height=1080">
+<style>
+/* THE MAP. The GTA world is a map of photo tiles on a dark table. Side one makes it bigger (tiles slam in, the players stand
+   on it, it is paved with data centers and GPUs, it runs to the horizon, we dive in and it "feels real"). Side two: the
+   light moves to the other half; the big map freezes grey while the real world reacts (fire, cops, crowds).
+   One face (Heros = the series' Helvetica). ONE accent, one meaning: PINK = compute / side one's bet on scale. */
+@font-face { font-family: "Heros"; font-weight: 700; src: url(./fonts/texgyreheros-bold.otf) format("opentype"); }
+:root { --pink: #ff2f8a; }
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+#main { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; background: #0a0a0c; font-family: "Heros", sans-serif; }
+.full { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+#freezeA { left: 0; width: 960px; background: #808080; mix-blend-mode: saturation; }
+#freezeB { left: 0; width: 960px; background: rgba(0,0,0,.5); }
+#stage { perspective: 3200px; perspective-origin: 960px 540px; overflow: hidden; background: linear-gradient(rgba(9,9,11,.72), rgba(9,9,11,.72)), url(./media/concrete034.jpg) 0 0 / 900px; }
+#cam, #tilt { transform-style: preserve-3d; transform-origin: 960px 540px; }
+#map { transform-style: preserve-3d; }
+#table { position: absolute; left: -5040px; top: -11460px; width: 12000px; height: 14000px; transform: translateZ(-6px);
+  background: linear-gradient(rgba(9,9,11,.68), rgba(9,9,11,.68)), url(./media/concrete034.jpg) 0 0 / 900px; }
+#far { position: absolute; left: -1650px; top: -150px; width: 15000px; height: 14100px; --fr: 0;
+  background: linear-gradient(rgba(255,47,138,.16), rgba(255,47,138,.16)), url(./media/mosaic_dc.jpg) 0 0 / 7500px 7500px repeat;
+  clip-path: inset(calc(10800px * (1 - var(--fr))) calc(6300px * (1 - var(--fr))) calc(600px * (1 - var(--fr))) calc(6300px * (1 - var(--fr)))); }
+.chunk { position: absolute; }
+.tw { position: absolute; width: 288px; height: 288px; transform-style: preserve-3d; }
+.tile { position: absolute; inset: 0; transform-style: preserve-3d; }
+.face { position: absolute; inset: 0; backface-visibility: hidden; overflow: hidden; background: #222; box-shadow: 0 14px 22px rgba(0,0,0,.55); }
+.face img, .face video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.back { transform: rotateY(180deg); }
+.back::after { content: ""; position: absolute; inset: 0; background: linear-gradient(160deg, rgba(255,47,138,.10), rgba(255,47,138,.34)); mix-blend-mode: screen; }
+.bb { position: absolute; transform-origin: 50% 100%; transform-style: preserve-3d; }
+.stand { position: absolute; left: 0; bottom: 0; width: 100%; height: 100%; }
+.stand img { position: absolute; left: 0; bottom: 0; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%;
+  filter: drop-shadow(5px 0 0 #fff) drop-shadow(-5px 0 0 #fff) drop-shadow(0 -5px 0 #fff) drop-shadow(0 5px 0 #fff); }
+.shadow { position: absolute; border-radius: 50%; background: radial-gradient(closest-side, rgba(0,0,0,.75), rgba(0,0,0,0)); transform: translateZ(1px); }
+.glow { position: absolute; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,47,138,.85), rgba(255,47,138,0)); transform: translateZ(1px); mix-blend-mode: screen; }
+.marker { position: absolute; width: 250px; height: 250px; transform: translateZ(2px); }
+.marker .ring { position: absolute; inset: 0; border-radius: 50%; border: 12px solid var(--pink); box-shadow: 0 0 30px rgba(255,47,138,.8), inset 0 0 24px rgba(255,47,138,.6); }
+.marker .disc { position: absolute; inset: 38px; border-radius: 50%; background: #f4f2ee; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 12px rgba(0,0,0,.5); }
+.marker .disc img { width: 64%; height: 64%; object-fit: contain; }
+.print { position: absolute; inset: 0; background: #f4f2ee; padding: 10px; box-shadow: 0 0 0 3px #ff2f8a, 0 0 40px rgba(255,47,138,.55); }
+.print img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.label { position: absolute; text-align: center; white-space: pre; font-weight: 700; font-size: 150px; line-height: 150px; letter-spacing: -0.03em; color: #fff; transform: translateZ(3px);
+  text-shadow: 0 0 0 #000, 4px 4px 0 #0b0b0d, -4px 4px 0 #0b0b0d, 4px -4px 0 #0b0b0d, -4px -4px 0 #0b0b0d, 0 6px 0 #0b0b0d, 0 -6px 0 #0b0b0d, 6px 0 0 #0b0b0d, -6px 0 0 #0b0b0d; }
+.sign .txt { position: absolute; left: 0; bottom: 0; width: 100%; text-align: center; white-space: pre; font-weight: 700; font-size: 130px; line-height: 130px;
+  letter-spacing: -0.03em; color: #f6f4ef; padding-bottom: 14px;
+  text-shadow: 0 2px 0 #c9c6c0, 0 4px 0 #aaa7a1, 0 6px 0 #8a8782, 0 8px 0 #6c6a66, 0 10px 0 #4f4d4a; }
+#light { pointer-events: none; background: radial-gradient(ellipse 60% 55% at 32% 30%, rgba(255,236,214,.16), rgba(255,236,214,0) 70%),
+  radial-gradient(ellipse 90% 85% at 50% 50%, rgba(0,0,0,0) 50%, rgba(0,0,0,.55) 100%); }
+#haze { pointer-events: none; background: linear-gradient(180deg, rgba(255,47,138,.55) 0%, rgba(120,20,70,.35) 18%, rgba(255,47,138,0) 46%); mix-blend-mode: screen; }
+#shade { pointer-events: none; left: 960px; width: 1500px; background: linear-gradient(90deg, rgba(4,4,6,.86) 0, rgba(4,4,6,.86) 100%); }
+#seam { position: absolute; left: 954px; top: 0; width: 12px; height: 1080px; background: #050506; box-shadow: -1px 0 0 rgba(255,255,255,.18), 1px 0 0 rgba(255,255,255,.08), 0 0 26px rgba(0,0,0,.8); --sc: 100; clip-path: inset(0 0 calc(var(--sc) * 1%) 0); }
+#real { --br: 1; filter: brightness(var(--br)); --rc: 0; clip-path: inset(0 calc(var(--rc) * 1%) 0 0); overflow: hidden; }
+#real img, #real video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+#right { left: 960px; width: 960px; overflow: hidden; background: #141416 url(./media/concrete034.jpg) 0 0 / 900px; }
+#right::before { content: ""; position: absolute; inset: 0; background: rgba(8,8,10,.62); }
+#rkey { pointer-events: none; background: radial-gradient(ellipse 70% 60% at 62% 42%, rgba(255,236,214,.2), rgba(255,236,214,0) 70%); }
+#rcard { position: absolute; left: 160px; top: 380px; width: 640px; height: 360px; box-shadow: 0 26px 40px rgba(0,0,0,.6); transform-origin: 320px 180px; overflow: hidden; }
+#rcard img, #rcard video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+#flash { background: #fff; }
+.cap { position: absolute; white-space: pre; text-align: center; color: #fff; font-weight: 700; letter-spacing: -0.025em; line-height: 1; }
+.w { display: inline-block; filter: blur(var(--b, 0px)); transform-origin: 50% 70%; }
+.M { font-size: 72px; } .L { font-size: 124px; } .XL { font-size: 184px; }
+.scrim { position: absolute; pointer-events: none; border-radius: 50%; background: radial-gradient(closest-side, rgba(0,0,0,.8), rgba(0,0,0,.45) 55%, rgba(0,0,0,0)); }
+</style>
+</head>
+<body>
+<div id="main">
+  <div id="worldwrap" class="full"><div id="world" class="full">
+    <div id="stage" class="full"><div id="cam" class="full"><div id="tilt" class="full"><div id="map" class="full">
+
+    </div></div></div></div>
+    <div id="haze" class="full"></div>
+    <div id="light" class="full"></div>
+  </div></div>
+  <div id="freezeA" class="full"></div><div id="freezeB" class="full"></div>
+  <div id="shade" class="full"></div>
+
+  <div id="real" class="full">
+    <img id="rpx" src="./media/r19_px16.jpg">
+    <video id="rvid" src="./media/R19.mp4" muted preload="auto" playsinline></video>
+  </div>
+
+  <div id="right" class="full">
+    <div id="rkey" class="full"></div>
+    <div id="rcard"><img id="rfreeze" src="./media/r2_freeze.jpg">
+      <video id="rfire" src="./media/R2.mp4" muted preload="auto" playsinline></video></div>
+    <video id="rcops" class="full" style="left:-480px;object-fit:cover" src="./media/R17.mp4" muted preload="auto" playsinline></video>
+    <video id="rcrowd" class="full" style="left:-480px;object-fit:cover" src="./media/R3.mp4" muted preload="auto" playsinline></video>
+    <div id="flash" class="full"></div>
+  </div>
+  <div id="seam"></div>
+  <div id="caps" class="full"></div>
+</div>
+
+<script src="./runtime/vendor/gsap.min.js"></script>
+<script src="./runtime/motion.js"></script>
+<script>
+/* SEEK CONTRACT: everything visible is a pure function of t (Motion calls only, layout built once from fixed numbers).
+   25 fps to match the docu-reel engine. Word onsets from the Artlist "Gloom" voice (words.json), VO starts at LEAD s,
+   picture leads each word by 1 frame. */
+const WORDS = [["Side",0.038],["one",0.345],["says:",0.537],["make",0.992],["the",1.203],["map",1.338],["bigger.",1.607],["Sam",2.005],["Altman,",2.273],["Dario",2.729],["Amodei,",3.362],["Zuckerberg.",3.951],["More",4.618],["data",4.867],["centers,",5.133],["more",5.632],["GPUs.",5.877],["If",6.6],["the",6.7],["map",6.834],["is",7.098],["big",7.236],["enough,",7.427],["the",7.831],["world",7.981],["will",8.571],["start",8.794],["to",9.048],["feel",9.19],["real.",9.487],["Side",10.124],["two",10.37],["says:",10.643],["a",11.098],["bigger",11.166],["map",11.456],["won't",11.729],["make",11.96],["the",12.13],["world",12.274],["react.",12.543]];
+const LEAD = 0.16, FPS = 25, DUR = 365;
+const on = (i) => Math.round((WORDS[i][1] + LEAD) * FPS) - 1;
+const M = Motion.film({ fps: FPS, duration: DUR / FPS, width: 1920, height: 1080, clock: 'smooth' });
+const $ = (s) => document.querySelector(s);
+const el = (parent, cls, css, html = '') => { const d = document.createElement('div'); d.className = cls; d.style.cssText = css; d.innerHTML = html; parent.appendChild(d); return d; };
+const hash = (k) => { const a = Math.sin(k * 12.9898 + 78.233) * 43758.5453; return a - Math.floor(a); };
+const map = $('#map');
+/* ground in chunks (one huge 3D layer gets half-culled by Chrome at wide angles): dark concrete table, then the far map */
+const tableChunks = [];   // the table is the screen-space backdrop on #stage (3D table chunks got culled near the lens)
+if (false) for (let n = -6; n <= 1; n++) for (let m = -3; m <= 2; m++)
+  tableChunks[tableChunks.length] = el(map, 'chunk', `left:${960 + m * 2000}px;top:${540 + n * 2000}px;width:2000px;height:2000px;transform:translateZ(-6px);background:linear-gradient(rgba(9,9,11,.68),rgba(9,9,11,.68)),url(./media/concrete034.jpg) ${-m * 200}px ${-n * 200}px / 900px`);
+const farChunks = [];
+for (let n = -8; n <= 1; n++) for (let m = -5; m <= 5; m++) {
+  const c = el(map, 'chunk', `left:${960 + m * 1500 - 750}px;top:${540 + n * 1500 - 750}px;width:1500px;height:1500px;transform:translateZ(-3px);background:linear-gradient(rgba(255,47,138,.16),rgba(255,47,138,.16)),url(./media/mosaic_dc.jpg) ${-(((m + 10) * 1500) % 7500)}px ${-(((n + 10) * 1500) % 7500)}px / 7500px 7500px`);
+  farChunks.push({ c, d: Math.max(Math.abs(m), Math.abs(n)) });
+}
+
+/* ---------- beat frames (from the voice) ---------- */
+const F = { one: on(1), make: on(3), map: on(5), bigger: on(6), sam: on(7), altman: on(8), dario: on(9), amodei: on(10), zuck: on(11),
+  more: on(12), centers: on(14), more2: on(15), gpus: on(16), if: on(17), big: on(21), the2: on(23), world: on(24), will: on(25),
+  start: on(26), feel: on(28), real: on(29), side2: on(30), two: on(31), a: on(33), bmap: on(35), wont: on(36), make2: on(37), world2: on(39), react: on(40) };
+
+/* ---------- the map: 9 x 9 photo tiles, pitch 300, tile (0,0) at the plane centre (960,540) ---------- */
+const P = 300, TS = 288;
+const GTA = ['g_R18_0.3','g_R5_0.5','g_R15_1.0','g_R12_0.5','g_R11_2.2','g_R14_2.4','g_R19_1.0','g_R2_1.3','g_R18_3.0','g_R5_2.0','g_A25_2','g_R12_1.6','g_R16_2.3','g_A14_2','g_R17_1.8','g_R1_1.0','g_A28_2'];
+const DC = ['d_ash0','d_ash1','d_ash2','d_ash3','d_ash4','d_ash5','d_ash6','d_ash7','d_goo0','d_goo1','d_A8_2','d_A9_2'];
+const TARGET = [1, 1];                       // the tile we dive into ("the world will start to feel real")
+const tiles = [];
+let k = 0;
+for (let j = -4; j <= 4; j++) for (let i = -4; i <= 4; i++) {
+  const ring = Math.max(Math.abs(i), Math.abs(j));
+  const isT = i === TARGET[0] && j === TARGET[1];
+  const isC = i === 0 && j === 0;
+  const tw = el(map, 'tw', `left:${960 + i * P - TS / 2}px;top:${540 + j * P - TS / 2}px`);
+  const t = el(tw, 'tile', '');
+  const front = isC ? '<video id="v0" src="./media/R11.mp4" muted preload="auto" playsinline></video>'
+    : isT ? '<img src="./media/tiles/g_R19_0.2.jpg"><img class="px" data-b="64" src="./media/r19_px64.jpg"><img class="px" data-b="32" src="./media/r19_px32.jpg"><img class="px" data-b="16" src="./media/r19_px16.jpg">'
+    : `<img src="./media/tiles/${GTA[(k * 7 + ring * 3) % GTA.length]}.jpg">`;
+  el(t, 'face', '', front);
+  if (!isT) el(t, 'face back', '', `<img src="./media/tiles/${DC[(k * 5 + 3) % DC.length]}.jpg">`);
+  tiles.push({ i, j, ring, tw, t, isT, isC, k });
+  k++;
+}
+
+/* ---------- camera: cam (zoom, screen space) > tilt (rotationX) > map (pan, plane space) ---------- */
+const TILT = [[0, 0], [F.bigger + 4, 0], [F.sam, 56, 'softInOut'], [F.zuck + 6, 56], [F.more, 58, 'glide'], [F.if, 58], [F.the2, 50, 'softInOut'],
+  [F.world - 2, 50], [F.start + 2, 0, 'softInOut'], [F.real, 0]];
+/* founders on the plane (x, y of their feet) */
+const FOUND = [
+  { id: 'altman', x: -1000, y: 150, w: 470, h: 500, logo: 'logo_openai/logo.svg', name: 'Sam Altman', side: 1, at: F.sam, nameAt: F.altman },
+  { id: 'amodei', x: 0, y: -150, w: 420, h: 520, logo: 'logo_anthropic/logo-simpleicons.svg', name: 'Dario Amodei', side: -1, at: F.dario, nameAt: F.amodei },
+  { id: 'zuck', x: 1000, y: 150, w: 470, h: 470, logo: 'logo_meta/logo.svg', name: 'Zuckerberg', side: 1, at: F.zuck, nameAt: F.zuck + 3 } ];
+const focus = (x, y, dy = 0) => [-x, -(y + dy)];
+const fx = (fd) => fd.x;
+const PAN = [
+  [0, -290, 0], [F.make, -290, 0], [F.bigger + 2, 0, 0, 'glide'],
+  [F.sam - 3, ...focus(fx(FOUND[0]) - 20, FOUND[0].y, -230), 'whip'], [F.dario - 6, ...focus(fx(FOUND[0]) + 20, FOUND[0].y, -230), 'cruise'],
+  [F.dario, ...focus(fx(FOUND[1]) - 20, FOUND[1].y, -230), 'whip'], [F.zuck - 6, ...focus(fx(FOUND[1]) + 20, FOUND[1].y, -230), 'cruise'],
+  [F.zuck, ...focus(fx(FOUND[2]) - 20, FOUND[2].y, -230), 'whip'], [F.zuck + 12, ...focus(fx(FOUND[2]) + 20, FOUND[2].y, -230), 'cruise'],
+  [F.more + 2, ...focus(300, 0, -250), 'softInOut'], [F.if, ...focus(250, 0, -300), 'cruise'], [F.the2, ...focus(200, 200, -900), 'softInOut'],
+  [F.world, ...focus(220, 210, -900), 'cruise'], [F.start, ...focus(TARGET[0] * P, TARGET[1] * P), 'softInOut'], [F.real, ...focus(TARGET[0] * P, TARGET[1] * P)] ];
+M.kf('#map', 'x', PAN.map(([f, x, , e]) => (e ? [f, x, e] : [f, x])));
+M.kf('#map', 'y', PAN.map(([f, , y, e]) => (e ? [f, y, e] : [f, y])));
+/* zoom: tight on tile 0, pull back as the map grows, close on each player, back out, the long pull to the horizon, then the dive */
+const ZOOM = [[0, 1.62], [F.make, 1.7, 'cruise'], [F.bigger + 6, 0.6, 'softInOut'], [F.sam, 0.84, 'softInOut'], [F.zuck + 6, 0.9, 'cruise'],
+  [F.more + 4, 0.62, 'softInOut'], [F.if, 0.56, 'cruise'], [F.the2, 0.15, 'softInOut'], [F.world, 0.148, 'cruise']];
+const z0 = 0.148, z1 = 3.75, d0 = F.world, d1 = F.real - 4;
+for (let f = d0 + 1; f <= d1; f++) ZOOM.push([f, +(z0 * Math.pow(z1 / z0, Math.pow((f - d0) / (d1 - d0), 1.25))).toFixed(4)]);
+
+/* ---------- B1 "Side one says:"  the table is split by a seam; only side one is lit ---------- */
+M.kf('#seam', '--sc', [[0, 100], [3, 100], [9, 0, 'softLand']]);
+M.mark(3, 'enter', 'seam draws');
+M.kf('#seam', 'x', [[0, 0], [F.make, 0], [F.make + 8, 1100, 'accelExit'], [F.side2 - 6, 1000], [F.side2, 0, 'softLand']]);
+M.kf('#shade', 'x', [[0, 0], [F.make, 0], [F.make + 8, 1100, 'accelExit']]);
+M.drift('#light', { prop: 'x', from: 0, to: 40, start: 0, end: DUR });
+
+/* ---------- B2 "make the map bigger."  rings of tiles slam down around tile 0 ---------- */
+for (const T of tiles) {
+  if (T.ring === 0) continue;
+  const a = Math.atan2(T.j, T.i);
+  const at = F.map - 3 + (T.ring - 1) * 4 + Math.round(((a + Math.PI) / (2 * Math.PI)) * 3);
+  M.enter(T.tw, { at, frames: 6, ease: 'softLand', from: { scale: 2.1, y: -40 } });
+}
+M.mark(F.map - 3, 'enter', 'ring 1 slams in');
+const v0 = $('#v0'); v0.dataset.start = '0'; v0.dataset.mediaStart = '0.2';
+
+/* ---------- B3 the players: photo standees drop onto the board, names rise as signs, a pink mission marker at their feet ---------- */
+const bbs = [];
+const billboard = (x, y, w, h, z = 0) => { const b = el(map, 'bb', `left:${960 + x - w / 2}px;top:${540 + y - h}px;width:${w}px;height:${h}px;transform:translateZ(${z}px)`); bbs.push(b); return b; };
+for (const fd of FOUND) {
+  const mk = el(map, 'marker', `left:${960 + fd.x - 125}px;top:${540 + fd.y - 125}px`, `<div class="ring"></div><div class="disc"><img src="./media/${fd.logo}"></div>`);
+  M.enter(mk, { at: fd.at + 2, frames: 6, ease: 'softLand', from: { scale: 1.7 } });
+  M.kf(mk.querySelector('.ring'), 'scale', [[fd.at + 2, 1], [fd.at + 10, 1.08, 'glide'], [fd.at + 30, 1, 'softInOut'], [fd.at + 50, 1.06, 'softInOut'], [fd.at + 70, 1, 'softInOut']]);
+  const sh = el(map, 'shadow', `left:${960 + fd.x - fd.w * 0.42}px;top:${540 + fd.y - 50}px;width:${fd.w * 0.84}px;height:100px`);
+  M.enter(sh, { at: fd.at + 1, frames: 5, ease: 'softLand', from: { scale: 0.3 } });
+  const b = billboard(fd.x, fd.y, fd.w, fd.h, 4);
+  const s = el(b, 'stand', '', `<img src="./media/${fd.id === 'zuck' ? 'zuck' : fd.id}.png">`);
+  M.enter(s, { at: fd.at, frames: 6, ease: 'softLand', from: { y: -620, scale: 1.25 } });
+  M.mark(fd.at, 'enter', fd.id + ' lands');
+  const lb = el(map, 'label', `left:${960 + fd.x - 600}px;top:${540 + fd.y + 70}px;width:1200px`, fd.name);
+  M.enter(lb, { at: fd.nameAt, frames: 5, ease: 'softLand', from: { scale: 1.6 } });
+  M.mark(fd.nameAt, 'enter', fd.name + ' label');
+  M.exit(lb, { at: F.more - 3, frames: 4, ease: 'accelExit', to: { scale: 0.85 }, hide: true });
+}
+
+/* ---------- B4 "More data centers, more GPUs."  the board flips to data centers, then GPUs rain onto it ---------- */
+for (const T of tiles) {
+  if (T.isT) continue;
+  const d = Math.hypot(T.i - 1, T.j);
+  const at = F.more + 1 + Math.round(d * 2.2) - (Math.round(d * 2.2) % 2);
+  M.kf(T.t, 'rotationY', [[0, 0], [at, 0], [at + 6, 180, 'softInOut']]);
+}
+M.mark(F.more + 1, 'snap', 'data-center flip wave');
+const free = tiles.filter((T) => !T.isT && Math.hypot(T.i - TARGET[0], T.j - TARGET[1]) > 1.5 && !FOUND.some((fd) => Math.abs(fd.x - T.i * P) < 260 && Math.abs(fd.y - T.j * P) < 200));
+const steps = [[F.gpus - 3, 1], [F.gpus + 1, 3], [F.gpus + 5, 6], [F.gpus + 9, 10]];
+const GPUS = [['gpu1', 640, 272], ['gpu2', 600, 312], ['gpu3', 330, 480]];
+let gi = 0;
+const order = free.map((T) => ({ T, r: hash(T.k + 3) })).sort((a, b) => a.r - b.r).map((o) => o.T);
+for (const [at, n] of steps) {
+  for (; gi < Math.min(n, order.length); gi++) {
+    const T = order[gi];
+    const x = T.i * P, y = T.j * P + 70;
+    const [src, gw, gh] = GPUS[gi % 3];
+    const g = el(map, 'glow', `left:${960 + x - gw * 0.65}px;top:${540 + y - 70}px;width:${gw * 1.3}px;height:140px`);
+    M.enter(g, { at: at + (gi % 3) + 5, frames: 4, ease: 'softLand', from: { scale: 0.4 } });
+    const b = billboard(x, y, gw, gh, 3);
+    const s = el(b, 'print', '', `<img src="./media/${src}.jpg">`);
+    M.enter(s, { at: at + (gi % 3), frames: 5, ease: 'gentleIn', from: { y: -900 } });
+  }
+  M.mark(at, 'enter', 'GPUs land x' + n);
+}
+/* pink compute haze grows with every step */
+M.kf('#haze', 'opacity', [[0, 0], [F.more, 0], [F.centers + 4, 0.35, 'softInOut'], [F.gpus + 12, 0.6, 'softInOut'], [F.big, 0.85, 'softInOut'], [F.world + 8, 0.85], [F.start, 0, 'softInOut']]);
+
+/* ---------- B5 "If the map is big enough," it runs to the horizon; "the world will start to feel real." dive into one tile ---------- */
+for (const { c, d } of farChunks) { M.hide(c, 0); M.show(c, F.if + Math.max(0, d - 1) * 2); }
+for (const c of tableChunks) M.hide(c, F.if + 2);   // the far map replaces the table (two near-coplanar planes fight)
+M.mark(F.if, 'enter', 'map runs to the horizon');
+const target = tiles.find((T) => T.isT);
+M.kf(target.tw.querySelector('.face'), 'boxShadow', [[0, '0 14px 22px rgba(0,0,0,.55)'], [F.world - 1, '0 14px 22px rgba(0,0,0,.55)'], [F.world + 3, '0 0 0 10px #ffffff']]);
+const px = [...target.tw.querySelectorAll('.px')];
+M.show(px[0], F.world, F.will); M.show(px[1], F.will, F.start); M.show(px[2], F.start, DUR);
+const SW = F.real - 4;                                   // the tile fills the frame: hand over to the full-frame layer
+M.mark(SW, 'cut', 'tile fills the frame');
+M.hide('#real', 0); M.show('#real', SW, F.a);
+M.show('#rpx', SW, F.real);
+const rv = $('#rvid'); rv.dataset.start = String(F.real / FPS); rv.dataset.mediaStart = '0.2';
+M.show(rv, F.real, F.a);
+M.mark(F.real, 'cut', 'real: crisp live street');
+M.kf('#real', 'scale', [[SW, 1], [F.real, 1], [F.side2, 1.07, 'glide']]);
+
+/* ---------- B6 "Side two says:"  side one's world is pushed to the left half and loses the light; side two is lit ---------- */
+M.kf('#real', '--rc', [[0, 0], [F.side2 - 6, 0], [F.side2, 50, 'softLand']], { fmt: (v) => String(v) });
+M.kf('#real', '--br', [[0, 1], [F.side2 - 6, 1], [F.side2, 0.5, 'softLand']], { fmt: (v) => String(v) });
+M.hide('#right', 0); M.show('#right', F.side2 - 6, DUR);
+M.enter(M.wrap('#rcard'), { at: F.side2 - 2, frames: 7, ease: 'softLand', from: { y: -500, scale: 1.3, rotation: -4 } });
+M.mark(F.side2 - 6, 'cut', 'split: side two lit');
+
+/* ---------- B7 "a bigger map won't make the world react." ---------- */
+// left half: back on the board, pulled out even further, then it freezes grey on "won't"
+M.kf('#world', 'x', [[0, 0], [F.a - 1, 0], [F.a, -480]]);
+M.hide('#freezeA', 0); M.show('#freezeA', F.wont); M.hide('#freezeB', 0); M.show('#freezeB', F.wont);
+M.mark(F.a, 'cut', 'left: back to the board');
+M.mark(F.wont, 'snap', 'freeze grey');
+const back = [[F.a - 1, 3.75], [F.a, 2.2], [F.wont, 0.3, 'softInOut'], [DUR, 0.3]];
+// camera = a real dolly in depth (translateZ), not a 2D scale: a flat scale leaves depth unscaled, and wide pulls then
+// push the board past the lens and Chrome drops pieces of it. Apparent scale s at the board  <=>  z = PERSP - PERSP / s.
+const PERSP = 3200;
+M.kf('#cam', 'z', ZOOM.concat(back).map(([f, v, e]) => (e ? [f, +(PERSP - PERSP / v).toFixed(1), e] : [f, +(PERSP - PERSP / v).toFixed(1)])));
+M.kf('#tilt', 'rotationX', TILT.concat([[F.a, 0], [F.wont, 56, 'softInOut'], [DUR, 56]]));
+// right half: the frozen world comes alive on "react." — fire, cops, crowds
+M.kf('#rcard', 'scale', [[0, 1], [F.make2, 1], [F.react - 1, 1.07, 'cruise'], [F.react + 5, 3.05, 'snapSettle']]);
+M.kf('#rcard', 'x', [[0, 0], [F.react, 0], [F.react + 1, 16], [F.react + 2, -12], [F.react + 3, 7], [F.react + 5, 0]]);
+const rf = $('#rfire'); rf.dataset.start = String(F.react / FPS); rf.dataset.mediaStart = '0.9';
+M.show(rf, F.react, DUR); M.hide('#rfreeze', F.react);
+const C1 = F.react + 23, C2 = C1 + 14;
+const rc = $('#rcops'); rc.dataset.start = String(C1 / FPS); rc.dataset.mediaStart = '0.02';
+const rw = $('#rcrowd'); rw.dataset.start = String(C2 / FPS); rw.dataset.mediaStart = '1.0';
+M.hide(rc, 0); M.show(rc, C1, C2); M.hide(rw, 0); M.show(rw, C2, DUR);
+M.kf('#flash', 'opacity', [[0, 0], [F.react, 0], [F.react, 0.85], [F.react + 1, 0.4], [F.react + 3, 0, 'softLand']]);
+M.mark(F.react, 'cut', 'react: fire'); M.mark(C1, 'cut', 'cops'); M.mark(C2, 'cut', 'crowds');
+
+/* ---------- captions: Metromedia word-on-onset, 3-frame entrance (opacity, blur 10 -> 0, rise 7 px, 105 % -> 100 %) ---------- */
+const caps = $('#caps');
+function phrase(items, { x, y, until, scrim }) {
+  if (scrim) { const s = el(caps, 'scrim', `left:${x - scrim[0] / 2}px;top:${y - scrim[1] / 2 + 60}px;width:${scrim[0]}px;height:${scrim[1]}px`); M.hide(s, 0); M.show(s, on(items[0][0]), until); }
+  const box = el(caps, 'cap', `left:${x - 1000}px;top:${y}px;width:2000px`);
+  items.forEach(([i, size, opts = {}], n) => {
+    const w = document.createElement('span');
+    w.className = 'w ' + size; w.textContent = (n ? ' ' : '') + WORDS[i][0];
+    if (opts.color) w.style.color = opts.color;
+    box.appendChild(w);
+    const at = on(i);
+    if (opts.slam) {
+      M.enter(w, { at, frames: 4, ease: 'softLand', from: { scale: 1.9, blur: 6 } });
+      M.kf(box, 'x', [[0, 0], [at + 4, 0], [at + 5, 14], [at + 6, -9], [at + 8, 0, 'softLand']]);
+    } else if (opts.big) M.enter(w, { at, frames: 6, ease: 'softLand', from: { scale: 1.6, blur: 8 } });
+    else M.enter(w, { at, frames: 3, ease: 'softLand', from: { opacity: 0, blur: 10, y: 7, scale: 1.05 } });
+    M.mark(at, 'word', WORDS[i][0]);
+  });
+  M.hide(box, 0); M.show(box, on(items[0][0]), until);
+}
+phrase([[0, 'M'], [1, 'L'], [2, 'M']], { x: 470, y: 150, until: F.make });
+phrase([[3, 'M'], [4, 'M'], [5, 'M']], { x: 960, y: 120, until: F.sam, scrim: [1000, 300] });
+phrase([[6, 'XL', { big: true }]], { x: 960, y: 450, until: F.sam, scrim: [1100, 460] });
+phrase([[12, 'M'], [13, 'M'], [14, 'M']], { x: 960, y: 110, until: F.more2 });
+phrase([[15, 'M'], [16, 'L', { color: '#ff4f9c' }]], { x: 960, y: 90, until: F.if });
+phrase([[17, 'M'], [18, 'M'], [19, 'M'], [20, 'M'], [21, 'L'], [22, 'L']], { x: 960, y: 110, until: F.the2 });
+phrase([[23, 'M'], [24, 'M'], [25, 'M'], [26, 'M'], [27, 'M'], [28, 'M']], { x: 960, y: 120, until: F.real, scrim: [1500, 330] });
+phrase([[29, 'XL', { big: true }]], { x: 960, y: 430, until: F.side2 - 6, scrim: [1100, 560] });
+phrase([[30, 'M'], [31, 'L'], [32, 'M']], { x: 1440, y: 150, until: F.a });
+phrase([[33, 'M'], [34, 'M'], [35, 'M']], { x: 480, y: 130, until: F.wont, scrim: [900, 280] });
+phrase([[36, 'L']], { x: 480, y: 440, until: DUR, scrim: [700, 360] });
+phrase([[37, 'M'], [38, 'M'], [39, 'M']], { x: 1440, y: 150, until: F.react });
+phrase([[40, 'XL', { slam: true }]], { x: 1440, y: 430, until: DUR, scrim: [1100, 620] });
+
+/* billboards always face the camera: undo the board's tilt; they all leave mid-dive */
+for (const b of bbs) M.hide(b, F.will + 2);
+for (const m of document.querySelectorAll('.marker,.glow,.shadow')) M.hide(m, F.will + 2);
+const TILTALL = TILT.concat([[F.a, 0], [F.wont, 56, 'softInOut'], [DUR, 56]]);
+for (const b of bbs) M.kf(b, 'rotationX', TILTALL.map(([f, v, e]) => (e ? [f, -v, e] : [f, -v])));
+
+window.__ready = Motion.loaded();
+if (location.search.includes('selftest')) window.__ready.then(() => console.log(JSON.stringify(Motion.selfTest(M, { samples: 16 }))));
+</script>
+</body>
+</html>

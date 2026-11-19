@@ -1,0 +1,3 @@
+file 'reels/ants-mafia/03-voice/parts/hookA.wav'
+file 'reels/ants-mafia/03-voice/parts/gap.wav'
+file 'reels/ants-mafia/03-voice/parts/body.wav'

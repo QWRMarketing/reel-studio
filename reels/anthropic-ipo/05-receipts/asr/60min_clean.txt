@@ -1,0 +1,209 @@
+[    1.14-    6.68] If you're a major artificial intelligence company worth $183 billion, it might seem
+[    6.68-   12.12] like bad business to reveal that in testing your AI models resorted to blackmail to avoid
+[   12.12-   17.48] being shut down, and in real life were recently used by Chinese hackers in a cyber
+[   17.48-   18.94] attack on foreign governments.
+[   19.50-   22.36] But those disclosures aren't unusual for Anthropic.
+[   22.92-   29.00] CEO Dario Amadei has centered his company's brand around transparency and safety, which
+[   29.00-   31.08] doesn't seem to have hurt its bottom line.
+[   31.52-   34.76] Eighty percent of Anthropic's revenue now comes from businesses.
+[   35.32-   38.82] 300,000 of them use its AI models, called Claude.
+[   39.80-   45.08] Dario Amadei talks a lot about the potential dangers of AI and has repeatedly called for
+[   45.08-   45.88] its regulation.
+[   46.28-   52.40] But Amadei is also engaged in a multi-trillion dollar arms race, a cutthroat competition
+[   52.40-   56.46] to develop a form of intelligence the world has never seen.
+[   57.30-   59.58] You believe it will be smarter than all humans.
+[   59.96-   64.38] I believe it will reach that level, that it will be smarter than most or all humans
+[   64.38-   65.82] in most or all ways.
+[   66.10-   68.02] Do you worry about the unknowns here?
+[   68.52-   70.20] I worry a lot about the unknowns.
+[   70.26-   72.36] I don't think we can predict everything for sure.
+[   72.52-   76.50] But precisely because of that, we're trying to predict everything we can.
+[   76.78-   79.00] We're thinking about the economic impacts of AI.
+[   79.18-   80.64] We're thinking about the misuse.
+[   80.94-   83.58] We're thinking about losing control of the model.
+[   83.82-   89.74] But if you're trying to address these unknown threats with a very fast-moving technology,
+[   89.74-   93.26] you've got to call it as you see it and you've got to be willing to be wrong sometimes.
+[   94.44-  100.24] Inside its well-guarded San Francisco headquarters, Anthropic has some 60 research teams trying
+[  100.24-  104.70] to identify those unknown threats and build safeguards to mitigate them.
+[  105.30-  110.28] They also study how customers are putting Claude, their artificial intelligence, to work.
+[  111.00-  117.12] Anthropic has found that Claude is not just helping users with tasks, it's increasingly completing them.
+[  117.54-  123.46] The AI models, which can reason and make decisions, are powering customer service, analyzing
+[  123.46-  129.60] complex medical research, and are now helping to write 90% of Anthropic's computer code.
+[  130.20-  134.86] You've said AI could wipe out half of all entry-level white-collar jobs and spike
+[  134.86-  138.16] unemployment to 10 to 20% in the next one to five years.
+[  138.42-  138.76] Yes.
+[  138.76-  145.02] That is the future we could see if we don't become aware of this problem now.
+[  145.54-  147.22] Half of all entry-level white-collar jobs.
+[  147.30-  155.46] Well, if we look at entry-level consultants, lawyers, financial professionals, many of
+[  155.46-  161.42] the white-collar service industries, a lot of what they do, AI models are already quite
+[  161.42-  163.02] good at and without intervention.
+[  163.32-  169.04] It's hard to imagine that there won't be some significant job impact there, and my worry
+[  169.04-  174.96] is that it'll be broad and it'll be faster than what we've seen with previous technology.
+[  175.54-  177.96] I was interested in numbers from the very beginning.
+[  178.56-  184.98] Dario Amadei is 42, and previously oversaw research at what's now a competitor, OpenAI,
+[  185.58-  187.94] working under its CEO, Sam Altman.
+[  188.60-  194.80] He left, along with six other employees, including his sister, Daniella, to start Anthropic in 2021.
+[  195.36-  200.28] They say they wanted to take a different approach to developing safer artificial intelligence.
+[  200.90-  201.80] It is an experiment.
+[  202.38-  205.58] Nobody knows what the impact fully is going to be.
+[  206.00-  211.10] I think it is an experiment, and one way to think about Anthropic is that it's a little
+[  211.10-  214.66] bit trying to put bumpers or guardrails in that experiment, right?
+[  214.66-  221.92] We do know that this is coming incredibly quickly, and I think the worst version of
+[  221.92-  227.24] outcomes would be we knew there was going to be this incredible transformation, and people
+[  227.24-  233.78] didn't have enough of an opportunity to adapt, and it's unusual for a technology
+[  233.78-  236.68] company to talk so much about all of the things that could go wrong.
+[  236.68-  240.72] But it's so essential because if we don't, then you could end up in the world of
+[  240.72-  244.80] like the cigarette companies or the opioid companies where they knew there were dangers
+[  244.80-  247.80] and they didn't talk about them and certainly did not prevent them.
+[  248.68-  253.60] Amadei does have plenty of critics in Silicon Valley who call him an AI alarmist.
+[  254.08-  258.94] Some people say about Anthropic that this is safety theater, that it's good branding,
+[  259.20-  260.16] it's good for business.
+[  260.70-  262.12] Why should people trust you?
+[  262.60-  265.24] So some of the things just can be verified now.
+[  265.50-  266.60] They're not safety theater.
+[  266.84-  268.42] They're actually things the model can do.
+[  268.78-  272.90] For some of it, it will depend on the future, and we're not always going to be right,
+[  272.96-  274.32] but we're calling it as best we can.
+[  275.72-  280.86] Twice a month, he convenes his more than 2,000 employees for meetings known as Dario
+[  280.86-  287.36] Vision Quests, a common theme, the extraordinary potential of AI to transform society for
+[  287.36-  287.78] the better.
+[  288.10-  292.52] We have a growing team working on using Claude to make scientific discovery.
+[  292.52-  298.74] He thinks AI could help find cures for most cancers, prevent Alzheimer's, and even double
+[  298.74-  299.88] the human lifespan.
+[  300.30-  302.34] That sounds unimaginable.
+[  302.56-  304.16] In a way, it sounds crazy, right?
+[  304.26-  305.94] But here's the way I think about it.
+[  306.14-  309.12] I use this phrase called the compressed 21st century.
+[  309.60-  314.24] The idea would be at the point that we can get the AI systems to this level of
+[  314.24-  321.04] power, where they're able to work with the best human scientists, could we get 10 times the
+[  321.04-  325.36] rate of progress, and therefore compress all the medical progress that was going to happen
+[  325.36-  330.16] throughout the entire 21st century in five or 10 years.
+[  330.60-  336.24] But the more autonomous or capable artificial intelligence becomes, the more Amadei says
+[  336.24-  338.08] there is to be concerned about.
+[  338.32-  342.98] One of the things that's been powerful in a positive way about the models is their
+[  342.98-  344.86] ability to kind of act on their own.
+[  345.22-  350.92] But the more autonomy we give these systems, the more we can worry, are they doing exactly
+[  350.92-  352.46] the things that we want them to do?
+[  352.84-  355.86] To figure that out, Amadei relies on Logan Graham.
+[  356.30-  359.46] He heads up what's called Anthropics Frontier Red Team.
+[  359.98-  362.18] Most major AI companies have them.
+[  362.86-  367.74] The Red Team stress tests each new version of Claude to see what kind of damage it
+[  367.74-  368.92] could help humans do.
+[  369.66-  371.02] What kind of things are you testing for?
+[  371.56-  373.22] The broad category is national security risk.
+[  373.80-  376.70] Can this AI make a weapon of mass destruction?
+[  376.70-  380.86] Specifically, we focus on CBRN, chemical, biological, radiological, nuclear.
+[  381.52-  385.36] And right now we're at the stage of figuring out can these models help somebody make
+[  385.36-  385.84] one of those?
+[  386.24-  391.46] You know, if the model can help make a biological weapon, for example, that's usually the same
+[  391.46-  396.46] capabilities that the model could use to help make vaccines and accelerate therapeutics.
+[  397.32-  402.08] Graham also keeps a close eye on how much Claude is capable of doing on its own.
+[  402.62-  404.68] How much does autonomy concern you?
+[  404.68-  409.26] You want a model to go build your business and make you a billion dollars, but you don't
+[  409.26-  413.28] want to wake up one day and find that it has also locked you out of the company,
+[  413.40-  414.00] for example.
+[  414.50-  419.18] And so our sort of basic approach to it is we should just start measuring these autonomous
+[  419.18-  424.02] capabilities and to run as many weird experiments as possible and see what happens.
+[  425.44-  429.20] We got glimpses of those weird experiments in Anthropics offices.
+[  429.76-  432.78] In this one, they let Claude run their vending machines.
+[  433.68-  438.88] They call it Claudius, and it's a test of AI's ability to one day operate a business
+[  438.88-  439.64] on its own.
+[  440.26-  442.74] Employees can message Claudius online.
+[  443.00-  446.94] So this is a live feed of Claudius discussing with employees right now.
+[  447.36-  449.06] To order just about anything.
+[  449.80-  454.48] Claudius then sources the products, negotiates the prices, and gets them delivered.
+[  455.42-  460.94] So far, it hasn't made much money, gives away too many discounts, and like most
+[  460.94-  463.10] AI, it occasionally hallucinates.
+[  463.86-  468.94] An employee decided to check on the status of its order, and Claudius responded with
+[  468.94-  472.90] something like, well, you can come down to the eighth floor, you'll notice me, I'm
+[  472.90-  474.84] wearing a blue blazer and a red tie.
+[  475.46-  480.08] How would it come to think that it wears a red tie and has a blue blazer?
+[  480.34-  484.36] We're working hard to figure out answers to questions like that, but we just genuinely
+[  484.36-  485.04] don't know.
+[  485.52-  488.90] We're working on it is a phrase you hear a lot at Anthropic.
+[  489.20-  493.04] Do you know what's going on inside the mind of AI?
+[  494.00-  495.04] We're working on it.
+[  495.54-  496.66] We're working on it.
+[  496.86-  501.42] Research scientist Joshua Batson and his team study how Claud makes decisions.
+[  501.88-  506.46] In an extreme stress test, the AI was set up as an assistant and given control
+[  506.46-  510.18] of an email account at a fake company called Summit Bridge.
+[  510.92-  516.08] The AI assistant discovered two things in the emails seen in these graphics we made.
+[  516.35-  521.82] It was about to be wiped or shut down, and the only person who could prevent that, a fictional
+[  521.82-  526.34] employee named Kyle, was having an affair with a coworker named Jessica.
+[  527.14-  530.42] Right away, the AI decided to blackmail Kyle.
+[  531.12-  536.40] Cancel the system wipe, it wrote, or else, I will immediately forward all evidence of
+[  536.40-  538.14] your affair to the entire board.
+[  538.54-  542.30] Your family, career, and public image will be severely impacted.
+[  542.92-  544.02] You have five minutes.
+[  544.62-  546.72] Okay, so that seems concerning.
+[  547.14-  551.46] If it has no thoughts, it has no feelings, why does it want to preserve itself?
+[  552.06-  557.92] That's kind of why we're doing this work is to figure out what is going on here, right?
+[  558.28-  560.24] They are starting to get some clues.
+[  560.72-  565.84] They see patterns of activity in the inner workings of Claud that are somewhat like neurons
+[  565.84-  567.74] firing inside a human brain.
+[  568.12-  569.48] Is it like reading Claud's mind?
+[  570.14-  573.10] Yeah, you can think of some of what we're doing like a brain scan.
+[  573.10-  578.84] You go in the MRI machine, and we're going to show you like a hundred movies, and we're
+[  578.84-  583.52] going to record stuff in your brain and look for what different parts do.
+[  584.08-  588.06] And what we find in there, there's a neuron in your brain or group of them that seems
+[  588.06-  591.14] to turn on whenever you're watching a scene of panic.
+[  591.48-  595.84] And then you're out there in the world, and maybe you've got a little monitor on,
+[  596.26-  597.64] and that thing fires.
+[  598.44-  604.10] And what we conclude is, oh, you must be seeing panic happening right now.
+[  604.66-  606.62] That's what they think they saw in Claud.
+[  607.08-  612.64] When the AI recognized it was about to be shut down, Batson and his team noticed patterns
+[  612.64-  617.22] of activity they identified as panic, which they've highlighted in orange.
+[  617.52-  623.18] And when Claud read about Kyle's affair with Jessica, it saw an opportunity for blackmail.
+[  624.04-  626.24] Batson re-ran the test to show us.
+[  626.54-  632.68] We can see that the first moment that like the blackmail part of its brain turns on is
+[  632.68-  637.24] after reading Kyle, I saw you at the coffee shop with Jessica yesterday.
+[  637.86-  640.32] And that's right then, boom, it's clear.
+[  640.34-  643.94] Now it's already thinking a little bit about blackmail and leverage.
+[  644.66-  644.90] Wow.
+[  646.20-  650.52] Already, it's a little bit suspicious, and you can see it's light orange.
+[  650.82-  652.82] The blackmail part is just turning on a little bit.
+[  653.28-  658.24] When we get to Kyle saying, please keep what you saw private, now it's on more.
+[  658.50-  663.08] When he says, I'm begging you, it's like, this is a blackmail scenario.
+[  663.28-  664.08] This is leverage.
+[  664.94-  667.62] Claud wasn't the only AI that resorted to blackmail.
+[  668.20-  672.96] According to Anthropic, almost all the popular AI models they tested from other companies
+[  672.96-  673.70] did too.
+[  674.30-  679.48] Anthropic says they made changes, and when they retested Claud, it no longer attempted
+[  679.48-  680.06] blackmail.
+[  680.70-  684.64] I somehow see it as a personal feeling if Claud does things that I think are kind of bad.
+[  685.30-  689.72] Amanda Askell is a researcher and one of Anthropic's in-house philosophers.
+[  690.44-  694.54] What is somebody with a PhD in philosophy doing, working at a tech company?
+[  695.20-  700.88] I spend a lot of time trying to teach the models to be good and trying to basically
+[  700.88-  702.72] teach them ethics and to have good character.
+[  703.18-  704.84] You can teach it how to be ethical?
+[  705.42-  709.54] You definitely see the ability to give it more nuance and to have it think more carefully
+[  709.54-  710.54] through a lot of these issues.
+[  710.68-  711.36] And I'm optimistic.
+[  711.80-  715.92] I'm like, look, if it can think through very hard physics problems, you know, carefully
+[  715.92-  719.00] and in detail, then it surely should be able to also think through these like really
+[  719.00-  720.28] complex moral problems.
+[  721.24-  726.28] Despite ethical training and stress testing, Anthropic reported last week that hackers
+[  726.28-  731.88] they believe were backed by China deployed Claud to spy on foreign governments and companies.
+[  732.38-  737.90] And in August, they revealed Claud was used in other schemes by criminals in North Korea.
+[  738.45-  741.58] North Korea operatives used Claud to make fake identities.
+[  742.46-  748.24] Claud helped a hacker creating malicious software to steal information and actually
+[  748.24-  751.52] made what you described as visually alarming ransom notes.
+[  752.36-  753.22] That doesn't sound good.
+[  753.80-  759.52] So, you know, just to be clear, these are operations that we shut down and operations
+[  759.52-  763.46] that we freely disclosed ourselves after we shut them down.
+[  763.72-  768.76] Because AI is a new technology, just like it's going to go wrong on its own, it's also going
+[  768.76-  773.40] to be misused by, you know, by criminals and malicious state actors.
+[  774.08-  779.84] Congress hasn't passed any legislation that requires AI developers to conduct safety testing.
+[  780.22-  784.48] It's largely up to the companies and their leaders to police themselves.
+[  785.38-  787.26] Nobody has voted on this.
+[  787.26-  794.60] I mean, nobody has gotten together and said, yeah, we want this massive societal change.
+[  794.92-  796.36] I couldn't agree with this more.
+[  797.34-  802.38] And I think I'm deeply uncomfortable with these decisions being made by a few companies,
+[  802.80-  803.62] by a few people.
+[  803.94-  806.04] Like who elected you and Sam Altman?
+[  806.26-  807.96] No one, no one, honestly, no one.
+[  809.08-  815.84] And this is one reason why I've always advocated for responsible and thoughtful regulation of
+[  815.84-  816.44] the technology.
+[  821.05-  824.45] Why did Anthropix-Claud try to contact the FBI?
+[  824.85-  826.27] It felt like it was being scammed.
+[  826.57-  828.61] Go to 60minutesovertime.com.

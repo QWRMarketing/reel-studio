@@ -1,0 +1,343 @@
+{
+ "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/10/19/how-one-hacker-used-ai-agents-and-a-few-thousand-dollars-to-break-into-scores-of-sites-reuters-exclusive/",
+ "final_url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/10/19/how-one-hacker-used-ai-agents-and-a-few-thousand-dollars-to-break-into-scores-of-sites-reuters-exclusive/",
+ "boxes": [
+  {
+   "phrase": "more than 100 companies",
+   "x": 599,
+   "y": 481,
+   "w": 185,
+   "h": 17
+  }
+ ],
+ "quotes": [
+  {
+   "phrase": "more than 100 companies",
+   "exact": "more than 100 companies",
+   "sentence": "WASHINGTON — Over the past couple of weeks, a cybersecurity researcher watched as a Chinese-speaking hacker broke into websites belonging to more than 100 companies, including farm equipment maker Deere, home appliance company SharkNinja and engine manufacturer Cummins."
+  }
+ ],
+ "taken": "2026-11-06 15:05",
+ "source": {
+  "site": "BNN Bloomberg",
+  "title": "How one hacker used AI agents and a few thousand dollars to break into scores of sites: Reuters exclusive",
+  "published": "2026-10-19T14:44:55.024Z",
+  "author": "Reuters Staff"
+ },
+ "lines": [
+  {
+   "x": 235,
+   "y": 21,
+   "w": 85,
+   "h": 11,
+   "size": 10,
+   "weight": "400"
+  },
+  {
+   "x": 72,
+   "y": 192,
+   "w": 163,
+   "h": 20,
+   "size": 16,
+   "weight": "700"
+  },
+  {
+   "x": 72,
+   "y": 224,
+   "w": 831,
+   "h": 50,
+   "size": 40.96,
+   "weight": "700"
+  },
+  {
+   "x": 72,
+   "y": 273,
+   "w": 793,
+   "h": 50,
+   "size": 40.96,
+   "weight": "700"
+  },
+  {
+   "x": 72,
+   "y": 322,
+   "w": 474,
+   "h": 50,
+   "size": 40.96,
+   "weight": "700"
+  },
+  {
+   "x": 72,
+   "y": 384,
+   "w": 15,
+   "h": 19,
+   "size": 14,
+   "weight": "400"
+  },
+  {
+   "x": 91,
+   "y": 385,
+   "w": 53,
+   "h": 17,
+   "size": 14,
+   "weight": "700"
+  },
+  {
+   "x": 87,
+   "y": 405,
+   "w": 150,
+   "h": 17,
+   "size": 14,
+   "weight": "700"
+  },
+  {
+   "x": 72,
+   "y": 413,
+   "w": 63,
+   "h": 19,
+   "size": 14,
+   "weight": "400"
+  },
+  {
+   "x": 139,
+   "y": 413,
+   "w": 204,
+   "h": 19,
+   "size": 14,
+   "weight": "400"
+  },
+  {
+   "x": 168,
+   "y": 459,
+   "w": 632,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 168,
+   "y": 481,
+   "w": 621,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 168,
+   "y": 504,
+   "w": 232,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 400,
+   "y": 504,
+   "w": 44,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 444,
+   "y": 504,
+   "w": 196,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 639,
+   "y": 504,
+   "w": 78,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 718,
+   "y": 504,
+   "w": 84,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 168,
+   "y": 526,
+   "w": 99,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 267,
+   "y": 526,
+   "w": 68,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 334,
+   "y": 526,
+   "w": 4,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 168,
+   "y": 572,
+   "w": 306,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 168,
+   "y": 619,
+   "w": 581,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 168,
+   "y": 641,
+   "w": 616,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 168,
+   "y": 664,
+   "w": 591,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 168,
+   "y": 686,
+   "w": 240,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 168,
+   "y": 732,
+   "w": 589,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 168,
+   "y": 755,
+   "w": 578,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 168,
+   "y": 777,
+   "w": 602,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 168,
+   "y": 800,
+   "w": 631,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 168,
+   "y": 822,
+   "w": 573,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 168,
+   "y": 844,
+   "w": 492,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 184,
+   "y": 891,
+   "w": 378,
+   "h": 17,
+   "size": 16,
+   "weight": "700"
+  },
+  {
+   "x": 168,
+   "y": 937,
+   "w": 632,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 168,
+   "y": 959,
+   "w": 588,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 168,
+   "y": 982,
+   "w": 95,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 168,
+   "y": 1028,
+   "w": 626,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 168,
+   "y": 1051,
+   "w": 580,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 168,
+   "y": 1073,
+   "w": 633,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  }
+ ],
+ "receipt": {
+  "id": "R10",
+  "script_lines": [
+   29
+  ],
+  "fact": "F14",
+  "mode": "light",
+  "look": "liftout"
+ },
+ "note": "empty lead video player hidden (headless shows it black); sentence: dateline time and link spacing cleaned"
+}

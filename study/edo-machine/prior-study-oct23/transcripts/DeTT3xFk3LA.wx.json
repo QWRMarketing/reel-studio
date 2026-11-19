@@ -1,0 +1,952 @@
+[
+ {
+  "text": "Elon",
+  "start": 0.171,
+  "end": 0.451
+ },
+ {
+  "text": "Musk",
+  "start": 0.492,
+  "end": 0.732
+ },
+ {
+  "text": "went",
+  "start": 0.772,
+  "end": 0.932
+ },
+ {
+  "text": "on",
+  "start": 0.972,
+  "end": 1.052
+ },
+ {
+  "text": "his",
+  "start": 1.092,
+  "end": 1.212
+ },
+ {
+  "text": "honeymoon",
+  "start": 1.252,
+  "end": 1.673
+ },
+ {
+  "text": "as",
+  "start": 1.793,
+  "end": 1.893
+ },
+ {
+  "text": "the",
+  "start": 1.933,
+  "end": 2.013
+ },
+ {
+  "text": "CEO",
+  "start": 2.073,
+  "end": 2.654
+ },
+ {
+  "text": "of",
+  "start": 2.714,
+  "end": 2.774
+ },
+ {
+  "text": "PayPal.",
+  "start": 2.834,
+  "end": 3.315
+ },
+ {
+  "text": "And",
+  "start": 3.515,
+  "end": 3.595
+ },
+ {
+  "text": "while",
+  "start": 3.635,
+  "end": 3.815
+ },
+ {
+  "text": "he",
+  "start": 3.855,
+  "end": 3.935
+ },
+ {
+  "text": "was",
+  "start": 3.976,
+  "end": 4.116
+ },
+ {
+  "text": "gone,",
+  "start": 4.156,
+  "end": 4.456
+ },
+ {
+  "text": "his",
+  "start": 4.576,
+  "end": 4.716
+ },
+ {
+  "text": "own",
+  "start": 4.857,
+  "end": 4.997
+ },
+ {
+  "text": "team",
+  "start": 5.057,
+  "end": 5.317
+ },
+ {
+  "text": "pushed",
+  "start": 5.397,
+  "end": 5.678
+ },
+ {
+  "text": "him",
+  "start": 5.718,
+  "end": 5.838
+ },
+ {
+  "text": "out.",
+  "start": 5.938,
+  "end": 6.038
+ },
+ {
+  "text": "They",
+  "start": 6.218,
+  "end": 6.338
+ },
+ {
+  "text": "went",
+  "start": 6.378,
+  "end": 6.518
+ },
+ {
+  "text": "to",
+  "start": 6.559,
+  "end": 6.659
+ },
+ {
+  "text": "the",
+  "start": 6.699,
+  "end": 6.759
+ },
+ {
+  "text": "board",
+  "start": 6.819,
+  "end": 7.099
+ },
+ {
+  "text": "and",
+  "start": 7.279,
+  "end": 7.359
+ },
+ {
+  "text": "Peter",
+  "start": 7.399,
+  "end": 7.66
+ },
+ {
+  "text": "Thiel",
+  "start": 7.7,
+  "end": 8.02
+ },
+ {
+  "text": "took",
+  "start": 8.06,
+  "end": 8.24
+ },
+ {
+  "text": "his",
+  "start": 8.281,
+  "end": 8.381
+ },
+ {
+  "text": "job.",
+  "start": 8.421,
+  "end": 8.701
+ },
+ {
+  "text": "Two",
+  "start": 8.961,
+  "end": 9.121
+ },
+ {
+  "text": "years",
+  "start": 9.162,
+  "end": 9.382
+ },
+ {
+  "text": "later,",
+  "start": 9.442,
+  "end": 9.742
+ },
+ {
+  "text": "eBay",
+  "start": 9.982,
+  "end": 10.223
+ },
+ {
+  "text": "bought",
+  "start": 10.263,
+  "end": 10.463
+ },
+ {
+  "text": "PayPal",
+  "start": 10.503,
+  "end": 10.924
+ },
+ {
+  "text": "for",
+  "start": 10.964,
+  "end": 11.104
+ },
+ {
+  "text": "$1.5",
+  "start": 11.204,
+  "end": 11.845
+ },
+ {
+  "text": "billion",
+  "start": 11.925,
+  "end": 12.305
+ },
+ {
+  "text": "and",
+  "start": 12.585,
+  "end": 13.106
+ },
+ {
+  "text": "suddenly",
+  "start": 13.146,
+  "end": 13.527
+ },
+ {
+  "text": "a",
+  "start": 13.547,
+  "end": 13.567
+ },
+ {
+  "text": "lot",
+  "start": 13.827,
+  "end": 14.007
+ },
+ {
+  "text": "of",
+  "start": 14.027,
+  "end": 14.087
+ },
+ {
+  "text": "them",
+  "start": 14.127,
+  "end": 14.267
+ },
+ {
+  "text": "were",
+  "start": 14.307,
+  "end": 14.428
+ },
+ {
+  "text": "rich.",
+  "start": 14.488,
+  "end": 14.748
+ },
+ {
+  "text": "And",
+  "start": 15.028,
+  "end": 15.128
+ },
+ {
+  "text": "this",
+  "start": 15.188,
+  "end": 15.349
+ },
+ {
+  "text": "is",
+  "start": 15.409,
+  "end": 15.489
+ },
+ {
+  "text": "where",
+  "start": 15.529,
+  "end": 15.689
+ },
+ {
+  "text": "it",
+  "start": 15.709,
+  "end": 15.769
+ },
+ {
+  "text": "gets",
+  "start": 15.809,
+  "end": 16.009
+ },
+ {
+  "text": "crazy.",
+  "start": 16.069,
+  "end": 16.51
+ },
+ {
+  "text": "Musk",
+  "start": 16.71,
+  "end": 16.89
+ },
+ {
+  "text": "put",
+  "start": 16.95,
+  "end": 17.091
+ },
+ {
+  "text": "his",
+  "start": 17.131,
+  "end": 17.231
+ },
+ {
+  "text": "money",
+  "start": 17.291,
+  "end": 17.491
+ },
+ {
+  "text": "into",
+  "start": 17.551,
+  "end": 17.731
+ },
+ {
+  "text": "SpaceX",
+  "start": 17.791,
+  "end": 18.372
+ },
+ {
+  "text": "and",
+  "start": 18.452,
+  "end": 18.532
+ },
+ {
+  "text": "Tesla.",
+  "start": 18.592,
+  "end": 19.033
+ },
+ {
+  "text": "Teal",
+  "start": 19.173,
+  "end": 19.373
+ },
+ {
+  "text": "wrote",
+  "start": 19.413,
+  "end": 19.593
+ },
+ {
+  "text": "Facebook",
+  "start": 19.633,
+  "end": 20.113
+ },
+ {
+  "text": "its",
+  "start": 20.173,
+  "end": 20.293
+ },
+ {
+  "text": "first",
+  "start": 20.373,
+  "end": 20.613
+ },
+ {
+  "text": "outside",
+  "start": 20.733,
+  "end": 21.114
+ },
+ {
+  "text": "check,",
+  "start": 21.194,
+  "end": 21.874
+ },
+ {
+  "text": "$500,000,",
+  "start": 21.914,
+  "end": 22.974
+ },
+ {
+  "text": "and",
+  "start": 23.294,
+  "end": 23.394
+ },
+ {
+  "text": "made",
+  "start": 23.434,
+  "end": 23.594
+ },
+ {
+  "text": "over",
+  "start": 23.674,
+  "end": 23.874
+ },
+ {
+  "text": "a",
+  "start": 23.914,
+  "end": 23.954
+ },
+ {
+  "text": "billion",
+  "start": 24.074,
+  "end": 24.495
+ },
+ {
+  "text": "from",
+  "start": 24.555,
+  "end": 24.715
+ },
+ {
+  "text": "it.",
+  "start": 24.735,
+  "end": 24.795
+ },
+ {
+  "text": "Reid",
+  "start": 25.095,
+  "end": 25.275
+ },
+ {
+  "text": "Hoffman",
+  "start": 25.335,
+  "end": 25.735
+ },
+ {
+  "text": "started",
+  "start": 25.775,
+  "end": 26.075
+ },
+ {
+  "text": "LinkedIn,",
+  "start": 26.135,
+  "end": 26.595
+ },
+ {
+  "text": "which",
+  "start": 26.715,
+  "end": 26.855
+ },
+ {
+  "text": "Microsoft",
+  "start": 26.915,
+  "end": 27.415
+ },
+ {
+  "text": "bought",
+  "start": 27.455,
+  "end": 27.695
+ },
+ {
+  "text": "for",
+  "start": 27.735,
+  "end": 27.875
+ },
+ {
+  "text": "$26",
+  "start": 28.016,
+  "end": 28.176
+ },
+ {
+  "text": "billion.",
+  "start": 28.536,
+  "end": 28.856
+ },
+ {
+  "text": "Three",
+  "start": 29.136,
+  "end": 29.336
+ },
+ {
+  "text": "PayPal",
+  "start": 29.396,
+  "end": 29.816
+ },
+ {
+  "text": "guys",
+  "start": 29.836,
+  "end": 30.116
+ },
+ {
+  "text": "started",
+  "start": 30.196,
+  "end": 30.516
+ },
+ {
+  "text": "YouTube",
+  "start": 30.556,
+  "end": 30.996
+ },
+ {
+  "text": "and",
+  "start": 31.136,
+  "end": 31.236
+ },
+ {
+  "text": "sold",
+  "start": 31.296,
+  "end": 31.496
+ },
+ {
+  "text": "it",
+  "start": 31.557,
+  "end": 31.617
+ },
+ {
+  "text": "to",
+  "start": 31.637,
+  "end": 31.717
+ },
+ {
+  "text": "Google",
+  "start": 31.757,
+  "end": 32.097
+ },
+ {
+  "text": "for",
+  "start": 32.157,
+  "end": 32.297
+ },
+ {
+  "text": "$1.65",
+  "start": 32.397,
+  "end": 33.397
+ },
+ {
+  "text": "billion.",
+  "start": 33.477,
+  "end": 33.777
+ },
+ {
+  "text": "Then",
+  "start": 34.057,
+  "end": 34.217
+ },
+ {
+  "text": "came",
+  "start": 34.277,
+  "end": 34.497
+ },
+ {
+  "text": "Yelp,",
+  "start": 34.557,
+  "end": 34.837
+ },
+ {
+  "text": "Palantir,",
+  "start": 34.997,
+  "end": 35.578
+ },
+ {
+  "text": "Yammer,",
+  "start": 35.698,
+  "end": 36.078
+ },
+ {
+  "text": "and",
+  "start": 36.218,
+  "end": 36.318
+ },
+ {
+  "text": "Affirm.",
+  "start": 36.358,
+  "end": 36.718
+ },
+ {
+  "text": "In",
+  "start": 36.938,
+  "end": 37.218
+ },
+ {
+  "text": "2007,",
+  "start": 37.338,
+  "end": 37.958
+ },
+ {
+  "text": "Fortune",
+  "start": 38.098,
+  "end": 38.458
+ },
+ {
+  "text": "put",
+  "start": 38.498,
+  "end": 38.619
+ },
+ {
+  "text": "them",
+  "start": 38.659,
+  "end": 38.799
+ },
+ {
+  "text": "in",
+  "start": 38.839,
+  "end": 38.899
+ },
+ {
+  "text": "a",
+  "start": 38.939,
+  "end": 38.959
+ },
+ {
+  "text": "bar",
+  "start": 39.019,
+  "end": 39.259
+ },
+ {
+  "text": "in",
+  "start": 39.319,
+  "end": 39.379
+ },
+ {
+  "text": "San",
+  "start": 39.459,
+  "end": 39.679
+ },
+ {
+  "text": "Francisco,",
+  "start": 39.699,
+  "end": 40.299
+ },
+ {
+  "text": "dressed",
+  "start": 40.419,
+  "end": 40.679
+ },
+ {
+  "text": "like",
+  "start": 40.699,
+  "end": 40.859
+ },
+ {
+  "text": "gangsters,",
+  "start": 40.899,
+  "end": 41.439
+ },
+ {
+  "text": "and",
+  "start": 41.659,
+  "end": 41.759
+ },
+ {
+  "text": "called",
+  "start": 41.819,
+  "end": 42.019
+ },
+ {
+  "text": "them",
+  "start": 42.039,
+  "end": 42.18
+ },
+ {
+  "text": "the",
+  "start": 42.22,
+  "end": 42.32
+ },
+ {
+  "text": "PayPal",
+  "start": 42.38,
+  "end": 42.8
+ },
+ {
+  "text": "Mafia.",
+  "start": 42.84,
+  "end": 43.22
+ },
+ {
+  "text": "And",
+  "start": 43.52,
+  "end": 43.6
+ },
+ {
+  "text": "Musk",
+  "start": 43.66,
+  "end": 43.88
+ },
+ {
+  "text": "wasn't",
+  "start": 43.94,
+  "end": 44.22
+ },
+ {
+  "text": "even",
+  "start": 44.3,
+  "end": 44.48
+ },
+ {
+  "text": "in",
+  "start": 44.52,
+  "end": 44.6
+ },
+ {
+  "text": "the",
+  "start": 44.64,
+  "end": 44.7
+ },
+ {
+  "text": "photo.",
+  "start": 44.78,
+  "end": 45.12
+ },
+ {
+  "text": "A",
+  "start": 45.4,
+  "end": 45.44
+ },
+ {
+  "text": "year",
+  "start": 45.48,
+  "end": 45.661
+ },
+ {
+  "text": "later,",
+  "start": 45.721,
+  "end": 46.001
+ },
+ {
+  "text": "Musk",
+  "start": 46.181,
+  "end": 46.381
+ },
+ {
+  "text": "was",
+  "start": 46.421,
+  "end": 46.581
+ },
+ {
+  "text": "almost",
+  "start": 46.641,
+  "end": 46.881
+ },
+ {
+  "text": "broke,",
+  "start": 46.941,
+  "end": 47.241
+ },
+ {
+  "text": "and",
+  "start": 47.421,
+  "end": 47.521
+ },
+ {
+  "text": "Teal's",
+  "start": 47.561,
+  "end": 47.861
+ },
+ {
+  "text": "fund",
+  "start": 47.941,
+  "end": 48.141
+ },
+ {
+  "text": "put",
+  "start": 48.201,
+  "end": 48.361
+ },
+ {
+  "text": "$20",
+  "start": 48.541,
+  "end": 48.701
+ },
+ {
+  "text": "million",
+  "start": 48.741,
+  "end": 49.041
+ },
+ {
+  "text": "into",
+  "start": 49.442,
+  "end": 49.722
+ },
+ {
+  "text": "SpaceX,",
+  "start": 49.762,
+  "end": 50.262
+ },
+ {
+  "text": "the",
+  "start": 50.582,
+  "end": 50.682
+ },
+ {
+  "text": "company",
+  "start": 50.722,
+  "end": 51.062
+ },
+ {
+  "text": "of",
+  "start": 51.082,
+  "end": 51.142
+ },
+ {
+  "text": "the",
+  "start": 51.182,
+  "end": 51.262
+ },
+ {
+  "text": "guy",
+  "start": 51.302,
+  "end": 51.522
+ },
+ {
+  "text": "they",
+  "start": 51.542,
+  "end": 51.682
+ },
+ {
+  "text": "pushed",
+  "start": 51.742,
+  "end": 52.042
+ },
+ {
+  "text": "out.",
+  "start": 52.082,
+  "end": 52.202
+ },
+ {
+  "text": "They",
+  "start": 52.482,
+  "end": 52.602
+ },
+ {
+  "text": "kept",
+  "start": 52.643,
+  "end": 52.863
+ },
+ {
+  "text": "adding",
+  "start": 52.943,
+  "end": 53.183
+ },
+ {
+  "text": "to",
+  "start": 53.223,
+  "end": 53.343
+ },
+ {
+  "text": "it,",
+  "start": 53.403,
+  "end": 53.463
+ },
+ {
+  "text": "and",
+  "start": 53.623,
+  "end": 53.703
+ },
+ {
+  "text": "when",
+  "start": 53.743,
+  "end": 53.883
+ },
+ {
+  "text": "SpaceX",
+  "start": 53.923,
+  "end": 54.403
+ },
+ {
+  "text": "went",
+  "start": 54.443,
+  "end": 54.623
+ },
+ {
+  "text": "public",
+  "start": 54.683,
+  "end": 55.023
+ },
+ {
+  "text": "this",
+  "start": 55.063,
+  "end": 55.203
+ },
+ {
+  "text": "June,",
+  "start": 55.283,
+  "end": 55.543
+ },
+ {
+  "text": "that",
+  "start": 55.703,
+  "end": 55.883
+ },
+ {
+  "text": "stake",
+  "start": 55.923,
+  "end": 56.184
+ },
+ {
+  "text": "was",
+  "start": 56.224,
+  "end": 56.344
+ },
+ {
+  "text": "worth",
+  "start": 56.384,
+  "end": 56.604
+ },
+ {
+  "text": "over",
+  "start": 56.724,
+  "end": 56.904
+ },
+ {
+  "text": "$50",
+  "start": 56.984,
+  "end": 57.384
+ },
+ {
+  "text": "billion.",
+  "start": 57.464,
+  "end": 58.324
+ },
+ {
+  "text": "Send",
+  "start": 58.744,
+  "end": 58.924
+ },
+ {
+  "text": "this",
+  "start": 58.964,
+  "end": 59.124
+ },
+ {
+  "text": "to",
+  "start": 59.164,
+  "end": 59.264
+ },
+ {
+  "text": "the",
+  "start": 59.284,
+  "end": 59.364
+ },
+ {
+  "text": "people",
+  "start": 59.404,
+  "end": 59.705
+ },
+ {
+  "text": "you'd",
+  "start": 59.745,
+  "end": 59.905
+ },
+ {
+  "text": "start",
+  "start": 59.945,
+  "end": 60.165
+ },
+ {
+  "text": "your",
+  "start": 60.185,
+  "end": 60.345
+ },
+ {
+  "text": "own",
+  "start": 60.385,
+  "end": 60.485
+ },
+ {
+  "text": "mafia",
+  "start": 60.545,
+  "end": 60.905
+ },
+ {
+  "text": "with.",
+  "start": 60.965,
+  "end": 61.125
+ }
+]

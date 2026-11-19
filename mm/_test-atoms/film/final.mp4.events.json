@@ -1,0 +1,1436 @@
+[
+ {
+  "t": 0.1,
+  "frame": 3,
+  "type": "enter",
+  "label": "That's"
+ },
+ {
+  "t": 0.1,
+  "frame": 3,
+  "type": "word",
+  "label": "That's"
+ },
+ {
+  "t": 0.2667,
+  "frame": 8,
+  "type": "enter",
+  "label": "why"
+ },
+ {
+  "t": 0.2667,
+  "frame": 8,
+  "type": "word",
+  "label": "why"
+ },
+ {
+  "t": 0.4333,
+  "frame": 13,
+  "type": "enter",
+  "label": "investors"
+ },
+ {
+  "t": 0.4333,
+  "frame": 13,
+  "type": "word",
+  "label": "investors"
+ },
+ {
+  "t": 0.6333,
+  "frame": 19,
+  "type": "enter",
+  "label": "keep"
+ },
+ {
+  "t": 0.6333,
+  "frame": 19,
+  "type": "word",
+  "label": "keep"
+ },
+ {
+  "t": 0.8,
+  "frame": 24,
+  "type": "enter",
+  "label": "saying"
+ },
+ {
+  "t": 0.8,
+  "frame": 24,
+  "type": "word",
+  "label": "saying"
+ },
+ {
+  "t": 0.9667,
+  "frame": 29,
+  "type": "enter",
+  "label": "it."
+ },
+ {
+  "t": 0.9667,
+  "frame": 29,
+  "type": "word",
+  "label": "it."
+ },
+ {
+  "t": 1.3333,
+  "frame": 40,
+  "type": "exit",
+  "label": "#p1a"
+ },
+ {
+  "t": 1.4667,
+  "frame": 44,
+  "type": "enter",
+  "label": "Capital"
+ },
+ {
+  "t": 1.4667,
+  "frame": 44,
+  "type": "word",
+  "label": "Capital"
+ },
+ {
+  "t": 1.7333,
+  "frame": 52,
+  "type": "enter",
+  "label": "is"
+ },
+ {
+  "t": 1.7333,
+  "frame": 52,
+  "type": "word",
+  "label": "is"
+ },
+ {
+  "t": 1.9333,
+  "frame": 58,
+  "type": "enter",
+  "label": "returning"
+ },
+ {
+  "t": 1.9333,
+  "frame": 58,
+  "type": "word",
+  "label": "returning"
+ },
+ {
+  "t": 2.2,
+  "frame": 66,
+  "type": "enter",
+  "label": "to"
+ },
+ {
+  "t": 2.2,
+  "frame": 66,
+  "type": "word",
+  "label": "to"
+ },
+ {
+  "t": 2.8667,
+  "frame": 86,
+  "type": "cut",
+  "label": "atoms: paper to concrete"
+ },
+ {
+  "t": 2.8667,
+  "frame": 86,
+  "type": "enter",
+  "label": ".obj"
+ },
+ {
+  "t": 2.8667,
+  "frame": 86,
+  "type": "logo",
+  "label": "atom crash-in"
+ },
+ {
+  "t": 2.9,
+  "frame": 87,
+  "type": "enter",
+  "label": "atoms."
+ },
+ {
+  "t": 2.9,
+  "frame": 87,
+  "type": "word",
+  "label": "atoms."
+ },
+ {
+  "t": 3.4667,
+  "frame": 104,
+  "type": "enter",
+  "label": "Into"
+ },
+ {
+  "t": 3.4667,
+  "frame": 104,
+  "type": "word",
+  "label": "Into"
+ },
+ {
+  "t": 3.6,
+  "frame": 108,
+  "type": "enter",
+  "label": "hard"
+ },
+ {
+  "t": 3.6,
+  "frame": 108,
+  "type": "word",
+  "label": "hard"
+ },
+ {
+  "t": 3.7667,
+  "frame": 113,
+  "type": "enter",
+  "label": "tech."
+ },
+ {
+  "t": 3.7667,
+  "frame": 113,
+  "type": "word",
+  "label": "tech."
+ },
+ {
+  "t": 4.1667,
+  "frame": 125,
+  "type": "enter",
+  "label": ".obj"
+ },
+ {
+  "t": 4.2333,
+  "frame": 127,
+  "type": "enter",
+  "label": "Chips."
+ },
+ {
+  "t": 4.2333,
+  "frame": 127,
+  "type": "word",
+  "label": "Chips."
+ },
+ {
+  "t": 4.2667,
+  "frame": 128,
+  "type": "whip",
+  "label": "Chips."
+ },
+ {
+  "t": 4.5667,
+  "frame": 137,
+  "type": "enter",
+  "label": ".obj"
+ },
+ {
+  "t": 4.6333,
+  "frame": 139,
+  "type": "enter",
+  "label": "Reactors."
+ },
+ {
+  "t": 4.6333,
+  "frame": 139,
+  "type": "word",
+  "label": "Reactors."
+ },
+ {
+  "t": 4.6667,
+  "frame": 140,
+  "type": "whip",
+  "label": "Reactors."
+ },
+ {
+  "t": 4.9667,
+  "frame": 149,
+  "type": "enter",
+  "label": ".obj"
+ },
+ {
+  "t": 5.0333,
+  "frame": 151,
+  "type": "enter",
+  "label": "Rockets."
+ },
+ {
+  "t": 5.0333,
+  "frame": 151,
+  "type": "word",
+  "label": "Rockets."
+ },
+ {
+  "t": 5.0667,
+  "frame": 152,
+  "type": "whip",
+  "label": "Rockets."
+ },
+ {
+  "t": 5.3667,
+  "frame": 161,
+  "type": "enter",
+  "label": ".obj"
+ },
+ {
+  "t": 5.4333,
+  "frame": 163,
+  "type": "enter",
+  "label": "Defence."
+ },
+ {
+  "t": 5.4333,
+  "frame": 163,
+  "type": "word",
+  "label": "Defence."
+ },
+ {
+  "t": 5.4667,
+  "frame": 164,
+  "type": "whip",
+  "label": "Defence."
+ },
+ {
+  "t": 5.7667,
+  "frame": 173,
+  "type": "enter",
+  "label": ".obj"
+ },
+ {
+  "t": 5.8333,
+  "frame": 175,
+  "type": "enter",
+  "label": "Humanoids."
+ },
+ {
+  "t": 5.8333,
+  "frame": 175,
+  "type": "word",
+  "label": "Humanoids."
+ },
+ {
+  "t": 5.8667,
+  "frame": 176,
+  "type": "whip",
+  "label": "Humanoids."
+ },
+ {
+  "t": 5.8667,
+  "frame": 176,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 5.9333,
+  "frame": 178,
+  "type": "count",
+  "label": "start 0"
+ },
+ {
+  "t": 5.9333,
+  "frame": 178,
+  "type": "show",
+  "label": "#n1"
+ },
+ {
+  "t": 5.9667,
+  "frame": 179,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 6.0333,
+  "frame": 181,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 6.1333,
+  "frame": 184,
+  "type": "cut",
+  "label": "into the piles"
+ },
+ {
+  "t": 6.1333,
+  "frame": 184,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 6.2,
+  "frame": 186,
+  "type": "enter",
+  "label": "Physical"
+ },
+ {
+  "t": 6.2,
+  "frame": 186,
+  "type": "word",
+  "label": "Physical"
+ },
+ {
+  "t": 6.2,
+  "frame": 186,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 6.2667,
+  "frame": 188,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 6.3667,
+  "frame": 191,
+  "type": "enter",
+  "label": "AI"
+ },
+ {
+  "t": 6.3667,
+  "frame": 191,
+  "type": "word",
+  "label": "AI"
+ },
+ {
+  "t": 6.3667,
+  "frame": 191,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 6.4333,
+  "frame": 193,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 6.5333,
+  "frame": 196,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 6.5667,
+  "frame": 197,
+  "type": "enter",
+  "label": "raised"
+ },
+ {
+  "t": 6.5667,
+  "frame": 197,
+  "type": "word",
+  "label": "raised"
+ },
+ {
+  "t": 6.6,
+  "frame": 198,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 6.7,
+  "frame": 201,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 6.7667,
+  "frame": 203,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 6.8333,
+  "frame": 205,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 6.9333,
+  "frame": 208,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 7,
+  "frame": 210,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 7.0667,
+  "frame": 212,
+  "type": "enter",
+  "label": "first"
+ },
+ {
+  "t": 7.0667,
+  "frame": 212,
+  "type": "word",
+  "label": "first"
+ },
+ {
+  "t": 7.1,
+  "frame": 213,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 7.1667,
+  "frame": 215,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 7.1667,
+  "frame": 215,
+  "type": "enter",
+  "label": "half"
+ },
+ {
+  "t": 7.1667,
+  "frame": 215,
+  "type": "word",
+  "label": "half"
+ },
+ {
+  "t": 7.2667,
+  "frame": 218,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 7.2667,
+  "frame": 218,
+  "type": "enter",
+  "label": "of"
+ },
+ {
+  "t": 7.2667,
+  "frame": 218,
+  "type": "word",
+  "label": "of"
+ },
+ {
+  "t": 7.3333,
+  "frame": 220,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 7.3667,
+  "frame": 221,
+  "type": "enter",
+  "label": "2025"
+ },
+ {
+  "t": 7.3667,
+  "frame": 221,
+  "type": "word",
+  "label": "2025"
+ },
+ {
+  "t": 7.4,
+  "frame": 222,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 7.5,
+  "frame": 225,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 7.5667,
+  "frame": 227,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 7.6667,
+  "frame": 230,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 7.7333,
+  "frame": 232,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 7.8333,
+  "frame": 235,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 7.9,
+  "frame": 237,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 8.1667,
+  "frame": 245,
+  "type": "count",
+  "label": "land 26"
+ },
+ {
+  "t": 8.7333,
+  "frame": 262,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 8.7333,
+  "frame": 262,
+  "type": "count",
+  "label": "start 0"
+ },
+ {
+  "t": 8.7333,
+  "frame": 262,
+  "type": "show",
+  "label": "#n2"
+ },
+ {
+  "t": 8.8,
+  "frame": 264,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 8.8333,
+  "frame": 265,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 8.9,
+  "frame": 267,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 8.9333,
+  "frame": 268,
+  "type": "enter",
+  "label": "first"
+ },
+ {
+  "t": 8.9333,
+  "frame": 268,
+  "type": "word",
+  "label": "first"
+ },
+ {
+  "t": 8.9667,
+  "frame": 269,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 9,
+  "frame": 270,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 9.0333,
+  "frame": 271,
+  "type": "enter",
+  "label": "half"
+ },
+ {
+  "t": 9.0333,
+  "frame": 271,
+  "type": "word",
+  "label": "half"
+ },
+ {
+  "t": 9.0667,
+  "frame": 272,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 9.1333,
+  "frame": 274,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 9.1333,
+  "frame": 274,
+  "type": "enter",
+  "label": "of"
+ },
+ {
+  "t": 9.1333,
+  "frame": 274,
+  "type": "word",
+  "label": "of"
+ },
+ {
+  "t": 9.1667,
+  "frame": 275,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 9.2333,
+  "frame": 277,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 9.2333,
+  "frame": 277,
+  "type": "enter",
+  "label": "2026"
+ },
+ {
+  "t": 9.2333,
+  "frame": 277,
+  "type": "word",
+  "label": "2026"
+ },
+ {
+  "t": 9.3,
+  "frame": 279,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 9.3333,
+  "frame": 280,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 9.4,
+  "frame": 282,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 9.4667,
+  "frame": 284,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 9.5,
+  "frame": 285,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 9.5667,
+  "frame": 287,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 9.6333,
+  "frame": 289,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 9.6667,
+  "frame": 290,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 9.7333,
+  "frame": 292,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 9.8,
+  "frame": 294,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 9.8333,
+  "frame": 295,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 9.9,
+  "frame": 297,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 9.9667,
+  "frame": 299,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 10,
+  "frame": 300,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 10.0667,
+  "frame": 302,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 10.1333,
+  "frame": 304,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 10.1667,
+  "frame": 305,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 10.2333,
+  "frame": 307,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 10.3,
+  "frame": 309,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 10.3333,
+  "frame": 310,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 10.4,
+  "frame": 312,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 10.4667,
+  "frame": 314,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 10.5,
+  "frame": 315,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 10.5667,
+  "frame": 317,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 10.6333,
+  "frame": 319,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 10.6667,
+  "frame": 320,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 10.7333,
+  "frame": 322,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 10.8,
+  "frame": 324,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 10.8333,
+  "frame": 325,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 10.9,
+  "frame": 327,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 10.9667,
+  "frame": 329,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 11,
+  "frame": 330,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 11.0667,
+  "frame": 332,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 11.1333,
+  "frame": 334,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 11.1667,
+  "frame": 335,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 11.2333,
+  "frame": 337,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 11.3,
+  "frame": 339,
+  "type": "enter",
+  "label": ".cube"
+ },
+ {
+  "t": 11.5333,
+  "frame": 346,
+  "type": "count",
+  "label": "land 47"
+ },
+ {
+  "t": 12,
+  "frame": 360,
+  "type": "cut",
+  "label": "code is getting cheap"
+ },
+ {
+  "t": 12.0333,
+  "frame": 361,
+  "type": "enter",
+  "label": "Code"
+ },
+ {
+  "t": 12.0333,
+  "frame": 361,
+  "type": "word",
+  "label": "Code"
+ },
+ {
+  "t": 12.2333,
+  "frame": 367,
+  "type": "enter",
+  "label": "is"
+ },
+ {
+  "t": 12.2333,
+  "frame": 367,
+  "type": "word",
+  "label": "is"
+ },
+ {
+  "t": 12.4333,
+  "frame": 373,
+  "type": "enter",
+  "label": "getting"
+ },
+ {
+  "t": 12.4333,
+  "frame": 373,
+  "type": "word",
+  "label": "getting"
+ },
+ {
+  "t": 12.6667,
+  "frame": 380,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.6667,
+  "frame": 380,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.6667,
+  "frame": 380,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.6667,
+  "frame": 380,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.6667,
+  "frame": 380,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.6667,
+  "frame": 380,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.7,
+  "frame": 381,
+  "type": "enter",
+  "label": "cheap."
+ },
+ {
+  "t": 12.7,
+  "frame": 381,
+  "type": "word",
+  "label": "cheap."
+ },
+ {
+  "t": 12.7,
+  "frame": 381,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.7,
+  "frame": 381,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.7,
+  "frame": 381,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.7,
+  "frame": 381,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.7,
+  "frame": 381,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.7,
+  "frame": 381,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.7333,
+  "frame": 382,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.7333,
+  "frame": 382,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.7333,
+  "frame": 382,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.7333,
+  "frame": 382,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.7333,
+  "frame": 382,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.7333,
+  "frame": 382,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.7667,
+  "frame": 383,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.7667,
+  "frame": 383,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.7667,
+  "frame": 383,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.7667,
+  "frame": 383,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.7667,
+  "frame": 383,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.8,
+  "frame": 384,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.8,
+  "frame": 384,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.8,
+  "frame": 384,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.8,
+  "frame": 384,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.8,
+  "frame": 384,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.8333,
+  "frame": 385,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.8333,
+  "frame": 385,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.8333,
+  "frame": 385,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.8333,
+  "frame": 385,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.8333,
+  "frame": 385,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.8667,
+  "frame": 386,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.8667,
+  "frame": 386,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.8667,
+  "frame": 386,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.8667,
+  "frame": 386,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.8667,
+  "frame": 386,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.9,
+  "frame": 387,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.9,
+  "frame": 387,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.9,
+  "frame": 387,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.9,
+  "frame": 387,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.9,
+  "frame": 387,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.9333,
+  "frame": 388,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.9333,
+  "frame": 388,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.9333,
+  "frame": 388,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.9333,
+  "frame": 388,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 12.9333,
+  "frame": 388,
+  "type": "exit",
+  "label": ".glyph"
+ },
+ {
+  "t": 13.3333,
+  "frame": 400,
+  "type": "cut",
+  "label": "atoms are still hard"
+ },
+ {
+  "t": 13.4,
+  "frame": 402,
+  "type": "enter",
+  "label": "Atoms"
+ },
+ {
+  "t": 13.4,
+  "frame": 402,
+  "type": "word",
+  "label": "Atoms"
+ },
+ {
+  "t": 13.6667,
+  "frame": 410,
+  "type": "enter",
+  "label": "are"
+ },
+ {
+  "t": 13.6667,
+  "frame": 410,
+  "type": "word",
+  "label": "are"
+ },
+ {
+  "t": 13.8667,
+  "frame": 416,
+  "type": "enter",
+  "label": "still"
+ },
+ {
+  "t": 13.8667,
+  "frame": 416,
+  "type": "word",
+  "label": "still"
+ },
+ {
+  "t": 14.1333,
+  "frame": 424,
+  "type": "enter",
+  "label": "hard."
+ },
+ {
+  "t": 14.1333,
+  "frame": 424,
+  "type": "word",
+  "label": "hard."
+ },
+ {
+  "t": 14.1333,
+  "frame": 424,
+  "type": "press",
+  "label": "hard"
+ },
+ {
+  "t": 14.6667,
+  "frame": 440,
+  "type": "exit",
+  "label": "#h1"
+ },
+ {
+  "t": 14.8667,
+  "frame": 446,
+  "type": "enter",
+  "label": ".obj"
+ },
+ {
+  "t": 14.9333,
+  "frame": 448,
+  "type": "enter",
+  "label": "And"
+ },
+ {
+  "t": 14.9333,
+  "frame": 448,
+  "type": "word",
+  "label": "And"
+ },
+ {
+  "t": 14.9333,
+  "frame": 448,
+  "type": "enter",
+  "label": ".obj"
+ },
+ {
+  "t": 15,
+  "frame": 450,
+  "type": "enter",
+  "label": ".obj"
+ },
+ {
+  "t": 15.0667,
+  "frame": 452,
+  "type": "enter",
+  "label": ".obj"
+ },
+ {
+  "t": 15.1333,
+  "frame": 454,
+  "type": "enter",
+  "label": "hard"
+ },
+ {
+  "t": 15.1333,
+  "frame": 454,
+  "type": "word",
+  "label": "hard"
+ },
+ {
+  "t": 15.1333,
+  "frame": 454,
+  "type": "enter",
+  "label": ".obj"
+ },
+ {
+  "t": 15.3333,
+  "frame": 460,
+  "type": "enter",
+  "label": "is"
+ },
+ {
+  "t": 15.3333,
+  "frame": 460,
+  "type": "word",
+  "label": "is"
+ },
+ {
+  "t": 15.5333,
+  "frame": 466,
+  "type": "enter",
+  "label": "the"
+ },
+ {
+  "t": 15.5333,
+  "frame": 466,
+  "type": "word",
+  "label": "the"
+ },
+ {
+  "t": 15.7333,
+  "frame": 472,
+  "type": "enter",
+  "label": "new"
+ },
+ {
+  "t": 15.7333,
+  "frame": 472,
+  "type": "word",
+  "label": "new"
+ },
+ {
+  "t": 16,
+  "frame": 480,
+  "type": "enter",
+  "label": "moat."
+ },
+ {
+  "t": 16,
+  "frame": 480,
+  "type": "word",
+  "label": "moat."
+ }
+]

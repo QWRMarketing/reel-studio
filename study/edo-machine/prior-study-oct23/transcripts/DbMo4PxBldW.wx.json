@@ -1,0 +1,862 @@
+[
+ {
+  "text": "The",
+  "start": 0.171,
+  "end": 0.311
+ },
+ {
+  "text": "most",
+  "start": 0.351,
+  "end": 0.591
+ },
+ {
+  "text": "feared",
+  "start": 0.772,
+  "end": 1.172
+ },
+ {
+  "text": "award",
+  "start": 1.272,
+  "end": 1.672
+ },
+ {
+  "text": "in",
+  "start": 1.732,
+  "end": 1.812
+ },
+ {
+  "text": "food",
+  "start": 1.912,
+  "end": 2.233
+ },
+ {
+  "text": "is",
+  "start": 2.653,
+  "end": 2.733
+ },
+ {
+  "text": "handed",
+  "start": 2.813,
+  "end": 3.133
+ },
+ {
+  "text": "out",
+  "start": 3.193,
+  "end": 3.313
+ },
+ {
+  "text": "by",
+  "start": 3.353,
+  "end": 3.514
+ },
+ {
+  "text": "a",
+  "start": 3.554,
+  "end": 3.574
+ },
+ {
+  "text": "tire",
+  "start": 3.674,
+  "end": 4.014
+ },
+ {
+  "text": "company.",
+  "start": 4.054,
+  "end": 4.394
+ },
+ {
+  "text": "That",
+  "start": 4.594,
+  "end": 4.774
+ },
+ {
+  "text": "was",
+  "start": 4.835,
+  "end": 4.975
+ },
+ {
+  "text": "the",
+  "start": 5.015,
+  "end": 5.095
+ },
+ {
+  "text": "plan.",
+  "start": 5.155,
+  "end": 5.755
+ },
+ {
+  "text": "In",
+  "start": 5.855,
+  "end": 6.135
+ },
+ {
+  "text": "1900,",
+  "start": 6.236,
+  "end": 6.476
+ },
+ {
+  "text": "France",
+  "start": 6.556,
+  "end": 6.836
+ },
+ {
+  "text": "had",
+  "start": 6.856,
+  "end": 6.996
+ },
+ {
+  "text": "barely",
+  "start": 7.036,
+  "end": 7.356
+ },
+ {
+  "text": "3,000",
+  "start": 7.496,
+  "end": 8.477
+ },
+ {
+  "text": "cars.",
+  "start": 8.577,
+  "end": 9.038
+ },
+ {
+  "text": "The",
+  "start": 9.278,
+  "end": 9.358
+ },
+ {
+  "text": "Michelin",
+  "start": 9.398,
+  "end": 9.738
+ },
+ {
+  "text": "brothers",
+  "start": 9.778,
+  "end": 10.078
+ },
+ {
+  "text": "sold",
+  "start": 10.118,
+  "end": 10.339
+ },
+ {
+  "text": "tires",
+  "start": 10.379,
+  "end": 10.739
+ },
+ {
+  "text": "for",
+  "start": 10.779,
+  "end": 10.899
+ },
+ {
+  "text": "them.",
+  "start": 10.939,
+  "end": 11.099
+ },
+ {
+  "text": "You",
+  "start": 11.219,
+  "end": 11.319
+ },
+ {
+  "text": "can't",
+  "start": 11.359,
+  "end": 11.579
+ },
+ {
+  "text": "sell",
+  "start": 11.62,
+  "end": 11.8
+ },
+ {
+  "text": "many",
+  "start": 11.82,
+  "end": 12.02
+ },
+ {
+  "text": "tires",
+  "start": 12.08,
+  "end": 12.46
+ },
+ {
+  "text": "to",
+  "start": 12.5,
+  "end": 12.6
+ },
+ {
+  "text": "people",
+  "start": 12.64,
+  "end": 12.88
+ },
+ {
+  "text": "who",
+  "start": 12.92,
+  "end": 13.021
+ },
+ {
+  "text": "don't",
+  "start": 13.061,
+  "end": 13.261
+ },
+ {
+  "text": "drive.",
+  "start": 13.341,
+  "end": 13.801
+ },
+ {
+  "text": "So",
+  "start": 13.921,
+  "end": 14.041
+ },
+ {
+  "text": "they",
+  "start": 14.081,
+  "end": 14.241
+ },
+ {
+  "text": "made",
+  "start": 14.281,
+  "end": 14.482
+ },
+ {
+  "text": "France",
+  "start": 14.562,
+  "end": 14.962
+ },
+ {
+  "text": "drive.",
+  "start": 15.382,
+  "end": 15.883
+ },
+ {
+  "text": "They",
+  "start": 16.123,
+  "end": 16.243
+ },
+ {
+  "text": "printed",
+  "start": 16.283,
+  "end": 16.583
+ },
+ {
+  "text": "a",
+  "start": 16.603,
+  "end": 16.623
+ },
+ {
+  "text": "free",
+  "start": 16.883,
+  "end": 17.224
+ },
+ {
+  "text": "guidebook.",
+  "start": 17.324,
+  "end": 17.844
+ },
+ {
+  "text": "Maps,",
+  "start": 18.064,
+  "end": 18.425
+ },
+ {
+  "text": "repair",
+  "start": 18.605,
+  "end": 18.985
+ },
+ {
+  "text": "tips,",
+  "start": 19.025,
+  "end": 19.345
+ },
+ {
+  "text": "petrol",
+  "start": 19.505,
+  "end": 19.886
+ },
+ {
+  "text": "stops,",
+  "start": 19.906,
+  "end": 20.306
+ },
+ {
+  "text": "hotels,",
+  "start": 20.426,
+  "end": 21.046
+ },
+ {
+  "text": "restaurants",
+  "start": 21.347,
+  "end": 21.887
+ },
+ {
+  "text": "worth",
+  "start": 22.027,
+  "end": 22.287
+ },
+ {
+  "text": "the",
+  "start": 22.367,
+  "end": 22.468
+ },
+ {
+  "text": "trip.",
+  "start": 22.548,
+  "end": 23.268
+ },
+ {
+  "text": "35,000",
+  "start": 23.348,
+  "end": 24.269
+ },
+ {
+  "text": "copies",
+  "start": 24.329,
+  "end": 24.789
+ },
+ {
+  "text": "handed",
+  "start": 24.889,
+  "end": 25.19
+ },
+ {
+  "text": "out",
+  "start": 25.25,
+  "end": 25.37
+ },
+ {
+  "text": "free.",
+  "start": 25.51,
+  "end": 25.83
+ },
+ {
+  "text": "The",
+  "start": 26.07,
+  "end": 26.17
+ },
+ {
+  "text": "math",
+  "start": 26.23,
+  "end": 26.571
+ },
+ {
+  "text": "was",
+  "start": 26.711,
+  "end": 26.851
+ },
+ {
+  "text": "cold.",
+  "start": 26.971,
+  "end": 27.331
+ },
+ {
+  "text": "More",
+  "start": 27.591,
+  "end": 27.751
+ },
+ {
+  "text": "driving,",
+  "start": 27.791,
+  "end": 28.272
+ },
+ {
+  "text": "more",
+  "start": 28.532,
+  "end": 28.752
+ },
+ {
+  "text": "worn",
+  "start": 28.832,
+  "end": 29.152
+ },
+ {
+  "text": "tires.",
+  "start": 29.232,
+  "end": 29.713
+ },
+ {
+  "text": "20",
+  "start": 30.113,
+  "end": 30.253
+ },
+ {
+  "text": "years",
+  "start": 30.293,
+  "end": 30.493
+ },
+ {
+  "text": "in,",
+  "start": 30.613,
+  "end": 30.773
+ },
+ {
+  "text": "Andrei",
+  "start": 30.973,
+  "end": 31.213
+ },
+ {
+  "text": "Michelin",
+  "start": 31.253,
+  "end": 31.654
+ },
+ {
+  "text": "walked",
+  "start": 31.694,
+  "end": 31.974
+ },
+ {
+  "text": "into",
+  "start": 32.014,
+  "end": 32.214
+ },
+ {
+  "text": "a",
+  "start": 32.254,
+  "end": 32.274
+ },
+ {
+  "text": "garage",
+  "start": 32.314,
+  "end": 32.854
+ },
+ {
+  "text": "and",
+  "start": 33.074,
+  "end": 33.174
+ },
+ {
+  "text": "found",
+  "start": 33.254,
+  "end": 33.494
+ },
+ {
+  "text": "his",
+  "start": 33.554,
+  "end": 33.674
+ },
+ {
+  "text": "guide",
+  "start": 33.734,
+  "end": 33.994
+ },
+ {
+  "text": "propping",
+  "start": 34.114,
+  "end": 34.495
+ },
+ {
+  "text": "up",
+  "start": 34.575,
+  "end": 34.675
+ },
+ {
+  "text": "a",
+  "start": 34.775,
+  "end": 34.855
+ },
+ {
+  "text": "workbench.",
+  "start": 34.975,
+  "end": 35.615
+ },
+ {
+  "text": "Free",
+  "start": 35.995,
+  "end": 36.315
+ },
+ {
+  "text": "had",
+  "start": 36.415,
+  "end": 36.555
+ },
+ {
+  "text": "made",
+  "start": 36.615,
+  "end": 36.795
+ },
+ {
+  "text": "it",
+  "start": 36.835,
+  "end": 36.895
+ },
+ {
+  "text": "worthless,",
+  "start": 37.035,
+  "end": 37.616
+ },
+ {
+  "text": "so",
+  "start": 37.916,
+  "end": 38.036
+ },
+ {
+  "text": "they",
+  "start": 38.076,
+  "end": 38.216
+ },
+ {
+  "text": "put",
+  "start": 38.256,
+  "end": 38.396
+ },
+ {
+  "text": "a",
+  "start": 38.416,
+  "end": 38.456
+ },
+ {
+  "text": "price",
+  "start": 38.516,
+  "end": 38.856
+ },
+ {
+  "text": "on",
+  "start": 38.956,
+  "end": 39.036
+ },
+ {
+  "text": "it.",
+  "start": 39.076,
+  "end": 39.176
+ },
+ {
+  "text": "And",
+  "start": 39.396,
+  "end": 39.476
+ },
+ {
+  "text": "the",
+  "start": 39.516,
+  "end": 39.616
+ },
+ {
+  "text": "respect",
+  "start": 39.656,
+  "end": 40.096
+ },
+ {
+  "text": "arrived",
+  "start": 40.176,
+  "end": 40.557
+ },
+ {
+  "text": "with",
+  "start": 40.717,
+  "end": 40.997
+ },
+ {
+  "text": "the",
+  "start": 41.277,
+  "end": 41.377
+ },
+ {
+  "text": "price",
+  "start": 41.417,
+  "end": 41.677
+ },
+ {
+  "text": "tag.",
+  "start": 41.717,
+  "end": 42.257
+ },
+ {
+  "text": "In",
+  "start": 42.357,
+  "end": 42.597
+ },
+ {
+  "text": "1926,",
+  "start": 42.617,
+  "end": 43.157
+ },
+ {
+  "text": "they",
+  "start": 43.217,
+  "end": 43.318
+ },
+ {
+  "text": "added",
+  "start": 43.378,
+  "end": 43.578
+ },
+ {
+  "text": "a",
+  "start": 43.598,
+  "end": 43.618
+ },
+ {
+  "text": "star",
+  "start": 43.838,
+  "end": 44.278
+ },
+ {
+  "text": "for",
+  "start": 44.378,
+  "end": 44.498
+ },
+ {
+  "text": "the",
+  "start": 44.518,
+  "end": 44.618
+ },
+ {
+  "text": "best",
+  "start": 44.638,
+  "end": 44.878
+ },
+ {
+  "text": "kitchens,",
+  "start": 44.938,
+  "end": 45.398
+ },
+ {
+  "text": "then",
+  "start": 45.738,
+  "end": 45.978
+ },
+ {
+  "text": "three.",
+  "start": 46.339,
+  "end": 46.679
+ },
+ {
+  "text": "Chefs",
+  "start": 46.979,
+  "end": 47.259
+ },
+ {
+  "text": "began",
+  "start": 47.299,
+  "end": 47.579
+ },
+ {
+  "text": "building",
+  "start": 47.619,
+  "end": 47.939
+ },
+ {
+  "text": "their",
+  "start": 47.959,
+  "end": 48.119
+ },
+ {
+  "text": "whole",
+  "start": 48.159,
+  "end": 48.379
+ },
+ {
+  "text": "lives",
+  "start": 48.459,
+  "end": 48.839
+ },
+ {
+  "text": "around",
+  "start": 48.899,
+  "end": 49.119
+ },
+ {
+  "text": "them.",
+  "start": 49.18,
+  "end": 49.34
+ },
+ {
+  "text": "A",
+  "start": 49.56,
+  "end": 49.6
+ },
+ {
+  "text": "century",
+  "start": 49.64,
+  "end": 49.98
+ },
+ {
+  "text": "later,",
+  "start": 50.04,
+  "end": 50.36
+ },
+ {
+  "text": "chefs",
+  "start": 50.62,
+  "end": 50.92
+ },
+ {
+  "text": "cry",
+  "start": 51.06,
+  "end": 51.54
+ },
+ {
+  "text": "when",
+  "start": 51.6,
+  "end": 51.74
+ },
+ {
+  "text": "a",
+  "start": 51.78,
+  "end": 51.8
+ },
+ {
+  "text": "star",
+  "start": 51.86,
+  "end": 52.12
+ },
+ {
+  "text": "comes.",
+  "start": 52.201,
+  "end": 52.561
+ },
+ {
+  "text": "Some",
+  "start": 52.941,
+  "end": 53.221
+ },
+ {
+  "text": "hand",
+  "start": 53.401,
+  "end": 53.601
+ },
+ {
+  "text": "them",
+  "start": 53.641,
+  "end": 53.781
+ },
+ {
+  "text": "back.",
+  "start": 53.841,
+  "end": 54.121
+ },
+ {
+  "text": "The",
+  "start": 54.381,
+  "end": 54.481
+ },
+ {
+  "text": "tire",
+  "start": 54.521,
+  "end": 54.821
+ },
+ {
+  "text": "company",
+  "start": 54.861,
+  "end": 55.242
+ },
+ {
+  "text": "still",
+  "start": 55.382,
+  "end": 55.742
+ },
+ {
+  "text": "decides.",
+  "start": 55.822,
+  "end": 56.382
+ },
+ {
+  "text": "Michelin",
+  "start": 56.682,
+  "end": 57.083
+ },
+ {
+  "text": "never",
+  "start": 57.143,
+  "end": 57.343
+ },
+ {
+  "text": "shouted",
+  "start": 57.403,
+  "end": 57.723
+ },
+ {
+  "text": "about",
+  "start": 57.783,
+  "end": 58.004
+ },
+ {
+  "text": "rubber.",
+  "start": 58.104,
+  "end": 58.464
+ },
+ {
+  "text": "They",
+  "start": 58.684,
+  "end": 58.804
+ },
+ {
+  "text": "grew",
+  "start": 58.824,
+  "end": 59.025
+ },
+ {
+  "text": "the",
+  "start": 59.065,
+  "end": 59.165
+ },
+ {
+  "text": "reason",
+  "start": 59.265,
+  "end": 59.705
+ },
+ {
+  "text": "rubber",
+  "start": 59.806,
+  "end": 60.046
+ },
+ {
+  "text": "wears",
+  "start": 60.086,
+  "end": 60.346
+ },
+ {
+  "text": "out.",
+  "start": 60.506,
+  "end": 60.706
+ },
+ {
+  "text": "Don't",
+  "start": 60.887,
+  "end": 61.127
+ },
+ {
+  "text": "push",
+  "start": 61.187,
+  "end": 61.427
+ },
+ {
+  "text": "the",
+  "start": 61.467,
+  "end": 61.567
+ },
+ {
+  "text": "product.",
+  "start": 61.607,
+  "end": 62.048
+ },
+ {
+  "text": "Build",
+  "start": 62.268,
+  "end": 62.508
+ },
+ {
+  "text": "the",
+  "start": 62.528,
+  "end": 62.629
+ },
+ {
+  "text": "habit",
+  "start": 62.729,
+  "end": 63.149
+ },
+ {
+  "text": "that",
+  "start": 63.209,
+  "end": 63.369
+ },
+ {
+  "text": "needs",
+  "start": 63.409,
+  "end": 63.67
+ },
+ {
+  "text": "it.",
+  "start": 63.77,
+  "end": 63.85
+ }
+]

@@ -1,0 +1,346 @@
+[
+ {
+  "id": "B01",
+  "beat": "hook",
+  "text": "The three companies that make almost all of the world's memory were once caught fixing its price.",
+  "facts": [
+   "F1",
+   "F2"
+  ],
+  "visual": {
+   "mode": "literal",
+   "want": "fast run: clean-room fab footage, then the three logos (Samsung, SK hynix, Micron) one per cut; land on a 2005 news headline about the Samsung price-fixing guilty plea"
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B02",
+  "beat": "hook",
+  "text": "This year, memory went up almost 500%.",
+  "facts": [
+   "F14"
+  ],
+  "visual": {
+   "mode": "receipt",
+   "want": "Tom's Hardware headline 17 Aug 2026 'Memory prices climb 500% in 12 months' (Lift-out), RAM sticks b-roll before it"
+  },
+  "type": {
+   "kind": "count",
+   "value": 500,
+   "unit": "%",
+   "from": 420
+  }
+ },
+ {
+  "id": "B03",
+  "beat": "reveal",
+  "text": "Samsung, SK Hynix and Micron make 87% of the memory in your phone, your laptop and every AI server.",
+  "facts": [
+   "F1"
+  ],
+  "visual": {
+   "mode": "literal",
+   "want": "a phone, a laptop, then rows of AI servers; the three logos side by side"
+  },
+  "type": {
+   "kind": "count",
+   "value": 87,
+   "unit": "%",
+   "from": 74
+  }
+ },
+ {
+  "id": "B04",
+  "beat": "reveal",
+  "text": "And AI didn't just cause a shortage.  It made one incredibly profitable.",
+  "facts": [],
+  "visual": {
+   "mode": "metaphor-film",
+   "want": "money piling up in a boardroom: The Wolf of Wall Street office cheer (1 s), counting machine close-up"
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B05",
+  "beat": "story",
+  "text": "The first time was 1999, when they quietly agreed on prices for the memory going into Dells, Apples and HPs.",
+  "facts": [
+   "F2",
+   "F5"
+  ],
+  "visual": {
+   "mode": "archival",
+   "want": "late-1990s computers: iMac G3, a Dell tower ad, Compaq/HP office PCs; period news footage of chip fabs"
+  },
+  "type": {
+   "kind": "year",
+   "value": 1999
+  }
+ },
+ {
+  "id": "B06",
+  "beat": "evidence",
+  "text": "In 2005, Samsung pleaded guilty and paid $300 million, one of the biggest antitrust fines in US history.",
+  "facts": [
+   "F3"
+  ],
+  "visual": {
+   "mode": "receipt",
+   "want": "US DOJ press release 2005: Samsung agrees to plead guilty and pay $300 million (Lift-out on '$300 million')"
+  },
+  "type": {
+   "kind": "money",
+   "value": 300,
+   "unit": "million",
+   "from": 255
+  }
+ },
+ {
+  "id": "B07",
+  "beat": "evidence",
+  "text": "Hynix paid $185 million, and a Samsung executive got 14 months in an American prison.",
+  "facts": [
+   "F4"
+  ],
+  "visual": {
+   "mode": "receipt",
+   "want": "DOJ 2007 release: Samsung executive Il Ung Kim, 14 months, longest for a foreign defendant (Lift-out); a prison corridor shot"
+  },
+  "type": {
+   "kind": "count",
+   "value": 14,
+   "unit": "months",
+   "from": 10
+  }
+ },
+ {
+  "id": "B08",
+  "beat": "evidence",
+  "text": "Micron didn't pay a cent, because it went to the government first.",
+  "facts": [
+   "F6"
+  ],
+  "visual": {
+   "mode": "metaphor-film",
+   "want": "the snitch beat: a mob-film witness-stand moment (Goodfellas, Henry Hill testifying), then the Micron HQ sign"
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B09",
+  "beat": "pivot",
+  "text": "This time, nobody had to pick up the phone.",
+  "facts": [],
+  "visual": {
+   "mode": "slate",
+   "want": "black pivot slate; the line alone"
+  },
+  "type": {
+   "kind": "pivot"
+  }
+ },
+ {
+  "id": "B10",
+  "beat": "evidence",
+  "text": "AI runs on a special memory called HBM, which eats three times the factory space.",
+  "facts": [
+   "F9"
+  ],
+  "visual": {
+   "mode": "stock",
+   "want": "HBM stack close-up / wafer being cut / an AI accelerator board with memory stacks around the chip"
+  },
+  "type": {
+   "kind": "count",
+   "value": 3,
+   "unit": "× the wafer",
+   "from": 2
+  }
+ },
+ {
+  "id": "B11",
+  "beat": "evidence",
+  "text": "So the factories went to AI, and Samsung called that \"managing its product mix.\"",
+  "facts": [
+   "F10",
+   "F12"
+  ],
+  "visual": {
+   "mode": "receipt",
+   "want": "Samsung Q3 2026 earnings release, Lift-out on 'managing its product mix, with a focus on AI products'"
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B12",
+  "beat": "evidence",
+  "text": "Micron even shut down Crucial, its brand for normal people.",
+  "facts": [
+   "F11"
+  ],
+  "visual": {
+   "mode": "receipt",
+   "want": "Micron press release 3 Dec 2025 'Micron Announces Exit from Crucial Consumer Business' (Lift-out); a Crucial RAM box"
+  },
+  "type": {
+   "kind": "strike",
+   "value": "CRUCIAL"
+  }
+ },
+ {
+  "id": "B13",
+  "beat": "evidence",
+  "text": "Normal memory ran short, and its wholesale price almost doubled in three months.",
+  "facts": [
+   "F13"
+  ],
+  "visual": {
+   "mode": "ui",
+   "want": "TrendForce chart or price board going up; empty RAM shelves"
+  },
+  "type": {
+   "kind": "count",
+   "value": 98,
+   "unit": "% in 3 months",
+   "from": 80,
+   "prefix": "+"
+  }
+ },
+ {
+  "id": "B14",
+  "beat": "evidence",
+  "text": "If you bought a console, a Mac or a phone this year, you already paid for it.",
+  "facts": [
+   "F19"
+  ],
+  "visual": {
+   "mode": "literal",
+   "want": "PS5, a MacBook, a phone, each with its price tag going up; CNN headline 'Apple hikes the prices of MacBooks and iPads because of memory chip shortage'"
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B15",
+  "beat": "evidence",
+  "text": "Meanwhile, SK Hynix kept 80 cents of every dollar it sold as profit.",
+  "facts": [
+   "F16"
+  ],
+  "visual": {
+   "mode": "literal",
+   "want": "SK hynix headquarters / fab exterior; the Q3 2026 results page"
+  },
+  "type": {
+   "kind": "count",
+   "value": 80,
+   "unit": "cents of every $1",
+   "from": 60
+  }
+ },
+ {
+  "id": "B16",
+  "beat": "evidence",
+  "text": "In June, 17 people sued all three, saying the switch to AI was cover to squeeze regular memory.",
+  "facts": [
+   "F7"
+  ],
+  "visual": {
+   "mode": "receipt",
+   "want": "Tom's Hardware 2026 headline on the class action, Lift-out on 'coordinated HBM shift was cover to curtail DDR3 and DDR4 production'; court docket Garciaguirre v. Samsung"
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B17",
+  "beat": "turn",
+  "text": "To be fair, no government has accused them of anything, and the AI demand is very real.",
+  "facts": [
+   "F8",
+   "F22"
+  ],
+  "visual": {
+   "mode": "literal",
+   "want": "AI data centers, Nvidia launch crowds, server halls being built (the demand is real)"
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B18",
+  "beat": "turn",
+  "text": "And the last time they were sued over a shortage, a court called it \"lawful, unchoreographed free-market behavior.\"",
+  "facts": [
+   "F23"
+  ],
+  "visual": {
+   "mode": "receipt",
+   "want": "Ninth Circuit opinion 2022, Lift-out on 'lawful, unchoreographed free-market behavior'"
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B19",
+  "beat": "turn",
+  "text": "Then this week, the AI trade cracked, and Micron fell 17% in a day.",
+  "facts": [
+   "F24"
+  ],
+  "visual": {
+   "mode": "ui",
+   "want": "red market screens 5 Nov 2026, CNBC ticker; Micron chart falling"
+  },
+  "type": {
+   "kind": "count",
+   "value": 17,
+   "unit": "% in a day",
+   "from": 12,
+   "prefix": "−"
+  }
+ },
+ {
+  "id": "B20",
+  "beat": "turn",
+  "text": "In Korea, where two of these companies are about half the stock market, trading stopped for 20 minutes.",
+  "facts": [
+   "F25"
+  ],
+  "visual": {
+   "mode": "archival",
+   "want": "Korea Exchange board / KOSPI circuit-breaker news footage 6 Nov 2026; Seoul traders"
+  },
+  "type": {
+   "kind": "count",
+   "value": 20,
+   "unit": "minutes",
+   "from": 15
+  }
+ },
+ {
+  "id": "B21",
+  "beat": "cta",
+  "text": "So is this just supply and demand, or have we seen this movie before?",
+  "facts": [],
+  "visual": {
+   "mode": "receipt",
+   "want": "ANCHOR: the 2005 price-fixing headline and the 2026 lawsuit headline side by side, held to the last frame"
+  },
+  "type": {
+   "kind": "none"
+  }
+ }
+]

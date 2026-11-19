@@ -1,0 +1,116 @@
+[
+ {
+  "t": 0.0333,
+  "frame": 1,
+  "type": "enter",
+  "label": "#a0"
+ },
+ {
+  "t": 0.3667,
+  "frame": 11,
+  "type": "enter",
+  "label": "#a1"
+ },
+ {
+  "t": 1.1667,
+  "frame": 35,
+  "type": "enter",
+  "label": "#a2"
+ },
+ {
+  "t": 2.1,
+  "frame": 63,
+  "type": "enter",
+  "label": "#b0"
+ },
+ {
+  "t": 2.1,
+  "frame": 63,
+  "type": "hide",
+  "label": "#a0"
+ },
+ {
+  "t": 2.1,
+  "frame": 63,
+  "type": "hide",
+  "label": "#a1"
+ },
+ {
+  "t": 2.1,
+  "frame": 63,
+  "type": "hide",
+  "label": "#a2"
+ },
+ {
+  "t": 2.5667,
+  "frame": 77,
+  "type": "enter",
+  "label": "#b1"
+ },
+ {
+  "t": 2.5667,
+  "frame": 77,
+  "type": "hit",
+  "label": "blueprint"
+ },
+ {
+  "t": 3.1667,
+  "frame": 95,
+  "type": "enter",
+  "label": "#b2"
+ },
+ {
+  "t": 3.1667,
+  "frame": 95,
+  "type": "hide",
+  "label": "#b0"
+ },
+ {
+  "t": 3.1667,
+  "frame": 95,
+  "type": "hide",
+  "label": "#b1"
+ },
+ {
+  "t": 3.4667,
+  "frame": 104,
+  "type": "enter",
+  "label": "#b3"
+ },
+ {
+  "t": 3.4667,
+  "frame": 104,
+  "type": "hit",
+  "label": "chip"
+ },
+ {
+  "t": 3.7333,
+  "frame": 112,
+  "type": "enter",
+  "label": "#c0"
+ },
+ {
+  "t": 3.7333,
+  "frame": 112,
+  "type": "hide",
+  "label": "#b2"
+ },
+ {
+  "t": 3.7333,
+  "frame": 112,
+  "type": "hide",
+  "label": "#b3"
+ },
+ {
+  "t": 3.9667,
+  "frame": 119,
+  "type": "hit",
+  "label": "runs"
+ },
+ {
+  "t": 5.1,
+  "frame": 153,
+  "type": "enter",
+  "label": "#c1"
+ }
+]

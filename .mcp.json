@@ -1,0 +1,31 @@
+{
+  "mcpServers": {
+    "kino": {
+      "type": "http",
+      "url": "http://127.0.0.1:45680/mcp"
+    },
+    "artlist": {
+      "type": "http",
+      "url": "https://mcp.artlist.io/mcp"
+    },
+    "jockey": {
+      "type": "http",
+      "url": "https://mcp.twelvelabs.io/jockey/mcp"
+    },
+    "artlist-stock": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["engine/tools/artlist-mcp/server.mjs"]
+    },
+    "fablecut": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "fablecut@1.18.0", "mcp"]
+    },
+    "cursorcam": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "cursorcam@1.1.0", "mcp"]
+    }
+  }
+}

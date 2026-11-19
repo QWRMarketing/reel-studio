@@ -1,0 +1,59 @@
+{
+ "slug": "binance-heist",
+ "title": "Pick a side (Binance heist)",
+ "created": "2026-11-06 14:13",
+ "stages": {
+  "topic": {
+   "status": "done",
+   "updated": "2026-11-06 14:34",
+   "note": ""
+  },
+  "script": {
+   "status": "done",
+   "updated": "2026-11-06 14:57",
+   "note": ""
+  },
+  "voice": {
+   "status": "done",
+   "updated": "2026-11-06 15:08",
+   "note": ""
+  },
+  "visuals": {
+   "status": "done",
+   "updated": "2026-11-06 15:39",
+   "note": ""
+  },
+  "receipts": {
+   "status": "done",
+   "updated": "2026-11-06 15:39",
+   "note": ""
+  },
+  "cut": {
+   "status": "needs-approval",
+   "updated": "2026-11-06 15:39",
+   "note": ""
+  },
+  "captions": {
+   "status": "done",
+   "updated": "2026-11-06 15:39",
+   "note": ""
+  },
+  "sound": {
+   "status": "needs-approval",
+   "updated": "2026-11-06 15:39",
+   "note": ""
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "grade": {
+   "status": "todo"
+  },
+  "publish": {
+   "status": "todo"
+  }
+ },
+ "kino": {
+  "projectId": null
+ }
+}

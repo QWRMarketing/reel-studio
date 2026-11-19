@@ -1,0 +1,86 @@
+[
+  {
+    "beat": "C01",
+    "pick": {"media_id": "e7977df6-f7ac-4d35-96a3-bc8a63c0f235", "filename": "v_starbase_bay.mp4", "start": 51.0, "end": 54.0, "w": 1920, "h": 1080, "crop_x_pct": 52, "crop_y_pct": 45, "score": 3, "why": "Clean, no logo or bug (full-size frame checked): huge steel lattice frame with a yellow crawler crane and a red crane. Only clean construction shot in the library, but it is blue-sky daylight, not sunset; needs a heavy grade (crush + warm) to sit in the film."},
+    "alt": {"media_id": "6e236870-b5e3-4790-99f5-17dcb8f98980", "filename": "TSMC Phoenix Construction Update #3 - Oct. 5, 2023 - Phoenix, AZ (4K) CHIP PLANT [txtHOahEdrU].mp4", "start": 228.0, "end": 231.0, "w": 1920, "h": 1080, "crop_x_pct": 50, "crop_y_pct": 55, "score": 2, "why": "Real TSMC Arizona fab under construction, aerial, cranes and steel frames, desert: more on-topic. But flat midday light AND a drone-channel logo top-left (x 2-7 %, y 2-8 %) in every frame. It falls outside a centred 9:16 crop, yet the source breaks the no-logo rule; last resort."},
+    "note": "Pick: steel frame x 27-70 %, yellow crane boom (lettered 'BIGGE', crane maker 'LIEBHERR' on the cab) x 57-75 %, red crane x 16-37 %. Keep the crop at x 50 % or further right: a phone on a tripod stands in the foreground at x 22-33 %, y 83-95 % and must stay out. Centre band is steel on bright blue sky: caption needs a shadow/scrim. Missing in library: any dusk/sunset or night construction shot (searched 3 phrasings)."
+  },
+  {
+    "beat": "C02",
+    "pick": {"media_id": "e458ae48-3a40-4922-abab-90a89e7dd60f", "filename": "r4_DC_Gr8j73EpMkw.mp4", "start": 34.0, "end": 37.0, "w": 1920, "h": 1012, "crop_x_pct": 50, "crop_y_pct": 50, "score": 4, "why": "Slow push down a glass-walled server aisle, cool blue floor strips, green status LEDs, no logo or text (full-size frame checked). Symmetrical one-point perspective crops perfectly to 9:16."},
+    "alt": {"media_id": "15f8f40b-e383-4f0f-9c5c-497f056ed181", "filename": "r3_AB_DFKdU6AIseI.mp4", "start": 9.4, "end": 12.6, "w": 1920, "h": 1080, "crop_x_pct": 50, "crop_y_pct": 50, "score": 3, "why": "Stack of three GPU server chassis with blue-lit fans sliding into a rack, dark surround, centred. Looks rendered (Nvidia promo), so slightly CG; no logo in this window."},
+    "note": "Pick: aisle vanishing point at x 50 %; centre band is the pale end wall (mid-bright, cool) so use a caption shadow. Faint blue lines on the glass are reflections, not overlay graphics. Height is approximate: the file is 1900-2000 px wide but not 1080 high (frame aspect about 1.9:1). Rejected: bab30eee (CNBC bug + lower thirds), 32783ba9 (overlaid circuit graphics), 2d55d375 (excluded list), 8e644003 (letterboxed feature-film footage, near black)."
+  },
+  {
+    "beat": "C03",
+    "pick": {"media_id": "c981acd8-e892-44b3-9c42-2d21c992d627", "filename": "counting_money.mp4", "start": 13.5, "end": 16.0, "w": 1920, "h": 1080, "crop_x_pct": 38, "crop_y_pct": 50, "score": 4, "why": "Overhead close-up: a hand works a black calculator on a lined notebook beside one small stack of $100s and one of $50s, coin piles above, dark wood table. Exactly 'a small stack of money / a calculator / a ledger'; no graphics (full-size frame checked)."},
+    "alt": null,
+    "note": "Hand + calculator at x 0-37 %, $100 stack x 30-68 %, $50 stack x 57-94 %; camera drifts slowly. A crop centred at 38 % (x 22-54 %) holds the fingers on the calculator and most of the $100 stack. Centre band crosses the hand and the banknote (mid-light): caption needs a shadow. Stock-ish but tactile and warm."
+  },
+  {
+    "beat": "C04",
+    "pick": {"media_id": "8195304f-d241-49ae-a59b-f6c7ecf19724", "filename": "Documentary on computerized reservations system of Indian Railways (Hindi, late 1980s) [g4qtq9IlZDc].mp4", "start": 115.4, "end": 117.6, "w": null, "h": null, "crop_x_pct": 52, "crop_y_pct": 55, "score": 3, "why": "Late-1980s tape: a long single-file queue of men standing in a booking hall under tube lights, receding to the right. A real queue, real texture, no logo, no caption."},
+    "alt": {"media_id": "8a114963-f22a-4770-9f3f-27e7243bf0ba", "filename": "Mumbai's Money Madness [VfW-jmQvv8I].mp4", "start": 341.0, "end": 344.0, "w": 1920, "h": 1080, "crop_x_pct": 55, "crop_y_pct": 55, "score": 2, "why": "High-angle 1990s film shot of a very long queue snaking down a Mumbai street (people queuing for a share issue: thematically perfect) and sharper than the pick. BUT the source carries a 'JOURNEYMAN.TV' bug top-left (x 2-16 %, y 1-3 %) in every frame, so it breaks the no-logo rule. A crop centred at x 55 % (x 39-71 %) does exclude the bug and the 4:3 pillar bars (picture spans x 13-87 %); owner's call."},
+    "note": "Pick: queue runs from x 5 % to x 95 %, tallest figure (white shirt) at x 78-85 %; yellow Hindi signboards at top-left, y 5-15 %. The shot is only 2.2 s long (cut to the counters at ~117.7). LOW RES: SD 4:3 tape, under 1200 px wide and under 700 px high (exact size not exposed by the tools, so w/h are null); black borders on all four sides (picture spans about x 6-94 %). A 9:16 crop will be very soft: use as deliberate archive texture. Third option, clean HD but not a true queue: 03967af9 (Taipei night walk) 2446.0-2449.0, people from behind waiting at a crossing, crop x 45 % (that file is already the C14 pick). Rejected: 050f5a26 (Huntley watermark across centre), fa7dde57 (AP bug), b8c86ea5 (shaky phone video)."
+  },
+  {
+    "beat": "C05",
+    "pick": {"media_id": "8195304f-d241-49ae-a59b-f6c7ecf19724", "filename": "Documentary on computerized reservations system of Indian Railways (Hindi, late 1980s) [g4qtq9IlZDc].mp4", "start": 118.0, "end": 121.0, "w": null, "h": null, "crop_x_pct": 42, "crop_y_pct": 52, "score": 3, "why": "A long receding row of glass-fronted booking counters: clerks at ticket printers on this side, the waiting crowd pressed against the glass on the other. Reads instantly as a rationed service counter; no logo or caption (full-size frame checked)."},
+    "alt": null,
+    "note": "Clerk with the long plait at x 18-40 %, her printer x 43-65 %, counters recede to the right edge; warm tube light, heavy VHS chroma bleed. Same low-res caveat as C04 (SD tape, w/h unknown, black borders at x 0-6 % and 94-100 %). This is the 2nd and last use of 8195304f (C04 + C05). Missing in library: an actual take-a-number dispenser / 'now serving' display / deli or bakery counter (searched 3 phrasings; the only shop counter is a brightly lit pharmacy vlog)."
+  },
+  {
+    "beat": "C06",
+    "pick": {"media_id": "9bbe1935-3439-4f7a-a160-6303618e4ac1", "filename": "ASML's Secret： An exclusive view from inside the global semiconductor giant ｜ VPRO Documentary [zQu_TMgHO98].mp4", "start": 3165.0, "end": 3168.0, "w": 1920, "h": 1080, "crop_x_pct": 47, "crop_y_pct": 48, "score": 3, "why": "Low angle inside a dark loading dock: a tall roller door open onto blown-out daylight with a white freight container framed in it, red signal lamps either side, a floor rail leading the eye in. Cinematic, symmetrical, no bug in this shot (full-size frame checked)."},
+    "alt": null,
+    "note": "Door opening spans x 30-63 %, so it fits a 9:16 crop exactly; the worker silhouette at x 10-18 % falls outside. The shot begins at ~3164.8 (before that: a speaker on stage with the 'vpro' logo, do not start earlier than 3165.0). The door is slowly CLOSING in the source: play reversed for 'opens the door'. End before 3170.5: a blue VPRO end-wipe enters from the right after that. Centre band is the white container (bright) so the caption needs a scrim; small 'RGX 60024 ASML' stencil on the container at y 33 %. Rejected: 25484d47 (near-black 1965 film), 695a7d20 and 2051b2bd (stock watermarks), 87770fb4 (POV urbex video)."
+  },
+  {
+    "beat": "C07",
+    "pick": null,
+    "alt": {"media_id": "8a114963-f22a-4770-9f3f-27e7243bf0ba", "filename": "Mumbai's Money Madness [VfW-jmQvv8I].mp4", "start": 326.95, "end": 327.75, "w": 1920, "h": 1080, "crop_x_pct": 58, "crop_y_pct": 55, "score": 2, "why": "Extreme close-up of a paper application slip held in fingers with a big stamped queue number '1131' and a red serial: a numbered ticket in a hand, on film, in sunlight. The best 'ticket' image in the library, BUT the source has a 'JOURNEYMAN.TV' bug top-left (x 2-16 %, y 1-3 %) in every frame (outside a crop centred at 58 %), the slip shows a printed fund name ('Bulls Grown Fund Limited'), and the clean window is under 1 s (a hand covers it at ~327.8; it clears again 329.9-331.0)."},
+    "note": "Nothing clean scores 3+ within the 2-uses-per-file cap. Second option, clean but it would be a 3rd use of 8195304f: 83.3-84.5 s, a hand pushes a paper slip under a ticket-window grille and rests on the counter (slip visible ~83.3-83.8, crop x 45 %, y 55 %; soft SD tape, no logo). If the owner allows three shots from that tape it makes a coherent archive run (queue, counter, slip). Missing: a clean paper ticket in a hand, a ticket printer, a 'now serving' number display."
+  },
+  {
+    "beat": "C08",
+    "pick": {"media_id": "a0741eca-b87c-4aaa-91f7-8e3f764657a6", "filename": "tc71_press_papers.mp4", "start": 1.6, "end": 3.0, "w": 1280, "h": 720, "crop_x_pct": 55, "crop_y_pct": 50, "score": 4, "why": "Newspaper press hall: a gripper conveyor whips printed copies past the lens in heavy motion blur, dark industrial background, practical light. Fast, physical, no logo (full-size frame checked)."},
+    "alt": null,
+    "note": "The clip is only 3.0 s with two shots, cut between 1.40 and 1.53: 0.0-1.4 is a wide of the overhead conveyor loops (also usable, crop x 45 %), 1.6-3.0 is the close pass of the papers (best, 1.4 s). Papers streak yellow/cream across x 10-100 %, y 30-80 %; a worker and a white canopy sit bottom-left at x 0-25 % (outside a crop at 55 %). Centre band is bright and moving: caption needs a shadow. More literal but soft option (would be a 3rd use of 8195304f): 104.4-107.0 s, close-up of a dot-matrix printer printing actual tickets, crop x 50 %. Rejected: a19c54f0 (MyFootage watermark + burned timecode), 323fa545 (origami machine, wrong subject)."
+  },
+  {
+    "beat": "C09",
+    "pick": {"media_id": "0bfa6241-e7e7-49d9-b27f-8bd2378acda0", "filename": "6623851_Circuit Board Microchips Computer Hardware Electronic Components_By_Brad_Day_Artlist_HD.mp4", "start": 3.0, "end": 6.0, "w": 1920, "h": 1080, "crop_x_pct": 50, "crop_y_pct": 55, "score": 4, "why": "Artlist macro glide over a dark teal circuit board, very shallow depth of field, top third falling to black. Real hardware, no glow VFX, no logo (full-size frame checked)."},
+    "alt": null,
+    "note": "Sharp focus plane runs through x 35-75 %, y 35-75 %; black IC package at x 0-25 %. Centre band is mid-dark teal with fine component detail: caption reads with a light shadow. It is a generic board, not a TPU: the Google mark must come from the motion-graphics layer. Rejected: 6bc007a7, e295e340 and 2c59620c (CG glow chips), 454b8a98 (burned-in 'NVIDIA Blackwell Wafer' labels), 12da2a77 (excluded list)."
+  },
+  {
+    "beat": "C10",
+    "pick": {"media_id": "01096f97-82c6-42f7-94af-e9fa48583999", "filename": "NVIDIA Keynote at COMPUTEX 2023 [i-wpzS9ZsCs].mp4", "start": 1947.5, "end": 1950.5, "w": 1920, "h": 1080, "crop_x_pct": 52, "crop_y_pct": 55, "score": 5, "why": "Close-up on a black stage: Jensen's leather-jacketed arm rests on an 8-GPU board, copper heatsinks, each module printed NVIDIA. Near-black background, no slide, no stream bug, no lower third (full-size frame checked)."},
+    "alt": {"media_id": "15f8f40b-e383-4f0f-9c5c-497f056ed181", "filename": "r3_AB_DFKdU6AIseI.mp4", "start": 19.0, "end": 20.5, "w": 1920, "h": 1080, "crop_x_pct": 55, "crop_y_pct": 50, "score": 3, "why": "Macro of two gold-lidded Nvidia chips on a dark board with the NVIDIA wordmark lit at left; blue-black, clean. Only 1.5 s available and it looks rendered."},
+    "note": "Pick: GPU board spans x 30-75 %, y 33-85 %; a crop centred at 52 % keeps all eight modules and the hand, the jacket falls partly outside left. Centre band crosses the white module lids (bright): give the caption a shadow or lift it to ~40 % height where the frame is black. The same close-up recurs at 1968.5-1975 if a different moment is needed. CHECK against the sister film: 01096f97 was allowed for reuse 'at different moments'; I cannot see which moments it used."
+  },
+  {
+    "beat": "C11",
+    "pick": {"media_id": "01096f97-82c6-42f7-94af-e9fa48583999", "filename": "NVIDIA Keynote at COMPUTEX 2023 [i-wpzS9ZsCs].mp4", "start": 1960.6, "end": 1963.6, "w": 1920, "h": 1080, "crop_x_pct": 50, "crop_y_pct": 45, "score": 4, "why": "Medium-wide: Jensen Huang in the leather jacket standing beside the GPU board on its plinth, one spot on a black stage, audience silhouettes along the bottom. The chip seller with his product; no slides or graphics in frame."},
+    "alt": null,
+    "note": "Jensen at x 38-55 %, board at x 50-64 %, both inside a 9:16 crop centred at 50 %. Plain dark grey background; the centre band (y 45-55 %) crosses his torso and the board, so nudge the crop down or the caption up. Faint phone-screen glows in the audience at the very bottom edge. 2nd use of 01096f97 (C10 + C11), different moment and framing; same sister-film check as C10. No clean 'handshake over a table' exists: 6603c3fc is on the excluded list, 7776ba2a is a feature-film scene inside an edited explainer, 471cc570 is an earlier rough cut."
+  },
+  {
+    "beat": "C12",
+    "pick": null,
+    "alt": {"media_id": "e29f80d4-ac4d-4c82-b5de-3f53b0475c89", "filename": "India - Vote counting [AD3Rwm6Cbc0].mp4", "start": 35.5, "end": 38.5, "w": null, "h": null, "crop_x_pct": 40, "crop_y_pct": 55, "score": 2, "why": "Hands lift and tip out a green metal ballot box onto a table: the right object, real film texture. But it is AP agency news footage, SD 4:3, with an 'AP' bug at the top-right of the picture (about 85-95 % of the picture width, y 2-12 %); a crop centred at x 40 % avoids the bug, yet it breaks the no-news-footage rule. Last resort only."},
+    "note": "Nothing scores 3+. Missing: an empty or closed ballot box, a blank ballot, a crumpled paper, an empty voting booth, cinematic and logo-free. The only ballot material in the library is AP news archive (e29f80d4, fa7dde57), both bugged; searches for crumpled paper, sealed box, padlock and empty chairs returned nothing usable. Needs a stock pull (e.g. 'ballot box dark close up', 'crumpled paper on desk moody') or a built graphic. Alt is SD (under 1200 px wide, exact size not exposed, so w/h are null)."
+  },
+  {
+    "beat": "C13",
+    "pick": {"media_id": "d29d8a62-677b-4ffa-ae9f-e5889c2b4426", "filename": "money_machine.mp4", "start": 2.0, "end": 5.0, "w": 1280, "h": 720, "crop_x_pct": 45, "crop_y_pct": 50, "score": 4, "why": "Tight frontal close-up of a counting machine spitting $100 bills onto a growing stack, Franklin near centre, machine body and dark wood around it. Mechanical, repetitive, money as bulk commodity; no logo (full-size frame checked)."},
+    "alt": {"media_id": "c981acd8-e892-44b3-9c42-2d21c992d627", "filename": "counting_money.mp4", "start": 0.5, "end": 3.0, "w": 1920, "h": 1080, "crop_x_pct": 40, "crop_y_pct": 50, "score": 3, "why": "Overhead rows of sorted bill stacks ($50, $20, $2) and coin piles on dark wood, a hand laying another stack down. Static and less 'commodity' than the machine; 2nd use of this file (also C03)."},
+    "note": "Pick: bills fill x 8-85 %, Franklin's portrait at x 30-53 %, so a crop centred at 45 % keeps the face and the flipping notes; the stack builds from the bottom. Centre band is banknote (mid-light grey-green): caption needs a shadow. Light is flat/neutral, grade warmer and darker. Rejected: d685fafd (out of focus), 4eb20fba (excluded list), 60c8c202 (euro notes pan, flat)."
+  },
+  {
+    "beat": "C14",
+    "pick": {"media_id": "03967af9-ea6e-4d65-b754-24f5e74aab31", "filename": "A Night Walk in Taipei - Taiwan 4K HDR Virtual Walking Tour in Xinyi District near 101 (Sony FX3) [A32gfQlOZ-w].mp4", "start": 6484.5, "end": 6487.5, "w": 1920, "h": 1080, "crop_x_pct": 38, "crop_y_pct": 55, "score": 4, "why": "Night, Sony FX3: a still row of people seen from behind, standing in a line at the kerb under sodium street lamps, traffic sliding past, deep black sky. Quiet, patient, anonymous: the closing 'place in line' image. No bug or caption (full-size frame checked)."},
+    "alt": null,
+    "note": "Figures at x 20-27 % (woman, light dress), x 40-48 % (man with backpack), x 64-73 % (man in shorts), x 74-81 % (woman); street lamps at x 52-65 %, y 0-10 %. A crop centred at 38 % (x 22-54 %) holds the first two under the lamp glow; a crop at 68 % holds the other pair. Centre band is dark road with passing cars: good for the caption. Lit shop signs sit in the upper part of the left crop ('CHECK inn' x 33-41 %, y 2-10 %; an LED billboard x 32-41 %, y 10-30 %; 'Meat Love' x 31-40 %, y 38-43 %): the right-hand crop (x 68 %) avoids all of them. Other option (would be a 3rd use of 8195304f): 113.6-115.1 s, a red neon sign on black reading in Hindi 'Please come into the line'; striking, but the text fills the centre band, SD tape, 1.5 s."
+  }
+]

@@ -1,0 +1,632 @@
+[
+ {
+  "t": 0.08,
+  "frame": 2,
+  "type": "enter",
+  "label": "By"
+ },
+ {
+  "t": 0.08,
+  "frame": 2,
+  "type": "word",
+  "label": "By"
+ },
+ {
+  "t": 0.32,
+  "frame": 8,
+  "type": "enter",
+  "label": "1987,"
+ },
+ {
+  "t": 0.32,
+  "frame": 8,
+  "type": "word",
+  "label": "1987,"
+ },
+ {
+  "t": 0.36,
+  "frame": 9,
+  "type": "enter",
+  "label": ".wafer"
+ },
+ {
+  "t": 0.36,
+  "frame": 9,
+  "type": "enter",
+  "label": "cutting-edge wafer lands on 1987"
+ },
+ {
+  "t": 1.28,
+  "frame": 32,
+  "type": "enter",
+  "label": "India"
+ },
+ {
+  "t": 1.28,
+  "frame": 32,
+  "type": "word",
+  "label": "India"
+ },
+ {
+  "t": 1.32,
+  "frame": 33,
+  "type": "enter",
+  "label": ".wafer"
+ },
+ {
+  "t": 1.6,
+  "frame": 40,
+  "type": "enter",
+  "label": "was"
+ },
+ {
+  "t": 1.6,
+  "frame": 40,
+  "type": "word",
+  "label": "was"
+ },
+ {
+  "t": 1.84,
+  "frame": 46,
+  "type": "enter",
+  "label": "two"
+ },
+ {
+  "t": 1.84,
+  "frame": 46,
+  "type": "word",
+  "label": "two"
+ },
+ {
+  "t": 2.12,
+  "frame": 53,
+  "type": "enter",
+  "label": "years"
+ },
+ {
+  "t": 2.12,
+  "frame": 53,
+  "type": "word",
+  "label": "years"
+ },
+ {
+  "t": 2.16,
+  "frame": 54,
+  "type": "enter",
+  "label": "#gapTxt"
+ },
+ {
+  "t": 2.44,
+  "frame": 61,
+  "type": "enter",
+  "label": "behind"
+ },
+ {
+  "t": 2.44,
+  "frame": 61,
+  "type": "word",
+  "label": "behind"
+ },
+ {
+  "t": 2.88,
+  "frame": 72,
+  "type": "enter",
+  "label": "the"
+ },
+ {
+  "t": 2.88,
+  "frame": 72,
+  "type": "word",
+  "label": "the"
+ },
+ {
+  "t": 3.04,
+  "frame": 76,
+  "type": "enter",
+  "label": "cutting"
+ },
+ {
+  "t": 3.04,
+  "frame": 76,
+  "type": "word",
+  "label": "cutting"
+ },
+ {
+  "t": 3.44,
+  "frame": 86,
+  "type": "enter",
+  "label": "edge."
+ },
+ {
+  "t": 3.44,
+  "frame": 86,
+  "type": "word",
+  "label": "edge."
+ },
+ {
+  "t": 3.68,
+  "frame": 92,
+  "type": "cut",
+  "label": "two countries"
+ },
+ {
+  "t": 3.72,
+  "frame": 93,
+  "type": "enter",
+  "label": "#pIn"
+ },
+ {
+  "t": 3.72,
+  "frame": 93,
+  "type": "enter",
+  "label": "Two"
+ },
+ {
+  "t": 3.72,
+  "frame": 93,
+  "type": "word",
+  "label": "Two"
+ },
+ {
+  "t": 3.92,
+  "frame": 98,
+  "type": "enter",
+  "label": "#pTw"
+ },
+ {
+  "t": 3.92,
+  "frame": 98,
+  "type": "enter",
+  "label": "countries."
+ },
+ {
+  "t": 3.92,
+  "frame": 98,
+  "type": "word",
+  "label": "countries."
+ },
+ {
+  "t": 4.48,
+  "frame": 112,
+  "type": "enter",
+  "label": "Same"
+ },
+ {
+  "t": 4.48,
+  "frame": 112,
+  "type": "word",
+  "label": "Same"
+ },
+ {
+  "t": 4.52,
+  "frame": 113,
+  "type": "enter",
+  "label": "#stIn"
+ },
+ {
+  "t": 4.64,
+  "frame": 116,
+  "type": "enter",
+  "label": "#stTw"
+ },
+ {
+  "t": 4.8,
+  "frame": 120,
+  "type": "enter",
+  "label": "start."
+ },
+ {
+  "t": 4.8,
+  "frame": 120,
+  "type": "word",
+  "label": "start."
+ },
+ {
+  "t": 5.28,
+  "frame": 132,
+  "type": "enter",
+  "label": "Same"
+ },
+ {
+  "t": 5.28,
+  "frame": 132,
+  "type": "word",
+  "label": "Same"
+ },
+ {
+  "t": 5.56,
+  "frame": 139,
+  "type": "enter",
+  "label": "#decTxt"
+ },
+ {
+  "t": 5.56,
+  "frame": 139,
+  "type": "enter",
+  "label": "decade."
+ },
+ {
+  "t": 5.56,
+  "frame": 139,
+  "type": "word",
+  "label": "decade."
+ },
+ {
+  "t": 6.08,
+  "frame": 152,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 6.24,
+  "frame": 156,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 6.24,
+  "frame": 156,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 6.28,
+  "frame": 157,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 6.32,
+  "frame": 158,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 6.36,
+  "frame": 159,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 6.36,
+  "frame": 159,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 6.4,
+  "frame": 160,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 6.4,
+  "frame": 160,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 6.4,
+  "frame": 160,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 6.44,
+  "frame": 161,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 6.48,
+  "frame": 162,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 6.52,
+  "frame": 163,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 6.56,
+  "frame": 164,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 6.6,
+  "frame": 165,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 6.64,
+  "frame": 166,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 6.64,
+  "frame": 166,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 6.72,
+  "frame": 168,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 6.92,
+  "frame": 173,
+  "type": "cut",
+  "label": "sixty crore"
+ },
+ {
+  "t": 6.92,
+  "frame": 173,
+  "type": "enter",
+  "label": "#led"
+ },
+ {
+  "t": 7,
+  "frame": 175,
+  "type": "count",
+  "label": "start 0"
+ },
+ {
+  "t": 7,
+  "frame": 175,
+  "type": "enter",
+  "label": "Sixty"
+ },
+ {
+  "t": 7,
+  "frame": 175,
+  "type": "word",
+  "label": "Sixty"
+ },
+ {
+  "t": 7.44,
+  "frame": 186,
+  "type": "enter",
+  "label": "crore"
+ },
+ {
+  "t": 7.44,
+  "frame": 186,
+  "type": "word",
+  "label": "crore"
+ },
+ {
+  "t": 7.52,
+  "frame": 188,
+  "type": "count",
+  "label": "land 600000000"
+ },
+ {
+  "t": 7.52,
+  "frame": 188,
+  "type": "count",
+  "label": "lands on 60 crore"
+ },
+ {
+  "t": 7.8,
+  "frame": 195,
+  "type": "enter",
+  "label": "rupees"
+ },
+ {
+  "t": 7.8,
+  "frame": 195,
+  "type": "word",
+  "label": "rupees"
+ },
+ {
+  "t": 8,
+  "frame": 200,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 8.08,
+  "frame": 202,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 8.12,
+  "frame": 203,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 8.16,
+  "frame": 204,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 8.2,
+  "frame": 205,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 8.2,
+  "frame": 205,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 8.2,
+  "frame": 205,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 8.24,
+  "frame": 206,
+  "type": "enter",
+  "label": "of"
+ },
+ {
+  "t": 8.24,
+  "frame": 206,
+  "type": "word",
+  "label": "of"
+ },
+ {
+  "t": 8.24,
+  "frame": 206,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 8.32,
+  "frame": 208,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 8.32,
+  "frame": 208,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 8.36,
+  "frame": 209,
+  "type": "enter",
+  "label": "imported"
+ },
+ {
+  "t": 8.36,
+  "frame": 209,
+  "type": "word",
+  "label": "imported"
+ },
+ {
+  "t": 8.36,
+  "frame": 209,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 8.36,
+  "frame": 209,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 8.4,
+  "frame": 210,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 8.4,
+  "frame": 210,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 8.56,
+  "frame": 214,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 8.56,
+  "frame": 214,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 8.6,
+  "frame": 215,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 8.64,
+  "frame": 216,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 8.68,
+  "frame": 217,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 8.76,
+  "frame": 219,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 8.76,
+  "frame": 219,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 8.84,
+  "frame": 221,
+  "type": "enter",
+  "label": "machines,"
+ },
+ {
+  "t": 8.84,
+  "frame": 221,
+  "type": "word",
+  "label": "machines,"
+ },
+ {
+  "t": 8.84,
+  "frame": 221,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 8.84,
+  "frame": 221,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 8.88,
+  "frame": 222,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 8.92,
+  "frame": 223,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 8.92,
+  "frame": 223,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 8.96,
+  "frame": 224,
+  "type": "show",
+  "label": ".ember"
+ },
+ {
+  "t": 9,
+  "frame": 225,
+  "type": "show",
+  "label": ".ember"
+ }
+]

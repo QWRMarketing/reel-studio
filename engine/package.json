@@ -1,0 +1,31 @@
+{
+  "name": "docu-reel-engine",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Remotion engine for 16:9 documentary/explainer reels (Metromedia-style pacing, word-by-word captions).",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "still": "remotion still src/index.ts",
+    "render": "remotion render src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.537",
+    "@remotion/google-fonts": "4.0.537",
+    "@remotion/media-utils": "4.0.537",
+    "@remotion/motion-blur": "4.0.537",
+    "@remotion/noise": "4.0.537",
+    "d3-geo": "3.1.1",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.537",
+    "topojson-client": "3.1.0",
+    "world-atlas": "2.0.2"
+  },
+  "devDependencies": {
+    "@types/d3-geo": "3.1.0",
+    "@types/react": "19.1.8",
+    "@types/topojson-client": "3.1.5",
+    "typescript": "5.8.3"
+  }
+}

@@ -1,0 +1,115 @@
+{
+ "url": "https://www.fbi.gov/wanted/cyber/rim-jong-hyok/download.pdf",
+ "final_url": "https://www.fbi.gov/wanted/cyber/rim-jong-hyok/download.pdf",
+ "page": 1,
+ "boxes": [
+  {
+   "phrase": "RIM JONG HYOK",
+   "x": 362,
+   "y": 265,
+   "w": 716,
+   "h": 98
+  }
+ ],
+ "quotes": [
+  {
+   "phrase": "RIM JONG HYOK",
+   "exact": "RIM JONG HYOK",
+   "sentence": null
+  }
+ ],
+ "taken": "2026-11-06 15:09",
+ "source": {
+  "site": "FBI Most Wanted (Cyber)",
+  "title": "WANTED BY THE FBI: RIM JONG HYOK",
+  "published": "",
+  "author": "Federal Bureau of Investigation",
+  "page_url": "https://www.fbi.gov/wanted/cyber/rim-jong-hyok"
+ },
+ "lines": [
+  {
+   "x": 362,
+   "y": 265,
+   "w": 740,
+   "h": 98,
+   "size": 88.24,
+   "weight": "700"
+  },
+  {
+   "x": 77,
+   "y": 381,
+   "w": 1294,
+   "h": 32,
+   "size": 28.24,
+   "weight": "700"
+  },
+  {
+   "x": 624,
+   "y": 867,
+   "w": 201,
+   "h": 32,
+   "size": 28.24,
+   "weight": "700"
+  },
+  {
+   "x": 23,
+   "y": 912,
+   "w": 219,
+   "h": 22,
+   "size": 19.41,
+   "weight": "700"
+  },
+  {
+   "x": 23,
+   "y": 946,
+   "w": 97,
+   "h": 22,
+   "size": 19.41,
+   "weight": "700"
+  },
+  {
+   "x": 739,
+   "y": 946,
+   "w": 116,
+   "h": 22,
+   "size": 19.41,
+   "weight": "700"
+  },
+  {
+   "x": 23,
+   "y": 981,
+   "w": 260,
+   "h": 22,
+   "size": 19.41,
+   "weight": "700"
+  },
+  {
+   "x": 656,
+   "y": 1021,
+   "w": 135,
+   "h": 32,
+   "size": 28.24,
+   "weight": "700"
+  },
+  {
+   "x": 28,
+   "y": 1059,
+   "w": 1387,
+   "h": 22,
+   "size": 19.41,
+   "weight": "700"
+  }
+ ],
+ "how": "PDF page 1 rendered with PyMuPDF at 2.353x, centred on viewer grey; boxes from the PDF text layer",
+ "receipt": {
+  "id": "R16",
+  "script_lines": [
+   18,
+   20
+  ],
+  "fact": "F5 (illustrative)",
+  "mode": "light",
+  "look": "still"
+ },
+ "note": "FBI wanted poster (public domain, US government). Rim Jong Hyok is charged for Andariel / Maui ransomware (2024), NOT the Binance heist: never caption him as the Binance thief."
+}

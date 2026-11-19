@@ -1,0 +1,38 @@
+[
+ {
+  "t": 0,
+  "frame": 0,
+  "type": "enter",
+  "label": ".lab"
+ },
+ {
+  "t": 0.1667,
+  "frame": 4,
+  "type": "enter",
+  "label": ".lab"
+ },
+ {
+  "t": 0.3333,
+  "frame": 8,
+  "type": "enter",
+  "label": ".val"
+ },
+ {
+  "t": 0.375,
+  "frame": 9,
+  "type": "enter",
+  "label": ".lab"
+ },
+ {
+  "t": 0.5,
+  "frame": 12,
+  "type": "enter",
+  "label": ".val"
+ },
+ {
+  "t": 0.7083,
+  "frame": 17,
+  "type": "enter",
+  "label": ".val"
+ }
+]

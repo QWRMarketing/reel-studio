@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>49,000 workers</title>
+<meta name="viewport" content="width=1440, height=1080">
+<!-- Insert for the Fei-Fei Li / AMD reel (Kino, 1440x1080, 30 fps), VO line: "So 49,000 workers in 167 countries labeled
+     fourteen million images." Film t=0 = reel 19.50 s (Gloom timing). Metromedia type (Heros Bold), one accent: red ink =
+     "a country that labeled ImageNet". A paper world map under a desk lamp; one pin per worker rains onto it. -->
+<style>
+@font-face { font-family: "Heros"; src: url("./fonts/texgyreheros-bold.otf") format("opentype"); font-weight: 700; }
+:root { --ink: #2f2f2f; --paper: #ece6d6; --accent: #d8141c; --font: "Heros", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1440px; height: 1080px; overflow: hidden; background: #000; }
+#main { position: absolute; left: 0; top: 0; width: 1440px; height: 1080px; overflow: hidden; background: #141311; font-family: var(--font); font-weight: 700; color: var(--ink); }
+#gl { position: absolute; inset: 0; }
+/* Metromedia caption words: one weight, tight tracking, white on the dark desk / charcoal on paper; entry = 3 f focus + rise. */
+.w { position: absolute; white-space: pre; letter-spacing: -0.025em; line-height: .9; filter: blur(var(--b, 0px)); }
+.xl { font-size: 184px; } .l { font-size: 124px; } .m { font-size: 72px; } .s { font-size: 42px; }
+.num { font-variant-numeric: tabular-nums; }
+#shade { position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(ellipse 75% 70% at 46% 42%, rgba(0,0,0,0) 55%, rgba(0,0,0,.42) 100%); }
+#grain { position: absolute; inset: -50%; pointer-events: none; opacity: .06; mix-blend-mode: overlay; }
+</style>
+</head>
+<body>
+<div id="main">
+  <canvas id="gl" width="1440" height="1080"></canvas>
+  <div id="shade"></div>
+  <svg id="grain" width="2880" height="2160"><filter id="gf"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#gf)"/></svg>
+
+  <!-- Phrase A: "So 49,000 workers" (the number shows the real count it lands on: 48,940) -->
+  <div id="a0" class="w s"   style="left:92px; top:742px">So</div>
+  <div id="a1" class="w xl num" style="left:86px; top:786px">0</div>
+  <div id="a2" class="w m"   style="left:96px; top:956px">workers</div>
+  <!-- Phrase B: "in 167 countries" -->
+  <div id="b0" class="w s"   style="left:92px; top:742px; color:#fff">in</div>
+  <div id="b1" class="w xl num" style="left:86px; top:786px; color:#fff">0</div>
+  <div id="b2" class="w m"   style="left:96px; top:956px; color:#fff">countries</div>
+  <!-- Phrase C: "labeled fourteen million images" (ImageNet: 14,197,122 images) -->
+  <div id="c0" class="w s"   style="left:92px; top:796px; color:#fff">labeled</div>
+  <div id="c1" class="w l num" style="left:88px; top:842px; color:#fff">0</div>
+  <div id="c2" class="w m"   style="left:96px; top:966px; color:#fff">images</div>
+</div>
+
+<script src="./media/map-data.js"></script>
+<script src="./runtime/vendor/gsap.min.js"></script>
+<script src="./runtime/motion.js"></script>
+<script>
+const FPS = 30, DUR = 176;                       // 5.87 s: from just before "So" (19.50) to the cut into "In 2009" (25.37)
+const M = Motion.film({ fps: FPS, duration: DUR / FPS, width: 1440, height: 1080, clock: 'smooth' });
+
+/* ---- type: word onsets in film frames (Gloom VO, 0-2 f before the word is heard) ---- */
+const ENTER = (sel, at) => M.enter(sel, { at, frames: 3, ease: 'softLand', from: { y: 8, blur: 10, opacity: 0 } });
+ENTER('#a0', 1); ENTER('#a1', 8); ENTER('#a2', 38);
+ENTER('#b0', 57); ENTER('#b1', 63); ENTER('#b2', 94);
+ENTER('#c0', 111); ENTER('#c1', 124); ENTER('#c2', 159);
+['#a0', '#a1', '#a2'].forEach((s) => M.hide(s, 57));          // a phrase is replaced, never faded
+['#b0', '#b1', '#b2'].forEach((s) => M.hide(s, 111));
+
+/* ---- counters: each one is the cause of what happens on the map ---- */
+const workersAt = 8, workersN = 30;
+const workers = M.count('#a1', { at: workersAt, from: 0, to: MAP.workers, frames: workersN, format: 'comma', skip: .12, seed: 2 });
+const countriesAt = 63, countriesN = 30;
+const countries = M.count('#b1', { at: countriesAt, from: 0, to: 167, frames: countriesN, seed: 5 });
+const imagesAt = 124, imagesN = 36;
+M.count('#c1', { at: imagesAt, from: 0, to: 14197122, frames: imagesN, format: 'comma', skip: .1, seed: 9 });
+
+const valAt = (vals, at, N, f) => (f <= at ? vals[0] : f >= at + N ? vals[N] : vals[f - at]);
+const FALL = 7;                                    // frames a pin takes to drop onto the paper
+const NP = MAP.pins.length / 2;
+const landF = new Int16Array(NP);                  // the frame pin i lands = the frame the counter passes i+1
+for (let f = workersAt, i = 0; f <= workersAt + workersN && i < NP; f++) { const v = valAt(workers, workersAt, workersN, f); while (i < v && i < NP) landF[i++] = f; }
+const inkF = {};                                   // country -> frame its ink lands (the 167 counter passes its rank)
+for (let f = countriesAt, k = 0; f <= countriesAt + countriesN; f++) { const v = valAt(countries, countriesAt, countriesN, f); while (k < v) inkF[k++] = f; }
+
+/* ---- world: a paper map (drawn from Natural Earth paths) on a dark desk, one warm lamp ---- */
+const MW = 14, MH = MW * MAP.TH / MAP.TW;          // map size in world units
+const toWorld = (px, py) => [px / MAP.TW * MW - MW / 2, py / MAP.TH * MH - MH / 2];
+const paperImg = new Image(); paperImg.src = './media/paper001.jpg';
+let DRAW = () => {};                               // set by build(): redraws the ink texture and the pins for frame f (pure function of f)
+
+M.hero3d('#gl', {
+  envMap: 'room', toneMapping: 'neutral', envIntensity: .35, exposure: 1.0,
+  key: { position: [-5, 9, 4], intensity: 2.6 }, rim: { position: [6, 4, -6], intensity: .6 },
+  ground: { y: .006, opacity: .32 },
+  camera: { fov: 30, position: [-4.6, 2.2, 1.4], target: [-3.6, 0, -.9] },
+  build: async (THREE, scene) => {
+    await paperImg.decode().catch(() => {});
+    // static map layer
+    const base = document.createElement('canvas'); base.width = MAP.TW; base.height = MAP.TH;
+    const g = base.getContext('2d');
+    g.fillStyle = '#cbc3b1'; g.fillRect(0, 0, MAP.TW, MAP.TH);                       // sea: darker paper
+    g.strokeStyle = 'rgba(40,36,30,.10)'; g.lineWidth = 2;                             // graticule every 15 degrees
+    for (let lon = -180; lon <= 180; lon += 15) { const x = (lon + 180) / 360 * MAP.TW; g.beginPath(); g.moveTo(x, 0); g.lineTo(x, MAP.TH); g.stroke(); }
+    for (let lat = -45; lat <= 75; lat += 15) { const y = (MAP.LAT0 - lat) / (MAP.LAT0 - MAP.LAT1) * MAP.TH; g.beginPath(); g.moveTo(0, y); g.lineTo(MAP.TW, y); g.stroke(); }
+    const paths = MAP.countries.map((c) => ({ ...c, p: new Path2D(c.d) }));
+    g.fillStyle = '#efe9da'; paths.forEach((c) => g.fill(c.p));                       // land: lighter paper
+    g.strokeStyle = 'rgba(38,36,32,.55)'; g.lineWidth = 2.2; g.lineJoin = 'round'; paths.forEach((c) => g.stroke(c.p));
+    if (paperImg.naturalWidth) { g.globalCompositeOperation = 'multiply'; g.globalAlpha = .55;   // the paper scan's fibre over everything
+      for (let x = 0; x < MAP.TW; x += 1024) for (let y = 0; y < MAP.TH; y += 600) g.drawImage(paperImg, x, y, 1024, 600);
+      g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1; }
+    // live layer = base + red ink on the countries already counted
+    const live = document.createElement('canvas'); live.width = MAP.TW; live.height = MAP.TH;
+    const lg = live.getContext('2d');
+    const tex = new THREE.CanvasTexture(live); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
+    const mapMesh = new THREE.Mesh(new THREE.PlaneGeometry(MW, MH), new THREE.MeshStandardMaterial({ map: tex, roughness: .92, metalness: 0 }));
+    mapMesh.rotation.x = -Math.PI / 2; mapMesh.receiveShadow = true; scene.add(mapMesh);
+    // the desk: dark, slightly glossy, bigger than any frame
+    const desk = new THREE.Mesh(new THREE.PlaneGeometry(80, 80), new THREE.MeshStandardMaterial({ color: '#1b1a18', roughness: .55, metalness: 0 }));
+    desk.rotation.x = -Math.PI / 2; desk.position.y = -.01; desk.receiveShadow = true; scene.add(desk);
+    // the map's paper thickness (a thin slab edge catches the lamp)
+    const slab = new THREE.Mesh(new THREE.BoxGeometry(MW, .02, MH), new THREE.MeshStandardMaterial({ color: '#d9d2c1', roughness: .9 }));
+    slab.position.y = -.011; slab.castShadow = true; scene.add(slab);
+    // one pin per worker: instanced beads
+    const pinGeo = new THREE.SphereGeometry(.0105, 8, 6);
+    const pinMat = new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: .45, metalness: .05 });
+    const pins = new THREE.InstancedMesh(pinGeo, pinMat, NP);
+    pins.castShadow = true; pins.frustumCulled = false;
+    const charcoal = new THREE.Color('#202021'), flash = new THREE.Color('#fff6dc');
+    for (let i = 0; i < NP; i++) pins.setColorAt(i, charcoal);
+    scene.add(pins);
+    const P = MAP.pins, m4 = new THREE.Matrix4(), q0 = new THREE.Quaternion(), v3 = new THREE.Vector3(), s3 = new THREE.Vector3(), c3 = new THREE.Color();
+    let inkSig = '';
+    const softLand = Motion.ease.softLand;
+    DRAW = (f) => {
+      // ink: countries whose rank the counter has passed; each wash lands over 5 frames
+      const inked = MAP.countries.map((c) => (c.ink >= 0 && inkF[c.ink] != null && f >= inkF[c.ink] ? Math.min(1, (f - inkF[c.ink] + 1) / 5) : 0));
+      const sig = inked.map((a) => a.toFixed(2)).join(',');
+      if (sig !== inkSig) {
+        inkSig = sig;
+        lg.globalCompositeOperation = 'source-over'; lg.globalAlpha = 1; lg.drawImage(base, 0, 0);
+        lg.globalCompositeOperation = 'multiply';
+        MAP.countries.forEach((c, k) => { if (inked[k] > 0) { lg.globalAlpha = .76 * inked[k]; lg.fillStyle = '#d8141c'; lg.fill(paths[k].p); } });
+        lg.globalCompositeOperation = 'source-over'; lg.globalAlpha = 1;
+        tex.needsUpdate = true;
+      }
+      // pins: fall, land, and (while the image counter runs) flash in landing order as they label
+      const flashAt = imagesAt, flashN = imagesN;
+      for (let i = 0; i < NP; i++) {
+        const lf = landF[i], p = (f - (lf - FALL)) / FALL;
+        const [x, z] = toWorld(P[2 * i], P[2 * i + 1]);
+        if (p <= 0) { s3.set(0, 0, 0); v3.set(x, 0, z); }
+        else { const e = softLand(Math.min(1, p)); v3.set(x, .0105 + .7 * (1 - e), z); s3.set(1, 1, 1); }
+        m4.compose(v3, q0, s3); pins.setMatrixAt(i, m4);
+        let k = 0;
+        if (f >= flashAt && f < flashAt + flashN + 6) { const hit = flashAt + Math.floor(i / NP * flashN); const d = f - hit; if (d >= 0 && d < 6) k = 1 - d / 6; }
+        c3.copy(charcoal).lerp(flash, k); pins.setColorAt(i, c3);
+      }
+      pins.instanceMatrix.needsUpdate = true; pins.instanceColor.needsUpdate = true;
+    };
+    return { mapMesh, pins };
+  },
+  state: (t, o, { key, f }) => {
+    DRAW(f);
+    return {
+      camera: {
+        // the type lives lower-left: every framing keeps the Pacific (empty paper, no pins) in that corner
+        // charcoal type on empty Pacific paper while close (phrase A), white type on the desk below the map once wide (B, C)
+        position: key(t, [[0, [-5.5, 2.4, 1.9]], [1.4, [-3.4, 7.9, 7.0], 'glide'], [1.9, [-3.15, 8.25, 7.3], 'cruise'], [2.35, [-.4, 14.6, 10.6], 'softInOut'], [DUR / FPS, [.2, 13.6, 9.7], 'cruise']]),
+        target: key(t, [[0, [-4.5, 0, -.6]], [1.4, [-2.8, 0, .05], 'glide'], [1.9, [-2.6, 0, .1], 'cruise'], [2.35, [-.3, 0, .15], 'softInOut'], [DUR / FPS, [.15, 0, .05], 'cruise']]),
+        fov: 30 },
+      keyIntensity: 2.6,
+    };
+  },
+});
+window.__ready = Motion.loaded();
+</script>
+</body>
+</html>

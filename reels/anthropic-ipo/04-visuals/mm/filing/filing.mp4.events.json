@@ -1,0 +1,26 @@
+[
+ {
+  "t": 0,
+  "frame": 0,
+  "type": "enter",
+  "label": "#page"
+ },
+ {
+  "t": 2.2083,
+  "frame": 53,
+  "type": "enter",
+  "label": "#lift"
+ },
+ {
+  "t": 2.75,
+  "frame": 66,
+  "type": "enter",
+  "label": "#chip"
+ },
+ {
+  "t": 3.7083,
+  "frame": 89,
+  "type": "show",
+  "label": "phrase marked"
+ }
+]

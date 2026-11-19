@@ -1,0 +1,98 @@
+[
+ {
+  "t": 0,
+  "frame": 0,
+  "type": "show",
+  "label": "#n16"
+ },
+ {
+  "t": 1.3333,
+  "frame": 32,
+  "type": "show",
+  "label": "#n17"
+ },
+ {
+  "t": 1.3333,
+  "frame": 32,
+  "type": "show",
+  "label": "board steps"
+ },
+ {
+  "t": 2.75,
+  "frame": 66,
+  "type": "hide",
+  "label": "#cash"
+ },
+ {
+  "t": 3,
+  "frame": 72,
+  "type": "snap",
+  "label": "door open"
+ },
+ {
+  "t": 3.3333,
+  "frame": 80,
+  "type": "enter",
+  "label": "#ticketW"
+ },
+ {
+  "t": 3.3333,
+  "frame": 80,
+  "type": "hide",
+  "label": "#tongue"
+ },
+ {
+  "t": 3.7083,
+  "frame": 89,
+  "type": "snap",
+  "label": "ticket lands"
+ },
+ {
+  "t": 4.9167,
+  "frame": 118,
+  "type": "show",
+  "label": "#stripClip"
+ },
+ {
+  "t": 5.1667,
+  "frame": 124,
+  "type": "enter",
+  "label": "#c0"
+ },
+ {
+  "t": 5.2917,
+  "frame": 127,
+  "type": "enter",
+  "label": "#c1"
+ },
+ {
+  "t": 5.4167,
+  "frame": 130,
+  "type": "enter",
+  "label": "#c2"
+ },
+ {
+  "t": 5.5417,
+  "frame": 133,
+  "type": "enter",
+  "label": "#c3"
+ },
+ {
+  "t": 5.6667,
+  "frame": 136,
+  "type": "enter",
+  "label": "#c4"
+ },
+ {
+  "t": 5.7917,
+  "frame": 139,
+  "type": "enter",
+  "label": "#c5"
+ },
+ {
+  "t": 5.9167,
+  "frame": 142,
+  "type": "enter",
+  "label": "#c6"
+ }
+]

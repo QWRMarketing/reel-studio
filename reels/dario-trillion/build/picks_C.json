@@ -1,0 +1,388 @@
+[
+ {
+  "beat": "C01",
+  "pick": null,
+  "alt": null,
+  "note": "MISSING. No clean winter/snow Washington clip in the library. Rejected: 52ef807d (hazy news footage of a snowy Pyongyang building, flat), 03b48541 (snowy city night aerial, giant '4K Guy' logo burned in), 87a866e4 'One year in 40 seconds' (snowy birch forest at 1.6-4.2 s, but eirikso.com watermark top-right and flat HDR look), f7d818c1 (snow-particle overlay on black, usable only as an overlay layer, not a picture). Need: snow on DC / Capitol / bare trees in cold blue light."
+ },
+ {
+  "beat": "C02",
+  "pick": {
+   "media_id": "b0edf554-8881-4f49-b5c0-8ad21cd92577",
+   "filename": "pentagon.mp4",
+   "start": 0.5,
+   "end": 3.5,
+   "w": 1920,
+   "h": 1080,
+   "crop_x_pct": 47,
+   "crop_y_pct": 50,
+   "score": 4,
+   "why": "Clean drone aerial of the real Pentagon at dusk, pink sky, slow descent, no logo or text in any corner."
+  },
+  "alt": null,
+  "note": "16:9 landscape (pixel size not returned by the tools). Building spans the full width; a 9:16 window at x 47% keeps the main facade, entrance and the green lawn below it. Centre band = the roof/facade (mid-grey, fairly calm). The other Pentagon clips (f69d9cca, 5095f50b) carry a CRITICALPAST watermark: rejected. Mid-window frame checked at full size, all four corners: no logo, bug or text."
+ },
+ {
+  "beat": "C03",
+  "pick": {
+   "media_id": "0b8b7fe9-c7e3-43a1-912c-ed624be3ece6",
+   "filename": "r5_BM_2nqiRNtiMYw.mp4",
+   "start": 25.4,
+   "end": 28,
+   "w": 1280,
+   "h": 720,
+   "crop_x_pct": 62,
+   "crop_y_pct": 50,
+   "score": 4,
+   "why": "Dark war room, two glowing wall-size data screens, man in suit and officers in silhouette. Film light, deep shadows, no logo."
+  },
+  "alt": {
+   "media_id": "0b8b7fe9-c7e3-43a1-912c-ed624be3ece6",
+   "filename": "r5_BM_2nqiRNtiMYw.mp4",
+   "start": 15.5,
+   "end": 18,
+   "w": 1280,
+   "h": 720,
+   "crop_x_pct": 42,
+   "crop_y_pct": 50,
+   "score": 3,
+   "why": "Wide of the operations room with officers at desks under pendant lamps."
+  },
+  "note": "FLAG: this is a scene from the feature film A Beautiful Mind (Russell Crowe recognisable in close-ups; avoid 29 s onward and 12 s). Copyright/recognisability risk is the user's call. 16:9. At 25.4-28.0 the silhouettes stand at x 55-70% in front of the right screen; the glossy table fills the bottom third; centre band is the bright screen (captions will need the usual shadow). Rejected for this beat: d9fbeefe (news lower-thirds), ca1af031 (flat office, logo, letterboxed). Mid-window frame checked at full size, all four corners: no logo, bug or text. 720p source (1280x720 assumed from a height-720 match): a 9:16 crop is only about 405 px wide, so it will be soft."
+ },
+ {
+  "beat": "C04",
+  "pick": {
+   "media_id": "2d55d375-d1cf-449d-ac43-a1b00655b206",
+   "filename": "4K Server Room Red [d-NX6iukeSU].mp4",
+   "start": 3,
+   "end": 6,
+   "w": 1920,
+   "h": 1080,
+   "crop_x_pct": 50,
+   "crop_y_pct": 50,
+   "score": 4,
+   "why": "Forward dolly down a server aisle lit deep red, symmetric, dark. Reads as 'his models' under threat."
+  },
+  "alt": null,
+  "note": "16:9, perfectly symmetric so a centre 9:16 crop works. It is a CG render, clean, no logo. Centre band is the dark vanishing point of the corridor: good for captions. Bright red ceiling panels sit in the top quarter. Mid-window frame checked at full size, all four corners: no logo, bug or text."
+ },
+ {
+  "beat": "C05",
+  "pick": null,
+  "alt": {
+   "media_id": "2d55d375-d1cf-449d-ac43-a1b00655b206",
+   "filename": "4K Server Room Red [d-NX6iukeSU].mp4",
+   "start": 12.5,
+   "end": 15,
+   "w": 1920,
+   "h": 1080,
+   "crop_x_pct": 50,
+   "crop_y_pct": 50,
+   "score": 3,
+   "why": "End of the red server aisle, camera arriving at a closed door. Only if C04 uses the earlier part and the Dario receipt is not used here."
+  },
+  "note": "Receipt beat (Dario). No good backup: no closing door or raised-hand clip in the library. The alt is the same file as C04."
+ },
+ {
+  "beat": "C06",
+  "pick": {
+   "media_id": "cba813c5-bead-4b00-b7e8-d928b1da73b6",
+   "filename": "h_def2.mp4",
+   "start": 9.4,
+   "end": 10.1,
+   "w": 1920,
+   "h": 1080,
+   "crop_x_pct": 57,
+   "crop_y_pct": 50,
+   "score": 3,
+   "why": "Small drone in silhouette drifting over a black rock ridge against a brown dusk sky. Very moody, lots of negative space. Only 0.7 s is clean, so it must be slowed about 2x (or used for a 0.5-0.7 s beat); scored 3 for that reason, the picture itself is a 4."
+  },
+  "alt": null,
+  "note": "ONLY 0.7 s is clean: the shot starts at about 9.35 s and a quote caption fades in at about 10.2 s (visible by 10.6 s). Do not go past 10.1. 16:9; the drone moves from x 72% to x 45% at y 45%; ridge fills the bottom third. Rejected: 0bebaa96 Anduril jet-drone (lovely dusk silhouette at 33-36.5 s but an 'overtime' watermark bottom-left), 4615db81 (60 Minutes bug), e9e942d3 (glitchy AI drone swarm), a96c6e43 / e6a9c1bc (news missile footage)."
+ },
+ {
+  "beat": "C07",
+  "pick": {
+   "media_id": "cba813c5-bead-4b00-b7e8-d928b1da73b6",
+   "filename": "h_def2.mp4",
+   "start": 24.2,
+   "end": 26.2,
+   "w": 1920,
+   "h": 1080,
+   "crop_x_pct": 50,
+   "crop_y_pct": 45,
+   "score": 4,
+   "why": "Sentry sensor tower with camera head against dusk sky and mountains. Clean, cinematic, reads as surveillance without a cliche CCTV dome."
+  },
+  "alt": {
+   "media_id": "cba813c5-bead-4b00-b7e8-d928b1da73b6",
+   "filename": "h_def2.mp4",
+   "start": 26.7,
+   "end": 28.6,
+   "w": 1920,
+   "h": 1080,
+   "crop_x_pct": 52,
+   "crop_y_pct": 50,
+   "score": 4,
+   "why": "Macro of the thermal camera lens, pink/green coating, shallow focus."
+  },
+  "note": "16:9. Tower stands at x 45-55%, top to bottom of frame; dusk sky either side. No text in 24.2-28.6; captions appear again from about 30 s ('Sentry Tower'), so stay inside the windows. Same file as C06 (2 uses = the limit). Rejected: b41acf5b (bright CCTV factory, corporate), cd0df521 / 462b963b (burned subtitles), d9fbeefe (news chyron), 76cff192 (dashcam bounding boxes, flat daylight). Mid-window frame checked at full size, all four corners: no logo, bug or text."
+ },
+ {
+  "beat": "C08",
+  "pick": {
+   "media_id": "f0f039d7-366d-4285-88e0-c1824b6ba02e",
+   "filename": "stock_M12.mp4",
+   "start": 4.9,
+   "end": 7,
+   "w": 1920,
+   "h": 1080,
+   "crop_x_pct": 42,
+   "crop_y_pct": 50,
+   "score": 4,
+   "why": "Hand with rings puts the receiver down on a black rotary phone, warm amber practical light, shallow depth. 'Cut him out' as a call being ended."
+  },
+  "alt": null,
+  "note": "16:9. Phone at x 20-60%, hand comes in from the right at 5.2-6.2 s; receiver lands about 6.3 s. Metaphor, not literal scissors: no usable scissors/rope-cut clip in the library (171ac489 is a news ribbon cutting, f17ab820 is a paper-craft explainer). Centre band is the phone body (dark): captions read well."
+ },
+ {
+  "beat": "C09",
+  "pick": {
+   "media_id": "93db8830-6589-40c6-9db2-17d8054aac21",
+   "filename": "Colossal Achievement for India ｜ APL Raffles docks at Mundra Port, Gujarat [Xnvs8rb_L2g].mp4",
+   "start": 111.2,
+   "end": 113.3,
+   "w": 1920,
+   "h": 1080,
+   "crop_x_pct": 68,
+   "crop_y_pct": 50,
+   "score": 4,
+   "why": "Drone orbit of gantry cranes and container stacks backlit by a hazy orange sunset."
+  },
+  "alt": {
+   "media_id": "93db8830-6589-40c6-9db2-17d8054aac21",
+   "filename": "Colossal Achievement for India ｜ APL Raffles docks at Mundra Port, Gujarat [Xnvs8rb_L2g].mp4",
+   "start": 121.5,
+   "end": 124.5,
+   "w": 1920,
+   "h": 1080,
+   "crop_x_pct": 50,
+   "crop_y_pct": 55,
+   "score": 3,
+   "why": "Night aerial of the port, thousands of small lights in black."
+  },
+  "note": "16:9. Checked six frames across 111.2-113.36 s at closer range: no overlay graphics inside the window, but the shot before (ends about 111.0 s) is an interview with a lower third and the crane cabins carry small painted 'adani' signs (in-scene, tiny). Corporate promo source: keep strictly to the windows. Cranes sit at x 55-85%. Rejected: 1c904927 (flat midday port), fecf7c8f (news-style)."
+ },
+ {
+  "beat": "C10",
+  "pick": null,
+  "alt": null,
+  "note": "MISSING. No clean White House exterior, Oval Office or motorcade stock. Everything found is news/pool footage: b1e62e82 (Trump signing at the Resolute Desk, flat TV light: usable only if treated as a receipt, 8.0-11.5 s, subject x 53%), 9d4012fa (sign-language inset), 15b935c5 (1980s archive video), f0602d4d (TAIWAN+ bug). Need: White House exterior at dusk / night, or a motorcade."
+ },
+ {
+  "beat": "C11",
+  "pick": {
+   "media_id": "03967af9-ea6e-4d65-b754-24f5e74aab31",
+   "filename": "A Night Walk in Taipei - Taiwan 4K HDR Virtual Walking Tour in Xinyi District near 101 (Sony FX3) [A32gfQlOZ-w].mp4",
+   "start": 3741,
+   "end": 3744,
+   "w": 1920,
+   "h": 1080,
+   "crop_x_pct": 50,
+   "crop_y_pct": 50,
+   "score": 3,
+   "why": "Low-angle slow tilt up a grand institutional facade at night, warm lanterns either side, deep black sky."
+  },
+  "alt": null,
+  "note": "Generic 'official building at night', NOT a US federal building (it is in Taipei) and it has no classical columns; fine at 0.6 s, weak if held. 16:9, symmetric, lantern clusters at x 25% and 75%, so a centre crop loses the lamps but keeps the lit doorway row. No logo. Rejected: 122a6581 (FBI video full of graphics and captions), b042f42f (old archive film), 9ed940a2 (Indian building). Mid-window frame checked at full size, all four corners: no logo, bug or text."
+ },
+ {
+  "beat": "C12",
+  "pick": {
+   "media_id": "f020a6ae-05fa-4b87-87a5-15a54d80da38",
+   "filename": "652331_Glass Breaking Shattered Smashed_By_Josh_Herum_Artlist_HD.mp4",
+   "start": 1.4,
+   "end": 3.6,
+   "w": null,
+   "h": null,
+   "crop_x_pct": 33,
+   "crop_y_pct": 70,
+   "score": 4,
+   "why": "A glass drops into frame and shatters on a black surface in slow motion. Literal 'drop', pure black background."
+  },
+  "alt": null,
+  "note": "Artlist clip, clean, corners checked. Frame is very wide (about 2.67:1; exact pixel size not retrieved). Glass enters about 1.4 s, impact about 2.3 s at x 30-35% on a surface line at y 88%; shards spray up to y 40% and settle by 5 s. Background is pure black, so scale it up and place the impact in the lower third, below the caption band."
+ },
+ {
+  "beat": "C13",
+  "pick": {
+   "media_id": "b8f9fc72-cf58-4d9d-a36b-ae843664aeb6",
+   "filename": "lvKW5_Au2Ww - timelapse Mumbai 4k.mp4",
+   "start": 6,
+   "end": 9,
+   "w": 3840,
+   "h": 2160,
+   "crop_x_pct": 78,
+   "crop_y_pct": 50,
+   "score": 4,
+   "why": "Day-to-night time-lapse over a dark sea with a distant skyline; the light drains out of the frame. Calm, moody, clean."
+  },
+  "alt": null,
+  "note": "16:9. Skyline sits small on the horizon at x 55-100%, horizon at y 50%. Speed it up (use 4-13 s at 3x) to make the time passing obvious in under a second. Sea and sky are both calm: captions sit on the horizon line. Backup with a problem: 87a866e4 'One year in 40 seconds' (seasons changing, perfect meaning, but eirikso.com watermark top-right and a title card at 0-1.5 s). Rejected: 50460390 (burned captions), d2df0aed (Beijing tourism montage). Mid-window frame checked at full size, all four corners: no logo, bug or text. Stored as 4K (longer edge at least 3840); 3840x2160 assumed."
+ },
+ {
+  "beat": "C14",
+  "pick": {
+   "media_id": "1e606692-dd7d-45ed-9c17-4253feafcdd1",
+   "filename": null,
+   "start": 10.5,
+   "end": 13,
+   "w": null,
+   "h": null,
+   "crop_x_pct": 70,
+   "crop_y_pct": 50,
+   "score": 3,
+   "why": "Macro of a glowing red price line on a dark monitor, shallow focus, slow drift. Moody and clean, reads as 'the market' instantly."
+  },
+  "alt": null,
+  "note": "WEAK FIT. The line is red and mostly falling, which says 'crash', not 'he listed'; the last seconds (about 10.5-13 s) show it climbing out of a dip toward a price tag at the right edge (x 90%), which is the least wrong part. Only frames at 8.7 and 12.2 s were viewed in that stretch, so check the window. Filename and pixel size not retrieved. Still missing a real exchange picture. No clean stock-exchange / ticker / bell / Nasdaq tower clip. Rejected: 9a817d6d (NYSE floor but Reuters watermark and CIRCLE branding everywhere), 8a114963 (old Bombay exchange, Journeyman bug), 5d452767 / 4111a617 / 5b1a5a36 (TV news graphics), 136684ed (Times Square walk, not checked, vlog-style). Need: NYSE facade, opening bell, or a dark LED ticker close-up."
+ },
+ {
+  "beat": "C15",
+  "pick": {
+   "media_id": "1b955132-f76d-4d1d-9896-877772d194e2",
+   "filename": "r9_pexels_5651771.mp4",
+   "start": 5.5,
+   "end": 8.5,
+   "w": null,
+   "h": null,
+   "crop_x_pct": 55,
+   "crop_y_pct": 50,
+   "score": 4,
+   "why": "Slow macro push across hundred-dollar bills, cold desaturated grade, shallow focus on Franklin's face."
+  },
+  "alt": null,
+  "note": "16:9 Pexels clip, clean. Franklin portrait at x 40-75%, y 55-90% in this window, so the top half is soft out-of-focus paper: captions fine. Backup skyline (third use of the Taipei file, so only if C11 or C24 changes): 03967af9 at 1890-1898 s, lit towers against black sky, subject x 20-35%. Rejected: 8ec4278e (night city aerials with a 'Voice of Korea' bug top-left, Pyongyang), f7cf6be8 / 0155c673 (burning money: wrong meaning here, good for another video). Pixel size not retrieved (16:9 by eye)."
+ },
+ {
+  "beat": "C16",
+  "pick": null,
+  "alt": null,
+  "note": "Receipt beat (Dario). No backup looked for."
+ },
+ {
+  "beat": "C17",
+  "pick": {
+   "media_id": "155676d7-0256-4f95-8a11-d1354ed2c0d7",
+   "filename": "stock_M7.mp4",
+   "start": 9.5,
+   "end": 12,
+   "w": null,
+   "h": null,
+   "crop_x_pct": 68,
+   "crop_y_pct": 50,
+   "score": 3,
+   "why": "Close-up of a hand plugging a cable into a dense patch panel of white network cables. Real hands building the thing."
+  },
+  "alt": null,
+  "note": "16:9, clean stock. Cool grey-blue and evenly lit, not moody: grade it down and add contrast. Hand enters from the right, x 60-90%, y 30-70%. Rejected: edd23991 (bright data hall, hard hats and masks, corporate), 3a3d4355 (IBM promo, bright and corporate), ee9eaf84 (AMD CG with logos), 58cabd32 (not checked). Need: welder sparks / night construction / gloved hands on a GPU tray in low light. Pixel size not retrieved (16:9 by eye)."
+ },
+ {
+  "beat": "C18",
+  "pick": {
+   "media_id": "bd1dfb6c-265f-4422-a177-240f93c5bc13",
+   "filename": "stock_M9.mp4",
+   "start": 0.3,
+   "end": 2.6,
+   "w": 1920,
+   "h": 1080,
+   "crop_x_pct": 45,
+   "crop_y_pct": 55,
+   "score": 4,
+   "why": "Judge in black robe brings the gavel down on a dark wood bench. Shallow depth, muted warm tones, face out of frame."
+  },
+  "alt": null,
+  "note": "16:9, clean. Gavel and block at x 35-55%, y 45-75%; strike lands about 1.5 s. Robe fills the top-left, window light top-right. Stop before 4 s (he opens a folder). Centre band is the dark robe and desk: good for captions."
+ },
+ {
+  "beat": "C19",
+  "pick": {
+   "media_id": "869737e9-6f24-4c54-bed3-e0ece663c778",
+   "filename": "699714_Eye Reflecting Staring Streaks_By_Maxim_Ronkin_Artlist_HD.mp4",
+   "start": 0.6,
+   "end": 3,
+   "w": null,
+   "h": null,
+   "crop_x_pct": 57,
+   "crop_y_pct": 50,
+   "score": 5,
+   "why": "Extreme macro of an eye opening in dim light, light streaks reflected in the iris, skin texture, shadow all around."
+  },
+  "alt": null,
+  "note": "Artlist, clean, wider than 16:9 (about 2.1:1). Iris at x 57%, y 50%: the eye lands exactly in the caption band, so either shift the picture so the eye sits at about 62% of the height or let the caption sit over the brow. 122b60f1 is a duplicate of the same clip, do not count it as a second option. Pixel size not retrieved."
+ },
+ {
+  "beat": "C20",
+  "pick": null,
+  "alt": null,
+  "note": "MISSING at quality. The library has no storm front, big wave or tunnel-train-light clip. The 'storm' searches return only fire and explosion footage (95078bce, phone video) and one blurred hyperlapse (b529e71f, Forbes watermark). The only near-fit, 5f1bb9fc c_cockpit_737.mp4 at 100-103 s (cockpit descent through dark blue storm cloud to runway lights), looks like GoPro/phone footage, so it breaks the new no-phone-video rule; not offered as an alt. Need: storm front, big wave, or a train headlight in a tunnel."
+ },
+ {
+  "beat": "C21",
+  "pick": null,
+  "alt": null,
+  "note": "Receipt beat (Dario). No backup looked for."
+ },
+ {
+  "beat": "C22",
+  "pick": null,
+  "alt": null,
+  "note": "MISSING. Same gap as C20: no storm, dark horizon or lightning stock in the library. Closest clean dark-horizon picture is the end of the Mumbai time-lapse (b8f9fc72, 12-16 s, near-black sea and sky, skyline at x 78%), score 2-3 and already used for C13. Rejected: d2c362c0 (foggy airfield, AERO Productions watermark), 3cc61e9b (credit text burned in), 30ac7f1b (daylight rocket launch)."
+ },
+ {
+  "beat": "C23",
+  "pick": {
+   "media_id": "6bb46215-3047-4a2c-b9bb-cb8375bc8a4f",
+   "filename": "C01_wolf_office_erupts.mp4",
+   "start": 0.2,
+   "end": 1.4,
+   "w": 1920,
+   "h": 1080,
+   "crop_x_pct": 35,
+   "crop_y_pct": 50,
+   "score": 3,
+   "why": "A whole trading floor erupts, fists up, shouting. Exactly 'we bought it'. Scored 3: only 1.2 s before the cut, bright office light, letterboxed, feature-film scene."
+  },
+  "alt": null,
+  "note": "FLAG: scene from the feature film The Wolf of Wall Street (letterboxed inside 16:9, so crop the bars; the clip is only 2.9 s and cuts to close-ups at about 1.5 s). Copyright/recognisability risk is the user's call. Bright office light, not moody: darken it. Densest part of the crowd is x 15-55%. Alternatives seen in search but not checked frame by frame: 24939bfe at 1400 s and 2297eaf5 at 170 s (keynote audiences holding up phones), likely event footage. Picture area is roughly y 13-87% of the 1080 frame (black bars top and bottom). Corners checked at full size: no logo."
+ },
+ {
+  "beat": "C24",
+  "pick": {
+   "media_id": "03967af9-ea6e-4d65-b754-24f5e74aab31",
+   "filename": "A Night Walk in Taipei - Taiwan 4K HDR Virtual Walking Tour in Xinyi District near 101 (Sony FX3) [A32gfQlOZ-w].mp4",
+   "start": 1726,
+   "end": 1729,
+   "w": 1920,
+   "h": 1080,
+   "crop_x_pct": 42,
+   "crop_y_pct": 50,
+   "score": 4,
+   "why": "Empty rain-wet boulevard at night, low camera gliding forward, black sky, a few lamps and far red tail lights. Dark and lonely, a good last image."
+  },
+  "alt": {
+   "media_id": "93db8830-6589-40c6-9db2-17d8054aac21",
+   "filename": "Colossal Achievement for India ｜ APL Raffles docks at Mundra Port, Gujarat [Xnvs8rb_L2g].mp4",
+   "start": 121.5,
+   "end": 124.5,
+   "w": 1920,
+   "h": 1080,
+   "crop_x_pct": 50,
+   "crop_y_pct": 55,
+   "score": 3,
+   "why": "Night aerial, a field of small lights in blackness (it is a port, reads as a city from above). Only if not used as the C09 alt."
+  },
+  "note": "16:9, no logo. Top 40% is black sky, wet cobbles fill the bottom 45%, the vanishing point with red tail lights is at x 42-55%, y 52%. A lit blue shop sign sits at x 33-40%, y 30%: crop at x 42% keeps it, x 55% drops it and keeps the single street lamp. Caption band is mostly dark. Second use of this file (C11 is the first). Mid-window frame checked at full size, all four corners: no logo, bug or text."
+ }
+]

@@ -1,0 +1,400 @@
+{
+ "url": "https://www.cnbc.com/2026/11/03/binance-co-ceo-teng-says-hackers-used-fake-job-interviews-to-steal-6point3-billion-in-crypto.html",
+ "final_url": "https://www.cnbc.com/2026/11/03/binance-co-ceo-teng-says-hackers-used-fake-job-interviews-to-steal-6point3-billion-in-crypto.html",
+ "boxes": [
+  {
+   "phrase": "hackers used fake job interviews",
+   "x": 185,
+   "y": 334,
+   "w": 809,
+   "h": 80
+  }
+ ],
+ "quotes": [
+  {
+   "phrase": "hackers used fake job interviews",
+   "exact": "hackers used fake job interviews",
+   "sentence": "Binance co-CEO Richard Teng says hackers used fake job interviews, AI tool to steal $6.3 billion in crypto"
+  }
+ ],
+ "taken": "2026-11-06 15:00",
+ "source": {
+  "site": "CNBC",
+  "title": "Binance co-CEO Richard Teng says hackers used fake job interviews, AI tool to steal $6.3 billion in crypto ",
+  "published": "2026-11-03T16:26:29+0000",
+  "author": "Tanaya Macheel"
+ },
+ "lines": [
+  {
+   "x": 187,
+   "y": 262,
+   "w": 55,
+   "h": 18,
+   "size": 12,
+   "weight": "700"
+  },
+  {
+   "x": 185,
+   "y": 278,
+   "w": 863,
+   "h": 80,
+   "size": 54,
+   "weight": "700"
+  },
+  {
+   "x": 185,
+   "y": 334,
+   "w": 891,
+   "h": 80,
+   "size": 54,
+   "weight": "700"
+  },
+  {
+   "x": 185,
+   "y": 390,
+   "w": 819,
+   "h": 80,
+   "size": 54,
+   "weight": "700"
+  },
+  {
+   "x": 185,
+   "y": 473,
+   "w": 195,
+   "h": 18,
+   "size": 12,
+   "weight": "600"
+  },
+  {
+   "x": 386,
+   "y": 473,
+   "w": 87,
+   "h": 18,
+   "size": 12,
+   "weight": "600"
+  },
+  {
+   "x": 487,
+   "y": 473,
+   "w": 182,
+   "h": 18,
+   "size": 12,
+   "weight": "600"
+  },
+  {
+   "x": 675,
+   "y": 473,
+   "w": 81,
+   "h": 18,
+   "size": 12,
+   "weight": "600"
+  },
+  {
+   "x": 235,
+   "y": 513,
+   "w": 100,
+   "h": 12,
+   "size": 12,
+   "weight": "600"
+  },
+  {
+   "x": 235,
+   "y": 525,
+   "w": 109,
+   "h": 15,
+   "size": 10,
+   "weight": "600"
+  },
+  {
+   "x": 745,
+   "y": 511,
+   "w": 38,
+   "h": 15,
+   "size": 10,
+   "weight": "600"
+  },
+  {
+   "x": 802,
+   "y": 527,
+   "w": 34,
+   "h": 15,
+   "size": 13.3333,
+   "weight": "400"
+  },
+  {
+   "x": 802,
+   "y": 542,
+   "w": 37,
+   "h": 15,
+   "size": 13.3333,
+   "weight": "400"
+  },
+  {
+   "x": 802,
+   "y": 557,
+   "w": 17,
+   "h": 15,
+   "size": 13.3333,
+   "weight": "400"
+  },
+  {
+   "x": 802,
+   "y": 572,
+   "w": 58,
+   "h": 15,
+   "size": 13.3333,
+   "weight": "400"
+  },
+  {
+   "x": 837,
+   "y": 527,
+   "w": 34,
+   "h": 15,
+   "size": 13.3333,
+   "weight": "400"
+  },
+  {
+   "x": 837,
+   "y": 542,
+   "w": 37,
+   "h": 15,
+   "size": 13.3333,
+   "weight": "400"
+  },
+  {
+   "x": 837,
+   "y": 557,
+   "w": 17,
+   "h": 15,
+   "size": 13.3333,
+   "weight": "400"
+  },
+  {
+   "x": 837,
+   "y": 572,
+   "w": 39,
+   "h": 15,
+   "size": 13.3333,
+   "weight": "400"
+  },
+  {
+   "x": 872,
+   "y": 527,
+   "w": 34,
+   "h": 15,
+   "size": 13.3333,
+   "weight": "400"
+  },
+  {
+   "x": 872,
+   "y": 542,
+   "w": 37,
+   "h": 15,
+   "size": 13.3333,
+   "weight": "400"
+  },
+  {
+   "x": 872,
+   "y": 557,
+   "w": 17,
+   "h": 15,
+   "size": 13.3333,
+   "weight": "400"
+  },
+  {
+   "x": 872,
+   "y": 572,
+   "w": 49,
+   "h": 15,
+   "size": 13.3333,
+   "weight": "400"
+  },
+  {
+   "x": 907,
+   "y": 527,
+   "w": 34,
+   "h": 15,
+   "size": 13.3333,
+   "weight": "400"
+  },
+  {
+   "x": 907,
+   "y": 542,
+   "w": 37,
+   "h": 15,
+   "size": 13.3333,
+   "weight": "400"
+  },
+  {
+   "x": 907,
+   "y": 557,
+   "w": 17,
+   "h": 15,
+   "size": 13.3333,
+   "weight": "400"
+  },
+  {
+   "x": 907,
+   "y": 572,
+   "w": 31,
+   "h": 15,
+   "size": 13.3333,
+   "weight": "400"
+  },
+  {
+   "x": 185,
+   "y": 614,
+   "w": 9,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 185,
+   "y": 630,
+   "w": 60,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 185,
+   "y": 646,
+   "w": 13,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 185,
+   "y": 662,
+   "w": 9,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 185,
+   "y": 678,
+   "w": 60,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 185,
+   "y": 694,
+   "w": 18,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 185,
+   "y": 710,
+   "w": 60,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 245,
+   "y": 710,
+   "w": 53,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 185,
+   "y": 726,
+   "w": 32,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 234,
+   "y": 625,
+   "w": 48,
+   "h": 25,
+   "size": 17,
+   "weight": "700"
+  },
+  {
+   "x": 305,
+   "y": 631,
+   "w": 28,
+   "h": 14,
+   "size": 12,
+   "weight": "700"
+  },
+  {
+   "x": 508,
+   "y": 631,
+   "w": 31,
+   "h": 14,
+   "size": 12,
+   "weight": "700"
+  },
+  {
+   "x": 777,
+   "y": 631,
+   "w": 31,
+   "h": 14,
+   "size": 12,
+   "weight": "700"
+  },
+  {
+   "x": 837,
+   "y": 632,
+   "w": 12,
+   "h": 12,
+   "size": 11,
+   "weight": "500"
+  },
+  {
+   "x": 205,
+   "y": 996,
+   "w": 47,
+   "h": 14,
+   "size": 12,
+   "weight": "800"
+  },
+  {
+   "x": 262,
+   "y": 994,
+   "w": 42,
+   "h": 18,
+   "size": 12,
+   "weight": "600"
+  },
+  {
+   "x": 205,
+   "y": 1010,
+   "w": 633,
+   "h": 41,
+   "size": 28,
+   "weight": "700"
+  },
+  {
+   "x": 205,
+   "y": 1040,
+   "w": 676,
+   "h": 41,
+   "size": 28,
+   "weight": "700"
+  }
+ ],
+ "receipt": {
+  "id": "R01",
+  "script_lines": [
+   5,
+   7
+  ],
+  "fact": "F1, F3",
+  "mode": "light",
+  "look": "liftout"
+ },
+ "note": "sentence = the headline (page nav text removed)"
+}

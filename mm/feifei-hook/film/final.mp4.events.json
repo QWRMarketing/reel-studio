@@ -1,0 +1,176 @@
+[
+ {
+  "t": 0,
+  "frame": 0,
+  "type": "enter",
+  "label": "#a0"
+ },
+ {
+  "t": 0.1,
+  "frame": 3,
+  "type": "enter",
+  "label": "#a1"
+ },
+ {
+  "t": 0.2333,
+  "frame": 7,
+  "type": "hit",
+  "label": "chip lands"
+ },
+ {
+  "t": 0.7333,
+  "frame": 22,
+  "type": "enter",
+  "label": "#a2"
+ },
+ {
+  "t": 1.2,
+  "frame": 36,
+  "type": "enter",
+  "label": "#b0"
+ },
+ {
+  "t": 1.2,
+  "frame": 36,
+  "type": "hide",
+  "label": "#a0"
+ },
+ {
+  "t": 1.2,
+  "frame": 36,
+  "type": "hide",
+  "label": "#a1"
+ },
+ {
+  "t": 1.2,
+  "frame": 36,
+  "type": "hide",
+  "label": "#a2"
+ },
+ {
+  "t": 1.2,
+  "frame": 36,
+  "type": "count",
+  "label": "start 0"
+ },
+ {
+  "t": 2.0667,
+  "frame": 62,
+  "type": "enter",
+  "label": "#b1"
+ },
+ {
+  "t": 2.0667,
+  "frame": 62,
+  "type": "count",
+  "label": "land 82"
+ },
+ {
+  "t": 2.0667,
+  "frame": 62,
+  "type": "hit",
+  "label": "$8.2 billion"
+ },
+ {
+  "t": 2.5,
+  "frame": 75,
+  "type": "enter",
+  "label": "#b2"
+ },
+ {
+  "t": 3.0667,
+  "frame": 92,
+  "type": "enter",
+  "label": "#c0"
+ },
+ {
+  "t": 3.0667,
+  "frame": 92,
+  "type": "hide",
+  "label": "#b0"
+ },
+ {
+  "t": 3.0667,
+  "frame": 92,
+  "type": "hide",
+  "label": "#b1"
+ },
+ {
+  "t": 3.0667,
+  "frame": 92,
+  "type": "hide",
+  "label": "#b2"
+ },
+ {
+  "t": 3.3,
+  "frame": 99,
+  "type": "enter",
+  "label": "#c1"
+ },
+ {
+  "t": 3.3,
+  "frame": 99,
+  "type": "count",
+  "label": "start 0"
+ },
+ {
+  "t": 3.6667,
+  "frame": 110,
+  "type": "enter",
+  "label": "#c2"
+ },
+ {
+  "t": 3.8667,
+  "frame": 116,
+  "type": "count",
+  "label": "land 40"
+ },
+ {
+  "t": 3.8667,
+  "frame": 116,
+  "type": "hit",
+  "label": "40 people"
+ },
+ {
+  "t": 4.2667,
+  "frame": 128,
+  "type": "enter",
+  "label": "#d0"
+ },
+ {
+  "t": 4.2667,
+  "frame": 128,
+  "type": "hide",
+  "label": "#c0"
+ },
+ {
+  "t": 4.2667,
+  "frame": 128,
+  "type": "hide",
+  "label": "#c1"
+ },
+ {
+  "t": 4.2667,
+  "frame": 128,
+  "type": "hide",
+  "label": "#c2"
+ },
+ {
+  "t": 4.5,
+  "frame": 135,
+  "type": "enter",
+  "label": "#d1"
+ },
+ {
+  "t": 4.5,
+  "frame": 135,
+  "type": "hit",
+  "label": "never"
+ },
+ {
+  "t": 4.8333,
+  "frame": 145,
+  "type": "enter",
+  "label": "#d2"
+ }
+]

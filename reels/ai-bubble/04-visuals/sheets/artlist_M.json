@@ -1,0 +1,140 @@
+[
+ {
+  "file": "approved/stock_M1.mp4",
+  "res": "1920x1080",
+  "dur": 6.27,
+  "blur": 296,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.41,
+  "fit": null,
+  "verdict": "PASS",
+  "why": []
+ },
+ {
+  "file": "approved/stock_M2.mp4",
+  "res": "1920x1080",
+  "dur": 11.0,
+  "blur": 4098,
+  "faces": 2,
+  "face_h": 0.22,
+  "textish": 0.09,
+  "fit": null,
+  "verdict": "PASS",
+  "why": []
+ },
+ {
+  "file": "approved/stock_M3.mp4",
+  "res": "1920x1080",
+  "dur": 15.33,
+  "blur": 896,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.22,
+  "fit": null,
+  "verdict": "PASS",
+  "why": []
+ },
+ {
+  "file": "approved/stock_M4.mp4",
+  "res": "1920x1080",
+  "dur": 27.27,
+  "blur": 211,
+  "faces": 2,
+  "face_h": 0.24,
+  "textish": 0.01,
+  "fit": null,
+  "verdict": "PASS",
+  "why": []
+ },
+ {
+  "file": "approved/stock_M5.mp4",
+  "res": "1920x1080",
+  "dur": 14.8,
+  "blur": 123,
+  "faces": 1,
+  "face_h": 0.38,
+  "textish": 0.0,
+  "fit": null,
+  "verdict": "PASS",
+  "why": []
+ },
+ {
+  "file": "approved/stock_M6.mp4",
+  "res": "1920x1080",
+  "dur": 12.03,
+  "blur": 3419,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.8,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (0.80)"
+  ]
+ },
+ {
+  "file": "approved/stock_M7.mp4",
+  "res": "1920x1080",
+  "dur": 15.33,
+  "blur": 140,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.33,
+  "fit": null,
+  "verdict": "PASS",
+  "why": []
+ },
+ {
+  "file": "approved/stock_M9.mp4",
+  "res": "1920x1080",
+  "dur": 13.33,
+  "blur": 144,
+  "faces": 1,
+  "face_h": 0.55,
+  "textish": 0.04,
+  "fit": null,
+  "verdict": "PASS",
+  "why": []
+ },
+ {
+  "file": "approved/stock_M10.mp4",
+  "res": "1920x1080",
+  "dur": 14.1,
+  "blur": 8,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.14,
+  "fit": null,
+  "verdict": "FAIL",
+  "why": [
+   "blurry (8)"
+  ]
+ },
+ {
+  "file": "approved/stock_M11.mp4",
+  "res": "1920x1080",
+  "dur": 10.0,
+  "blur": 41,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.01,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "soft (41)"
+  ]
+ },
+ {
+  "file": "approved/stock_M12.mp4",
+  "res": "1920x1080",
+  "dur": 7.53,
+  "blur": 216,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.01,
+  "fit": null,
+  "verdict": "PASS",
+  "why": []
+ }
+]

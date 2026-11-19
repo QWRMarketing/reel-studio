@@ -1,0 +1,86 @@
+[
+ {
+  "t": 0.0417,
+  "frame": 1,
+  "type": "enter",
+  "label": "#s0"
+ },
+ {
+  "t": 0.5833,
+  "frame": 14,
+  "type": "enter",
+  "label": "#s1"
+ },
+ {
+  "t": 0.75,
+  "frame": 18,
+  "type": "snap",
+  "label": "die 0 lands"
+ },
+ {
+  "t": 1.375,
+  "frame": 33,
+  "type": "enter",
+  "label": "#s2"
+ },
+ {
+  "t": 1.4583,
+  "frame": 35,
+  "type": "snap",
+  "label": "die 1 lands"
+ },
+ {
+  "t": 2.2083,
+  "frame": 53,
+  "type": "enter",
+  "label": "#s3"
+ },
+ {
+  "t": 2.2917,
+  "frame": 55,
+  "type": "snap",
+  "label": "die 2 lands"
+ },
+ {
+  "t": 3.0833,
+  "frame": 74,
+  "type": "enter",
+  "label": "#s4"
+ },
+ {
+  "t": 3.1667,
+  "frame": 76,
+  "type": "snap",
+  "label": "die 3 lands"
+ },
+ {
+  "t": 3.7917,
+  "frame": 91,
+  "type": "enter",
+  "label": "#s5"
+ },
+ {
+  "t": 3.875,
+  "frame": 93,
+  "type": "snap",
+  "label": "die 4 lands"
+ },
+ {
+  "t": 4.4583,
+  "frame": 107,
+  "type": "enter",
+  "label": "#s6"
+ },
+ {
+  "t": 4.5417,
+  "frame": 109,
+  "type": "snap",
+  "label": "die 5 lands"
+ },
+ {
+  "t": 5.9583,
+  "frame": 143,
+  "type": "snap",
+  "label": "die 6 lands"
+ }
+]

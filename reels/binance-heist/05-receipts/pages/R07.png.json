@@ -1,0 +1,458 @@
+{
+ "url": "https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack",
+ "final_url": "https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack",
+ "boxes": [
+  {
+   "phrase": "North Korea Responsible for $6 Billion+ Binance Attack",
+   "x": 78,
+   "y": 324,
+   "w": 905,
+   "h": 51
+  },
+  {
+   "phrase": "was responsible for the theft of more than $6 billion",
+   "x": 1072,
+   "y": 389,
+   "w": 284,
+   "h": 23
+  },
+  {
+   "phrase": "was responsible for the theft of more than $6 billion",
+   "x": 78,
+   "y": 417,
+   "w": 108,
+   "h": 23
+  }
+ ],
+ "quotes": [
+  {
+   "phrase": "North Korea Responsible for $6 Billion+ Binance Attack",
+   "exact": "North Korea Responsible for $6 Billion+ Binance Attack",
+   "sentence": "North Korea Responsible for $6 Billion+ Binance Attack"
+  },
+  {
+   "phrase": "was responsible for the theft of more than $6 billion",
+   "exact": "was responsible for the theft of more than $6 billion",
+   "sentence": "The Federal Bureau of Investigation (FBI) is releasing information advising the Democratic People's Republic of Korea (North Korea) was responsible for the theft of more than $6 billion USD in virtual assets from cryptocurrency exchange Binance, on or about October 29, 2026."
+  }
+ ],
+ "taken": "2026-11-06 15:04",
+ "source": {
+  "site": "Federal Bureau of Investigation",
+  "title": "North Korea Responsible for $6 Billion+ Binance Attack | Federal Bureau of Investigation",
+  "published": "2026-10-31",
+  "author": "FBI"
+ },
+ "lines": [
+  {
+   "x": 51,
+   "y": 6,
+   "w": 279,
+   "h": 16,
+   "size": 12.96,
+   "weight": "500"
+  },
+  {
+   "x": 330,
+   "y": 6,
+   "w": 111,
+   "h": 16,
+   "size": 12.96,
+   "weight": "500"
+  },
+  {
+   "x": -1,
+   "y": 30,
+   "w": 136,
+   "h": 21,
+   "size": 16,
+   "weight": "600"
+  },
+  {
+   "x": 72,
+   "y": 43,
+   "w": 483,
+   "h": 71,
+   "size": 56,
+   "weight": "700"
+  },
+  {
+   "x": 72,
+   "y": 121,
+   "w": 66,
+   "h": 22,
+   "size": 17,
+   "weight": "600"
+  },
+  {
+   "x": 162,
+   "y": 121,
+   "w": 241,
+   "h": 22,
+   "size": 17,
+   "weight": "600"
+  },
+  {
+   "x": 427,
+   "y": 121,
+   "w": 40,
+   "h": 22,
+   "size": 17,
+   "weight": "800"
+  },
+  {
+   "x": 492,
+   "y": 121,
+   "w": 119,
+   "h": 22,
+   "size": 17,
+   "weight": "600"
+  },
+  {
+   "x": 636,
+   "y": 121,
+   "w": 77,
+   "h": 22,
+   "size": 17,
+   "weight": "600"
+  },
+  {
+   "x": 736,
+   "y": 121,
+   "w": 214,
+   "h": 22,
+   "size": 17,
+   "weight": "600"
+  },
+  {
+   "x": 974,
+   "y": 121,
+   "w": 170,
+   "h": 22,
+   "size": 17,
+   "weight": "600"
+  },
+  {
+   "x": 1168,
+   "y": 121,
+   "w": 93,
+   "h": 22,
+   "size": 17,
+   "weight": "600"
+  },
+  {
+   "x": 1281,
+   "y": 121,
+   "w": 35,
+   "h": 22,
+   "size": 17,
+   "weight": "600"
+  },
+  {
+   "x": 72,
+   "y": 157,
+   "w": 37,
+   "h": 22,
+   "size": 17,
+   "weight": "600"
+  },
+  {
+   "x": 133,
+   "y": 157,
+   "w": 60,
+   "h": 22,
+   "size": 17,
+   "weight": "600"
+  },
+  {
+   "x": 217,
+   "y": 157,
+   "w": 85,
+   "h": 22,
+   "size": 17,
+   "weight": "600"
+  },
+  {
+   "x": 325,
+   "y": 157,
+   "w": 105,
+   "h": 22,
+   "size": 17,
+   "weight": "600"
+  },
+  {
+   "x": 454,
+   "y": 157,
+   "w": 200,
+   "h": 22,
+   "size": 17,
+   "weight": "600"
+  },
+  {
+   "x": 677,
+   "y": 157,
+   "w": 92,
+   "h": 22,
+   "size": 17,
+   "weight": "600"
+  },
+  {
+   "x": 78,
+   "y": 242,
+   "w": 70,
+   "h": 23,
+   "size": 18,
+   "weight": "700"
+  },
+  {
+   "x": 1131,
+   "y": 243,
+   "w": 44,
+   "h": 23,
+   "size": 18,
+   "weight": "600"
+  },
+  {
+   "x": 1214,
+   "y": 243,
+   "w": 69,
+   "h": 23,
+   "size": 18,
+   "weight": "600"
+  },
+  {
+   "x": 1322,
+   "y": 243,
+   "w": 40,
+   "h": 23,
+   "size": 18,
+   "weight": "600"
+  },
+  {
+   "x": 78,
+   "y": 292,
+   "w": 120,
+   "h": 23,
+   "size": 18,
+   "weight": "500"
+  },
+  {
+   "x": 78,
+   "y": 324,
+   "w": 905,
+   "h": 51,
+   "size": 40,
+   "weight": "700"
+  },
+  {
+   "x": 78,
+   "y": 389,
+   "w": 1279,
+   "h": 23,
+   "size": 18.6667,
+   "weight": "500"
+  },
+  {
+   "x": 78,
+   "y": 417,
+   "w": 1248,
+   "h": 23,
+   "size": 18.6667,
+   "weight": "500"
+  },
+  {
+   "x": 78,
+   "y": 445,
+   "w": 196,
+   "h": 23,
+   "size": 18.6667,
+   "weight": "500"
+  },
+  {
+   "x": 78,
+   "y": 488,
+   "w": 1273,
+   "h": 23,
+   "size": 18.6667,
+   "weight": "500"
+  },
+  {
+   "x": 78,
+   "y": 516,
+   "w": 1059,
+   "h": 23,
+   "size": 18.6667,
+   "weight": "500"
+  },
+  {
+   "x": 78,
+   "y": 566,
+   "w": 216,
+   "h": 38,
+   "size": 30,
+   "weight": "700"
+  },
+  {
+   "x": 78,
+   "y": 620,
+   "w": 1264,
+   "h": 23,
+   "size": 18.6667,
+   "weight": "500"
+  },
+  {
+   "x": 78,
+   "y": 648,
+   "w": 1267,
+   "h": 23,
+   "size": 18.6667,
+   "weight": "500"
+  },
+  {
+   "x": 78,
+   "y": 676,
+   "w": 178,
+   "h": 23,
+   "size": 18.6667,
+   "weight": "500"
+  },
+  {
+   "x": 78,
+   "y": 726,
+   "w": 122,
+   "h": 38,
+   "size": 30,
+   "weight": "700"
+  },
+  {
+   "x": 78,
+   "y": 780,
+   "w": 1258,
+   "h": 23,
+   "size": 18.6667,
+   "weight": "500"
+  },
+  {
+   "x": 78,
+   "y": 808,
+   "w": 610,
+   "h": 23,
+   "size": 18.6667,
+   "weight": "500"
+  },
+  {
+   "x": 687,
+   "y": 808,
+   "w": 109,
+   "h": 23,
+   "size": 18.6667,
+   "weight": "600"
+  },
+  {
+   "x": 797,
+   "y": 808,
+   "w": 337,
+   "h": 23,
+   "size": 18.6667,
+   "weight": "500"
+  },
+  {
+   "x": 1133,
+   "y": 808,
+   "w": 52,
+   "h": 23,
+   "size": 18.6667,
+   "weight": "600"
+  },
+  {
+   "x": 1186,
+   "y": 808,
+   "w": 4,
+   "h": 23,
+   "size": 18.6667,
+   "weight": "500"
+  },
+  {
+   "x": 78,
+   "y": 858,
+   "w": 128,
+   "h": 38,
+   "size": 30,
+   "weight": "700"
+  },
+  {
+   "x": 78,
+   "y": 912,
+   "w": 1142,
+   "h": 23,
+   "size": 18.6667,
+   "weight": "500"
+  },
+  {
+   "x": 78,
+   "y": 955,
+   "w": 111,
+   "h": 23,
+   "size": 18.6667,
+   "weight": "700"
+  },
+  {
+   "x": 78,
+   "y": 1001,
+   "w": 393,
+   "h": 23,
+   "size": 18.6667,
+   "weight": "500"
+  },
+  {
+   "x": 78,
+   "y": 1029,
+   "w": 389,
+   "h": 23,
+   "size": 18.6667,
+   "weight": "500"
+  },
+  {
+   "x": 78,
+   "y": 1057,
+   "w": 377,
+   "h": 23,
+   "size": 18.6667,
+   "weight": "500"
+  },
+  {
+   "x": 728,
+   "y": 1001,
+   "w": 379,
+   "h": 23,
+   "size": 18.6667,
+   "weight": "500"
+  },
+  {
+   "x": 728,
+   "y": 1029,
+   "w": 360,
+   "h": 23,
+   "size": 18.6667,
+   "weight": "500"
+  },
+  {
+   "x": 728,
+   "y": 1057,
+   "w": 381,
+   "h": 23,
+   "size": 18.6667,
+   "weight": "500"
+  }
+ ],
+ "receipt": {
+  "id": "R07",
+  "script_lines": [
+   18
+  ],
+  "fact": "F5",
+  "mode": "light",
+  "look": "liftout"
+ },
+ "note": "live fbi.gov loaded (no bot block this time); sentence[0] = the headline, sentence[1] = full body sentence (page nav text removed)"
+}

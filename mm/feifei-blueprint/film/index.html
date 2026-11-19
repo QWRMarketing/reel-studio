@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The blueprint</title>
+<meta name="viewport" content="width=1440, height=1080">
+<!-- Insert for the Fei-Fei Li / AMD reel (Kino, 1440x1080, 30 fps), VO: "AMD didn't buy a world model. They bought the
+     blueprint for the chip that runs whatever comes after language." Film t=0 = reel 62.25 s (Gloom). Callback to the
+     "49,000 workers" insert: the same inked paper world, the same pins. A scan turns the world into a chip floorplan
+     (countries snap to a grid, pins snap to it and turn gold), then the sheet rises into a die whose traces start
+     running. Metromedia type (Heros Bold). Accent: red ink = ImageNet's world; cyan = the chip. -->
+<style>
+@font-face { font-family: "Heros"; src: url("./fonts/texgyreheros-bold.otf") format("opentype"); font-weight: 700; }
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1440px; height: 1080px; overflow: hidden; background: #000; }
+#main { position: absolute; left: 0; top: 0; width: 1440px; height: 1080px; overflow: hidden; background: #141311; font-family: "Heros", "Helvetica Neue", Helvetica, Arial, sans-serif; font-weight: 700; color: #2f2f2f; }
+#gl { position: absolute; inset: 0; }
+.w { position: absolute; white-space: pre; letter-spacing: -0.025em; line-height: .9; filter: blur(var(--b, 0px)); }
+.xl { font-size: 184px; } .l { font-size: 124px; } .m { font-size: 72px; } .s { font-size: 42px; }
+.white { color: #fff; } .red { color: #d8141c; }
+#shade { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 75% 70% at 50% 42%, rgba(0,0,0,0) 55%, rgba(0,0,0,.45) 100%); }
+#grain { position: absolute; inset: -50%; pointer-events: none; opacity: .06; mix-blend-mode: overlay; }
+</style>
+</head>
+<body>
+<div id="main">
+  <canvas id="gl" width="1440" height="1080"></canvas>
+  <div id="shade"></div>
+  <svg id="grain" width="2880" height="2160"><filter id="gf"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="6"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#gf)"/></svg>
+
+  <!-- A: "AMD didn't buy a world model." (charcoal on the paper map) -->
+  <div id="a0" class="w l red" style="left:88px; top:700px">AMD</div>
+  <div id="a1" class="w s"     style="left:94px; top:820px">didn't buy a</div>
+  <div id="a2" class="w l"     style="left:86px; top:868px">world model.</div>
+  <!-- B: "They bought the blueprint" (white on the blueprint) -->
+  <div id="b0" class="w s white"  style="left:94px; top:742px">They bought the</div>
+  <div id="b1" class="w xl white" style="left:82px; top:788px">blueprint</div>
+  <!-- B2: "for the chip" -->
+  <div id="b2" class="w s white"  style="left:94px; top:790px">for the</div>
+  <div id="b3" class="w xl white" style="left:82px; top:836px">chip</div>
+  <!-- C: "that runs whatever comes after language." (white on the desk) -->
+  <div id="c0" class="w m white"  style="left:94px; top:96px">that runs whatever comes</div>
+  <div id="c1" class="w l white"  style="left:86px; top:176px">after language.</div>
+</div>
+
+<script src="./media/map-data.js"></script>
+<script src="./media/grid-data.js"></script>
+<script src="./runtime/vendor/gsap.min.js"></script>
+<script src="./runtime/motion.js"></script>
+<script>
+const FPS = 30, DUR = 182;                    // 6.07 s: reel 62.25 -> 68.32 (the CTA "Send this" starts at 68.39)
+const M = Motion.film({ fps: FPS, duration: DUR / FPS, width: 1440, height: 1080, clock: 'smooth' });
+
+/* type, on the Gloom onsets (0-2 f early) */
+const ENTER = (sel, at, o = {}) => M.enter(sel, Object.assign({ at, frames: 3, ease: 'softLand', from: { y: 8, blur: 10, opacity: 0 } }, o));
+ENTER('#a0', 1); ENTER('#a1', 11); ENTER('#a2', 35);
+ENTER('#b0', 63); ENTER('#b1', 77, { frames: 4, from: { scale: 1.35, blur: 12, opacity: 0 } });   // the thesis word lands from oversize
+ENTER('#b2', 95); ENTER('#b3', 104, { frames: 4, from: { scale: 1.6, blur: 12, opacity: 0 } });
+ENTER('#c0', 112); ENTER('#c1', 153);
+['#a0', '#a1', '#a2'].forEach((s) => M.hide(s, 63));
+['#b0', '#b1'].forEach((s) => M.hide(s, 95));
+['#b2', '#b3'].forEach((s) => M.hide(s, 112));
+M.mark(77, 'hit', 'blueprint'); M.mark(104, 'hit', 'chip'); M.mark(119, 'hit', 'runs');
+
+/* timings (frames) */
+const SWEEP0 = 66, SWEEP1 = 100;              // the scan crosses the sheet left to right
+const RISE0 = 104, RISE1 = 126;               // the sheet thickens into a die on "chip"
+const RUN0 = 116;                              // traces start running on "runs"
+const clamp01 = (x) => Math.max(0, Math.min(1, x));
+const sweepAt = (f) => clamp01((f - SWEEP0) / (SWEEP1 - SWEEP0));
+
+const MW = 14, MH = MW * MAP.TH / MAP.TW;
+const toWorld = (px, py) => [px / MAP.TW * MW - MW / 2, py / MAP.TH * MH - MH / 2];
+const NP = MAP.pins.length / 2, CW = MAP.TW / GRID.COLS, CH = MAP.TH / GRID.ROWS;
+const paperImg = new Image(); paperImg.src = './media/paper001.jpg';
+let DRAW = () => {};
+
+M.hero3d('#gl', {
+  envMap: 'room', toneMapping: 'neutral', envIntensity: .4,
+  key: { position: [-5, 9, 4], intensity: 2.6 }, rim: { position: [7, 4, -6], intensity: 1.4 },
+  ground: { y: .006, opacity: .32 },
+  camera: { fov: 30, position: [-1.5, 7.5, 6.5], target: [-1.2, 0, .2] },
+  build: async (THREE, scene) => {
+    await paperImg.decode().catch(() => {});
+    const TW = MAP.TW, TH = MAP.TH;
+    const paths = MAP.countries.map((c) => new Path2D(c.d));
+    // 1) the inked world, exactly as the workers insert ended
+    const world = document.createElement('canvas'); world.width = TW; world.height = TH;
+    let g = world.getContext('2d');
+    g.fillStyle = '#cbc3b1'; g.fillRect(0, 0, TW, TH);
+    g.strokeStyle = 'rgba(40,36,30,.10)'; g.lineWidth = 2;
+    for (let lon = -180; lon <= 180; lon += 15) { const x = (lon + 180) / 360 * TW; g.beginPath(); g.moveTo(x, 0); g.lineTo(x, TH); g.stroke(); }
+    for (let lat = -45; lat <= 75; lat += 15) { const y = (MAP.LAT0 - lat) / (MAP.LAT0 - MAP.LAT1) * TH; g.beginPath(); g.moveTo(0, y); g.lineTo(TW, y); g.stroke(); }
+    g.fillStyle = '#efe9da'; paths.forEach((p) => g.fill(p));
+    g.globalCompositeOperation = 'multiply'; g.fillStyle = '#d8141c';
+    MAP.countries.forEach((c, k) => { if (c.ink >= 0) { g.globalAlpha = .76; g.fill(paths[k]); } });
+    g.globalAlpha = 1; g.globalCompositeOperation = 'source-over';
+    g.strokeStyle = 'rgba(38,36,32,.55)'; g.lineWidth = 2.2; g.lineJoin = 'round'; paths.forEach((p) => g.stroke(p));
+    if (paperImg.naturalWidth) { g.globalCompositeOperation = 'multiply'; g.globalAlpha = .55;
+      for (let x = 0; x < TW; x += 1024) for (let y = 0; y < TH; y += 600) g.drawImage(paperImg, x, y, 1024, 600);
+      g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1; }
+    // 2) the blueprint: the same world quantised to a grid = a chip floorplan (blocks, routing, an IO ring)
+    const cellOf = (c, r) => (c < 0 || r < 0 || c >= GRID.COLS || r >= GRID.ROWS ? -1 : GRID.cells[r * GRID.COLS + c]);
+    const bp = document.createElement('canvas'); bp.width = TW; bp.height = TH;
+    g = bp.getContext('2d');
+    g.fillStyle = '#0c376e'; g.fillRect(0, 0, TW, TH);
+    if (paperImg.naturalWidth) { g.globalCompositeOperation = 'multiply'; g.globalAlpha = .28;
+      for (let x = 0; x < TW; x += 1024) for (let y = 0; y < TH; y += 600) g.drawImage(paperImg, x, y, 1024, 600);
+      g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1; }
+    for (let c = 0; c <= GRID.COLS; c++) { g.strokeStyle = c % 8 ? 'rgba(160,205,255,.10)' : 'rgba(160,205,255,.22)'; g.lineWidth = c % 8 ? 1 : 2; g.beginPath(); g.moveTo(c * CW, 0); g.lineTo(c * CW, TH); g.stroke(); }
+    for (let r = 0; r <= GRID.ROWS; r++) { g.strokeStyle = r % 8 ? 'rgba(160,205,255,.10)' : 'rgba(160,205,255,.22)'; g.lineWidth = r % 8 ? 1 : 2; g.beginPath(); g.moveTo(0, r * CH); g.lineTo(TW, r * CH); g.stroke(); }
+    // blocks: land cells filled; block outlines where the neighbour belongs to another country
+    for (let r = 0; r < GRID.ROWS; r++) for (let c = 0; c < GRID.COLS; c++) {
+      const k = cellOf(c, r); if (k < 0) continue;
+      g.fillStyle = MAP.countries[k].ink >= 0 ? 'rgba(120,190,255,.30)' : 'rgba(120,190,255,.14)';
+      g.fillRect(c * CW + 1, r * CH + 1, CW - 2, CH - 2);
+    }
+    g.strokeStyle = '#a6dcff'; g.lineWidth = 3; g.lineCap = 'square'; g.beginPath();
+    for (let r = 0; r < GRID.ROWS; r++) for (let c = 0; c < GRID.COLS; c++) {
+      const k = cellOf(c, r); if (k < 0) continue;
+      const x = c * CW, y = r * CH;
+      if (cellOf(c, r - 1) !== k) { g.moveTo(x, y); g.lineTo(x + CW, y); }
+      if (cellOf(c, r + 1) !== k) { g.moveTo(x, y + CH); g.lineTo(x + CW, y + CH); }
+      if (cellOf(c - 1, r) !== k) { g.moveTo(x, y); g.lineTo(x, y + CH); }
+      if (cellOf(c + 1, r) !== k) { g.moveTo(x + CW, y); g.lineTo(x + CW, y + CH); }
+    }
+    g.stroke();
+    // routing: Manhattan traces between the centres of the 28 biggest blocks (a bus, not a decoration)
+    const cent = {};
+    for (let r = 0; r < GRID.ROWS; r++) for (let c = 0; c < GRID.COLS; c++) { const k = cellOf(c, r); if (k < 0) continue; (cent[k] ||= { n: 0, c: 0, r: 0 }); cent[k].n++; cent[k].c += c; cent[k].r += r; }
+    const big = Object.entries(cent).sort((a, b) => b[1].n - a[1].n).slice(0, 28).map(([k, v]) => [Math.round(v.c / v.n), Math.round(v.r / v.n)]);
+    const traces = [];
+    for (let i = 1; i < big.length; i++) {
+      const [c0, r0] = big[i - 1], [c1, r1] = big[i];
+      traces.push([[c0, r0], [c1, r0], [c1, r1]].map(([c, r]) => [(c + .5) * CW, (r + .5) * CH]));
+    }
+    const drawTraces = (gg, alpha) => { gg.strokeStyle = `rgba(200,236,255,${alpha})`; gg.lineWidth = 4; gg.lineJoin = 'miter';
+      traces.forEach((t) => { gg.beginPath(); gg.moveTo(t[0][0], t[0][1]); t.slice(1).forEach((p) => gg.lineTo(p[0], p[1])); gg.stroke(); });
+      gg.fillStyle = `rgba(220,244,255,${alpha})`; big.forEach(([c, r]) => { gg.fillRect((c + .5) * CW - 7, (r + .5) * CH - 7, 14, 14); }); };
+    drawTraces(g, .55);
+    // IO ring: pads round the edge of the die
+    g.fillStyle = 'rgba(190,225,255,.75)';
+    for (let c = 1; c < GRID.COLS - 1; c += 2) { g.fillRect(c * CW + 4, 6, CW - 8, CH * .55); g.fillRect(c * CW + 4, TH - CH * .55 - 6, CW - 8, CH * .55); }
+    for (let r = 1; r < GRID.ROWS - 1; r += 2) { g.fillRect(6, r * CH + 3, CW * .55, CH - 6); g.fillRect(TW - CW * .55 - 6, r * CH + 3, CW * .55, CH - 6); }
+    // live texture
+    const live = document.createElement('canvas'); live.width = TW; live.height = TH;
+    const lg = live.getContext('2d');
+    const tex = new THREE.CanvasTexture(live); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
+    const sheetMat = new THREE.MeshStandardMaterial({ map: tex, roughness: .9, metalness: 0, emissive: new THREE.Color('#ffffff'), emissiveMap: tex, emissiveIntensity: 0 });
+    const sheet = new THREE.Mesh(new THREE.PlaneGeometry(MW, MH), sheetMat);
+    sheet.rotation.x = -Math.PI / 2; sheet.receiveShadow = true;
+    const die = new THREE.Group(); die.add(sheet);
+    const slab = new THREE.Mesh(new THREE.BoxGeometry(MW, 1, MH), new THREE.MeshStandardMaterial({ color: '#d9d2c1', roughness: .85 }));
+    slab.castShadow = true; die.add(slab);
+    const sub = new THREE.Mesh(new THREE.BoxGeometry(MW + .9, 1, MH + .9), new THREE.MeshStandardMaterial({ color: '#13241b', roughness: .55, metalness: .1 }));
+    sub.castShadow = true; sub.receiveShadow = true; scene.add(sub);
+    scene.add(die);
+    const desk = new THREE.Mesh(new THREE.PlaneGeometry(80, 80), new THREE.MeshStandardMaterial({ color: '#1b1a18', roughness: .55 }));
+    desk.rotation.x = -Math.PI / 2; desk.position.y = -.012; desk.receiveShadow = true; scene.add(desk);
+    // pins (the same 48,940): charcoal on the map, then snapped to the grid as gold contacts
+    const pins = new THREE.InstancedMesh(new THREE.SphereGeometry(.0105, 8, 6), new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: .35, metalness: .6 }), NP);
+    pins.castShadow = true; pins.frustumCulled = false; die.add(pins);
+    const P = MAP.pins, tgt = new Float32Array(NP * 2);
+    for (let i = 0; i < NP; i++) {
+      const c = Math.min(GRID.COLS - 1, Math.floor(P[2 * i] / CW)), r = Math.min(GRID.ROWS - 1, Math.floor(P[2 * i + 1] / CH));
+      const [x, z] = toWorld((c + .5) * CW, (r + .5) * CH); tgt[2 * i] = x; tgt[2 * i + 1] = z;
+    }
+    const charcoal = new THREE.Color('#202021'), gold = new THREE.Color('#d6a84c'), hot = new THREE.Color('#fff4cf');
+    const m4 = new THREE.Matrix4(), q0 = new THREE.Quaternion(), v3 = new THREE.Vector3(), s3 = new THREE.Vector3(), c3 = new THREE.Color();
+    const softLand = Motion.ease.softLand, glide = Motion.ease.glide;
+    let sig = '';
+    DRAW = (f) => {
+      const s = sweepAt(f), sx = s * TW;
+      const run = f >= RUN0 ? (f - RUN0) : -1;
+      const key = `${s.toFixed(4)}|${run}`;
+      if (key !== sig) {
+        sig = key;
+        lg.globalCompositeOperation = 'source-over'; lg.globalAlpha = 1;
+        lg.drawImage(world, 0, 0);
+        if (sx > 0) { lg.drawImage(bp, 0, 0, sx, TH, 0, 0, sx, TH); }
+        if (s > 0 && s < 1) { const grd = lg.createLinearGradient(sx - 160, 0, sx + 8, 0); grd.addColorStop(0, 'rgba(170,225,255,0)'); grd.addColorStop(1, 'rgba(225,246,255,.95)'); lg.fillStyle = grd; lg.fillRect(sx - 160, 0, 168, TH); }
+        if (run >= 0) {   // packets running along the traces, one per trace, deterministic in f
+          lg.fillStyle = '#ffffff'; lg.shadowColor = '#bfe8ff'; lg.shadowBlur = 24;
+          traces.forEach((t, i) => {
+            const L = [Math.hypot(t[1][0] - t[0][0], t[1][1] - t[0][1]), Math.hypot(t[2][0] - t[1][0], t[2][1] - t[1][1])];
+            const tot = L[0] + L[1] || 1; let d = ((run * 90 + i * 233) % (tot + 400)) - 200;
+            for (let k = 0; k < 3; k++, d -= 70) { if (d < 0 || d > tot) continue;
+              const seg = d < L[0] ? 0 : 1, u = seg ? (d - L[0]) / (L[1] || 1) : d / (L[0] || 1);
+              const a = t[seg], b = t[seg + 1]; lg.fillRect(a[0] + (b[0] - a[0]) * u - 9, a[1] + (b[1] - a[1]) * u - 9, 18, 18); }
+          });
+          lg.shadowBlur = 0;
+        }
+        tex.needsUpdate = true;
+      }
+      // the die rises on "chip"; the traces glow once it runs
+      const rise = glide(clamp01((f - RISE0) / (RISE1 - RISE0)));
+      const H = .02 + .34 * rise, hs = .001 + .14 * rise;
+      sub.scale.set(1, hs, 1); sub.position.y = hs / 2 - .012; sub.visible = rise > 0;   // substrate sits on the desk
+      slab.scale.set(1, H, 1); slab.position.y = -H / 2 - .0005;                          // die body hangs under the sheet (local)
+      die.position.y = (hs - .012) + H;                                                   // sheet = top face of the die
+      sheetMat.emissiveIntensity = run >= 0 ? .16 + .1 * Math.sin(run * .5) : (s > 0 ? .1 * s : 0);
+      // pins: snap to the grid as the scan passes them, then stand as contacts; a light wave crosses them on "runs"
+      for (let i = 0; i < NP; i++) {
+        const [px, pz] = toWorld(P[2 * i], P[2 * i + 1]);
+        const crossF = SWEEP0 + (P[2 * i] / TW) * (SWEEP1 - SWEEP0);
+        const k = softLand(clamp01((f - crossF) / 6));
+        v3.set(px + (tgt[2 * i] - px) * k, .0105 + .02 * k, pz + (tgt[2 * i + 1] - pz) * k);
+        const sc = 1 + 1.6 * k; s3.set(sc, sc * (1 - .35 * k), sc);
+        m4.compose(v3, q0, s3); pins.setMatrixAt(i, m4);
+        c3.copy(charcoal).lerp(gold, k);
+        if (run >= 0) { const wave = run - (P[2 * i] / TW) * 40; if (wave >= 0 && wave < 8) c3.lerp(hot, 1 - wave / 8); }
+        pins.setColorAt(i, c3);
+      }
+      pins.instanceMatrix.needsUpdate = true; pins.instanceColor.needsUpdate = true;
+    };
+    return { die, sub };
+  },
+  state: (t, o, { key, f }) => {
+    DRAW(f);
+    return {
+      camera: {
+        // A: the Americas with the Pacific lower-left (type on empty paper); B: top-down on the floorplan; C: the die, 3/4
+        position: key(t, [[0, [-4.45, 8.6, 7.6]], [2.0, [-3.85, 7.3, 6.5], 'glide'], [3.3, [0, 15.8, 2.2], 'softInOut'], [4.3, [9.5, 8.6, 12.6], 'whip'], [DUR / FPS, [10.6, 7.6, 11.0], 'cruise']]),
+        target: key(t, [[0, [-3.75, 0, .15]], [2.0, [-3.45, 0, .05], 'glide'], [3.3, [0, 0, 0], 'softInOut'], [4.3, [0, .3, 0], 'whip'], [DUR / FPS, [.1, .3, 0], 'cruise']]),
+        fov: 30 },
+      keyIntensity: 2.6,
+    };
+  },
+});
+window.__ready = Motion.loaded();
+</script>
+</body>
+</html>

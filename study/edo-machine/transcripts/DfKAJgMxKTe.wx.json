@@ -1,0 +1,1237 @@
+[
+{
+"text": "A",
+"start": 0.251,
+"end": 0.291
+},
+{
+"text": "few",
+"start": 0.371,
+"end": 0.571
+},
+{
+"text": "guys",
+"start": 0.631,
+"end": 0.871
+},
+{
+"text": "from",
+"start": 0.911,
+"end": 1.071
+},
+{
+"text": "one",
+"start": 1.292,
+"end": 1.432
+},
+{
+"text": "tiny",
+"start": 1.612,
+"end": 2.012
+},
+{
+"text": "startup",
+"start": 2.132,
+"end": 2.592
+},
+{
+"text": "ended",
+"start": 2.712,
+"end": 2.912
+},
+{
+"text": "up",
+"start": 2.952,
+"end": 3.032
+},
+{
+"text": "inside",
+"start": 3.092,
+"end": 3.412
+},
+{
+"text": "the",
+"start": 3.432,
+"end": 3.532
+},
+{
+"text": "White",
+"start": 3.612,
+"end": 3.833
+},
+{
+"text": "House.",
+"start": 3.873,
+"end": 4.133
+},
+{
+"text": "Then",
+"start": 4.513,
+"end": 4.753
+},
+{
+"text": "they",
+"start": 4.953,
+"end": 5.073
+},
+{
+"text": "started",
+"start": 5.113,
+"end": 5.393
+},
+{
+"text": "fighting",
+"start": 5.553,
+"end": 5.873
+},
+{
+"text": "in",
+"start": 5.893,
+"end": 5.993
+},
+{
+"text": "public.",
+"start": 6.093,
+"end": 6.534
+},
+{
+"text": "It",
+"start": 6.934,
+"end": 7.014
+},
+{
+"text": "started",
+"start": 7.074,
+"end": 7.394
+},
+{
+"text": "with",
+"start": 7.434,
+"end": 7.554
+},
+{
+"text": "Peter",
+"start": 7.634,
+"end": 7.934
+},
+{
+"text": "Thiel,",
+"start": 7.994,
+"end": 8.334
+},
+{
+"text": "the",
+"start": 8.554,
+"end": 8.655
+},
+{
+"text": "co-founder",
+"start": 8.695,
+"end": 9.195
+},
+{
+"text": "of",
+"start": 9.235,
+"end": 9.295
+},
+{
+"text": "PayPal.",
+"start": 9.355,
+"end": 10.555
+},
+{
+"text": "In",
+"start": 10.675,
+"end": 10.835
+},
+{
+"text": "2021,",
+"start": 10.975,
+"end": 11.156
+},
+{
+"text": "he",
+"start": 11.316,
+"end": 11.416
+},
+{
+"text": "introduced",
+"start": 11.476,
+"end": 11.896
+},
+{
+"text": "Donald",
+"start": 11.936,
+"end": 12.236
+},
+{
+"text": "Trump",
+"start": 12.276,
+"end": 12.536
+},
+{
+"text": "to",
+"start": 12.576,
+"end": 12.716
+},
+{
+"text": "a",
+"start": 12.756,
+"end": 12.776
+},
+{
+"text": "guy",
+"start": 12.836,
+"end": 13.056
+},
+{
+"text": "who",
+"start": 13.096,
+"end": 13.216
+},
+{
+"text": "used",
+"start": 13.336,
+"end": 13.477
+},
+{
+"text": "to",
+"start": 13.517,
+"end": 13.577
+},
+{
+"text": "work",
+"start": 13.617,
+"end": 13.797
+},
+{
+"text": "at",
+"start": 13.837,
+"end": 13.897
+},
+{
+"text": "one",
+"start": 13.957,
+"end": 14.037
+},
+{
+"text": "of",
+"start": 14.057,
+"end": 14.117
+},
+{
+"text": "his",
+"start": 14.157,
+"end": 14.277
+},
+{
+"text": "funds,",
+"start": 14.337,
+"end": 14.697
+},
+{
+"text": "J.D.",
+"start": 15.017,
+"end": 15.317
+},
+{
+"text": "Vance.",
+"start": 15.357,
+"end": 15.717
+},
+{
+"text": "A",
+"start": 16.178,
+"end": 16.218
+},
+{
+"text": "year",
+"start": 16.278,
+"end": 16.478
+},
+{
+"text": "later,",
+"start": 16.538,
+"end": 16.838
+},
+{
+"text": "Thiel",
+"start": 16.858,
+"end": 17.378
+},
+{
+"text": "put",
+"start": 17.418,
+"end": 17.558
+},
+{
+"text": "about",
+"start": 17.598,
+"end": 17.778
+},
+{
+"text": "$15",
+"start": 17.798,
+"end": 18.399
+},
+{
+"text": "million",
+"start": 18.559,
+"end": 19.419
+},
+{
+"text": "behind",
+"start": 19.499,
+"end": 19.799
+},
+{
+"text": "Vance's",
+"start": 19.839,
+"end": 20.219
+},
+{
+"text": "Senate",
+"start": 20.279,
+"end": 20.559
+},
+{
+"text": "race.",
+"start": 20.599,
+"end": 20.84
+},
+{
+"text": "Today,",
+"start": 21.26,
+"end": 21.62
+},
+{
+"text": "Vance",
+"start": 21.9,
+"end": 22.26
+},
+{
+"text": "is",
+"start": 22.38,
+"end": 22.48
+},
+{
+"text": "the",
+"start": 22.52,
+"end": 22.62
+},
+{
+"text": "vice",
+"start": 22.66,
+"end": 22.9
+},
+{
+"text": "president.",
+"start": 22.96,
+"end": 23.421
+},
+{
+"text": "Then",
+"start": 23.741,
+"end": 23.941
+},
+{
+"text": "came",
+"start": 24.021,
+"end": 24.241
+},
+{
+"text": "Elon",
+"start": 24.301,
+"end": 24.701
+},
+{
+"text": "Musk,",
+"start": 24.761,
+"end": 25.081
+},
+{
+"text": "the",
+"start": 25.301,
+"end": 25.401
+},
+{
+"text": "man",
+"start": 25.421,
+"end": 25.641
+},
+{
+"text": "PayPal",
+"start": 25.702,
+"end": 26.162
+},
+{
+"text": "pushed",
+"start": 26.202,
+"end": 26.482
+},
+{
+"text": "out.",
+"start": 26.582,
+"end": 26.702
+},
+{
+"text": "He",
+"start": 26.942,
+"end": 27.042
+},
+{
+"text": "gave",
+"start": 27.082,
+"end": 27.282
+},
+{
+"text": "more",
+"start": 27.322,
+"end": 27.462
+},
+{
+"text": "than",
+"start": 27.502,
+"end": 27.623
+},
+{
+"text": "$250",
+"start": 27.643,
+"end": 28.243
+},
+{
+"text": "million",
+"start": 28.803,
+"end": 29.224
+},
+{
+"text": "to",
+"start": 29.264,
+"end": 29.664
+},
+{
+"text": "help",
+"start": 29.844,
+"end": 30.004
+},
+{
+"text": "Trump",
+"start": 30.064,
+"end": 30.325
+},
+{
+"text": "win,",
+"start": 30.365,
+"end": 30.645
+},
+{
+"text": "then",
+"start": 30.905,
+"end": 31.145
+},
+{
+"text": "moved",
+"start": 31.225,
+"end": 31.445
+},
+{
+"text": "into",
+"start": 31.485,
+"end": 31.666
+},
+{
+"text": "the",
+"start": 31.706,
+"end": 31.766
+},
+{
+"text": "government",
+"start": 31.826,
+"end": 32.246
+},
+{
+"text": "to",
+"start": 32.306,
+"end": 32.386
+},
+{
+"text": "run",
+"start": 32.446,
+"end": 32.646
+},
+{
+"text": "Doge.",
+"start": 32.706,
+"end": 33.087
+},
+{
+"text": "And",
+"start": 33.467,
+"end": 33.547
+},
+{
+"text": "his",
+"start": 33.587,
+"end": 33.687
+},
+{
+"text": "old",
+"start": 33.767,
+"end": 33.887
+},
+{
+"text": "PayPal",
+"start": 33.947,
+"end": 34.368
+},
+{
+"text": "crew",
+"start": 34.388,
+"end": 34.588
+},
+{
+"text": "came",
+"start": 34.628,
+"end": 34.808
+},
+{
+"text": "with",
+"start": 34.848,
+"end": 35.008
+},
+{
+"text": "him.",
+"start": 35.048,
+"end": 35.168
+},
+{
+"text": "David",
+"start": 35.468,
+"end": 35.769
+},
+{
+"text": "Sachs,",
+"start": 35.809,
+"end": 36.249
+},
+{
+"text": "PayPal's",
+"start": 36.389,
+"end": 36.849
+},
+{
+"text": "old",
+"start": 36.949,
+"end": 37.11
+},
+{
+"text": "COO,",
+"start": 37.21,
+"end": 37.81
+},
+{
+"text": "became",
+"start": 37.95,
+"end": 38.27
+},
+{
+"text": "the",
+"start": 38.31,
+"end": 38.391
+},
+{
+"text": "White",
+"start": 38.451,
+"end": 38.671
+},
+{
+"text": "House",
+"start": 38.691,
+"end": 38.951
+},
+{
+"text": "AI",
+"start": 39.131,
+"end": 39.471
+},
+{
+"text": "and",
+"start": 39.571,
+"end": 39.651
+},
+{
+"text": "crypto",
+"start": 39.732,
+"end": 40.112
+},
+{
+"text": "czar.",
+"start": 40.132,
+"end": 40.452
+},
+{
+"text": "The",
+"start": 40.752,
+"end": 40.852
+},
+{
+"text": "Economist",
+"start": 40.932,
+"end": 41.453
+},
+{
+"text": "wrote",
+"start": 41.513,
+"end": 41.733
+},
+{
+"text": "that",
+"start": 41.773,
+"end": 41.893
+},
+{
+"text": "the",
+"start": 41.913,
+"end": 42.013
+},
+{
+"text": "PayPal",
+"start": 42.073,
+"end": 42.534
+},
+{
+"text": "mafia",
+"start": 42.574,
+"end": 43.054
+},
+{
+"text": "was",
+"start": 43.114,
+"end": 43.234
+},
+{
+"text": "about",
+"start": 43.294,
+"end": 43.554
+},
+{
+"text": "to",
+"start": 43.594,
+"end": 43.674
+},
+{
+"text": "take",
+"start": 43.714,
+"end": 43.915
+},
+{
+"text": "over",
+"start": 44.015,
+"end": 44.215
+},
+{
+"text": "America's",
+"start": 44.275,
+"end": 44.775
+},
+{
+"text": "government.",
+"start": 44.815,
+"end": 45.276
+},
+{
+"text": "It",
+"start": 45.716,
+"end": 45.796
+},
+{
+"text": "didn't",
+"start": 45.836,
+"end": 46.096
+},
+{
+"text": "last.",
+"start": 46.156,
+"end": 46.537
+},
+{
+"text": "Musk",
+"start": 46.957,
+"end": 47.217
+},
+{
+"text": "left",
+"start": 47.277,
+"end": 47.497
+},
+{
+"text": "Doge",
+"start": 47.537,
+"end": 47.878
+},
+{
+"text": "in",
+"start": 47.978,
+"end": 48.058
+},
+{
+"text": "May",
+"start": 48.138,
+"end": 48.358
+},
+{
+"text": "2025.",
+"start": 48.558,
+"end": 49.319
+},
+{
+"text": "A",
+"start": 49.679,
+"end": 49.719
+},
+{
+"text": "few",
+"start": 49.759,
+"end": 49.879
+},
+{
+"text": "weeks",
+"start": 49.919,
+"end": 50.119
+},
+{
+"text": "later,",
+"start": 50.179,
+"end": 50.479
+},
+{
+"text": "he",
+"start": 50.64,
+"end": 50.72
+},
+{
+"text": "was",
+"start": 50.76,
+"end": 50.86
+},
+{
+"text": "fighting",
+"start": 50.94,
+"end": 51.24
+},
+{
+"text": "with",
+"start": 51.26,
+"end": 51.38
+},
+{
+"text": "Trump",
+"start": 51.46,
+"end": 51.7
+},
+{
+"text": "in",
+"start": 51.74,
+"end": 51.84
+},
+{
+"text": "public.",
+"start": 51.901,
+"end": 52.301
+},
+{
+"text": "In",
+"start": 52.601,
+"end": 52.681
+},
+{
+"text": "July,",
+"start": 52.721,
+"end": 53.121
+},
+{
+"text": "he",
+"start": 53.282,
+"end": 53.362
+},
+{
+"text": "announced",
+"start": 53.422,
+"end": 53.742
+},
+{
+"text": "his",
+"start": 53.782,
+"end": 53.902
+},
+{
+"text": "own",
+"start": 54.122,
+"end": 54.262
+},
+{
+"text": "political",
+"start": 54.322,
+"end": 54.723
+},
+{
+"text": "party.",
+"start": 54.783,
+"end": 55.043
+},
+{
+"text": "And",
+"start": 55.343,
+"end": 55.443
+},
+{
+"text": "his",
+"start": 55.483,
+"end": 55.563
+},
+{
+"text": "old",
+"start": 55.643,
+"end": 55.763
+},
+{
+"text": "PayPal",
+"start": 55.823,
+"end": 56.244
+},
+{
+"text": "friend",
+"start": 56.284,
+"end": 56.504
+},
+{
+"text": "David",
+"start": 56.544,
+"end": 56.884
+},
+{
+"text": "Sachs",
+"start": 56.944,
+"end": 57.304
+},
+{
+"text": "went",
+"start": 57.344,
+"end": 57.524
+},
+{
+"text": "public",
+"start": 57.625,
+"end": 58.045
+},
+{
+"text": "and",
+"start": 58.125,
+"end": 58.205
+},
+{
+"text": "told",
+"start": 58.265,
+"end": 58.425
+},
+{
+"text": "him",
+"start": 58.465,
+"end": 58.565
+},
+{
+"text": "to",
+"start": 58.605,
+"end": 58.685
+},
+{
+"text": "stay",
+"start": 58.765,
+"end": 58.985
+},
+{
+"text": "with",
+"start": 59.005,
+"end": 59.125
+},
+{
+"text": "the",
+"start": 59.145,
+"end": 59.226
+},
+{
+"text": "Republicans.",
+"start": 59.286,
+"end": 59.926
+},
+{
+"text": "Meanwhile,",
+"start": 60.286,
+"end": 60.767
+},
+{
+"text": "Reid",
+"start": 60.947,
+"end": 61.167
+},
+{
+"text": "Hoffman,",
+"start": 61.227,
+"end": 61.707
+},
+{
+"text": "another",
+"start": 61.927,
+"end": 62.207
+},
+{
+"text": "PayPal",
+"start": 62.267,
+"end": 62.628
+},
+{
+"text": "veteran,",
+"start": 62.668,
+"end": 63.068
+},
+{
+"text": "was",
+"start": 63.208,
+"end": 63.328
+},
+{
+"text": "one",
+"start": 63.408,
+"end": 63.488
+},
+{
+"text": "of",
+"start": 63.528,
+"end": 63.588
+},
+{
+"text": "the",
+"start": 63.628,
+"end": 63.708
+},
+{
+"text": "biggest",
+"start": 63.828,
+"end": 64.209
+},
+{
+"text": "Democratic",
+"start": 64.269,
+"end": 64.809
+},
+{
+"text": "donors.",
+"start": 64.849,
+"end": 65.249
+},
+{
+"text": "So",
+"start": 65.57,
+"end": 65.73
+},
+{
+"text": "one",
+"start": 65.95,
+"end": 66.09
+},
+{
+"text": "small",
+"start": 66.17,
+"end": 66.43
+},
+{
+"text": "company",
+"start": 66.47,
+"end": 66.87
+},
+{
+"text": "was",
+"start": 66.91,
+"end": 67.051
+},
+{
+"text": "funding",
+"start": 67.111,
+"end": 67.431
+},
+{
+"text": "both",
+"start": 67.611,
+"end": 67.871
+},
+{
+"text": "sides.",
+"start": 67.971,
+"end": 68.371
+},
+{
+"text": "Then",
+"start": 68.832,
+"end": 69.072
+},
+{
+"text": "it",
+"start": 69.272,
+"end": 69.352
+},
+{
+"text": "flipped",
+"start": 69.412,
+"end": 69.712
+},
+{
+"text": "again.",
+"start": 69.752,
+"end": 70.032
+},
+{
+"text": "By",
+"start": 70.353,
+"end": 70.473
+},
+{
+"text": "November,",
+"start": 70.533,
+"end": 71.013
+},
+{
+"text": "Musk",
+"start": 71.253,
+"end": 71.493
+},
+{
+"text": "was",
+"start": 71.513,
+"end": 71.654
+},
+{
+"text": "back",
+"start": 71.714,
+"end": 71.914
+},
+{
+"text": "at",
+"start": 71.954,
+"end": 72.014
+},
+{
+"text": "the",
+"start": 72.054,
+"end": 72.134
+},
+{
+"text": "White",
+"start": 72.174,
+"end": 72.354
+},
+{
+"text": "House",
+"start": 72.394,
+"end": 72.614
+},
+{
+"text": "at",
+"start": 72.914,
+"end": 72.994
+},
+{
+"text": "a",
+"start": 73.034,
+"end": 73.054
+},
+{
+"text": "dinner",
+"start": 73.134,
+"end": 73.395
+},
+{
+"text": "with",
+"start": 73.435,
+"end": 73.575
+},
+{
+"text": "Trump.",
+"start": 73.635,
+"end": 73.935
+},
+{
+"text": "And",
+"start": 74.155,
+"end": 74.235
+},
+{
+"text": "the",
+"start": 74.275,
+"end": 74.355
+},
+{
+"text": "man",
+"start": 74.395,
+"end": 74.575
+},
+{
+"text": "who",
+"start": 74.635,
+"end": 74.756
+},
+{
+"text": "reportedly",
+"start": 74.816,
+"end": 75.416
+},
+{
+"text": "helped",
+"start": 75.476,
+"end": 75.696
+},
+{
+"text": "bring",
+"start": 75.756,
+"end": 75.916
+},
+{
+"text": "them",
+"start": 75.956,
+"end": 76.056
+},
+{
+"text": "back",
+"start": 76.096,
+"end": 76.276
+},
+{
+"text": "together",
+"start": 76.317,
+"end": 76.737
+},
+{
+"text": "was",
+"start": 76.917,
+"end": 77.057
+},
+{
+"text": "J.D.",
+"start": 77.077,
+"end": 77.537
+},
+{
+"text": "Vance,",
+"start": 77.617,
+"end": 77.978
+},
+{
+"text": "Teal's",
+"start": 78.298,
+"end": 78.618
+},
+{
+"text": "guy.",
+"start": 78.678,
+"end": 79.539
+},
+{
+"text": "25",
+"start": 79.579,
+"end": 79.819
+},
+{
+"text": "years",
+"start": 79.859,
+"end": 80.099
+},
+{
+"text": "after",
+"start": 80.199,
+"end": 80.399
+},
+{
+"text": "the",
+"start": 80.439,
+"end": 80.519
+},
+{
+"text": "coup,",
+"start": 80.579,
+"end": 80.839
+},
+{
+"text": "they",
+"start": 81.08,
+"end": 81.22
+},
+{
+"text": "still",
+"start": 81.32,
+"end": 81.6
+},
+{
+"text": "fight",
+"start": 81.68,
+"end": 81.88
+},
+{
+"text": "like",
+"start": 81.92,
+"end": 82.06
+},
+{
+"text": "a",
+"start": 82.1,
+"end": 82.12
+},
+{
+"text": "family",
+"start": 82.18,
+"end": 82.581
+},
+{
+"text": "and",
+"start": 82.841,
+"end": 82.921
+},
+{
+"text": "they",
+"start": 82.961,
+"end": 83.081
+},
+{
+"text": "still",
+"start": 83.161,
+"end": 83.401
+},
+{
+"text": "end",
+"start": 83.461,
+"end": 83.601
+},
+{
+"text": "up",
+"start": 83.661,
+"end": 83.781
+},
+{
+"text": "at",
+"start": 83.821,
+"end": 83.861
+},
+{
+"text": "the",
+"start": 83.901,
+"end": 84.001
+},
+{
+"text": "same",
+"start": 84.061,
+"end": 84.302
+},
+{
+"text": "table.",
+"start": 84.362,
+"end": 84.682
+}
+]

@@ -1,0 +1,23 @@
+section         from   voice     bed   gap   target gap
+hook             0.1   -27.8   -31.9   4.2    4.0
+how             11.6   -27.9   -34.0   6.1    6.0
+twist           53.6   -28.0   -33.6   5.6    5.9
+paradox         72.0   -27.3   -33.3   6.0    5.6
+cta             90.2   -27.7   -31.0   3.3    3.5
+
+full mix -27.1 LUFS, sample peak -11.0 dBFS, fore 0.251 (-12.0 dB) → master gain +13.1 dB
+  hit   0.0s drop            vol 0.025  mix max  -24.7  voice near  -28.2  (hook)
+  hit   4.6s whoosh_reverse  vol 0.014  mix max  -26.2  voice near  -29.7  (lift-out page falls (S003))
+  hit   7.2s whoosh_reverse  vol 0.020  mix max  -24.4  voice near  -26.5  (lift-out page falls (S005))
+  hit  14.8s whoosh_reverse  vol 0.016  mix max  -24.8  voice near  -28.4  (lift-out page falls (S010))
+  hit  21.2s whoosh_reverse  vol 0.017  mix max  -24.7  voice near  -27.8  (lift-out page falls (S015))
+  hit  27.5s whoosh_reverse  vol 0.016  mix max  -24.1  voice near  -28.3  (lift-out page falls (S019))
+  hit  40.2s whoosh_reverse  vol 0.017  mix max  -25.2  voice near  -28.2  (lift-out page falls (S026))
+  hit  45.4s whoosh_reverse  vol 0.016  mix max  -23.6  voice near  -28.5  (lift-out page falls (S029))
+  hit  52.3s whoosh_reverse  vol 0.018  mix max  -26.1  voice near  -27.3  (lift-out page falls (S035))
+  hit  55.1s depth_hit       vol 0.032  mix max  -22.5  voice near  -27.6  (slam back after the pivot)
+  hit  68.3s whoosh_reverse  vol 0.017  mix max  -26.1  voice near  -28.1  (lift-out page falls (S045))
+  hit  70.4s whoosh_reverse  vol 0.017  mix max  -25.0  voice near  -27.8  (lift-out page falls (S046))
+  hit  75.3s whoosh_reverse  vol 0.018  mix max  -26.4  voice near  -27.3  (lift-out page falls (S049))
+  hit  78.2s whoosh_reverse  vol 0.019  mix max  -24.8  voice near  -27.1  (lift-out page falls (S050))
+  hit  89.0s whoosh_reverse  vol 0.017  mix max  -27.9  voice near  -27.8  (lift-out page falls (S058))

@@ -1,0 +1,997 @@
+[
+ {
+  "text": "This",
+  "start": 0.01,
+  "end": 0.24
+ },
+ {
+  "text": "company's",
+  "start": 0.24,
+  "end": 0.78
+ },
+ {
+  "text": "software",
+  "start": 0.78,
+  "end": 1.27
+ },
+ {
+  "text": "reportedly",
+  "start": 1.27,
+  "end": 1.88
+ },
+ {
+  "text": "helped",
+  "start": 1.88,
+  "end": 2.24
+ },
+ {
+  "text": "locate",
+  "start": 2.24,
+  "end": 2.6
+ },
+ {
+  "text": "Osama",
+  "start": 2.6,
+  "end": 2.9
+ },
+ {
+  "text": "bin",
+  "start": 2.9,
+  "end": 3.08
+ },
+ {
+  "text": "Laden,",
+  "start": 3.08,
+  "end": 3.53
+ },
+ {
+  "text": "the",
+  "start": 3.53,
+  "end": 3.66
+ },
+ {
+  "text": "man",
+  "start": 3.66,
+  "end": 3.79
+ },
+ {
+  "text": "who",
+  "start": 3.79,
+  "end": 3.92
+ },
+ {
+  "text": "runs",
+  "start": 3.92,
+  "end": 4.12
+ },
+ {
+  "text": "it",
+  "start": 4.12,
+  "end": 4.26
+ },
+ {
+  "text": "is",
+  "start": 4.26,
+  "end": 4.37
+ },
+ {
+  "text": "now",
+  "start": 4.37,
+  "end": 4.54
+ },
+ {
+  "text": "the",
+  "start": 4.54,
+  "end": 4.71
+ },
+ {
+  "text": "richest",
+  "start": 4.71,
+  "end": 5.11
+ },
+ {
+  "text": "black",
+  "start": 5.11,
+  "end": 5.4
+ },
+ {
+  "text": "person",
+  "start": 5.4,
+  "end": 5.75
+ },
+ {
+  "text": "in",
+  "start": 5.75,
+  "end": 5.86
+ },
+ {
+  "text": "America.",
+  "start": 5.86,
+  "end": 6.48
+ },
+ {
+  "text": "Meet",
+  "start": 6.48,
+  "end": 6.88
+ },
+ {
+  "text": "Alex",
+  "start": 6.88,
+  "end": 7.24
+ },
+ {
+  "text": "Karp.",
+  "start": 7.24,
+  "end": 7.94
+ },
+ {
+  "text": "Karp's",
+  "start": 7.94,
+  "end": 8.27
+ },
+ {
+  "text": "mother",
+  "start": 8.27,
+  "end": 8.61
+ },
+ {
+  "text": "was",
+  "start": 8.61,
+  "end": 8.78
+ },
+ {
+  "text": "a",
+  "start": 8.78,
+  "end": 8.83
+ },
+ {
+  "text": "black",
+  "start": 8.83,
+  "end": 9.11
+ },
+ {
+  "text": "artist,",
+  "start": 9.11,
+  "end": 9.56
+ },
+ {
+  "text": "his",
+  "start": 9.56,
+  "end": 9.73
+ },
+ {
+  "text": "father",
+  "start": 9.73,
+  "end": 10.07
+ },
+ {
+  "text": "a",
+  "start": 10.07,
+  "end": 10.12
+ },
+ {
+  "text": "Jewish",
+  "start": 10.12,
+  "end": 10.46
+ },
+ {
+  "text": "pediatrician.",
+  "start": 10.46,
+  "end": 11.4
+ },
+ {
+  "text": "He",
+  "start": 11.4,
+  "end": 11.51
+ },
+ {
+  "text": "studied",
+  "start": 11.51,
+  "end": 11.9
+ },
+ {
+  "text": "philosophy",
+  "start": 11.9,
+  "end": 12.46
+ },
+ {
+  "text": "at",
+  "start": 12.46,
+  "end": 12.57
+ },
+ {
+  "text": "Haverford,",
+  "start": 12.57,
+  "end": 13.17
+ },
+ {
+  "text": "then",
+  "start": 13.17,
+  "end": 13.39
+ },
+ {
+  "text": "headed",
+  "start": 13.39,
+  "end": 13.72
+ },
+ {
+  "text": "to",
+  "start": 13.72,
+  "end": 13.83
+ },
+ {
+  "text": "Stanford",
+  "start": 13.83,
+  "end": 14.27
+ },
+ {
+  "text": "Law.",
+  "start": 14.27,
+  "end": 14.66
+ },
+ {
+  "text": "That's",
+  "start": 14.66,
+  "end": 14.99
+ },
+ {
+  "text": "where",
+  "start": 14.99,
+  "end": 15.27
+ },
+ {
+  "text": "he",
+  "start": 15.27,
+  "end": 15.38
+ },
+ {
+  "text": "crossed",
+  "start": 15.38,
+  "end": 15.77
+ },
+ {
+  "text": "paths",
+  "start": 15.77,
+  "end": 16.05
+ },
+ {
+  "text": "with",
+  "start": 16.05,
+  "end": 16.27
+ },
+ {
+  "text": "a",
+  "start": 16.27,
+  "end": 16.32
+ },
+ {
+  "text": "classmate",
+  "start": 16.32,
+  "end": 16.81
+ },
+ {
+  "text": "named",
+  "start": 16.81,
+  "end": 17.1
+ },
+ {
+  "text": "Peter",
+  "start": 17.1,
+  "end": 17.38
+ },
+ {
+  "text": "Thiel.",
+  "start": 17.38,
+  "end": 17.86
+ },
+ {
+  "text": "Years",
+  "start": 17.86,
+  "end": 18.13
+ },
+ {
+  "text": "later,",
+  "start": 18.13,
+  "end": 18.5
+ },
+ {
+  "text": "Thiel",
+  "start": 18.5,
+  "end": 18.77
+ },
+ {
+  "text": "had",
+  "start": 18.77,
+  "end": 18.93
+ },
+ {
+  "text": "built",
+  "start": 18.93,
+  "end": 19.2
+ },
+ {
+  "text": "PayPal",
+  "start": 19.2,
+  "end": 19.52
+ },
+ {
+  "text": "into",
+  "start": 19.52,
+  "end": 19.73
+ },
+ {
+  "text": "a",
+  "start": 19.73,
+  "end": 19.78
+ },
+ {
+  "text": "public",
+  "start": 19.78,
+  "end": 20.1
+ },
+ {
+  "text": "company,",
+  "start": 20.1,
+  "end": 20.57
+ },
+ {
+  "text": "partly",
+  "start": 20.57,
+  "end": 20.89
+ },
+ {
+  "text": "by",
+  "start": 20.89,
+  "end": 20.99
+ },
+ {
+  "text": "using",
+  "start": 20.99,
+  "end": 21.28
+ },
+ {
+  "text": "algorithms",
+  "start": 21.28,
+  "end": 21.86
+ },
+ {
+  "text": "to",
+  "start": 21.86,
+  "end": 21.99
+ },
+ {
+  "text": "catch",
+  "start": 21.99,
+  "end": 22.32
+ },
+ {
+  "text": "fraud.",
+  "start": 22.32,
+  "end": 22.86
+ },
+ {
+  "text": "He",
+  "start": 22.86,
+  "end": 22.97
+ },
+ {
+  "text": "brought",
+  "start": 22.97,
+  "end": 23.36
+ },
+ {
+  "text": "Karp",
+  "start": 23.36,
+  "end": 23.57
+ },
+ {
+  "text": "a",
+  "start": 23.57,
+  "end": 23.62
+ },
+ {
+  "text": "bold",
+  "start": 23.62,
+  "end": 23.84
+ },
+ {
+  "text": "question.",
+  "start": 23.84,
+  "end": 24.5
+ },
+ {
+  "text": "Could",
+  "start": 24.5,
+  "end": 24.77
+ },
+ {
+  "text": "the",
+  "start": 24.77,
+  "end": 24.93
+ },
+ {
+  "text": "same",
+  "start": 24.93,
+  "end": 25.14
+ },
+ {
+  "text": "approach",
+  "start": 25.14,
+  "end": 25.57
+ },
+ {
+  "text": "catch",
+  "start": 25.57,
+  "end": 25.84
+ },
+ {
+  "text": "terrorists?",
+  "start": 25.84,
+  "end": 26.58
+ },
+ {
+  "text": "In",
+  "start": 26.58,
+  "end": 26.69
+ },
+ {
+  "text": "2003,",
+  "start": 26.69,
+  "end": 27.5
+ },
+ {
+  "text": "they",
+  "start": 27.5,
+  "end": 27.73
+ },
+ {
+  "text": "launched",
+  "start": 27.73,
+  "end": 28.19
+ },
+ {
+  "text": "Palantir.",
+  "start": 28.19,
+  "end": 28.86
+ },
+ {
+  "text": "The",
+  "start": 28.87,
+  "end": 29.05
+ },
+ {
+  "text": "first",
+  "start": 29.05,
+  "end": 29.37
+ },
+ {
+  "text": "two",
+  "start": 29.37,
+  "end": 29.56
+ },
+ {
+  "text": "million",
+  "start": 29.56,
+  "end": 30.01
+ },
+ {
+  "text": "dollars",
+  "start": 30.01,
+  "end": 30.46
+ },
+ {
+  "text": "came",
+  "start": 30.46,
+  "end": 30.72
+ },
+ {
+  "text": "from",
+  "start": 30.72,
+  "end": 30.98
+ },
+ {
+  "text": "in",
+  "start": 30.98,
+  "end": 31.11
+ },
+ {
+  "text": "Q-Tel,",
+  "start": 31.11,
+  "end": 31.55
+ },
+ {
+  "text": "the",
+  "start": 31.55,
+  "end": 31.74
+ },
+ {
+  "text": "CIA's",
+  "start": 31.74,
+  "end": 32.06
+ },
+ {
+  "text": "own",
+  "start": 32.06,
+  "end": 32.25
+ },
+ {
+  "text": "venture",
+  "start": 32.25,
+  "end": 32.7
+ },
+ {
+  "text": "fund.",
+  "start": 32.7,
+  "end": 33.26
+ },
+ {
+  "text": "Soon,",
+  "start": 33.26,
+  "end": 33.66
+ },
+ {
+  "text": "the",
+  "start": 33.66,
+  "end": 33.86
+ },
+ {
+  "text": "FBI",
+  "start": 33.86,
+  "end": 34.06
+ },
+ {
+  "text": "and",
+  "start": 34.06,
+  "end": 34.26
+ },
+ {
+  "text": "the",
+  "start": 34.26,
+  "end": 34.46
+ },
+ {
+  "text": "Pentagon",
+  "start": 34.46,
+  "end": 35
+ },
+ {
+  "text": "signed",
+  "start": 35,
+  "end": 35.4
+ },
+ {
+  "text": "on.",
+  "start": 35.4,
+  "end": 35.78
+ },
+ {
+  "text": "For",
+  "start": 35.78,
+  "end": 35.93
+ },
+ {
+  "text": "years,",
+  "start": 35.93,
+  "end": 36.29
+ },
+ {
+  "text": "the",
+  "start": 36.29,
+  "end": 36.44
+ },
+ {
+  "text": "company",
+  "start": 36.44,
+  "end": 36.81
+ },
+ {
+  "text": "worked",
+  "start": 36.81,
+  "end": 37.12
+ },
+ {
+  "text": "in",
+  "start": 37.12,
+  "end": 37.22
+ },
+ {
+  "text": "the",
+  "start": 37.22,
+  "end": 37.37
+ },
+ {
+  "text": "shadows,",
+  "start": 37.37,
+  "end": 37.84
+ },
+ {
+  "text": "powering",
+  "start": 37.84,
+  "end": 38.26
+ },
+ {
+  "text": "battlefield",
+  "start": 38.26,
+  "end": 38.84
+ },
+ {
+  "text": "intelligence",
+  "start": 38.84,
+  "end": 39.47
+ },
+ {
+  "text": "for",
+  "start": 39.47,
+  "end": 39.62
+ },
+ {
+  "text": "the",
+  "start": 39.62,
+  "end": 39.86
+ },
+ {
+  "text": "U.S.",
+  "start": 39.86,
+  "end": 40.36
+ },
+ {
+  "text": "Army",
+  "start": 40.36,
+  "end": 40.58
+ },
+ {
+  "text": "and",
+  "start": 40.58,
+  "end": 40.74
+ },
+ {
+  "text": "data",
+  "start": 40.74,
+  "end": 40.96
+ },
+ {
+  "text": "tools",
+  "start": 40.96,
+  "end": 41.23
+ },
+ {
+  "text": "for",
+  "start": 41.23,
+  "end": 41.39
+ },
+ {
+  "text": "immigration",
+  "start": 41.39,
+  "end": 41.99
+ },
+ {
+  "text": "enforcement.",
+  "start": 41.99,
+  "end": 42.82
+ },
+ {
+  "text": "In",
+  "start": 42.82,
+  "end": 42.95
+ },
+ {
+  "text": "2020,",
+  "start": 42.95,
+  "end": 43.84
+ },
+ {
+  "text": "it",
+  "start": 43.84,
+  "end": 43.97
+ },
+ {
+  "text": "finally",
+  "start": 43.97,
+  "end": 44.42
+ },
+ {
+  "text": "went",
+  "start": 44.42,
+  "end": 44.68
+ },
+ {
+  "text": "public,",
+  "start": 44.68,
+  "end": 45.19
+ },
+ {
+  "text": "valued",
+  "start": 45.19,
+  "end": 45.58
+ },
+ {
+  "text": "at",
+  "start": 45.58,
+  "end": 45.71
+ },
+ {
+  "text": "around",
+  "start": 45.71,
+  "end": 46.1
+ },
+ {
+  "text": "$15",
+  "start": 46.1,
+  "end": 46.54
+ },
+ {
+  "text": "billion.",
+  "start": 46.54,
+  "end": 47.24
+ },
+ {
+  "text": "Then",
+  "start": 47.24,
+  "end": 47.5
+ },
+ {
+  "text": "came",
+  "start": 47.5,
+  "end": 47.76
+ },
+ {
+  "text": "the",
+  "start": 47.76,
+  "end": 47.96
+ },
+ {
+  "text": "AI",
+  "start": 47.96,
+  "end": 48.09
+ },
+ {
+  "text": "boom.",
+  "start": 48.09,
+  "end": 48.58
+ },
+ {
+  "text": "Palantir",
+  "start": 48.58,
+  "end": 49.14
+ },
+ {
+  "text": "launched",
+  "start": 49.14,
+  "end": 49.7
+ },
+ {
+  "text": "AIP,",
+  "start": 49.7,
+  "end": 50.05
+ },
+ {
+  "text": "letting",
+  "start": 50.05,
+  "end": 50.54
+ },
+ {
+  "text": "militaries",
+  "start": 50.54,
+  "end": 51.24
+ },
+ {
+  "text": "run",
+  "start": 51.24,
+  "end": 51.45
+ },
+ {
+  "text": "AI",
+  "start": 51.45,
+  "end": 51.59
+ },
+ {
+  "text": "models",
+  "start": 51.59,
+  "end": 52.01
+ },
+ {
+  "text": "on",
+  "start": 52.01,
+  "end": 52.15
+ },
+ {
+  "text": "their",
+  "start": 52.15,
+  "end": 52.5
+ },
+ {
+  "text": "own",
+  "start": 52.5,
+  "end": 52.71
+ },
+ {
+  "text": "classified",
+  "start": 52.71,
+  "end": 53.41
+ },
+ {
+  "text": "data.",
+  "start": 53.41,
+  "end": 53.94
+ },
+ {
+  "text": "In",
+  "start": 53.94,
+  "end": 54.08
+ },
+ {
+  "text": "2024,",
+  "start": 54.08,
+  "end": 55.1
+ },
+ {
+  "text": "revenue",
+  "start": 55.1,
+  "end": 55.61
+ },
+ {
+  "text": "hit",
+  "start": 55.61,
+  "end": 55.83
+ },
+ {
+  "text": "$2.9",
+  "start": 55.83,
+  "end": 56.56
+ },
+ {
+  "text": "billion.",
+  "start": 56.56,
+  "end": 57.34
+ },
+ {
+  "text": "Today,",
+  "start": 57.35,
+  "end": 57.86
+ },
+ {
+  "text": "Palantir",
+  "start": 57.86,
+  "end": 58.45
+ },
+ {
+  "text": "is",
+  "start": 58.45,
+  "end": 58.6
+ },
+ {
+  "text": "worth",
+  "start": 58.6,
+  "end": 58.97
+ },
+ {
+  "text": "more",
+  "start": 58.97,
+  "end": 59.27
+ },
+ {
+  "text": "than",
+  "start": 59.27,
+  "end": 59.57
+ },
+ {
+  "text": "$380",
+  "start": 59.57,
+  "end": 60.32
+ },
+ {
+  "text": "billion,",
+  "start": 60.32,
+  "end": 61
+ },
+ {
+  "text": "and",
+  "start": 61,
+  "end": 61.22
+ },
+ {
+  "text": "Karp's",
+  "start": 61.22,
+  "end": 61.66
+ },
+ {
+  "text": "stake,",
+  "start": 61.66,
+  "end": 62.18
+ },
+ {
+  "text": "roughly",
+  "start": 62.18,
+  "end": 62.71
+ },
+ {
+  "text": "$18.8",
+  "start": 62.71,
+  "end": 63.78
+ },
+ {
+  "text": "billion.",
+  "start": 63.78,
+  "end": 64.62
+ },
+ {
+  "text": "The",
+  "start": 64.62,
+  "end": 64.79
+ },
+ {
+  "text": "philosophy",
+  "start": 64.79,
+  "end": 65.37
+ },
+ {
+  "text": "student",
+  "start": 65.37,
+  "end": 65.78
+ },
+ {
+  "text": "who",
+  "start": 65.78,
+  "end": 65.95
+ },
+ {
+  "text": "once",
+  "start": 65.95,
+  "end": 66.18
+ },
+ {
+  "text": "debated",
+  "start": 66.18,
+  "end": 66.59
+ },
+ {
+  "text": "ideas",
+  "start": 66.59,
+  "end": 66.88
+ },
+ {
+  "text": "at",
+  "start": 66.88,
+  "end": 66.99
+ },
+ {
+  "text": "Stanford",
+  "start": 66.99,
+  "end": 67.45
+ },
+ {
+  "text": "now",
+  "start": 67.45,
+  "end": 67.62
+ },
+ {
+  "text": "runs",
+  "start": 67.62,
+  "end": 67.86
+ },
+ {
+  "text": "America's",
+  "start": 67.86,
+  "end": 68.37
+ },
+ {
+  "text": "most",
+  "start": 68.37,
+  "end": 68.6
+ },
+ {
+  "text": "powerful",
+  "start": 68.6,
+  "end": 69.14
+ },
+ {
+  "text": "data",
+  "start": 69.14,
+  "end": 69.38
+ },
+ {
+  "text": "company.",
+  "start": 69.38,
+  "end": 69.98
+ }
+]

@@ -1,0 +1,9 @@
+words 296 · speech 97.3 s · 3.04 words/s (edo 2.7–3.1; the two biggest 3.02 / 3.12)
+longest gaps: 0.48s after 'first' @83.5, 0.48s after 'wallets.' @19.8, 0.46s after 'test,' @91.9, 0.46s after 'skills.' @77.6, 0.44s after 'about' @70.6
+gaps over 0.5 s: 0 (edo: a few, at the pivot slate or before the CTA)
+hook gaps over 0.35 s: [(0.42, 'Binance.'), (0.4, 'minutes.'), (0.36, 'week,')] (edo hook is gap-free)
+script words re-timed by interpolation: 2 ['dollars', 'dollars']
+said differently: [('twenty', '20'), ('ten', '10'), ('eleven.', '11.'), ('broke into', 'broken'), ('fifty dollars', '$50')]
+in script but not heard: ['dollars', 'dollars']
+heard but not in script: []
+→ CHECK

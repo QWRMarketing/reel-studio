@@ -1,0 +1,8 @@
+section         from   voice     bed   gap   target gap
+hook             0.2   -27.0   -31.3   4.3    4.0
+reveal           7.1   -25.9   -31.9   6.0    5.5
+
+full mix -25.4 LUFS, sample peak -12.6 dBFS, fore 0.251 (-12.0 dB) → master gain +11.4 dB
+  hit   0.0s drop            vol 0.029  mix max  -25.1  voice near  -26.6  (hook)
+  hit   4.9s whoosh_reverse  vol 0.018  mix max  -23.9  voice near  -27.2  (lift-out page falls (S013))
+  hit  11.0s thud            vol 0.040  mix max  -24.4  voice near  -26.3  ($14810 lands)

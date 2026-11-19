@@ -1,0 +1,19 @@
+lint SCRIPT.md · mode investigation · 22 lines
+PASS 290 words ≈ 98 s at 2.95 w/s (edo investigation: 190–340 words, 64–112 s)
+PASS median sentence 14 words (edo 9–21)
+PASS sentences over 30 words: none
+PASS has a [hook] line
+PASS has a [pivot] line
+PASS has a [cta] line
+PASS first hook sentence 9 words (≤ 22): Your next phone costs more because of three companies.
+PASS hook block has a two-clause contrast (X, and/but Y)
+PASS hook block ≈ 7.1 s (edo hooks 3–8 s)
+PASS pivot line 9 words (3–7 is the edo norm): This time, nobody had to pick up the phone.
+PASS first pivot at 36% of the words (edo 25–60 %)
+PASS close hands the viewer an action or a two-sided question: Send this to whoever just paid $450 for 32 gigs of RAM.
+PASS 16/22 sentences carry a number, year or name (73%, edo ≥ 60 %)
+PASS lines with numbers/years but no {F#} fact id: none
+PASS banned phrases: none
+PASS personal layer: 'you' ×5, 'I/my' ×1 (Nov hits use one or both)
+→ 0 FAIL, 0 WARN
+wrote reels/ai-bubble/02-script\beats.json (22 beats)

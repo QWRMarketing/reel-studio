@@ -1,0 +1,148 @@
+{
+ "url": "https://www.koreajoongangdaily.com/business/korean-market-hit-by-black-friday-as-kospi-plunges-below-5000-after-us-midterms/12959264",
+ "final_url": "https://www.koreajoongangdaily.com/business/korean-market-hit-by-black-friday-as-kospi-plunges-below-5000-after-us-midterms/12959264",
+ "boxes": [
+  {
+   "phrase": "Micron Technology dropped 17.46 percent",
+   "x": 686,
+   "y": 530,
+   "w": 219,
+   "h": 20
+  },
+  {
+   "phrase": "Micron Technology dropped 17.46 percent",
+   "x": 131,
+   "y": 557,
+   "w": 99,
+   "h": 20
+  }
+ ],
+ "quotes": [
+  {
+   "phrase": "Micron Technology dropped 17.46 percent",
+   "exact": "Micron Technology dropped 17.46 percent",
+   "sentence": "Shares of Sandisk plunged 22.26 percent, Micron Technology dropped 17.46 percent and SK hynix's American depositary receipts fell 13."
+  }
+ ],
+ "taken": "2026-11-06 13:00",
+ "source": {
+  "site": "koreajoongangdaily",
+  "title": "Korean market hit by 'Black Friday' as Kospi plunges below 5,000 after U.S. midterms",
+  "published": "2026-11-06T02:52:57.000Z",
+  "author": "News Team"
+ },
+ "lines": [
+  {
+   "x": 131,
+   "y": 182,
+   "w": 747,
+   "h": 16,
+   "size": 14,
+   "weight": "400"
+  },
+  {
+   "x": 131,
+   "y": 206,
+   "w": 721,
+   "h": 16,
+   "size": 14,
+   "weight": "400"
+  },
+  {
+   "x": 131,
+   "y": 230,
+   "w": 216,
+   "h": 16,
+   "size": 14,
+   "weight": "400"
+  },
+  {
+   "x": 355,
+   "y": 230,
+   "w": 45,
+   "h": 16,
+   "size": 14,
+   "weight": "400"
+  },
+  {
+   "x": 131,
+   "y": 269,
+   "w": 780,
+   "h": 20,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 131,
+   "y": 296,
+   "w": 744,
+   "h": 20,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 131,
+   "y": 323,
+   "w": 769,
+   "h": 20,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 131,
+   "y": 350,
+   "w": 183,
+   "h": 20,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 131,
+   "y": 392,
+   "w": 663,
+   "h": 20,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 131,
+   "y": 434,
+   "w": 750,
+   "h": 20,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 131,
+   "y": 461,
+   "w": 437,
+   "h": 20,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 131,
+   "y": 502,
+   "w": 714,
+   "h": 20,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 131,
+   "y": 530,
+   "w": 773,
+   "h": 20,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 131,
+   "y": 557,
+   "w": 572,
+   "h": 20,
+   "size": 16,
+   "weight": "400"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+[
+ {
+  "t": 0.0833,
+  "frame": 2,
+  "type": "enter",
+  "label": "#lab"
+ },
+ {
+  "t": 0.9167,
+  "frame": 22,
+  "type": "enter",
+  "label": "#val"
+ },
+ {
+  "t": 0.9583,
+  "frame": 23,
+  "type": "count",
+  "label": "start 0"
+ },
+ {
+  "t": 1.375,
+  "frame": 33,
+  "type": "count",
+  "label": "land 1"
+ }
+]

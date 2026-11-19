@@ -1,0 +1,11 @@
+{
+ "mode": "investigation",
+ "shots": 76,
+ "seconds": 97.07,
+ "cuts_per_min": 46.4,
+ "median_shot": 1.1,
+ "under_1s": 0.45,
+ "cv": 0.63,
+ "longest": 4.33,
+ "missing_assets": 0
+}

@@ -1,0 +1,62 @@
+[
+ {
+  "t": 0,
+  "frame": 0,
+  "type": "enter",
+  "label": "#t0"
+ },
+ {
+  "t": 0,
+  "frame": 0,
+  "type": "hide",
+  "label": "#t1"
+ },
+ {
+  "t": 0.0417,
+  "frame": 1,
+  "type": "count",
+  "label": "start 0"
+ },
+ {
+  "t": 0.7917,
+  "frame": 19,
+  "type": "count",
+  "label": "land 41"
+ },
+ {
+  "t": 2,
+  "frame": 48,
+  "type": "enter",
+  "label": "#t1"
+ },
+ {
+  "t": 2,
+  "frame": 48,
+  "type": "show",
+  "label": "#t1"
+ },
+ {
+  "t": 2.25,
+  "frame": 54,
+  "type": "snap",
+  "label": "bar launches"
+ },
+ {
+  "t": 2.9167,
+  "frame": 70,
+  "type": "count",
+  "label": "start 0"
+ },
+ {
+  "t": 3.8333,
+  "frame": 92,
+  "type": "count",
+  "label": "land 17"
+ },
+ {
+  "t": 3.8333,
+  "frame": 92,
+  "type": "count",
+  "label": "$17B"
+ }
+]

@@ -1,0 +1,1097 @@
+{
+ "about": "Motion kit for the docu-reel motion styles (templates/motion_styles.json). Human-made or code-made only, no AI-generated assets. Lives outside public/ (Remotion copies public/ into every render); node tools/motion-kit.mjs use <slug> --style <id> copies what a project needs into public/projects/<slug>/kit/.",
+ "built": "2026-10-23",
+ "sources": {
+  "textures": "ambientCG (CC0 1.0), 1K colour maps of photographed materials",
+  "procedural": "tools/motion-kit-build.py (seeded, deterministic)",
+  "icons": "Lucide 1.53.0 (ISC) — lucide-static from npm",
+  "sfx": "Artlist SFX catalogue via the official Artlist MCP, downloaded as WAV under the user's plan, transcoded 96 → 48 kHz / 24-bit",
+  "on_demand": {
+   "logo": "Simple Icons 16.34.0 (CC0 SVG data; logos are trademarks of their owners — editorial use) via cdn.jsdelivr.net/npm/simple-icons@16.34.0/icons/<slug>.svg",
+   "flag": "flag-icons 7.5.0 (MIT) via cdn.jsdelivr.net/npm/flag-icons@7.5.0/flags/4x3/<cc>.svg"
+  }
+ },
+ "assets": {
+  "paper-white": {
+   "file": "textures/paper001.jpg",
+   "kind": "texture",
+   "what": "clean white paper (whiteboard, recipe card, write-on)",
+   "licence": "CC0 1.0 (ambientCG, photographed scan)",
+   "source": "https://ambientcg.com/a/Paper001",
+   "tags": [
+    "paper",
+    "white"
+   ]
+  },
+  "paper-creased": {
+   "file": "textures/paper003.jpg",
+   "kind": "texture",
+   "what": "creased white paper (case file, receipt, document)",
+   "licence": "CC0 1.0 (ambientCG, photographed scan)",
+   "source": "https://ambientcg.com/a/Paper003",
+   "tags": [
+    "paper",
+    "document"
+   ]
+  },
+  "paper-kraft": {
+   "file": "textures/paper006.jpg",
+   "kind": "texture",
+   "what": "brown kraft paper (parchment base, chronicle, map, plate)",
+   "licence": "CC0 1.0 (ambientCG, photographed scan)",
+   "source": "https://ambientcg.com/a/Paper006",
+   "tags": [
+    "paper",
+    "kraft",
+    "parchment"
+   ]
+  },
+  "cardboard-torn": {
+   "file": "textures/cardboard001.jpg",
+   "kind": "texture",
+   "what": "torn corrugated cardboard (collage, paper craft)",
+   "licence": "CC0 1.0 (ambientCG, photographed scan)",
+   "source": "https://ambientcg.com/a/Cardboard001",
+   "tags": [
+    "cardboard",
+    "collage"
+   ]
+  },
+  "cardboard-clean": {
+   "file": "textures/cardboard002.jpg",
+   "kind": "texture",
+   "what": "clean brown cardboard (stage flats, poster backing)",
+   "licence": "CC0 1.0 (ambientCG, photographed scan)",
+   "source": "https://ambientcg.com/a/Cardboard002",
+   "tags": [
+    "cardboard"
+   ]
+  },
+  "plaster-rough": {
+   "file": "textures/plaster002.jpg",
+   "kind": "texture",
+   "what": "rough white plaster (tile floor, gallery wall)",
+   "licence": "CC0 1.0 (ambientCG, photographed scan)",
+   "source": "https://ambientcg.com/a/Plaster002",
+   "tags": [
+    "plaster",
+    "wall"
+   ]
+  },
+  "concrete-light": {
+   "file": "textures/concrete034.jpg",
+   "kind": "texture",
+   "what": "light smooth concrete (stone interior, stage floor)",
+   "licence": "CC0 1.0 (ambientCG, photographed scan)",
+   "source": "https://ambientcg.com/a/Concrete034",
+   "tags": [
+    "concrete",
+    "stone"
+   ]
+  },
+  "wood-grain": {
+   "file": "textures/wood049.jpg",
+   "kind": "texture",
+   "what": "furniture wood grain (marble board, desk, dominoes)",
+   "licence": "CC0 1.0 (ambientCG, photographed scan)",
+   "source": "https://ambientcg.com/a/Wood049",
+   "tags": [
+    "wood"
+   ]
+  },
+  "gold-metal": {
+   "file": "textures/metal048a.jpg",
+   "kind": "texture",
+   "what": "clean gold metal (coin, mosaic seams, brass)",
+   "licence": "CC0 1.0 (ambientCG, photographed scan)",
+   "source": "https://ambientcg.com/a/Metal048A",
+   "tags": [
+    "metal",
+    "gold"
+   ]
+  },
+  "fabric-red": {
+   "file": "textures/fabric085.jpg",
+   "kind": "texture",
+   "what": "red woven fabric (theatre curtains, cinema seats)",
+   "licence": "CC0 1.0 (ambientCG, photographed scan)",
+   "source": "https://ambientcg.com/a/Fabric085",
+   "tags": [
+    "fabric",
+    "curtain"
+   ]
+  },
+  "halftone-coarse": {
+   "file": "textures/halftone-coarse.png",
+   "kind": "texture",
+   "what": "45° halftone dot screen, coarse (xerox) — alpha mask, tint in the shot",
+   "licence": "made in code by tools/motion-kit-build.py (no licence needed)",
+   "tags": [
+    "halftone",
+    "print"
+   ]
+  },
+  "halftone-fine": {
+   "file": "textures/halftone-fine.png",
+   "kind": "texture",
+   "what": "45° halftone dot screen, fine (print) — alpha mask",
+   "licence": "made in code by tools/motion-kit-build.py (no licence needed)",
+   "tags": [
+    "halftone",
+    "print"
+   ]
+  },
+  "screentone": {
+   "file": "textures/screentone.png",
+   "kind": "texture",
+   "what": "manga screentone dots — alpha mask",
+   "licence": "made in code by tools/motion-kit-build.py (no licence needed)",
+   "tags": [
+    "manga",
+    "print"
+   ]
+  },
+  "riso-grain": {
+   "file": "textures/riso-grain.png",
+   "kind": "texture",
+   "what": "risograph ink speckle — alpha mask, multiply per ink",
+   "licence": "made in code by tools/motion-kit-build.py (no licence needed)",
+   "tags": [
+    "riso",
+    "print"
+   ]
+  },
+  "film-grain": {
+   "file": "textures/film-grain-0.png",
+   "kind": "texture",
+   "what": "4 tileable film-grain frames (film-grain-0…3), overlay/soft-light, cycle per frame",
+   "licence": "made in code by tools/motion-kit-build.py (no licence needed)",
+   "tags": [
+    "grain",
+    "film"
+   ]
+  },
+  "scanlines": {
+   "file": "textures/scanlines.png",
+   "kind": "texture",
+   "what": "CRT / hologram scan lines (1 px every 3) — alpha mask",
+   "licence": "made in code by tools/motion-kit-build.py (no licence needed)",
+   "tags": [
+    "crt",
+    "hologram"
+   ]
+  },
+  "paper-grid": {
+   "file": "textures/paper-grid.png",
+   "kind": "texture",
+   "what": "blue drafting grid, 60 px cells, every 5th stronger",
+   "licence": "made in code by tools/motion-kit-build.py (no licence needed)",
+   "tags": [
+    "grid",
+    "drafting"
+   ]
+  },
+  "blueprint-grid": {
+   "file": "textures/blueprint-grid.png",
+   "kind": "texture",
+   "what": "white blueprint grid, 60 px cells",
+   "licence": "made in code by tools/motion-kit-build.py (no licence needed)",
+   "tags": [
+    "grid",
+    "blueprint"
+   ]
+  },
+  "vignette": {
+   "file": "overlays/vignette.png",
+   "kind": "overlay",
+   "what": "1920×1080 soft vignette",
+   "licence": "made in code by tools/motion-kit-build.py (no licence needed)",
+   "tags": [
+    "vignette"
+   ]
+  },
+  "crt-mask": {
+   "file": "overlays/crt-mask.png",
+   "kind": "overlay",
+   "what": "1920×1080 rounded CRT screen mask with inner shadow",
+   "licence": "made in code by tools/motion-kit-build.py (no licence needed)",
+   "tags": [
+    "crt",
+    "tv"
+   ]
+  },
+  "vhs-tracking": {
+   "file": "overlays/vhs-tracking.png",
+   "kind": "overlay",
+   "what": "VHS tracking-noise band to roll down the frame on rewinds",
+   "licence": "made in code by tools/motion-kit-build.py (no licence needed)",
+   "tags": [
+    "vhs"
+   ]
+  },
+  "sunburst": {
+   "file": "overlays/sunburst.svg",
+   "kind": "overlay",
+   "what": "32-ray op-art sunburst (currentColor), rotate continuously",
+   "licence": "made in code by tools/motion-kit-build.py (no licence needed)",
+   "tags": [
+    "poster"
+   ]
+  },
+  "seal-stamp": {
+   "file": "overlays/seal-stamp.svg",
+   "kind": "overlay",
+   "what": "square seal / stamp with {TEXT} (currentColor)",
+   "licence": "made in code by tools/motion-kit-build.py (no licence needed)",
+   "tags": [
+    "stamp",
+    "seal"
+   ]
+  },
+  "tape-label": {
+   "file": "overlays/tape-label.svg",
+   "kind": "overlay",
+   "what": "embossed typewriter-tape (Dymo-style) label with {TEXT}",
+   "licence": "made in code by tools/motion-kit-build.py (no licence needed)",
+   "tags": [
+    "label"
+   ]
+  },
+  "ruler": {
+   "file": "overlays/ruler-vertical.svg",
+   "kind": "overlay",
+   "what": "vertical scale ruler, 100 ticks (currentColor)",
+   "licence": "made in code by tools/motion-kit-build.py (no licence needed)",
+   "tags": [
+    "ruler",
+    "scale"
+   ]
+  },
+  "iris": {
+   "file": "overlays/iris-6.svg",
+   "kind": "overlay",
+   "what": "six-blade iris (currentColor) for iris open/close",
+   "licence": "made in code by tools/motion-kit-build.py (no licence needed)",
+   "tags": [
+    "iris",
+    "camera"
+   ]
+  },
+  "rec-hud": {
+   "file": "overlays/rec-hud.svg",
+   "kind": "overlay",
+   "what": "camcorder REC frame: dot, corners, battery, {TEXT} timecode",
+   "licence": "made in code by tools/motion-kit-build.py (no licence needed)",
+   "tags": [
+    "vhs",
+    "camcorder"
+   ]
+  },
+  "registration": {
+   "file": "overlays/registration-marks.svg",
+   "kind": "overlay",
+   "what": "print registration marks in the four corners",
+   "licence": "made in code by tools/motion-kit-build.py (no licence needed)",
+   "tags": [
+    "print",
+    "riso"
+   ]
+  },
+  "icons": {
+   "file": "icons/",
+   "kind": "icon-set",
+   "what": "Lucide 1.53.0: 2,133 hand-drawn line icons (stroke = currentColor); search with node tools/motion-kit.mjs icon <word>",
+   "licence": "ISC (Lucide; keep icons/LICENSE-lucide.txt)",
+   "source": "https://lucide.dev (lucide-static@1.53.0)",
+   "tags": [
+    "icons"
+   ]
+  },
+  "sfx-typewriter-fast": {
+   "file": "sfx/typewriter-fast.wav",
+   "kind": "sfx",
+   "what": "Antique Typewriter - Fast Typing, Typewriter — 344 Audio (22.2 s, 48 kHz): long typing bed: dossiers, labels, typed captions",
+   "licence": "Artlist SFX licence under the user's plan (use inside larger projects, not standalone; credit not required)",
+   "source": "https://artlist.io/sfx/track/antique-typewriter---fast-typing-typewriter/84516",
+   "title": "Antique Typewriter - Fast Typing, Typewriter",
+   "artist": "344 Audio",
+   "duration_s": 22.21,
+   "use": "long typing bed: dossiers, labels, typed captions"
+  },
+  "sfx-typewriter-short": {
+   "file": "sfx/typewriter-short.wav",
+   "kind": "sfx",
+   "what": "Old School Typewriters - Typing 2 — Effectsworks (1.7 s, 48 kHz): short typing burst: one label or one line",
+   "licence": "Artlist SFX licence under the user's plan (use inside larger projects, not standalone; credit not required)",
+   "source": "https://artlist.io/sfx/track/old-school-typewriters---typing-2/113660",
+   "title": "Old School Typewriters - Typing 2",
+   "artist": "Effectsworks",
+   "duration_s": 1.73,
+   "use": "short typing burst: one label or one line"
+  },
+  "sfx-stamp-rubber": {
+   "file": "sfx/stamp-rubber.wav",
+   "kind": "sfx",
+   "what": "Bureaucracy - Rubber Stamp — Cyberwave Orchestra (0.9 s, 48 kHz): stamp / seal landing",
+   "licence": "Artlist SFX licence under the user's plan (use inside larger projects, not standalone; credit not required)",
+   "source": "https://artlist.io/sfx/track/bureaucracy---rubber-stamp/118168",
+   "title": "Bureaucracy - Rubber Stamp",
+   "artist": "Cyberwave Orchestra",
+   "duration_s": 0.87,
+   "use": "stamp / seal landing"
+  },
+  "sfx-shutter-chunky": {
+   "file": "sfx/shutter-chunky.wav",
+   "kind": "sfx",
+   "what": "Cameraman - Chunky Camera Shutter — Soundkrampf (0.8 s, 48 kHz): a face/clip landing, filmstrip stamp, iris snap",
+   "licence": "Artlist SFX licence under the user's plan (use inside larger projects, not standalone; credit not required)",
+   "source": "https://artlist.io/sfx/track/cameraman---chunky-camera-shutter-/130786",
+   "title": "Cameraman - Chunky Camera Shutter",
+   "artist": "Soundkrampf",
+   "duration_s": 0.8,
+   "use": "a face/clip landing, filmstrip stamp, iris snap"
+  },
+  "sfx-projector-old": {
+   "file": "sfx/projector-old.wav",
+   "kind": "sfx",
+   "what": "Vintage Elements - Old Movie Projector — Dauzkobza (38.0 s, 48 kHz): archival film bed (loop)",
+   "licence": "Artlist SFX licence under the user's plan (use inside larger projects, not standalone; credit not required)",
+   "source": "https://artlist.io/sfx/track/vintage-elements---old-movie-projector/60815",
+   "title": "Vintage Elements - Old Movie Projector",
+   "artist": "Dauzkobza",
+   "duration_s": 38,
+   "use": "archival film bed (loop)"
+  },
+  "sfx-tv-on-vintage": {
+   "file": "sfx/tv-on-vintage.wav",
+   "kind": "sfx",
+   "what": "ANLG - Vintage TV, Turning On, Pressing Button — Soundkrampf (9.2 s, 48 kHz): CRT power-on, scope",
+   "licence": "Artlist SFX licence under the user's plan (use inside larger projects, not standalone; credit not required)",
+   "source": "https://artlist.io/sfx/track/anlg---vintage-tv-turning-on-pressing-button/101782",
+   "title": "ANLG - Vintage TV, Turning On, Pressing Button",
+   "artist": "Soundkrampf",
+   "duration_s": 9.16,
+   "use": "CRT power-on, scope"
+  },
+  "sfx-vhs-rewind": {
+   "file": "sfx/vhs-rewind.wav",
+   "kind": "sfx",
+   "what": "Retro Players - VHS Video Machine, Tape Rewind — Ferreira the Sound Guy (16.8 s, 48 kHz): tape rewind / scrub",
+   "licence": "Artlist SFX licence under the user's plan (use inside larger projects, not standalone; credit not required)",
+   "source": "https://artlist.io/sfx/track/retro-players---vhs-video-machine-tape-rewind-/100900",
+   "title": "Retro Players - VHS Video Machine, Tape Rewind",
+   "artist": "Ferreira the Sound Guy",
+   "duration_s": 16.76,
+   "use": "tape rewind / scrub"
+  },
+  "sfx-clock-tick": {
+   "file": "sfx/clock-tick.wav",
+   "kind": "sfx",
+   "what": "Analog wall clock, ticking, seconds — DB studios (48.6 s, 48 kHz): real-time clock bed (1 tick/s)",
+   "licence": "Artlist SFX licence under the user's plan (use inside larger projects, not standalone; credit not required)",
+   "source": "https://artlist.io/sfx/track/analog-wall-clock-ticking-seconds/27929",
+   "title": "Analog wall clock, ticking, seconds",
+   "artist": "DB studios",
+   "duration_s": 48.59,
+   "use": "real-time clock bed (1 tick/s)"
+  },
+  "sfx-marble-glass": {
+   "file": "sfx/marble-glass.wav",
+   "kind": "sfx",
+   "what": "Marbles - Single Marble, Spinning in Glass Bowl — RZ Post (8.2 s, 48 kHz): marble rolls and clinks",
+   "licence": "Artlist SFX licence under the user's plan (use inside larger projects, not standalone; credit not required)",
+   "source": "https://artlist.io/sfx/track/marbles---single-marble-spinning-in-glass-bowl/125377",
+   "title": "Marbles - Single Marble, Spinning in Glass Bowl",
+   "artist": "RZ Post",
+   "duration_s": 8.16,
+   "use": "marble rolls and clinks"
+  },
+  "sfx-domino-fall": {
+   "file": "sfx/domino-fall.wav",
+   "kind": "sfx",
+   "what": "Board Games - Domino Tiles Falling Down Fast — CB Sounddesign (1.4 s, 48 kHz): domino run, ceramic tile clacks",
+   "licence": "Artlist SFX licence under the user's plan (use inside larger projects, not standalone; credit not required)",
+   "source": "https://artlist.io/sfx/track/board-games---domino-tiles-falling-down-fast/56360",
+   "title": "Board Games - Domino Tiles Falling Down Fast",
+   "artist": "CB Sounddesign",
+   "duration_s": 1.37,
+   "use": "domino run, ceramic tile clacks"
+  },
+  "sfx-coins-jar": {
+   "file": "sfx/coins-jar.wav",
+   "kind": "sfx",
+   "what": "Untold Treasures - Coins Drop To Jar — Cyberwave Orchestra (0.8 s, 48 kHz): money arriving",
+   "licence": "Artlist SFX licence under the user's plan (use inside larger projects, not standalone; credit not required)",
+   "source": "https://artlist.io/sfx/track/untold-treasures---coins-drop-to-jar/99088",
+   "title": "Untold Treasures - Coins Drop To Jar",
+   "artist": "Cyberwave Orchestra",
+   "duration_s": 0.75,
+   "use": "money arriving"
+  },
+  "sfx-page-turn": {
+   "file": "sfx/page-turn.wav",
+   "kind": "sfx",
+   "what": "Paper - Newspaper, Turning Page — Mechanical Wave (1.6 s, 48 kHz): page flip, fold, chapter turn",
+   "licence": "Artlist SFX licence under the user's plan (use inside larger projects, not standalone; credit not required)",
+   "source": "https://artlist.io/sfx/track/paper---newspaper-turning-page/70875",
+   "title": "Paper - Newspaper, Turning Page",
+   "artist": "Mechanical Wave",
+   "duration_s": 1.59,
+   "use": "page flip, fold, chapter turn"
+  },
+  "sfx-pencil-sketch": {
+   "file": "sfx/pencil-sketch.wav",
+   "kind": "sfx",
+   "what": "Writing on paper, pencil fast, sketching — Foley Walkers (12.1 s, 48 kHz): pencil / line drawing on",
+   "licence": "Artlist SFX licence under the user's plan (use inside larger projects, not standalone; credit not required)",
+   "source": "https://artlist.io/sfx/track/writing-on-paper-pencil-fast-sketching/20729",
+   "title": "Writing on paper, pencil fast, sketching",
+   "artist": "Foley Walkers",
+   "duration_s": 12.12,
+   "use": "pencil / line drawing on"
+  },
+  "sfx-marker-whiteboard": {
+   "file": "sfx/marker-whiteboard.wav",
+   "kind": "sfx",
+   "what": "The Office - Whiteboard, Marker Writing, Scuffing — Marcello Del Monaco (10.7 s, 48 kHz): marker strokes",
+   "licence": "Artlist SFX licence under the user's plan (use inside larger projects, not standalone; credit not required)",
+   "source": "https://artlist.io/sfx/track/the-office---whiteboard-marker-writing-scuffing-/72434",
+   "title": "The Office - Whiteboard, Marker Writing, Scuffing",
+   "artist": "Marcello Del Monaco",
+   "duration_s": 10.69,
+   "use": "marker strokes"
+  },
+  "sfx-paper-slide": {
+   "file": "sfx/paper-slide.wav",
+   "kind": "sfx",
+   "what": "Crumples - Sliding Piece of Paper On Table — SpillAudio (1.0 s, 48 kHz): card / receipt / résumé slides in",
+   "licence": "Artlist SFX licence under the user's plan (use inside larger projects, not standalone; credit not required)",
+   "source": "https://artlist.io/sfx/track/crumples---sliding-piece-of-paper-on-table/63441",
+   "title": "Crumples - Sliding Piece of Paper On Table",
+   "artist": "SpillAudio",
+   "duration_s": 1,
+   "use": "card / receipt / résumé slides in"
+  },
+  "sfx-ratchet-gear": {
+   "file": "sfx/ratchet-gear.wav",
+   "kind": "sfx",
+   "what": "Day to Day Foley - Small Ratchet Gear — Eytan Krief (25.0 s, 48 kHz): mechanism steps, number wheels, explode clicks",
+   "licence": "Artlist SFX licence under the user's plan (use inside larger projects, not standalone; credit not required)",
+   "source": "https://artlist.io/sfx/track/day-to-day-foley---small-ratchet-gear/117561",
+   "title": "Day to Day Foley - Small Ratchet Gear",
+   "artist": "Eytan Krief",
+   "duration_s": 25.03,
+   "use": "mechanism steps, number wheels, explode clicks"
+  },
+  "sfx-mouse-click": {
+   "file": "sfx/mouse-click.wav",
+   "kind": "sfx",
+   "what": "Working From Home - Computer Mouse, Single Click — InspectorJ (0.7 s, 48 kHz): cursor click",
+   "licence": "Artlist SFX licence under the user's plan (use inside larger projects, not standalone; credit not required)",
+   "source": "https://artlist.io/sfx/track/working-from-home---computer-mouse-single-click-/73415",
+   "title": "Working From Home - Computer Mouse, Single Click",
+   "artist": "InspectorJ",
+   "duration_s": 0.69,
+   "use": "cursor click"
+  },
+  "sfx-keyboard-typing": {
+   "file": "sfx/keyboard-typing.wav",
+   "kind": "sfx",
+   "what": "Qwerty - Computer Keyboard, Quick Typing — Vadi Sound (5.1 s, 48 kHz): UI typing",
+   "licence": "Artlist SFX licence under the user's plan (use inside larger projects, not standalone; credit not required)",
+   "source": "https://artlist.io/sfx/track/qwerty---computer-keyboard-quick-typing/109835",
+   "title": "Qwerty - Computer Keyboard, Quick Typing",
+   "artist": "Vadi Sound",
+   "duration_s": 5.14,
+   "use": "UI typing"
+  },
+  "sfx-whoosh-cloth": {
+   "file": "sfx/whoosh-cloth.wav",
+   "kind": "sfx",
+   "what": "Petite Transitions - Cloth Whoosh, Waving, Airy — Cinemear (1.7 s, 48 kHz): soft move / glide",
+   "licence": "Artlist SFX licence under the user's plan (use inside larger projects, not standalone; credit not required)",
+   "source": "https://artlist.io/sfx/track/petite-transitions---cloth-whoosh-waving-airy/99243",
+   "title": "Petite Transitions - Cloth Whoosh, Waving, Airy",
+   "artist": "Cinemear",
+   "duration_s": 1.69,
+   "use": "soft move / glide"
+  },
+  "sfx-whoosh-fast": {
+   "file": "sfx/whoosh-fast.wav",
+   "kind": "sfx",
+   "what": "Vibrant Transitions - Fast Pass By Whoosh, Reverb — Andy Rapaporte (4.0 s, 48 kHz): whip, push-through, zoom",
+   "licence": "Artlist SFX licence under the user's plan (use inside larger projects, not standalone; credit not required)",
+   "source": "https://artlist.io/sfx/track/vibrant-transitions---fast-pass-by-whoosh-reverb/86721",
+   "title": "Vibrant Transitions - Fast Pass By Whoosh, Reverb",
+   "artist": "Andy Rapaporte",
+   "duration_s": 4.04,
+   "use": "whip, push-through, zoom"
+  },
+  "sfx-impact-sub": {
+   "file": "sfx/impact-sub.wav",
+   "kind": "sfx",
+   "what": "Booms & Wows - Ghost Impact, Throbbing Sub Bass — BOOM Library (5.5 s, 48 kHz): sub boom after silence (drop-and-slam, turn)",
+   "licence": "Artlist SFX licence under the user's plan (use inside larger projects, not standalone; credit not required)",
+   "source": "https://artlist.io/sfx/track/booms--wows---ghost-impact-throbbing-sub-bass/69659",
+   "title": "Booms & Wows - Ghost Impact, Throbbing Sub Bass",
+   "artist": "BOOM Library",
+   "duration_s": 5.54,
+   "use": "sub boom after silence (drop-and-slam, turn)"
+  },
+  "sfx-impact-kick": {
+   "file": "sfx/impact-kick.wav",
+   "kind": "sfx",
+   "what": "Epic Movie Trailer - Hidden Depths Kick Impact — Epic Stock Media (1.9 s, 48 kHz): word slam, number lock",
+   "licence": "Artlist SFX licence under the user's plan (use inside larger projects, not standalone; credit not required)",
+   "source": "https://artlist.io/sfx/track/epic-movie-trailer---hidden-depths-kick-impact/100864",
+   "title": "Epic Movie Trailer - Hidden Depths Kick Impact",
+   "artist": "Epic Stock Media",
+   "duration_s": 1.91,
+   "use": "word slam, number lock"
+  },
+  "sfx-riser-dark": {
+   "file": "sfx/riser-dark.wav",
+   "kind": "sfx",
+   "what": "Bane Cinematics - Dark Energy Tension Riser — Epic Stock Media (8.4 s, 48 kHz): tension build into a reveal",
+   "licence": "Artlist SFX licence under the user's plan (use inside larger projects, not standalone; credit not required)",
+   "source": "https://artlist.io/sfx/track/bane-cinematics---dark-energy-tension-riser/64724",
+   "title": "Bane Cinematics - Dark Energy Tension Riser",
+   "artist": "Epic Stock Media",
+   "duration_s": 8.41,
+   "use": "tension build into a reveal"
+  },
+  "sfx-glitch-digital": {
+   "file": "sfx/glitch-digital.wav",
+   "kind": "sfx",
+   "what": "Sci Tech Transitions - Low End Digital Glitch — Unrealsfx (2.3 s, 48 kHz): glitch / tear on a real cut",
+   "licence": "Artlist SFX licence under the user's plan (use inside larger projects, not standalone; credit not required)",
+   "source": "https://artlist.io/sfx/track/sci-tech-transitions---low-end-digital-glitch/91948",
+   "title": "Sci Tech Transitions - Low End Digital Glitch",
+   "artist": "Unrealsfx",
+   "duration_s": 2.34,
+   "use": "glitch / tear on a real cut"
+  },
+  "sfx-neon-buzz": {
+   "file": "sfx/neon-buzz.wav",
+   "kind": "sfx",
+   "what": "Electric Glitches - Flickering Neon Buzz, Noisy Hum — Silence+Other Sounds (14.9 s, 48 kHz): neon flicker-on",
+   "licence": "Artlist SFX licence under the user's plan (use inside larger projects, not standalone; credit not required)",
+   "source": "https://artlist.io/sfx/track/electric-glitches---flickering-neon-buzz-noisy-hum/86555",
+   "title": "Electric Glitches - Flickering Neon Buzz, Noisy Hum",
+   "artist": "Silence+Other Sounds",
+   "duration_s": 14.94,
+   "use": "neon flicker-on"
+  },
+  "sfx-sand-pour": {
+   "file": "sfx/sand-pour.wav",
+   "kind": "sfx",
+   "what": "Rocks Manipulations Vol 2 - Pouring Sand on A Wooden Surface — SpillAudio (7.6 s, 48 kHz): sand smear between scenes",
+   "licence": "Artlist SFX licence under the user's plan (use inside larger projects, not standalone; credit not required)",
+   "source": "https://artlist.io/sfx/track/rocks-manipulations-vol-2---pouring-sand-on-a-wooden-surface/109332",
+   "title": "Rocks Manipulations Vol 2 - Pouring Sand on A Wooden Surface",
+   "artist": "SpillAudio",
+   "duration_s": 7.57,
+   "use": "sand smear between scenes"
+  },
+  "sfx-drum-wood": {
+   "file": "sfx/drum-wood.wav",
+   "kind": "sfx",
+   "what": "Epic Movie Trailer - Huge Wooden Drum Impact Hit — Epic Stock Media (5.0 s, 48 kHz): seal stamp / chapter border hit",
+   "licence": "Artlist SFX licence under the user's plan (use inside larger projects, not standalone; credit not required)",
+   "source": "https://artlist.io/sfx/track/epic-movie-trailer---huge-wooden-drum-impact-hit/100854",
+   "title": "Epic Movie Trailer - Huge Wooden Drum Impact Hit",
+   "artist": "Epic Stock Media",
+   "duration_s": 5,
+   "use": "seal stamp / chapter border hit"
+  },
+  "sfx-paper-tear": {
+   "file": "sfx/paper-tear.wav",
+   "kind": "sfx",
+   "what": "Crumples - Tearing Thick Piece of Paper — SpillAudio (0.8 s, 48 kHz): collage tear, redaction rip",
+   "licence": "Artlist SFX licence under the user's plan (use inside larger projects, not standalone; credit not required)",
+   "source": "https://artlist.io/sfx/track/crumples---tearing-thick-piece-of-paper/63438",
+   "title": "Crumples - Tearing Thick Piece of Paper",
+   "artist": "SpillAudio",
+   "duration_s": 0.79,
+   "use": "collage tear, redaction rip"
+  }
+ },
+ "styles": {
+  "architecture-type": [
+   "paper-white",
+   "sfx-whoosh-cloth",
+   "sfx-impact-sub"
+  ],
+  "orbit-sentence": [
+   "sfx-whoosh-cloth",
+   "sfx-riser-dark"
+  ],
+  "field-line-type": [
+   "sfx-riser-dark",
+   "sfx-impact-sub"
+  ],
+  "street-poster-slam": [
+   "film-grain",
+   "registration",
+   "sfx-impact-kick",
+   "sfx-glitch-digital",
+   "sfx-whoosh-fast"
+  ],
+  "beat-slam-words": [
+   "sfx-impact-kick",
+   "sfx-whoosh-fast"
+  ],
+  "title-card-mincho": [
+   "film-grain",
+   "sfx-impact-sub"
+  ],
+  "voice-typed-paper": [
+   "paper-white",
+   "film-grain",
+   "sfx-typewriter-short",
+   "sfx-keyboard-typing",
+   "sfx-whoosh-cloth"
+  ],
+  "whisper-shout-subtitles": [
+   "vignette",
+   "film-grain",
+   "sfx-riser-dark",
+   "sfx-impact-sub"
+  ],
+  "loud-poster-trailer": [
+   "sunburst",
+   "film-grain",
+   "cardboard-clean",
+   "sfx-shutter-chunky",
+   "sfx-stamp-rubber",
+   "sfx-whoosh-cloth"
+  ],
+  "glitch-bar-flash": [
+   "vhs-tracking",
+   "scanlines",
+   "sfx-glitch-digital",
+   "sfx-impact-kick",
+   "sfx-whoosh-fast"
+  ],
+  "halftone-xerox": [
+   "halftone-coarse",
+   "film-grain",
+   "sfx-impact-kick"
+  ],
+  "print-halftone-labels": [
+   "halftone-fine",
+   "paper-creased",
+   "tape-label",
+   "sfx-typewriter-short",
+   "sfx-stamp-rubber"
+  ],
+  "marker-paper-explainer": [
+   "paper-white",
+   "sfx-marker-whiteboard",
+   "sfx-paper-slide",
+   "sfx-impact-kick"
+  ],
+  "whiteboard-marker": [
+   "paper-white",
+   "sfx-marker-whiteboard",
+   "icons"
+  ],
+  "pencil-blueprint-hologram": [
+   "paper-white",
+   "paper-grid",
+   "blueprint-grid",
+   "scanlines",
+   "sfx-pencil-sketch",
+   "sfx-whoosh-cloth"
+  ],
+  "ink-monoline-cream": [
+   "paper-white",
+   "sfx-pencil-sketch",
+   "icons"
+  ],
+  "one-line-drawing": [
+   "paper-white",
+   "sfx-pencil-sketch"
+  ],
+  "shadow-theatre": [
+   "fabric-red",
+   "cardboard-clean",
+   "vignette",
+   "sfx-page-turn"
+  ],
+  "sand-animation": [
+   "paper-kraft",
+   "sfx-sand-pour"
+  ],
+  "pencil-data-journal": [
+   "paper-white",
+   "paper-grid",
+   "seal-stamp",
+   "sfx-pencil-sketch",
+   "sfx-stamp-rubber"
+  ],
+  "risograph-print": [
+   "riso-grain",
+   "registration",
+   "paper-white",
+   "sfx-paper-slide"
+  ],
+  "oscilloscope-phosphor": [
+   "scanlines",
+   "crt-mask",
+   "sfx-tv-on-vintage"
+  ],
+  "greek-vase-frieze": [
+   "vignette",
+   "sfx-whoosh-cloth"
+  ],
+  "scroll-chronicle": [
+   "paper-kraft",
+   "paper-white",
+   "seal-stamp",
+   "ruler",
+   "sfx-drum-wood",
+   "sfx-stamp-rubber"
+  ],
+  "engineering-plate": [
+   "paper-kraft",
+   "paper-grid",
+   "ruler",
+   "sfx-pencil-sketch"
+  ],
+  "paper-craft-doodle": [
+   "cardboard-torn",
+   "paper-white",
+   "sfx-paper-tear",
+   "sfx-paper-slide"
+  ],
+  "ink-wash-painting": [
+   "paper-white",
+   "seal-stamp",
+   "sfx-pencil-sketch",
+   "sfx-stamp-rubber"
+  ],
+  "manga-panels": [
+   "screentone",
+   "paper-white",
+   "sfx-whoosh-fast",
+   "sfx-impact-kick"
+  ],
+  "ancient-map-route": [
+   "paper-kraft",
+   "seal-stamp",
+   "sfx-pencil-sketch",
+   "sfx-stamp-rubber"
+  ],
+  "isometric-process": [
+   "icons",
+   "sfx-coins-jar",
+   "sfx-mouse-click"
+  ],
+  "scale-lineup": [
+   "ruler",
+   "sfx-whoosh-cloth"
+  ],
+  "doubling-infographic": [
+   "paper-white",
+   "sfx-page-turn",
+   "sfx-whoosh-cloth",
+   "icons"
+  ],
+  "axis-timeline": [
+   "ruler",
+   "sfx-ratchet-gear",
+   "sfx-whoosh-cloth",
+   "icons"
+  ],
+  "glyph-evolution": [
+   "paper-kraft",
+   "gold-metal",
+   "wood-grain",
+   "sfx-whoosh-cloth",
+   "sfx-impact-sub"
+  ],
+  "pixel-allegory": [
+   "sfx-glitch-digital",
+   "sfx-coins-jar"
+  ],
+  "archival-crt-film": [
+   "crt-mask",
+   "vignette",
+   "film-grain",
+   "scanlines",
+   "sfx-projector-old",
+   "sfx-tv-on-vintage"
+  ],
+  "found-footage-rec": [
+   "rec-hud",
+   "vhs-tracking",
+   "scanlines",
+   "sfx-vhs-rewind"
+  ],
+  "case-file-title": [
+   "paper-creased",
+   "paper-kraft",
+   "seal-stamp",
+   "sfx-typewriter-fast",
+   "sfx-stamp-rubber",
+   "sfx-paper-slide"
+  ],
+  "crt-bloom-retro": [
+   "crt-mask",
+   "scanlines",
+   "film-grain",
+   "sfx-tv-on-vintage"
+  ],
+  "symmetry-window-diorama": [
+   "fabric-red",
+   "sfx-clock-tick",
+   "sfx-whoosh-cloth"
+  ],
+  "parallax-noir-still": [
+   "vignette",
+   "film-grain",
+   "sfx-riser-dark"
+  ],
+  "stained-glass-light": [
+   "concrete-light",
+   "vignette",
+   "sfx-impact-sub",
+   "sfx-riser-dark"
+  ],
+  "historical-recon": [
+   "film-grain",
+   "vignette",
+   "sfx-projector-old"
+  ],
+  "cinema-1984": [
+   "vignette",
+   "fabric-red",
+   "sfx-projector-old"
+  ],
+  "anime-trailer": [
+   "sfx-impact-kick",
+   "sfx-whoosh-fast"
+  ],
+  "doc-title-history": [
+   "film-grain",
+   "sfx-impact-sub",
+   "sfx-whoosh-cloth"
+  ],
+  "essay-blue-editorial": [
+   "sfx-page-turn",
+   "sfx-whoosh-cloth"
+  ],
+  "three-b-one-b": [
+   "sfx-pencil-sketch",
+   "sfx-whoosh-cloth"
+  ],
+  "proof-machine": [
+   "paper-white",
+   "sfx-ratchet-gear",
+   "sfx-mouse-click"
+  ],
+  "storybook-sim": [
+   "paper-white",
+   "sfx-marble-glass",
+   "sfx-whoosh-cloth"
+  ],
+  "signal-journey": [
+   "icons",
+   "sfx-whoosh-fast",
+   "sfx-mouse-click"
+  ],
+  "powers-of-ten-dive": [
+   "ruler",
+   "sfx-whoosh-fast",
+   "sfx-riser-dark"
+  ],
+  "cosmic-zoom-out": [
+   "sfx-riser-dark",
+   "sfx-whoosh-fast"
+  ],
+  "exploded-anatomy": [
+   "sfx-ratchet-gear",
+   "sfx-mouse-click"
+  ],
+  "xray-layers-house": [
+   "blueprint-grid",
+   "sfx-ratchet-gear",
+   "icons"
+  ],
+  "stage-scrub-build": [
+   "paper-white",
+   "paper-grid",
+   "sfx-pencil-sketch",
+   "sfx-ratchet-gear"
+  ],
+  "stress-sandbox": [
+   "sfx-riser-dark",
+   "sfx-impact-sub"
+  ],
+  "domino-cascade": [
+   "wood-grain",
+   "sfx-domino-fall",
+   "sfx-impact-sub"
+  ],
+  "paper-music-machine": [
+   "paper-white",
+   "sfx-domino-fall",
+   "sfx-marble-glass",
+   "sfx-typewriter-short"
+  ],
+  "marble-logic-board": [
+   "wood-grain",
+   "gold-metal",
+   "sfx-marble-glass",
+   "sfx-ratchet-gear"
+  ],
+  "recipe-card": [
+   "paper-white",
+   "sfx-paper-slide",
+   "sfx-mouse-click",
+   "icons"
+  ],
+  "marble-drop-data": [
+   "sfx-marble-glass"
+  ],
+  "lonely-globe-data": [
+   "sfx-whoosh-cloth",
+   "icons"
+  ],
+  "transit-map-gis": [
+   "sfx-whoosh-cloth",
+   "sfx-clock-tick",
+   "icons"
+  ],
+  "one-shot-future-flight": [
+   "sfx-riser-dark",
+   "sfx-whoosh-fast"
+  ],
+  "neon-year-slam": [
+   "sfx-neon-buzz",
+   "sfx-impact-kick",
+   "icons"
+  ],
+  "tile-mosaic-reveal": [
+   "plaster-rough",
+   "sfx-domino-fall",
+   "sfx-impact-sub"
+  ],
+  "gold-mosaic-flock": [
+   "gold-metal",
+   "sfx-domino-fall",
+   "sfx-marble-glass"
+  ],
+  "xray-spotlight": [
+   "vignette",
+   "sfx-riser-dark"
+  ],
+  "clip-wall-scan": [
+   "sfx-shutter-chunky",
+   "sfx-whoosh-fast"
+  ],
+  "inside-the-period": [
+   "sfx-mouse-click",
+   "sfx-clock-tick",
+   "sfx-whoosh-cloth",
+   "icons"
+  ],
+  "one-shape-ui": [
+   "sfx-mouse-click",
+   "sfx-keyboard-typing",
+   "icons"
+  ],
+  "liquid-glass-keynote": [
+   "iris",
+   "sfx-shutter-chunky",
+   "sfx-mouse-click",
+   "sfx-whoosh-cloth"
+  ],
+  "dark-stage-product": [
+   "sfx-whoosh-cloth",
+   "sfx-impact-sub"
+  ],
+  "orange-dot-thread": [
+   "sfx-mouse-click",
+   "sfx-whoosh-cloth"
+  ],
+  "desktop-camera-glide": [
+   "film-grain",
+   "sfx-mouse-click",
+   "sfx-keyboard-typing"
+  ],
+  "filmstrip-flipbook": [
+   "paper-white",
+   "sfx-shutter-chunky",
+   "sfx-projector-old"
+  ],
+  "spec-dash-red": [
+   "sfx-clock-tick",
+   "sfx-impact-kick"
+  ],
+  "wireframe-split": [
+   "paper-grid",
+   "sfx-whoosh-cloth"
+  ],
+  "system-dashboard": [
+   "sfx-mouse-click",
+   "sfx-riser-dark",
+   "icons"
+  ],
+  "iso-world-red": [
+   "sfx-impact-sub",
+   "sfx-riser-dark",
+   "icons"
+  ],
+  "broadcast-feed": [
+   "sfx-clock-tick",
+   "scanlines"
+  ],
+  "brand-evolution": [
+   "film-grain",
+   "sfx-whoosh-cloth",
+   "sfx-impact-sub"
+  ],
+  "flat-life-cycle": [
+   "sfx-clock-tick",
+   "sfx-whoosh-cloth",
+   "icons"
+  ],
+  "resume-proof": [
+   "paper-white",
+   "sfx-paper-slide",
+   "sfx-typewriter-short",
+   "sfx-stamp-rubber"
+  ],
+  "fintech-editorial": [
+   "paper-creased",
+   "sfx-paper-slide",
+   "sfx-coins-jar"
+  ],
+  "trading-terminal": [
+   "sfx-mouse-click",
+   "sfx-keyboard-typing"
+  ],
+  "coin-proof-block": [
+   "gold-metal",
+   "sfx-coins-jar"
+  ],
+  "times-square-billboards": [
+   "sfx-neon-buzz",
+   "sfx-whoosh-fast"
+  ],
+  "bar-race-dark": [
+   "sfx-whoosh-fast",
+   "sfx-impact-kick"
+  ],
+  "shard-logo-assemble": [
+   "sfx-whoosh-cloth",
+   "sfx-impact-sub"
+  ],
+  "fractal-loop": [
+   "sfx-whoosh-fast",
+   "sfx-riser-dark"
+  ]
+ }
+}

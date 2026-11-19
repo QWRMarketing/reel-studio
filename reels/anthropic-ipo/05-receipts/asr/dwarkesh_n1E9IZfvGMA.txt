@@ -1,0 +1,78 @@
+[    0.00-    1.90] So we talked three years ago.
+[    2.28-    3.38] I'm curious in your view,
+[    3.38-    5.28] what has been the biggest update of the last three years?
+[    5.40-    6.20] What has been the biggest difference
+[    6.20-    8.16] between what I felt like last three years versus now?
+[    8.64-   12.00] Yeah, I would say actually the underlying technology,
+[   12.20-   13.96] like the exponential of the technology
+[   14.60-   17.84] has gone broadly speaking, I would say,
+[   18.14-   19.66] about as I expected it to go.
+[   19.78-   21.56] I mean, there's like plus or minus, you know,
+[   21.78-   24.40] a couple, there's plus or minus a year or two here,
+[   24.54-   26.08] there's plus or minus a year or two there.
+[   26.22-   27.74] I don't know that I would have predicted
+[   27.74-   29.76] the specific direction of code.
+[   30.92-   33.34] But actually when I look at the exponential,
+[   34.24-   36.64] it is roughly what I expected
+[   36.64-   38.34] in terms of the march of the models
+[   38.34-   40.08] from like, you know, smart high school student
+[   40.08-   42.32] to smart college student to like, you know,
+[   42.40-   44.64] beginning to do PhD and professional stuff.
+[   44.64-   47.10] And in the case of code reaching beyond that.
+[   47.18-   48.96] So, you know, the frontier is a little bit uneven.
+[   49.14-   50.68] It's roughly what I expected.
+[   51.12-   52.04] I will tell you though
+[   52.04-   53.66] what the most surprising thing has been.
+[   53.98-   55.82] The most surprising thing has been
+[   55.82-   57.94] the lack of public recognition
+[   57.94-   61.80] of how close we are to the end of the exponential.
+[   62.02-   65.28] To me, it is absolutely wild that, you know,
+[   65.34-   67.58] you have people, you know,
+[   67.72-   69.66] within the bubble and outside the bubble, you know,
+[   69.72-   71.64] but you have people talking about these,
+[   72.02-   74.12] these, you know, just the same tired old
+[   74.12-   76.46] hot button political issues.
+[   76.66-   79.04] And like, you know, around us,
+[   79.20-   81.26] we're like near the end of the exponential.
+[   81.84-   82.78] I want to understand
+[   83.42-   85.04] what that exponential looks like right now,
+[   85.04-   86.62] because the first question I asked you
+[   86.62-   88.48] when we recorded three years ago was,
+[   88.82-   89.58] you know, what's up with scaling?
+[   89.78-   90.40] How does it work?
+[   91.46-   92.96] I have a similar question now,
+[   92.96-   94.72] but I feel like it's a more complicated question
+[   94.72-   96.64] because at least from the public's point of view,
+[   97.08-   99.08] three years ago, there were these, you know,
+[   99.50-  101.42] well-known public trends
+[  101.42-  103.26] where across many orders of magnitude of compute,
+[  103.36-  104.40] you could see how the loss improves.
+[  104.64-  106.66] And now we have RL scaling
+[  106.66-  109.42] and there's no publicly known scaling law for it.
+[  109.52-  111.92] It's not even clear what exactly the story is of,
+[  112.02-  114.00] is this supposed to be teaching the model skills?
+[  114.00-  115.20] Is this supposed to be teaching meta-learning?
+[  116.40-  118.76] What is the scaling hypothesis at this point?
+[  118.96-  122.94] Yeah, so I have actually the same hypothesis that I had
+[  122.94-  125.20] even all the way back in 2017.
+[  125.62-  127.80] So in 2017, I think I talked about it last time,
+[  127.80-  128.58] but I wrote a doc
+[  128.58-  131.24] called the Big Blob of Compute Hypothesis.
+[  131.94-  134.18] And, you know, it wasn't about the scaling
+[  134.18-  135.54] of language models in particular.
+[  135.72-  139.36] When I wrote it, GPT-1 had just come out, right?
+[  139.42-  141.80] So that was, you know, one among many things, right?
+[  141.90-  143.52] There was, back in those days,
+[  143.52-  145.86] there was robotics, people tried to work on reasoning
+[  145.86-  147.90] as a separate thing from language models.
+[  148.04-  150.74] There was scaling of the kind of RL that happened,
+[  151.36-  152.98] that, you know, kind of happened in AlphaGo
+[  152.98-  156.52] and, you know, that happened at Dota at OpenAI.
+[  157.04-  160.66] And, you know, people remember StarCraft at DeepMind,
+[  160.84-  161.62] you know, the AlphaStar.
+[  162.66-  165.54] So it was written as a more general document.
+[  165.54-  168.06] And the specific thing I said was the following,
+[  168.74-  170.58] that, and, you know, it's very, you know,
+[  170.58-  173.36] Rick Sutton put out the bitter lesson a couple years later,
+[  174.08-  177.06] but, you know, the hypothesis is basically the same.
+[  177.32-  179.98] So what it says is all the cleverness.

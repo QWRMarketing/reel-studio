@@ -1,0 +1,104 @@
+[
+ {
+  "t": 0.0333,
+  "frame": 1,
+  "type": "enter",
+  "label": "#a0"
+ },
+ {
+  "t": 0.0667,
+  "frame": 2,
+  "type": "count",
+  "label": "start 0"
+ },
+ {
+  "t": 0.8,
+  "frame": 24,
+  "type": "enter",
+  "label": "#a1"
+ },
+ {
+  "t": 0.8,
+  "frame": 24,
+  "type": "count",
+  "label": "land 82"
+ },
+ {
+  "t": 0.8,
+  "frame": 24,
+  "type": "hit",
+  "label": "$8.2 billion"
+ },
+ {
+  "t": 1.4,
+  "frame": 42,
+  "type": "enter",
+  "label": "#a2"
+ },
+ {
+  "t": 1.9667,
+  "frame": 59,
+  "type": "enter",
+  "label": "#b0"
+ },
+ {
+  "t": 1.9667,
+  "frame": 59,
+  "type": "hide",
+  "label": "#p1"
+ },
+ {
+  "t": 2,
+  "frame": 60,
+  "type": "count",
+  "label": "start 0"
+ },
+ {
+  "t": 2.3,
+  "frame": 69,
+  "type": "enter",
+  "label": "#b1"
+ },
+ {
+  "t": 2.5333,
+  "frame": 76,
+  "type": "count",
+  "label": "land 40"
+ },
+ {
+  "t": 2.5333,
+  "frame": 76,
+  "type": "hit",
+  "label": "40 employees"
+ },
+ {
+  "t": 3,
+  "frame": 90,
+  "type": "enter",
+  "label": "#c0"
+ },
+ {
+  "t": 3,
+  "frame": 90,
+  "type": "hide",
+  "label": "#p2"
+ },
+ {
+  "t": 3.1667,
+  "frame": 95,
+  "type": "enter",
+  "label": "#c1"
+ },
+ {
+  "t": 3.4333,
+  "frame": 103,
+  "type": "hit",
+  "label": "lamp out"
+ },
+ {
+  "t": 3.4667,
+  "frame": 104,
+  "type": "enter",
+  "label": "#c2"
+ }
+]

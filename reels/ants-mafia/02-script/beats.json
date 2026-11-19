@@ -1,0 +1,362 @@
+[
+ {
+  "id": "B01",
+  "beat": "hook",
+  "text": "I'll say it. The best engineering school in the world isn't a school.",
+  "facts": [],
+  "visual": {
+   "mode": "archival",
+   "want": "a real campus shot (Stanford's Main Quad or MIT's dome), held a beat, then a hard cut on 'isn't a school'"
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B02",
+  "beat": "hook",
+  "text": "It's four companies.",
+  "facts": [],
+  "visual": {
+   "mode": "logo",
+   "want": "the four real wordmarks in white on black, one per beat: Anduril, Neuralink, Tesla, SpaceX"
+  },
+  "type": {
+   "kind": "logo"
+  }
+ },
+ {
+  "id": "B03",
+  "beat": "how",
+  "text": "In 2004, Tesla's seventh employee was barely out of college.",
+  "facts": [
+   "F1",
+   "F2"
+  ],
+  "visual": {
+   "mode": "receipt",
+   "want": "TechCrunch 2021 Lift-out: 'he was the seventh employee at Tesla Motors', then Gene on camera (film 1:04, name tag 'Tesla employee #7')"
+  },
+  "type": {
+   "kind": "year",
+   "value": 2004
+  }
+ },
+ {
+  "id": "B04",
+  "beat": "how",
+  "text": "They gave him the battery.",
+  "facts": [
+   "F1"
+  ],
+  "visual": {
+   "mode": "literal",
+   "want": "the real Tesla Roadster battery pack (2008 footage, thousands of laptop cells), then CLIP 1: Gene, film 1:39–1:48"
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B05",
+  "beat": "how",
+  "text": "Four companies work like this. Their first letters spell ANTS.",
+  "facts": [],
+  "visual": {
+   "mode": "logo",
+   "want": "motion insert: the letters A-N-T-S built from the four logos"
+  },
+  "type": {
+   "kind": "title",
+   "text": "ANTS"
+  }
+ },
+ {
+  "id": "B06",
+  "beat": "how",
+  "text": "Then the squeeze.",
+  "facts": [],
+  "visual": {
+   "mode": "literal",
+   "want": "SpaceX factory or test-stand fire (official SpaceX footage), then CLIP 2: Arbor co-founder, film 3:59–4:04"
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B07",
+  "beat": "how",
+  "text": "The perk? A bed at the factory.",
+  "facts": [
+   "F4"
+  ],
+  "visual": {
+   "mode": "literal",
+   "want": "a real factory floor at night, one cot or desk under work lights (official SpaceX/Tesla b-roll)"
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B08",
+  "beat": "how",
+  "text": "So they leave, for something harder.",
+  "facts": [
+   "F5"
+  ],
+  "visual": {
+   "mode": "literal",
+   "want": "an engineer walking out through a factory door into daylight (film b-roll)"
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B09",
+  "beat": "how",
+  "text": "The Tesla kid's battery company raised 300 million dollars in July.",
+  "facts": [
+   "F5"
+  ],
+  "visual": {
+   "mode": "receipt",
+   "want": "Sila's 21 Jul 2026 press release Lift-out, then the Moses Lake plant (film 2:43 tower)"
+  },
+  "type": {
+   "kind": "money",
+   "value": 300000000,
+   "unit": "$"
+  }
+ },
+ {
+  "id": "B10",
+  "beat": "how",
+  "text": "An ex-SpaceX engineer's power turbines: up to 200 on order.",
+  "facts": [
+   "F20"
+  ],
+  "visual": {
+   "mode": "literal",
+   "want": "Arbor's turbine in hand (film 6:20) or Arbor's own footage; the count lands on the number"
+  },
+  "type": {
+   "kind": "count",
+   "value": 200
+  }
+ },
+ {
+  "id": "B11",
+  "beat": "how",
+  "text": "A SpaceX engineer's satellite company: worth 6.8 billion dollars.",
+  "facts": [
+   "F23"
+  ],
+  "visual": {
+   "mode": "literal",
+   "want": "K2 Space satellite factory footage (official K2 / news)"
+  },
+  "type": {
+   "kind": "money",
+   "value": 6800000000,
+   "unit": "$"
+  }
+ },
+ {
+  "id": "B12",
+  "beat": "twist",
+  "text": "And this is where it gets crazy.",
+  "facts": [],
+  "visual": {
+   "mode": "slate",
+   "want": "black pivot slate"
+  },
+  "type": {
+   "kind": "pivot"
+  }
+ },
+ {
+  "id": "B13",
+  "beat": "twist",
+  "text": "People call them the next PayPal mafia.",
+  "facts": [],
+  "visual": {
+   "mode": "receipt",
+   "want": "the Fifty Years film's title card 'The Next PayPal Mafia', credited"
+  },
+  "type": {
+   "kind": "title",
+   "text": "THE NEXT PAYPAL MAFIA"
+  }
+ },
+ {
+  "id": "B14",
+  "beat": "twist",
+  "text": "They're the PayPal mafia's grandkids.",
+  "facts": [],
+  "visual": {
+   "mode": "archival",
+   "want": "the 2007 Fortune 'PayPal Mafia' group photo, then the family tree insert: PayPal → three of the four logos"
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B15",
+  "beat": "twist",
+  "text": "Three of the four got their first big money from two men from PayPal.",
+  "facts": [
+   "F6",
+   "F7",
+   "F8",
+   "F9"
+  ],
+  "visual": {
+   "mode": "logo",
+   "want": "motion insert: the four logos, SpaceX, Tesla and Anduril light up; Musk and Thiel real photos above them"
+  },
+  "type": {
+   "kind": "count",
+   "value": 3
+  }
+ },
+ {
+  "id": "B16",
+  "beat": "twist",
+  "text": "One put 100 million dollars of his PayPal money into rockets.",
+  "facts": [
+   "F7"
+  ],
+  "visual": {
+   "mode": "archival",
+   "want": "early SpaceX: Falcon 1 on Kwajalein (2006–2008 footage), Musk at the factory"
+  },
+  "type": {
+   "kind": "money",
+   "value": 100000000,
+   "unit": "$"
+  }
+ },
+ {
+  "id": "B17",
+  "beat": "paradox",
+  "text": "And here's what I can't get over.",
+  "facts": [],
+  "visual": {
+   "mode": "literal",
+   "want": "a hard cut to India: Sriharikota launch pad wide (real)"
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B18",
+  "beat": "paradox",
+  "text": "India's version already launched.",
+  "facts": [],
+  "visual": {
+   "mode": "literal",
+   "want": "Vikram-1 liftoff, 18 Jul 2026 (Skyroot / news footage)"
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B19",
+  "beat": "paradox",
+  "text": "In 2018, two ISRO scientists, flatmates, quit their government jobs.",
+  "facts": [
+   "F10"
+  ],
+  "visual": {
+   "mode": "photo",
+   "want": "real photo of Pawan Kumar Chandana and Naga Bharath Daka together; ISRO building behind"
+  },
+  "type": {
+   "kind": "year",
+   "value": 2018
+  }
+ },
+ {
+  "id": "B20",
+  "beat": "paradox",
+  "text": "Their rocket reached orbit in July.",
+  "facts": [
+   "F11"
+  ],
+  "visual": {
+   "mode": "literal",
+   "want": "Vikram-1 in flight / stage separation, label 'Vikram-1, 18 July 2026'"
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B21",
+  "beat": "paradox",
+  "text": "Its first cheque came from a Myntra founder. Yes, the fashion app.",
+  "facts": [
+   "F12",
+   "F13"
+  ],
+  "visual": {
+   "mode": "photo",
+   "want": "Mukesh Bansal photo + the Myntra app logo; YourStory 2019 headline as Lift-out"
+  },
+  "type": {
+   "kind": "logo"
+  }
+ },
+ {
+  "id": "B22",
+  "beat": "paradox",
+  "text": "Two years before India opened space to private companies.",
+  "facts": [
+   "F17"
+  ],
+  "visual": {
+   "mode": "receipt",
+   "want": "PIB release, 24 June 2020, Lift-out on 'private sector participation'"
+  },
+  "type": {
+   "kind": "year",
+   "value": 2020
+  }
+ },
+ {
+  "id": "B23",
+  "beat": "cta",
+  "text": "Best advice I've heard all year.",
+  "facts": [],
+  "visual": {
+   "mode": "literal",
+   "want": "CLIP 3 first: Gene, film 7:22–7:24 'Don't ever work on a medium-hard problem', then hold on his face"
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B24",
+  "beat": "cta",
+  "text": "Tesla trusted a kid with its battery. So be honest: is your problem medium-hard?",
+  "facts": [
+   "F1",
+   "F16"
+  ],
+  "visual": {
+   "mode": "literal",
+   "want": "back to the Roadster battery pack (callback), end on the question as big type"
+  },
+  "type": {
+   "kind": "title",
+   "text": "MEDIUM-HARD?"
+  }
+ }
+]

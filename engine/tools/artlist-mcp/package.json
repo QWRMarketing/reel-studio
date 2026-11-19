@@ -1,0 +1,12 @@
+{
+  "name": "artlist-stock-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local MCP for Artlist stock footage: shot needs, picks, ingest from Downloads, trim scan, credits, daily quota. Never scrapes or downloads.",
+  "main": "server.mjs",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0"
+  }
+}

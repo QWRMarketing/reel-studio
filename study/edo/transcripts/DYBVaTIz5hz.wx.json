@@ -1,0 +1,577 @@
+[
+ {
+  "text": "Claude",
+  "start": 0.151,
+  "end": 0.471
+ },
+ {
+  "text": "just",
+  "start": 0.511,
+  "end": 0.711
+ },
+ {
+  "text": "ended",
+  "start": 0.911,
+  "end": 1.211
+ },
+ {
+  "text": "the",
+  "start": 1.252,
+  "end": 1.332
+ },
+ {
+  "text": "design",
+  "start": 1.372,
+  "end": 1.752
+ },
+ {
+  "text": "industry",
+  "start": 1.792,
+  "end": 2.252
+ },
+ {
+  "text": "as",
+  "start": 2.472,
+  "end": 2.572
+ },
+ {
+  "text": "we",
+  "start": 2.612,
+  "end": 2.752
+ },
+ {
+  "text": "know",
+  "start": 2.792,
+  "end": 2.972
+ },
+ {
+  "text": "it.",
+  "start": 3.052,
+  "end": 3.132
+ },
+ {
+  "text": "Anthropic",
+  "start": 3.312,
+  "end": 3.773
+ },
+ {
+  "text": "launched",
+  "start": 3.813,
+  "end": 4.053
+ },
+ {
+  "text": "Claude",
+  "start": 4.113,
+  "end": 4.413
+ },
+ {
+  "text": "Design",
+  "start": 4.433,
+  "end": 4.813
+ },
+ {
+  "text": "last",
+  "start": 4.853,
+  "end": 5.053
+ },
+ {
+  "text": "week.",
+  "start": 5.113,
+  "end": 5.293
+ },
+ {
+  "text": "The",
+  "start": 5.413,
+  "end": 5.533
+ },
+ {
+  "text": "day",
+  "start": 5.633,
+  "end": 5.913
+ },
+ {
+  "text": "it",
+  "start": 6.074,
+  "end": 6.174
+ },
+ {
+  "text": "dropped,",
+  "start": 6.234,
+  "end": 6.654
+ },
+ {
+  "text": "Figma",
+  "start": 6.794,
+  "end": 7.194
+ },
+ {
+  "text": "stock",
+  "start": 7.234,
+  "end": 7.574
+ },
+ {
+  "text": "fell",
+  "start": 7.674,
+  "end": 7.894
+ },
+ {
+  "text": "4%.",
+  "start": 8.054,
+  "end": 8.314
+ },
+ {
+  "text": "That's",
+  "start": 8.755,
+  "end": 9.315
+ },
+ {
+  "text": "not",
+  "start": 9.435,
+  "end": 9.615
+ },
+ {
+  "text": "a",
+  "start": 9.635,
+  "end": 9.675
+ },
+ {
+  "text": "coincidence.",
+  "start": 9.735,
+  "end": 10.335
+ },
+ {
+  "text": "That's",
+  "start": 10.515,
+  "end": 10.735
+ },
+ {
+  "text": "the",
+  "start": 10.795,
+  "end": 10.896
+ },
+ {
+  "text": "market",
+  "start": 10.976,
+  "end": 11.396
+ },
+ {
+  "text": "reacting",
+  "start": 11.456,
+  "end": 11.896
+ },
+ {
+  "text": "to",
+  "start": 11.956,
+  "end": 12.096
+ },
+ {
+  "text": "a",
+  "start": 12.136,
+  "end": 12.156
+ },
+ {
+  "text": "threat",
+  "start": 12.256,
+  "end": 12.556
+ },
+ {
+  "text": "it",
+  "start": 12.676,
+  "end": 12.756
+ },
+ {
+  "text": "can't",
+  "start": 12.836,
+  "end": 13.176
+ },
+ {
+  "text": "ignore.",
+  "start": 13.297,
+  "end": 13.697
+ },
+ {
+  "text": "Claude",
+  "start": 13.897,
+  "end": 14.157
+ },
+ {
+  "text": "Design",
+  "start": 14.197,
+  "end": 14.597
+ },
+ {
+  "text": "is",
+  "start": 14.697,
+  "end": 14.797
+ },
+ {
+  "text": "not",
+  "start": 14.957,
+  "end": 15.197
+ },
+ {
+  "text": "another",
+  "start": 15.277,
+  "end": 15.597
+ },
+ {
+  "text": "AI",
+  "start": 15.718,
+  "end": 15.978
+ },
+ {
+  "text": "image",
+  "start": 16.058,
+  "end": 16.278
+ },
+ {
+  "text": "generator.",
+  "start": 16.298,
+  "end": 16.758
+ },
+ {
+  "text": "It's",
+  "start": 16.878,
+  "end": 16.998
+ },
+ {
+  "text": "a",
+  "start": 17.038,
+  "end": 17.078
+ },
+ {
+  "text": "standalone",
+  "start": 17.138,
+  "end": 17.658
+ },
+ {
+  "text": "design",
+  "start": 17.678,
+  "end": 18.018
+ },
+ {
+  "text": "tool",
+  "start": 18.059,
+  "end": 18.279
+ },
+ {
+  "text": "that",
+  "start": 18.319,
+  "end": 18.439
+ },
+ {
+  "text": "builds",
+  "start": 18.459,
+  "end": 18.719
+ },
+ {
+  "text": "full",
+  "start": 18.819,
+  "end": 19.039
+ },
+ {
+  "text": "prototypes,",
+  "start": 19.099,
+  "end": 19.719
+ },
+ {
+  "text": "landing",
+  "start": 19.919,
+  "end": 20.239
+ },
+ {
+  "text": "pages,",
+  "start": 20.279,
+  "end": 20.68
+ },
+ {
+  "text": "slides,",
+  "start": 20.76,
+  "end": 21.16
+ },
+ {
+  "text": "and",
+  "start": 21.28,
+  "end": 21.38
+ },
+ {
+  "text": "design",
+  "start": 21.42,
+  "end": 21.72
+ },
+ {
+  "text": "systems",
+  "start": 21.76,
+  "end": 22.18
+ },
+ {
+  "text": "from",
+  "start": 22.34,
+  "end": 22.5
+ },
+ {
+  "text": "a",
+  "start": 22.54,
+  "end": 22.56
+ },
+ {
+  "text": "single",
+  "start": 22.72,
+  "end": 23.161
+ },
+ {
+  "text": "text",
+  "start": 23.361,
+  "end": 23.641
+ },
+ {
+  "text": "prompt.",
+  "start": 23.681,
+  "end": 24.021
+ },
+ {
+  "text": "You",
+  "start": 24.101,
+  "end": 24.241
+ },
+ {
+  "text": "describe",
+  "start": 24.261,
+  "end": 24.602
+ },
+ {
+  "text": "what",
+  "start": 24.622,
+  "end": 24.722
+ },
+ {
+  "text": "you",
+  "start": 24.762,
+  "end": 24.882
+ },
+ {
+  "text": "want,",
+  "start": 24.922,
+  "end": 25.203
+ },
+ {
+  "text": "it",
+  "start": 25.463,
+  "end": 25.563
+ },
+ {
+  "text": "builds",
+  "start": 25.643,
+  "end": 25.944
+ },
+ {
+  "text": "it.",
+  "start": 26.044,
+  "end": 26.124
+ },
+ {
+  "text": "No",
+  "start": 26.284,
+  "end": 26.445
+ },
+ {
+  "text": "drag",
+  "start": 26.505,
+  "end": 26.705
+ },
+ {
+  "text": "and",
+  "start": 26.745,
+  "end": 26.845
+ },
+ {
+  "text": "drop,",
+  "start": 26.865,
+  "end": 27.166
+ },
+ {
+  "text": "no",
+  "start": 27.326,
+  "end": 27.466
+ },
+ {
+  "text": "templates,",
+  "start": 27.526,
+  "end": 28.067
+ },
+ {
+  "text": "no",
+  "start": 28.287,
+  "end": 28.448
+ },
+ {
+  "text": "designer",
+  "start": 28.488,
+  "end": 28.928
+ },
+ {
+  "text": "required.",
+  "start": 28.968,
+  "end": 29.449
+ },
+ {
+  "text": "Canva",
+  "start": 29.509,
+  "end": 29.89
+ },
+ {
+  "text": "and",
+  "start": 29.95,
+  "end": 30.03
+ },
+ {
+  "text": "Figma",
+  "start": 30.09,
+  "end": 30.471
+ },
+ {
+  "text": "spent",
+  "start": 30.551,
+  "end": 30.831
+ },
+ {
+  "text": "years",
+  "start": 31.031,
+  "end": 31.472
+ },
+ {
+  "text": "building",
+  "start": 31.552,
+  "end": 31.853
+ },
+ {
+  "text": "what",
+  "start": 31.893,
+  "end": 32.033
+ },
+ {
+  "text": "Claude",
+  "start": 32.073,
+  "end": 32.353
+ },
+ {
+  "text": "just",
+  "start": 32.373,
+  "end": 32.574
+ },
+ {
+  "text": "shipped",
+  "start": 32.614,
+  "end": 32.874
+ },
+ {
+  "text": "in",
+  "start": 32.974,
+  "end": 33.055
+ },
+ {
+  "text": "one",
+  "start": 33.335,
+  "end": 33.495
+ },
+ {
+  "text": "product",
+  "start": 33.595,
+  "end": 33.956
+ },
+ {
+  "text": "update.",
+  "start": 34.016,
+  "end": 34.356
+ },
+ {
+  "text": "If",
+  "start": 34.517,
+  "end": 34.557
+ },
+ {
+  "text": "you're",
+  "start": 34.597,
+  "end": 34.757
+ },
+ {
+  "text": "still",
+  "start": 34.777,
+  "end": 34.957
+ },
+ {
+  "text": "paying",
+  "start": 34.997,
+  "end": 35.218
+ },
+ {
+  "text": "a",
+  "start": 35.258,
+  "end": 35.298
+ },
+ {
+  "text": "designer",
+  "start": 35.318,
+  "end": 35.698
+ },
+ {
+  "text": "for",
+  "start": 35.739,
+  "end": 35.879
+ },
+ {
+  "text": "basic",
+  "start": 35.959,
+  "end": 36.339
+ },
+ {
+  "text": "creative",
+  "start": 36.4,
+  "end": 36.74
+ },
+ {
+  "text": "work",
+  "start": 36.78,
+  "end": 36.98
+ },
+ {
+  "text": "in",
+  "start": 37.041,
+  "end": 37.141
+ },
+ {
+  "text": "2026,",
+  "start": 37.201,
+  "end": 37.742
+ },
+ {
+  "text": "this",
+  "start": 38.463,
+  "end": 38.723
+ },
+ {
+  "text": "is",
+  "start": 38.903,
+  "end": 38.983
+ },
+ {
+  "text": "your",
+  "start": 39.003,
+  "end": 39.164
+ },
+ {
+  "text": "wake",
+  "start": 39.204,
+  "end": 39.384
+ },
+ {
+  "text": "up",
+  "start": 39.424,
+  "end": 39.504
+ },
+ {
+  "text": "call.",
+  "start": 39.544,
+  "end": 39.845
+ }
+]

@@ -1,0 +1,9 @@
+words 139 · speech 50.5 s · 2.75 words/s (edo 2.7–3.1; the two biggest 3.02 / 3.12)
+longest gaps: 3.64s after 'billion.' @17.2, 0.58s after 'vote.' @34.5, 0.46s after 'shares.' @32.5, 0.46s after 'humanity.' @46.0, 0.42s after 'in,' @10.8
+gaps over 0.5 s: 2 (edo: a few, at the pivot slate or before the CTA)
+hook gaps over 0.35 s: [(0.36, 'dollars.')] (edo hook is gap-free)
+script words re-timed by interpolation: 4 ['dollars.', 'dollars', 'dollars', 'percent']
+said differently: [('Amodei,', 'Amadei.')]
+in script but not heard: ['dollars.', 'dollars', 'dollars', 'percent']
+heard but not in script: []
+→ CHECK

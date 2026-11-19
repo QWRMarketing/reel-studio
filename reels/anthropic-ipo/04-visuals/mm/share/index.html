@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>One share</title>
+<meta name="viewport" content="width=1920, height=1080">
+<style>
+/* ONE world: a cream scrapbook page (the @founded collage paper). Seven founders as big-head photo cut-outs on tiny
+   paper bodies lift ONE share certificate; the vote it carries fills a red meter to 50.1%. Illustration, not a document. */
+@font-face { font-family: "Heros"; src: url("./texgyreheros-bold.otf"); font-weight: 700; }
+@font-face { font-family: "ISerif"; src: url("./InstrumentSerif-Italic.ttf"); font-style: italic; }
+:root { --red: #DF052A; --ink: #17120f; --cream: #EFE7DA; }
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+#main { position: absolute; inset: 0; overflow: hidden; background: var(--cream); font-family: Heros, sans-serif; }
+#paper { position: absolute; inset: -40px; background: url("./paper.jpg") 0 0 / 1100px auto; mix-blend-mode: multiply; opacity: 0.55; }
+#cam { position: absolute; inset: 0; transform-origin: 700px 520px; }
+#cert { position: absolute; left: 250px; top: 70px; width: 860px; height: 420px; background: #FBF6EC; border-radius: 6px;
+  box-shadow: 0 30px 50px rgba(60,40,20,0.35), 0 0 0 2px rgba(120,90,60,0.25); transform-origin: 50% 100%; }
+#cert .frame { position: absolute; inset: 18px; border: 3px double rgba(120,80,40,0.55); border-radius: 4px; }
+#cert .k { position: absolute; left: 0; right: 0; top: 54px; text-align: center; font-size: 26px; letter-spacing: 0.34em; color: rgba(90,60,30,0.8); }
+#cert .t { position: absolute; left: 0; right: 0; top: 102px; text-align: center; font-family: ISerif; font-style: italic; font-size: 150px; line-height: 1; color: var(--ink); }
+#cert .s { position: absolute; left: 0; right: 0; top: 280px; text-align: center; font-size: 24px; letter-spacing: 0.22em; color: rgba(90,60,30,0.75); }
+#cert .seal { position: absolute; right: 54px; bottom: 44px; width: 86px; height: 86px; border-radius: 50%; background: radial-gradient(circle at 40% 35%, #ff3b4e, #b3001b); box-shadow: 0 4px 8px rgba(0,0,0,0.3); }
+.f { position: absolute; width: 230px; height: 420px; margin-left: -115px; }
+.f .body { position: absolute; left: 70px; top: 230px; width: 90px; height: 120px; border-radius: 40px 40px 10px 10px; box-shadow: 0 0 0 5px #fff, 0 10px 18px rgba(60,40,20,0.3); }
+.f .arm { position: absolute; top: -40px; width: 18px; height: 290px; border-radius: 9px; box-shadow: 0 0 0 4px #fff; transform-origin: 50% 100%; }
+.f .arm.l { left: 62px; transform: rotate(-7deg); } .f .arm.r { left: 150px; transform: rotate(7deg); }
+.f .leg { position: absolute; top: 340px; width: 22px; height: 70px; border-radius: 8px; background: #2a2420; box-shadow: 0 0 0 4px #fff; }
+.f .leg.l { left: 86px; } .f .leg.r { left: 122px; }
+.f img { position: absolute; left: 15px; top: 60px; width: 200px; height: 210px; object-fit: contain; object-position: 50% 100%;
+  filter: drop-shadow(0 0 0 #fff) drop-shadow(5px 0 0 #fff) drop-shadow(-5px 0 0 #fff) drop-shadow(0 5px 0 #fff) drop-shadow(0 -5px 0 #fff) drop-shadow(0 12px 14px rgba(60,40,20,0.35)); }
+#meter { position: absolute; left: 1180px; top: 250px; width: 600px; }
+#meter .n { font-family: ISerif; font-style: italic; font-size: 230px; line-height: 0.9; color: var(--ink); white-space: nowrap; }
+#meter .u { font-size: 40px; letter-spacing: 0.06em; color: var(--ink); margin-top: 10px; }
+#meter .bar { position: relative; margin-top: 46px; width: 600px; height: 56px; background: rgba(23,18,15,0.12); border-radius: 6px; overflow: hidden; }
+#meter .fill { position: absolute; left: 0; top: 0; bottom: 0; width: 600px; background: var(--red); transform-origin: 0 50%; }
+#meter .half { position: absolute; left: 299px; top: -16px; width: 3px; height: 88px; background: var(--ink); }
+#meter .lab { position: relative; margin-top: 14px; width: 600px; height: 30px; font-size: 22px; letter-spacing: 0.12em; color: rgba(23,18,15,0.7); }
+#meter .lab span { position: absolute; top: 0; }
+svg#ring { position: absolute; left: 1140px; top: 210px; width: 640px; height: 300px; overflow: visible; }
+svg#ring path { fill: none; stroke: var(--red); stroke-width: 9; stroke-linecap: round; }
+#vig { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 80% 75% at 50% 50%, rgba(0,0,0,0) 55%, rgba(60,40,20,0.35) 100%); }
+</style>
+</head>
+<body>
+<div id="main">
+  <div id="paper"></div>
+  <div id="cam">
+    <div id="founders"></div>
+    <div id="cert"><div class="frame"></div><div class="k">CLASS F COMMON STOCK</div><div class="t">One share</div><div class="s">HELD BY THE FOUNDERS</div><div class="seal"></div></div>
+    <div id="meter"><div class="n" id="pct">0.0%</div><div class="u">OF THE VOTE</div>
+      <div class="bar"><div class="fill" id="fill"></div><div class="half"></div></div>
+      <div class="lab"><span style="left:0">0</span><span style="left:278px">50%</span><span style="right:0">100%</span></div></div>
+    <svg id="ring"><path id="mark" d="M 40 170 C 40 60, 330 30, 470 70 C 600 105, 610 230, 430 262 C 280 290, 60 270, 48 160" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/></svg>
+  </div>
+  <div id="vig"></div>
+</div>
+<script src="./runtime/vendor/gsap.min.js"></script>
+<script src="./runtime/motion.js"></script>
+<script>
+const FPS = 24, DUR = 96;
+const M = Motion.film({ fps: FPS, duration: DUR / FPS, width: 1920, height: 1080, clock: 'smooth' });
+/* word onsets (reel 35.90 s = frame 0) */
+const W = { one: 0, share: 4, held: 12, founders: 22, carries: 38, fifty: 47, one2: 67, percent: 71, vote: 84 };
+const F = [ // head, body colour, x, base y
+  ['brown', '#8a4a1e', 300, 470], ['black', '#232120', 430, 492], ['chris', '#1f6170', 555, 505], ['dario', '#1b2233', 680, 512],
+  ['daniela', '#d9a48e', 805, 505], ['jack', '#6d82b5', 930, 492], ['teal', '#1d4a52', 1060, 470]];
+const wrap = document.getElementById('founders');
+F.forEach(([h, c, x, y], i) => wrap.insertAdjacentHTML('beforeend',
+  `<div class="f" id="f${i}" style="left:${x}px;top:${y}px"><div class="leg l"></div><div class="leg r"></div>` +
+  `<div class="arm l" style="background:${c}"></div><div class="arm r" style="background:${c}"></div>` +
+  `<div class="body" style="background:${c}"></div><img src="./heads/${h}.png"${h === 'dario' ? ' style="left:-10px;top:22px;width:250px;height:260px"' : ''}></div>`));
+
+/* the share arrives first (hand-off from the stamped certificate), big and tilted */
+M.enter('#cert', { at: 0, frames: 8, ease: 'crashIn', from: { scale: 2.4, rotation: -10, opacity: 0, blur: 10 } });
+M.kf('#cert', 'rotation', [[8, -3], [40, 1.5, 'softInOut'], [DUR, -1]]);
+M.kf('#cert', 'y', [[8, 0], [W.held, 0], [W.founders + 8, -36, 'softLand'], [DUR, -30]]);
+/* the founders pop up under it on "held by the founders", heads first, one every 2 frames from the middle out */
+const order = [3, 2, 4, 1, 5, 0, 6];
+document.getElementById('f3').style.zIndex = 5;
+order.forEach((i, k) => M.enter('#f' + i, { at: W.held + k * 2, frames: 8, ease: 'crashIn', from: { y: 260, scale: 0.7, opacity: 0 } }));
+F.forEach((_, i) => M.kf('#f' + i, 'rotation', [[W.founders, (i % 2 ? 2 : -2)], [DUR, (i % 2 ? -2 : 2)]]));
+/* the vote: count + red fill land on "percent", a marker ring circles the number on "vote" */
+M.enter('#meter', { at: W.carries - 2, frames: 8, ease: 'softLand', from: { x: 60, opacity: 0 } });
+M.count('#pct', { at: W.fifty - 2, from: 0, to: 501, frames: W.percent - W.fifty + 6, round: true, format: (v) => (v / 10).toFixed(1) + '%', skip: .08, seed: 7 });
+M.kf('#fill', 'scaleX', [[0, 0], [W.fifty - 2, 0], [W.percent + 4, 0.501, 'softLand']]);
+M.show('#mark', W.vote - 6);
+M.kf('#mark', 'strokeDashoffset', [[W.vote - 6, 100], [W.vote + 6, 0, 'softLand']]);
+/* camera: a slow push toward the share, a small lift at the end */
+M.kf('#cam', 'scale', [[0, 1.06], [W.founders, 1.0, 'softLand'], [DUR, 1.05]]);
+M.kf('#cam', 'x', [[0, 0], [DUR, -20]]);
+M.mark(W.founders, 'snap', 'founders up'); M.mark(W.percent, 'count', '50.1%');
+window.__ready = Motion.loaded();
+</script>
+</body>
+</html>

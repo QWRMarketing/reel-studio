@@ -1,0 +1,79 @@
+[    7.15-    8.51] How much are you sleeping?
+[   10.27-   12.79] You know, I've never been someone who slept all that well.
+[   13.35-   16.07] Let's just say I'm, you know, I'm learning the art of, you know,
+[   16.33-   20.09] finding ways to relax and sleep through moments of unusual pressure.
+[   21.21-   24.03] It is all moving so fast. How does it feel on the inside?
+[   25.25-   27.57] It's this feeling of, like, the exponential.
+[   27.93-   32.85] Like, you know, suppose you were to accelerate away from Earth on a spaceship at relativistic speed.
+[   32.85-   35.99] The way special relativity works is, you know, you go to sleep
+[   35.99-   38.37] and you wake up and two days have gone by on Earth,
+[   38.53-   40.23] and so you have to deal with two days in one day.
+[   40.37-   43.83] And then you go to sleep, and then because you've continued to accelerate,
+[   44.21-   45.71] three days have gone by on Earth.
+[   45.95-   48.09] And then the next day and four days have gone by.
+[   48.09-   49.71] And that's a little bit what it feels like.
+[   49.91-   52.71] I mean, do you go to bed constantly paranoid about what you'll wake up to?
+[   52.95-   56.67] There are enough clear and present issues that we have to deal with
+[   56.67-   60.33] that I'm constantly dealing with those while thinking about how we can prepare.
+[   60.33-   66.41] But I don't think paranoia or worrying about what you'll wake up to is productive.
+[   66.59-   70.83] I've looked at people in history who've dealt with these very high pressure situations,
+[   71.03-   74.57] and you need to learn to respond rationally
+[   74.57-   77.77] and not put dangers out of proportion to each other.
+[   78.03-   82.15] This yo-yoing between I'm not worried and oh, my God, we need to panic today,
+[   82.19-   85.77] I think that's a hallmark of immature decision making.
+[   86.21-   88.95] And the actual mature decision making is we can't ignore this,
+[   88.95-   92.37] we can't be complacent. In fact, it's getting to be a bigger and bigger risk.
+[   92.51-   98.33] But we have to respond rationally, like a surgeon would deal with an operation
+[   98.33-  103.71] or like a military officer would deal with a military operation
+[  103.71-  108.91] or someone making decisions that affect a lot of people has to make those decisions rationally.
+[  109.01-  114.61] And they have to understand the risk, but they have to maintain a basic sense of calm.
+[  116.59-  120.65] So my son yesterday was like, can I use your Claude cowork account?
+[  120.95-  123.29] And I was like, absolutely not. I need my tokens.
+[  124.97-  127.47] We're seeing more and more of them, even in the consumer space.
+[  127.85-  129.47] We want to be more of an enterprise company.
+[  129.69-  135.47] But, you know, it's even consumer without us putting that much effort is starting to go fast.
+[  135.77-  139.83] You are at the center of the AI universe right now. What does that feel like?
+[  140.17-  145.39] The interesting thing is that the experience I've had for my whole career
+[  145.39-  150.71] and certainly the whole time at Anthropic is that there's this kind of smooth exponential.
+[  151.05-  155.59] And the experience, the smooth exponential is nothing's happening, nothing's happening, nothing's happening.
+[  156.25-  159.69] A little things happen and then Zoom, it goes crazy.
+[  159.69-  161.07] That's the experience of the world.
+[  161.31-  167.51] That's the experience of the scale of the company compared to the other companies and compared to the world.
+[  168.07-  170.55] So, you know, I was watching this graph for a while and I said, oh, yeah,
+[  170.55-  177.87] we'll probably become the AI company with the most revenue and the most valuation sometime around this time.
+[  178.13-  180.37] And indeed, indeed, it has happened.
+[  181.19-  185.01] So in one sense, I'm not surprised because this is just a smooth line on the graph.
+[  185.15-  192.45] But of course, in another sense, when things actually happen, you just you see so much more detail and color to it.
+[  192.51-  194.37] And it definitely is surprising.
+[  194.51-  198.69] And what we're just keeping in mind all the things we usually keep in mind,
+[  198.69-  202.81] which are which are just, you know, how do we train good models? How do we put them in good products?
+[  202.87-  208.73] How do we make sure that everything's safe? How do we help people but also manage the societal risks around the technology?
+[  208.89-  213.93] It's all the same questions, just kind of under a bigger under a bigger microscope, as it were.
+[  214.25-  216.23] What were you like as a kid growing up in San Francisco?
+[  216.71-  221.65] I know your dad was a leather craftsman. Your mom worked in libraries. How did that shape you?
+[  221.91-  226.53] You know, the whole, you know, like first, you know, Internet revolution was happening around me.
+[  226.53-  232.61] And I had absolutely no interest in it. I was just interested in like doing math and like scrolling, you know, scrolling things.
+[  232.71-  237.03] I was interested in like understanding the universe. I was interested in science fiction.
+[  237.25-  242.37] Like that was that was kind of the you know, that was that was the general that was the general milieu.
+[  242.61-  245.35] I think I just felt a lot of curiosity about the world.
+[  245.77-  248.95] You grew up in the town where, you know, that is the center of technology.
+[  248.95-  251.29] And right now it's the center of A.I.
+[  251.35-  256.25] You know, is there anything about this place, this city here that informed your world view?
+[  256.25-  264.85] Yeah, I mean, I think the general, you know, the general spirit of kind of, you know, nonconformism and individualism and it's OK to be crazy.
+[  265.13-  270.21] I think I think a good deal of that probably did probably did probably did rub off against me.
+[  270.47-  278.05] You know, you hear these stories about, you know, you go to countries in Europe or, you know, even other parts of this country where it's it's just you know,
+[  278.05-  283.29] it's just kind of discouraged or considered weird to like think about things in some different way.
+[  283.29-  285.95] Right. Or have some set of some sort of crazy ideas.
+[  286.29-  290.61] And, you know, there's a lot of things I'm actually very critical about with with Silicon Valley.
+[  290.69-  297.17] But one thing that I think is good about it is this this encouragement of like, you know, it doesn't matter if all the experts are against you.
+[  297.21-  303.51] It doesn't matter. You know, if you have a coherent vision and a coherent view of the world, you should go and pursue it.
+[  303.63-  309.37] Maybe it just won't work at all. But but if it does, there's this kind of long tailedness to it where, you know,
+[  309.37-  316.25] there are certain places you can you know, you can you can search certain veins of war where, you know, you might you might find a huge gold mine there.
+[  316.33-  324.79] I think that spirit is very important. You, Daniela, your sister and her husband, Holden Karnofsky, lived in a group house together back in 2016.
+[  325.25-  328.95] What were you debating back then? That was, I think, the time when, you know,
+[  329.03-  333.47] Open Philanthropy Project was was first being start up, which Holden was the lead of.
+[  333.59-  336.95] And I was at that time, you know, like a biological scientist.
+[  336.95-  343.11] So, you know, I was helping them with some of the stuff they were doing around kind of developing world health or biological research.
+[  343.39-  347.71] So, you know, I kind of advised on that stuff. And, you know, what were the areas that were promising?
+[  347.93-  353.49] What were the areas that were less promising? Your decision to leave Open A.I. has become Silicon Valley lore.
+[  355.45-  359.31] What really happened? Like beyond the narrative, what were the issues?

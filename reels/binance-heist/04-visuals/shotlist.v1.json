@@ -1,0 +1,1257 @@
+[
+ {
+  "shot": "S001",
+  "beat": "B01",
+  "t0": 0.0,
+  "t1": 0.85,
+  "kind": "literal",
+  "type": "none",
+  "spoken": "Last week,",
+  "asset": {
+   "path": "kino/9a817d6d-024b-45b4-ba29-5502cd4aac60",
+   "in": 0.5,
+   "source": "A01",
+   "licence": "editorial excerpt, credit Reuters",
+   "crop": {
+    "cx": 1000,
+    "cy": 520,
+    "z": 1.0
+   }
+  },
+  "status": "approved"
+ },
+ {
+  "shot": "S002",
+  "beat": "B01",
+  "t0": 0.85,
+  "t1": 4.43,
+  "kind": "gfx",
+  "type": "none",
+  "spoken": "hackers stole 6.3 billion dollars from Binance.",
+  "asset": null,
+  "status": "built",
+  "gfx": {
+   "use": "BinanceDrain",
+   "file": "pages",
+   "props": {
+    "land": 64,
+    "thief": false,
+    "paper": false
+   }
+  },
+  "note": "the opening animation (the user's HeistDrain, re-made for Binance); thief hidden until the FBI line",
+  "quiet": true
+ },
+ {
+  "shot": "S003",
+  "beat": "B02",
+  "t0": 4.43,
+  "t1": 6.21,
+  "kind": "receipt",
+  "type": "none",
+  "spoken": "Most of it was gone in twenty minutes.",
+  "asset": {
+   "path": "05-receipts/pages/R02.png",
+   "licence": "screenshot of a public page (receipt)",
+   "sentence": "most of it in about 20 minutes starting at 20:05 UTC.",
+   "phrase": "about 20 minutes"
+  },
+  "status": "approved"
+ },
+ {
+  "shot": "S004",
+  "beat": "B03",
+  "t0": 6.21,
+  "t1": 6.96,
+  "kind": "literal",
+  "type": "none",
+  "spoken": "And the way in was",
+  "asset": {
+   "path": "kino/9a817d6d-024b-45b4-ba29-5502cd4aac60",
+   "in": 111.0,
+   "source": "A04",
+   "licence": "editorial excerpt, credit Reuters",
+   "crop": {
+    "cx": 960,
+    "cy": 520,
+    "z": 1.1
+   }
+  },
+  "status": "approved"
+ },
+ {
+  "shot": "S005",
+  "beat": "B03",
+  "t0": 6.96,
+  "t1": 8.28,
+  "kind": "receipt",
+  "type": "none",
+  "spoken": "a fake job interview.",
+  "asset": {
+   "path": "05-receipts/pages/R01.png",
+   "licence": "screenshot of a public page (receipt)",
+   "phrase": "hackers used fake job interviews"
+  },
+  "status": "approved"
+ },
+ {
+  "shot": "S006",
+  "beat": "B04",
+  "t0": 8.28,
+  "t1": 9.14,
+  "kind": "ui",
+  "type": "none",
+  "spoken": "I read their report,",
+  "asset": {
+   "path": "05-receipts/pages/R03.png",
+   "licence": "screenshot of Binance's report"
+  },
+  "status": "approved",
+  "look": "none",
+  "note": "Binance's own report page ('I read their report')"
+ },
+ {
+  "shot": "S007",
+  "beat": "B04",
+  "t0": 9.14,
+  "t1": 11.48,
+  "kind": "literal",
+  "type": "none",
+  "spoken": "and honestly, it plays like a heist movie.",
+  "asset": {
+   "path": "kino/fd2233fb-d7d3-426f-96c7-236830313262",
+   "in": 13.0,
+   "source": "A08",
+   "licence": "editorial excerpt, credit Sky News",
+   "crop": {
+    "cx": 420,
+    "cy": 230,
+    "z": 2.4
+   }
+  },
+  "status": "approved",
+  "note": "Sky's CRYPTO HEIST title only"
+ },
+ {
+  "shot": "S008",
+  "beat": "B05",
+  "t0": 11.48,
+  "t1": 12.14,
+  "kind": "literal",
+  "type": "none",
+  "spoken": "June.",
+  "asset": {
+   "path": "kino/d4df2fb7-2b9a-4ec9-a03b-ac8aa9a33a08",
+   "in": 63.4,
+   "source": "A03",
+   "licence": "editorial excerpt, credit KBS News",
+   "crop": {
+    "cx": 1100,
+    "cy": 820,
+    "z": 2.0
+   }
+  },
+  "status": "approved",
+  "note": "June marker; hands on keyboard, interpreter cropped out",
+  "gfxSlot": "HeistTimeline",
+  "gfxPending": true
+ },
+ {
+  "shot": "S009",
+  "beat": "B05",
+  "t0": 12.14,
+  "t1": 14.56,
+  "kind": "literal",
+  "type": "none",
+  "spoken": "An engineer searches for an AI coding tool",
+  "asset": {
+   "path": "kino/9a817d6d-024b-45b4-ba29-5502cd4aac60",
+   "in": 111.68,
+   "source": "A04",
+   "licence": "editorial excerpt, credit Reuters",
+   "crop": {
+    "cx": 1000,
+    "cy": 500,
+    "z": 1.3
+   }
+  },
+  "status": "approved"
+ },
+ {
+  "shot": "S010",
+  "beat": "B05",
+  "t0": 14.56,
+  "t1": 16.36,
+  "kind": "receipt",
+  "type": "none",
+  "spoken": "and installs a fake download.",
+  "asset": {
+   "path": "05-receipts/pages/R03.png",
+   "licence": "screenshot of a public page (receipt)",
+   "sentence": "downloaded a tampered Homebrew installation in order to install a popular AI coding tool",
+   "phrase": "downloaded a tampered Homebrew installation"
+  },
+  "status": "approved"
+ },
+ {
+  "shot": "S011",
+  "beat": "B06",
+  "t0": 16.36,
+  "t1": 17.6,
+  "kind": "archival",
+  "type": "none",
+  "spoken": "Binance catches it,",
+  "asset": {
+   "path": "kino/d4df2fb7-2b9a-4ec9-a03b-ac8aa9a33a08",
+   "in": 122.6,
+   "source": "A10",
+   "licence": "editorial excerpt, credit KBS News",
+   "crop": {
+    "cx": 1260,
+    "cy": 330,
+    "z": 2.2
+   }
+  },
+  "status": "approved",
+  "note": "Binance co-CEO Richard Teng, tight above the Korean subtitles"
+ },
+ {
+  "shot": "S012",
+  "beat": "B06",
+  "t0": 17.6,
+  "t1": 18.72,
+  "kind": "literal",
+  "type": "none",
+  "spoken": "but the hackers now know",
+  "asset": {
+   "path": "kino/9a817d6d-024b-45b4-ba29-5502cd4aac60",
+   "in": 117.0,
+   "source": "A05",
+   "licence": "editorial excerpt, credit Reuters",
+   "crop": {
+    "cx": 900,
+    "cy": 560,
+    "z": 1.2
+   }
+  },
+  "status": "approved"
+ },
+ {
+  "shot": "S013",
+  "beat": "B06",
+  "t0": 18.72,
+  "t1": 20.18,
+  "kind": "ui",
+  "type": "none",
+  "spoken": "who runs the wallets.",
+  "asset": {
+   "path": "kino/d4df2fb7-2b9a-4ec9-a03b-ac8aa9a33a08",
+   "in": 98.5,
+   "source": "A07",
+   "licence": "editorial excerpt, credit KBS News",
+   "crop": {
+    "cx": 900,
+    "cy": 400,
+    "z": 2.4
+   }
+  },
+  "status": "approved",
+  "note": "two or three rows of the Binance outflow list"
+ },
+ {
+  "shot": "S014",
+  "beat": "B07",
+  "t0": 20.18,
+  "t1": 20.96,
+  "kind": "ui",
+  "type": "none",
+  "spoken": "September.",
+  "asset": {
+   "path": "raw/C_hutchins-recruiter-message.mp4",
+   "in": 0.0,
+   "source": "C2",
+   "licence": "editorial excerpt, credit Marcus Hutchins",
+   "crop": {
+    "cx": 385,
+    "cy": 289,
+    "z": 1.87
+   }
+  },
+  "status": "approved",
+  "note": "September marker; recruiter chat panel only (no face)",
+  "gfxSlot": "HeistTimeline",
+  "gfxPending": true
+ },
+ {
+  "shot": "S015",
+  "beat": "B07",
+  "t0": 20.96,
+  "t1": 23.12,
+  "kind": "receipt",
+  "type": "none",
+  "spoken": "Another engineer gets two rounds of interviews,",
+  "asset": {
+   "path": "05-receipts/pages/R04.png",
+   "licence": "screenshot of a public page (receipt)",
+   "sentence": "contacted through a legitimate job-hunting platform by an individual posing as a Project Director.",
+   "phrase": "legitimate job-hunting platform"
+  },
+  "status": "approved"
+ },
+ {
+  "shot": "S016",
+  "beat": "B07",
+  "t0": 23.12,
+  "t1": 25.15,
+  "kind": "ui",
+  "type": "none",
+  "spoken": "then a take-home coding test.",
+  "asset": {
+   "path": "raw/C_hutchins-assessment-repo.mp4",
+   "in": 0.0,
+   "source": "C5",
+   "licence": "editorial excerpt, credit Marcus Hutchins",
+   "crop": {
+    "cx": 960,
+    "cy": 520,
+    "z": 1.25
+   }
+  },
+  "status": "approved",
+  "note": "the take-home test README"
+ },
+ {
+  "shot": "S017",
+  "beat": "B08",
+  "t0": 25.15,
+  "t1": 26.65,
+  "kind": "ui",
+  "type": "none",
+  "spoken": "The test is the hack.",
+  "asset": {
+   "path": "raw/C_hutchins-payload-running.mp4",
+   "in": 0.0,
+   "source": "C6",
+   "licence": "editorial excerpt, credit Marcus Hutchins",
+   "crop": {
+    "cx": 900,
+    "cy": 350,
+    "z": 1.6
+   }
+  },
+  "status": "approved",
+  "note": "the hidden 'API key' that is the attacker's address"
+ },
+ {
+  "shot": "S018",
+  "beat": "B09",
+  "t0": 26.65,
+  "t1": 27.33,
+  "kind": "ui",
+  "type": "none",
+  "spoken": "October.",
+  "asset": {
+   "path": "raw/B_60min-claude-code-terminal.mp4",
+   "in": 0.0,
+   "source": "B2",
+   "licence": "editorial excerpt, credit 60 Minutes (CBS News)"
+  },
+  "status": "approved",
+  "note": "October marker; an AI coding agent working",
+  "gfxSlot": "HeistTimeline",
+  "gfxPending": true
+ },
+ {
+  "shot": "S019",
+  "beat": "B09",
+  "t0": 27.33,
+  "t1": 29.69,
+  "kind": "receipt",
+  "type": "none",
+  "spoken": "They use Binance's own AI tool to take over",
+  "asset": {
+   "path": "05-receipts/pages/R05.png",
+   "licence": "screenshot of a public page (receipt)",
+   "sentence": "The attacker leveraged the compromised computer of engineer B and used an internal AI tool to gain control",
+   "phrase": "used an internal AI tool to gain control"
+  },
+  "status": "approved"
+ },
+ {
+  "shot": "S020",
+  "beat": "B09",
+  "t0": 29.69,
+  "t1": 30.95,
+  "kind": "literal",
+  "type": "none",
+  "spoken": "two more laptops.",
+  "asset": {
+   "path": "raw/B_60ot-terminal-scroll.mp4",
+   "in": 0.0,
+   "source": "B6",
+   "licence": "editorial excerpt, credit 60 Minutes Overtime (CBS News)",
+   "crop": {
+    "cx": 1200,
+    "cy": 540,
+    "z": 1.0
+   }
+  },
+  "status": "approved",
+  "note": "60 Overtime bug cropped"
+ },
+ {
+  "shot": "S021",
+  "beat": "B10",
+  "t0": 30.95,
+  "t1": 31.89,
+  "kind": "ui",
+  "type": "none",
+  "spoken": "Then they slip a script",
+  "asset": {
+   "path": "raw/B_xbow-exploit-code.mp4",
+   "in": 0.0,
+   "source": "B5",
+   "licence": "editorial excerpt, credit XBOW",
+   "crop": {
+    "cx": 700,
+    "cy": 450,
+    "z": 1.7
+   }
+  },
+  "status": "approved"
+ },
+ {
+  "shot": "S022",
+  "beat": "B10",
+  "t0": 31.89,
+  "t1": 34.65,
+  "kind": "literal",
+  "type": "none",
+  "spoken": "into the system that approves withdrawals.",
+  "asset": {
+   "path": "kino/d4df2fb7-2b9a-4ec9-a03b-ac8aa9a33a08",
+   "in": 63.4,
+   "source": "A03",
+   "licence": "editorial excerpt, credit KBS News",
+   "crop": {
+    "cx": 700,
+    "cy": 380,
+    "z": 1.6
+   }
+  },
+  "status": "approved",
+  "note": "the two trading monitors only"
+ },
+ {
+  "shot": "S023",
+  "beat": "B11",
+  "t0": 34.65,
+  "t1": 35.85,
+  "kind": "literal",
+  "type": "none",
+  "spoken": "Nobody steals a key.",
+  "asset": {
+   "path": "kino/d4df2fb7-2b9a-4ec9-a03b-ac8aa9a33a08",
+   "in": 83.3,
+   "source": "A06",
+   "licence": "editorial excerpt, credit KBS News",
+   "crop": {
+    "cx": 700,
+    "cy": 450,
+    "z": 1.3
+   }
+  },
+  "status": "approved",
+  "note": "code reflected in glasses",
+  "gfxSlot": "SignedPrint",
+  "gfxPending": true
+ },
+ {
+  "shot": "S024",
+  "beat": "B11",
+  "t0": 35.85,
+  "t1": 38.61,
+  "kind": "ui",
+  "type": "none",
+  "spoken": "Binance's own system signs every transfer.",
+  "asset": {
+   "path": "kino/d4df2fb7-2b9a-4ec9-a03b-ac8aa9a33a08",
+   "in": 98.5,
+   "source": "A07",
+   "licence": "editorial excerpt, credit KBS News",
+   "crop": {
+    "cx": 900,
+    "cy": 520,
+    "z": 2.4
+   }
+  },
+  "status": "approved",
+  "gfxSlot": "SignedPrint",
+  "gfxPending": true
+ },
+ {
+  "shot": "S025",
+  "beat": "B12",
+  "t0": 38.61,
+  "t1": 39.99,
+  "kind": "ui",
+  "type": "none",
+  "spoken": "Billions start leaving,",
+  "asset": {
+   "path": "kino/9a817d6d-024b-45b4-ba29-5502cd4aac60",
+   "in": 153.0,
+   "source": "A09",
+   "licence": "editorial excerpt, credit Reuters",
+   "crop": {
+    "cx": 800,
+    "cy": 520,
+    "z": 1.4
+   }
+  },
+  "status": "approved",
+  "note": "Reuters BTC chart"
+ },
+ {
+  "shot": "S026",
+  "beat": "B12",
+  "t0": 39.99,
+  "t1": 41.65,
+  "kind": "receipt",
+  "type": "none",
+  "spoken": "across ten blockchains.",
+  "asset": {
+   "path": "05-receipts/pages/R06.png",
+   "licence": "screenshot of a public page (receipt)",
+   "sentence": "moved approximately USD 6.36 billion out of Binance wallets on ten blockchains",
+   "phrase": "ten blockchains"
+  },
+  "status": "approved"
+ },
+ {
+  "shot": "S027",
+  "beat": "B13",
+  "t0": 41.65,
+  "t1": 43.32,
+  "kind": "ui",
+  "type": "none",
+  "spoken": "Binance switches withdrawals off.",
+  "asset": {
+   "path": "kino/fd2233fb-d7d3-426f-96c7-236830313262",
+   "in": 13.8,
+   "source": "A08",
+   "licence": "editorial excerpt, credit Sky News",
+   "crop": {
+    "cx": 590,
+    "cy": 420,
+    "z": 1.9
+   }
+  },
+  "status": "approved",
+  "note": "'Deposits and withdrawals have been suspended'"
+ },
+ {
+  "shot": "S028",
+  "beat": "B13",
+  "t0": 43.32,
+  "t1": 45.2,
+  "kind": "ui",
+  "type": "none",
+  "spoken": "The wallet keeps draining for hours.",
+  "asset": {
+   "path": "kino/9a817d6d-024b-45b4-ba29-5502cd4aac60",
+   "in": 154.2,
+   "source": "A09",
+   "licence": "editorial excerpt, credit Reuters",
+   "crop": {
+    "cx": 1100,
+    "cy": 600,
+    "z": 1.6
+   }
+  },
+  "status": "approved",
+  "note": "the falling end of the chart ('draining')"
+ },
+ {
+  "shot": "S029",
+  "beat": "B14",
+  "t0": 45.2,
+  "t1": 46.8,
+  "kind": "receipt",
+  "type": "none",
+  "spoken": "The FBI names the thief:",
+  "asset": {
+   "path": "05-receipts/pages/R07.png",
+   "licence": "screenshot of a public page (receipt)"
+  },
+  "status": "approved"
+ },
+ {
+  "shot": "S030",
+  "beat": "B14",
+  "t0": 46.8,
+  "t1": 47.74,
+  "kind": "gfx",
+  "type": "none",
+  "spoken": "North Korea.",
+  "asset": null,
+  "status": "built",
+  "gfx": {
+   "use": "NightMap",
+   "file": "pages",
+   "props": {
+    "name": "North Korea at night",
+    "src": "kino:bb5a4e8e-03e0-4103-9c27-26fc657e5790",
+    "view": "top",
+    "paper": false
+   }
+  },
+  "note": "Korea at night (from the 31 Oct opening); caption: THE THIEF / North Korea in red"
+ },
+ {
+  "shot": "S031",
+  "beat": "B15",
+  "t0": 47.74,
+  "t1": 49.34,
+  "kind": "archival",
+  "type": "none",
+  "spoken": "North Korea calls that absurd.",
+  "asset": {
+   "path": "kino/6217bc36-7656-4ad4-96e1-96e7985d1b53",
+   "in": 2.3,
+   "source": "A13",
+   "licence": "editorial excerpt, credit 7 News Spotlight",
+   "crop": {
+    "cx": 1080,
+    "cy": 380,
+    "z": 1.9
+   }
+  },
+  "status": "approved",
+  "note": "Kim Jong Un; 7News bug cropped; caption low, off his face",
+  "cap": "lower"
+ },
+ {
+  "shot": "S032",
+  "beat": "B16",
+  "t0": 49.34,
+  "t1": 49.94,
+  "kind": "archival",
+  "type": "none",
+  "spoken": "For North Korea,",
+  "asset": {
+   "path": "kino/d9be1df6-bec1-44a2-9008-a93b741eb94f",
+   "in": 2.5,
+   "source": "A14",
+   "licence": "editorial excerpt, credit 7 News Spotlight",
+   "crop": {
+    "cx": 900,
+    "cy": 470,
+    "z": 1.2
+   }
+  },
+  "status": "approved",
+  "note": "Pyongyang street; bug cropped"
+ },
+ {
+  "shot": "S033",
+  "beat": "B16",
+  "t0": 49.94,
+  "t1": 50.94,
+  "kind": "archival",
+  "type": "none",
+  "spoken": "this is a job.",
+  "asset": {
+   "path": "kino/52ef807d-ddd4-4def-aa1b-2a297dc7bebe",
+   "in": 52.0,
+   "source": "A15",
+   "licence": "editorial excerpt, credit Associated Press"
+  },
+  "status": "approved",
+  "note": "AP 2013, Kim Il Sung University e-library (854x478 source)"
+ },
+ {
+  "shot": "S034",
+  "beat": "B17",
+  "t0": 50.94,
+  "t1": 52.1,
+  "kind": "archival",
+  "type": "none",
+  "spoken": "The state picks its best",
+  "asset": {
+   "path": "kino/add64940-8d47-48b2-8774-e3ad71fe915f",
+   "in": 141.8,
+   "source": "A17",
+   "licence": "editorial excerpt, credit YouTube (nk-hackers receipt r3)"
+  },
+  "status": "approved"
+ },
+ {
+  "shot": "S035",
+  "beat": "B17",
+  "t0": 52.1,
+  "t1": 53.54,
+  "kind": "receipt",
+  "type": "none",
+  "spoken": "maths kids at eleven.",
+  "asset": {
+   "path": "05-receipts/pages/R09.png",
+   "licence": "screenshot of a public page (receipt)",
+   "sentence": "Candidate selection begins in middle school as early as 11 or 12 years of age",
+   "phrase": "as early as 11 or 12 years of age"
+  },
+  "status": "approved"
+ },
+ {
+  "shot": "S036",
+  "beat": "B18",
+  "t0": 53.54,
+  "t1": 55.07,
+  "kind": "slate",
+  "type": "none",
+  "spoken": "And this is where it gets crazy.",
+  "asset": null,
+  "status": "built",
+  "punch": "crazy"
+ },
+ {
+  "shot": "S037",
+  "beat": "B19",
+  "t0": 55.07,
+  "t1": 56.49,
+  "kind": "archival",
+  "type": "none",
+  "spoken": "They barely need prodigies",
+  "asset": {
+   "path": "kino/add64940-8d47-48b2-8774-e3ad71fe915f",
+   "in": 110.5,
+   "source": "A18",
+   "licence": "editorial excerpt, credit YouTube (nk-hackers receipt r3)",
+   "crop": {
+    "cx": 960,
+    "cy": 520,
+    "z": 1.3
+   }
+  },
+  "status": "approved",
+  "swap": "TILE",
+  "note": "kids around a CRT: crowded, TileShot later"
+ },
+ {
+  "shot": "S038",
+  "beat": "B20",
+  "t0": 56.49,
+  "t1": 57.29,
+  "kind": "ui",
+  "type": "none",
+  "spoken": "anymore.",
+  "asset": {
+   "path": "raw/B_60min-anthropic-report.mp4",
+   "in": 0.0,
+   "source": "B1",
+   "licence": "editorial excerpt, credit 60 Minutes (CBS News)"
+  },
+  "status": "approved",
+  "note": "Anthropic's report on the AI-orchestrated espionage campaign"
+ },
+ {
+  "shot": "S039",
+  "beat": "B20",
+  "t0": 57.29,
+  "t1": 59.37,
+  "kind": "ui",
+  "type": "none",
+  "spoken": "One AI agent maps the network.",
+  "asset": {
+   "path": "raw/B_xbow-traffic-map.mp4",
+   "in": 0.0,
+   "source": "B3",
+   "licence": "editorial excerpt, credit XBOW",
+   "crop": {
+    "cx": 900,
+    "cy": 330,
+    "z": 1.8
+   }
+  },
+  "status": "approved",
+  "gfxSlot": "SwarmNodes",
+  "gfxPending": true
+ },
+ {
+  "shot": "S040",
+  "beat": "B21",
+  "t0": 59.37,
+  "t1": 60.93,
+  "kind": "ui",
+  "type": "none",
+  "spoken": "One finds the weak spot.",
+  "asset": {
+   "path": "raw/B_xbow-findings.mp4",
+   "in": 0.0,
+   "source": "B4",
+   "licence": "editorial excerpt, credit XBOW"
+  },
+  "status": "approved",
+  "gfxSlot": "SwarmNodes",
+  "gfxPending": true
+ },
+ {
+  "shot": "S041",
+  "beat": "B22",
+  "t0": 60.93,
+  "t1": 62.43,
+  "kind": "ui",
+  "type": "none",
+  "spoken": "One writes the break-in.",
+  "asset": {
+   "path": "raw/B_xbow-exploit-code.mp4",
+   "in": 0.8,
+   "source": "B5",
+   "licence": "editorial excerpt, credit XBOW",
+   "crop": {
+    "cx": 760,
+    "cy": 500,
+    "z": 1.8
+   }
+  },
+  "status": "approved",
+  "gfxSlot": "SwarmNodes",
+  "gfxPending": true
+ },
+ {
+  "shot": "S042",
+  "beat": "B23",
+  "t0": 62.43,
+  "t1": 63.67,
+  "kind": "literal",
+  "type": "none",
+  "spoken": "One takes the data.",
+  "asset": {
+   "path": "raw/B_60ot-terminal-scroll.mp4",
+   "in": 0.8,
+   "source": "B6",
+   "licence": "editorial excerpt, credit 60 Minutes Overtime (CBS News)",
+   "crop": {
+    "cx": 1200,
+    "cy": 540,
+    "z": 1.0
+   }
+  },
+  "status": "approved",
+  "gfxSlot": "SwarmNodes",
+  "gfxPending": true
+ },
+ {
+  "shot": "S043",
+  "beat": "B24",
+  "t0": 63.67,
+  "t1": 65.92,
+  "kind": "ui",
+  "type": "none",
+  "spoken": "A boss agent hands out the jobs.",
+  "asset": {
+   "path": "raw/B_aixcc-orchestrator.mp4",
+   "in": 0.0,
+   "source": "B7",
+   "licence": "editorial excerpt, credit DARPAtv / DEF CON 33",
+   "crop": {
+    "cx": 835,
+    "cy": 490,
+    "z": 1.43
+   }
+  },
+  "status": "approved",
+  "note": "visualiser only, speaker PiP cropped",
+  "gfxSlot": "SwarmNodes",
+  "gfxPending": true
+ },
+ {
+  "shot": "S044",
+  "beat": "B25",
+  "t0": 65.92,
+  "t1": 68.06,
+  "kind": "literal",
+  "type": "none",
+  "spoken": "Last month, one hacker's swarm broke into",
+  "asset": {
+   "path": "raw/B_taiwanplus-server-room.mp4",
+   "in": 0.0,
+   "source": "B8",
+   "licence": "editorial excerpt, credit TaiwanPlus News",
+   "crop": {
+    "cx": 960,
+    "cy": 600,
+    "z": 1.1
+   }
+  },
+  "status": "approved"
+ },
+ {
+  "shot": "S045",
+  "beat": "B25",
+  "t0": 68.06,
+  "t1": 70.2,
+  "kind": "receipt",
+  "type": "none",
+  "spoken": "over 100 company websites,",
+  "asset": {
+   "path": "05-receipts/pages/R10.png",
+   "licence": "screenshot of a public page (receipt)",
+   "sentence": "broke into websites belonging to more than 100 companies",
+   "phrase": "more than 100 companies"
+  },
+  "status": "approved"
+ },
+ {
+  "shot": "S046",
+  "beat": "B25",
+  "t0": 70.2,
+  "t1": 71.9,
+  "kind": "receipt",
+  "type": "none",
+  "spoken": "for about fifty dollars each.",
+  "asset": {
+   "path": "05-receipts/pages/R11.png",
+   "licence": "screenshot of a public page (receipt)",
+   "sentence": "roughly US$5,000 worth of tokens, or about US$50 per successful hack.",
+   "phrase": "about US$50 per successful hack"
+  },
+  "status": "approved",
+  "gfxSlot": "PriceTag",
+  "gfxPending": true
+ },
+ {
+  "shot": "S047",
+  "beat": "B26",
+  "t0": 71.9,
+  "t1": 73.38,
+  "kind": "literal",
+  "type": "none",
+  "spoken": "And here's what I can't get over.",
+  "asset": {
+   "path": "raw/D_bloomberg-bengaluru-aerial.mp4",
+   "in": 0.0,
+   "source": "D1",
+   "licence": "editorial excerpt, credit Bloomberg Television",
+   "crop": {
+    "cx": 700,
+    "cy": 400,
+    "z": 1.6
+   }
+  },
+  "status": "approved",
+  "swap": "TILE",
+  "note": "Bengaluru aerial: still busy (clutter 0.72), TileShot later"
+ },
+ {
+  "shot": "S048",
+  "beat": "B27",
+  "t0": 73.38,
+  "t1": 75.1,
+  "kind": "literal",
+  "type": "none",
+  "spoken": "In India, three out of four",
+  "asset": {
+   "path": "raw/D_cdac-soc-analyst.mp4",
+   "in": 0.0,
+   "source": "D2",
+   "licence": "editorial excerpt, credit C-DAC (Govt of India)",
+   "crop": {
+    "cx": 960,
+    "cy": 520,
+    "z": 1.05
+   }
+  },
+  "status": "approved"
+ },
+ {
+  "shot": "S049",
+  "beat": "B27",
+  "t0": 75.1,
+  "t1": 78.03,
+  "kind": "receipt",
+  "type": "none",
+  "spoken": "security teams say they're missing critical skills.",
+  "asset": {
+   "path": "05-receipts/pages/R12.png",
+   "licence": "screenshot of a public page (receipt)",
+   "sentence": "74% described those needs as critical or significant.",
+   "phrase": "74% described those needs as critical or significant"
+  },
+  "status": "approved",
+  "gfxSlot": "SplitBar",
+  "gfxPending": true
+ },
+ {
+  "shot": "S050",
+  "beat": "B28",
+  "t0": 78.03,
+  "t1": 80.17,
+  "kind": "receipt",
+  "type": "none",
+  "spoken": "Almost half froze hiring anyway.",
+  "asset": {
+   "path": "05-receipts/pages/R13.png",
+   "licence": "screenshot of a public page (receipt)",
+   "sentence": "Budget cuts fell from 51% to 39%, while hiring freezes declined from 54% to 44%.",
+   "phrase": "hiring freezes declined from 54% to 44%"
+  },
+  "status": "approved",
+  "gfxSlot": "SplitBar",
+  "gfxPending": true
+ },
+ {
+  "shot": "S051",
+  "beat": "B29",
+  "t0": 80.17,
+  "t1": 81.01,
+  "kind": "literal",
+  "type": "none",
+  "spoken": "So young engineers",
+  "asset": {
+   "path": "raw/D_officechai-hcl-walkin-queue.mp4",
+   "in": 0.0,
+   "source": "D4",
+   "licence": "editorial excerpt, credit OfficeChai",
+   "crop": {
+    "cx": 1000,
+    "cy": 480,
+    "z": 1.5
+   }
+  },
+  "status": "approved",
+  "swap": "TILE",
+  "note": "HCL walk-in queue: blurry 2016 phone crowd, TileShot later"
+ },
+ {
+  "shot": "S052",
+  "beat": "B29",
+  "t0": 81.01,
+  "t1": 81.91,
+  "kind": "literal",
+  "type": "none",
+  "spoken": "are job hunting.",
+  "asset": {
+   "path": "raw/D_iitpatna-students-waiting.mp4",
+   "in": 0.0,
+   "source": "D5",
+   "licence": "editorial excerpt, credit IIT Patna",
+   "crop": {
+    "cx": 1000,
+    "cy": 540,
+    "z": 1.1
+   }
+  },
+  "status": "approved"
+ },
+ {
+  "shot": "S053",
+  "beat": "B30",
+  "t0": 81.91,
+  "t1": 84.17,
+  "kind": "ui",
+  "type": "none",
+  "spoken": "And the recruiter who calls back first is",
+  "asset": {
+   "path": "raw/C_silentpush-fake-job-ad.mp4",
+   "in": 0.0,
+   "source": "C1",
+   "licence": "editorial excerpt, credit Silent Push",
+   "crop": {
+    "cx": 960,
+    "cy": 310,
+    "z": 1.75
+   }
+  },
+  "status": "approved",
+  "swap": "TILE",
+  "note": "headline + donut only; contact block never shown; busy infographic, TileShot later"
+ },
+ {
+  "shot": "S054",
+  "beat": "B30",
+  "t0": 84.17,
+  "t1": 85.22,
+  "kind": "literal",
+  "type": "none",
+  "spoken": "North Korea.",
+  "asset": {
+   "path": "kino/d4df2fb7-2b9a-4ec9-a03b-ac8aa9a33a08",
+   "in": 21.7,
+   "source": "A11",
+   "licence": "editorial excerpt, credit KBS News",
+   "crop": {
+    "cx": 900,
+    "cy": 520,
+    "z": 1.4
+   }
+  },
+  "status": "approved",
+  "note": "flag in code; interpreter cropped"
+ },
+ {
+  "shot": "S055",
+  "beat": "B31",
+  "t0": 85.22,
+  "t1": 86.14,
+  "kind": "archival",
+  "type": "none",
+  "spoken": "A fake interview, a",
+  "asset": {
+   "path": "raw/C_cbs-suspect-on-call.mp4",
+   "in": 0.0,
+   "source": "C4",
+   "licence": "editorial excerpt, credit CBS News"
+  },
+  "status": "approved",
+  "note": "CBS: suspected North Korean applicant on a video call"
+ },
+ {
+  "shot": "S056",
+  "beat": "B31",
+  "t0": 86.14,
+  "t1": 87.14,
+  "kind": "ui",
+  "type": "none",
+  "spoken": "fake coding test,",
+  "asset": {
+   "path": "raw/C_hutchins-assessment-repo.mp4",
+   "in": 1.6,
+   "source": "C5",
+   "licence": "editorial excerpt, credit Marcus Hutchins",
+   "crop": {
+    "cx": 960,
+    "cy": 520,
+    "z": 1.25
+   }
+  },
+  "status": "approved"
+ },
+ {
+  "shot": "S057",
+  "beat": "B31",
+  "t0": 87.14,
+  "t1": 88.81,
+  "kind": "ui",
+  "type": "none",
+  "spoken": "a hacked laptop:",
+  "asset": {
+   "path": "raw/C_hutchins-payload-running.mp4",
+   "in": 1.8,
+   "source": "C6",
+   "licence": "editorial excerpt, credit Marcus Hutchins",
+   "crop": {
+    "cx": 900,
+    "cy": 350,
+    "z": 1.6
+   }
+  },
+  "status": "approved"
+ },
+ {
+  "shot": "S058",
+  "beat": "B31",
+  "t0": 88.81,
+  "t1": 90.09,
+  "kind": "receipt",
+  "type": "none",
+  "spoken": "30,000 of them so far.",
+  "asset": {
+   "path": "05-receipts/pages/R14.png",
+   "licence": "screenshot of a public page (receipt)",
+   "sentence": "WaterPlum actors have infected at least 30,000 devices in more than 100 countries",
+   "phrase": "infected at least 30,000 devices in more than 100 countries"
+  },
+  "status": "approved",
+  "gfxSlot": "MultiplyLaptops",
+  "gfxPending": true
+ },
+ {
+  "shot": "S059",
+  "beat": "B32",
+  "t0": 90.09,
+  "t1": 92.27,
+  "kind": "ui",
+  "type": "none",
+  "spoken": "So if a stranger sends you a coding test,",
+  "asset": {
+   "path": "raw/C_hutchins-recruiter-message.mp4",
+   "in": 0.79,
+   "source": "C2",
+   "licence": "editorial excerpt, credit Marcus Hutchins",
+   "crop": {
+    "cx": 385,
+    "cy": 289,
+    "z": 1.87
+   }
+  },
+  "status": "approved"
+ },
+ {
+  "shot": "S060",
+  "beat": "B32",
+  "t0": 92.27,
+  "t1": 94.16,
+  "kind": "archival",
+  "type": "none",
+  "spoken": "open it like it came from North Korea.",
+  "asset": {
+   "path": "kino/24a6688b-0a1b-4258-94e0-74891e0d109f",
+   "in": 1.0,
+   "source": "A12",
+   "licence": "editorial excerpt, credit US Department of Justice",
+   "crop": {
+    "cx": 1600,
+    "cy": 270,
+    "z": 2.2
+   }
+  },
+  "status": "approved",
+  "note": "one FBI poster (Park Jin Hyok), generic 'North Korea's hackers', not a Binance suspect",
+  "cap": "lower"
+ },
+ {
+  "shot": "S061",
+  "beat": "B33",
+  "t0": 94.16,
+  "t1": 95.38,
+  "kind": "literal",
+  "type": "none",
+  "spoken": "That's how 6.3",
+  "asset": {
+   "path": "kino/9a817d6d-024b-45b4-ba29-5502cd4aac60",
+   "in": 1.4,
+   "source": "A01",
+   "licence": "editorial excerpt, credit Reuters",
+   "crop": {
+    "cx": 900,
+    "cy": 470,
+    "z": 1.3
+   }
+  },
+  "status": "approved"
+ },
+ {
+  "shot": "S062",
+  "beat": "B33",
+  "t0": 95.38,
+  "t1": 97.4,
+  "kind": "gfx",
+  "type": "none",
+  "spoken": "billion dollars walked out of Binance.",
+  "asset": null,
+  "status": "built",
+  "gfx": {
+   "use": "BinanceDrain",
+   "file": "pages",
+   "props": {
+    "land": 24,
+    "thief": true,
+    "paper": false
+   }
+  },
+  "note": "loops to the opening drain, now with the thief named",
+  "quiet": true,
+  "gfxSlot": "CrackClose",
+  "gfxPending": true
+ }
+]

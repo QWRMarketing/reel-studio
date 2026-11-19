@@ -1,0 +1,18 @@
+{
+ "_note": "Voice for this reel, chosen by the user 2026-11-06. Generate with edo-voiceover Route B (Artlist), then apply post.pitch, then align.py.",
+ "provider": "artlist",
+ "voice": "Explore",
+ "artlistVoiceId": 23,
+ "model": "Eleven v3 (Artlist text-to-speech)",
+ "settings": {"language": "English", "accent": "American", "voice_stability": 0.35},
+ "text_file": "02-script/VO-text-v3.txt",
+ "quote_credits": 326,
+ "artlist_folder": "edo memory makers",
+ "post": {"pitch_semitones": -1.5, "ffmpeg": "rubberband=pitch=0.917:formant=preserved"},
+ "test": {
+  "file": "03-voice/tests/explore_hook_stab035.mp3",
+  "measured": {"words_per_s": 3.10, "pitch_hz": 160, "range_st": 10.6, "gap_after_hook_line1_s": 0.44},
+  "after_pitch_fix": {"file": "03-voice/tests/explore_hook_stab035_pitch-1.5st.wav", "pitch_hz": 143, "range_st": 11.5},
+  "edo_target": {"words_per_s": "2.75-3.12", "pitch_hz": "119-148", "range_st": "11-14"}
+ }
+}

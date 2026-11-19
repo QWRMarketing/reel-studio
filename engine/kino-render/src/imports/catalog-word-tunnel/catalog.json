@@ -1,0 +1,65 @@
+{
+	"category": "artsy",
+	"summary": "A word repeated along four walls that rush toward you.",
+	"keywords": [
+		"tunnel",
+		"perspective",
+		"repeat",
+		"repeating",
+		"kinetic type",
+		"typography",
+		"title",
+		"word",
+		"zoom",
+		"loop",
+		"hypnotic",
+		"retro",
+		"poster",
+		"blockwall",
+		"are.na"
+	],
+	"use": "insert",
+	"formats": [
+		"16:9",
+		"9:16",
+		"1:1"
+	],
+	"variants": {
+		"prop": "preset",
+		"options": [
+			{
+				"value": "paper",
+				"label": "Paper",
+				"keywords": [
+					"cream",
+					"black",
+					"light",
+					"print"
+				]
+			},
+			{
+				"value": "night",
+				"label": "Night",
+				"keywords": [
+					"dark",
+					"black",
+					"inverted"
+				]
+			},
+			{
+				"value": "riso",
+				"label": "Riso",
+				"keywords": [
+					"blue",
+					"cream",
+					"print",
+					"zine"
+				]
+			}
+		]
+	},
+	"credit": {
+		"label": "After Sarah Kahn, via Are.na",
+		"url": "https://www.are.na/block/11954005"
+	}
+}

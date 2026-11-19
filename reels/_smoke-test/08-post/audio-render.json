@@ -1,0 +1,170 @@
+{
+ "fore": 0.2512,
+ "end": 360,
+ "music": [
+  {
+   "name": "Music \u2013 darkdimensions",
+   "from": 0,
+   "to": 360,
+   "trim": 0,
+   "fadeOut": 8,
+   "file": "C:/Users/Asus/Videos/Kino/feifei-amd/music/darkdimensions.wav",
+   "kinoId": "c1be0154-03a9-45c4-8b93-bf010403b0b1",
+   "keys": [
+    [
+     0,
+     1.0
+    ],
+    [
+     15,
+     1.0
+    ],
+    [
+     30,
+     1.0
+    ],
+    [
+     45,
+     1.0
+    ],
+    [
+     60,
+     1.0
+    ],
+    [
+     75,
+     0.9447
+    ],
+    [
+     90,
+     0.9091
+    ],
+    [
+     105,
+     0.7644
+    ],
+    [
+     120,
+     0.6438
+    ],
+    [
+     135,
+     0.643
+    ],
+    [
+     150,
+     0.6114
+    ],
+    [
+     165,
+     0.437
+    ],
+    [
+     180,
+     0.4178
+    ],
+    [
+     195,
+     0.4264
+    ],
+    [
+     210,
+     0.4233
+    ],
+    [
+     214,
+     0.4977
+    ],
+    [
+     225,
+     0.5226
+    ],
+    [
+     234,
+     0.4768
+    ],
+    [
+     240,
+     0.4934
+    ],
+    [
+     255,
+     0.3828
+    ],
+    [
+     268,
+     0.3918
+    ],
+    [
+     270,
+     0.3901
+    ],
+    [
+     285,
+     0.3803
+    ],
+    [
+     300,
+     0.3945
+    ],
+    [
+     315,
+     0.5025
+    ],
+    [
+     330,
+     0.5101
+    ],
+    [
+     345,
+     0.3518
+    ],
+    [
+     352,
+     0.3267
+    ],
+    [
+     360,
+     0.0
+    ]
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": 1,
+   "from": 0,
+   "dur": 68,
+   "vol": 0.0294,
+   "role": "drop",
+   "label": "hook",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Epic Stock Media - Epic Movie Trailer - Thud Bass Drop.wav",
+   "kinoId": "75f107c5-8ce9-48db-9d84-2885712b170f"
+  },
+  {
+   "at": 146,
+   "from": 123,
+   "dur": 27,
+   "vol": 0.0184,
+   "role": "whoosh_reverse",
+   "label": "lift-out page falls (S013)",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav",
+   "kinoId": null
+  },
+  {
+   "at": 331,
+   "from": 327,
+   "dur": 33,
+   "vol": 0.0402,
+   "role": "thud",
+   "label": "$14810 lands",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Alberto Sueri - Sonic Transitions - Punchy Thud.wav",
+   "kinoId": "061c9a0c-515e-429c-ba75-f0adbdc4072f"
+  }
+ ],
+ "measured": {
+  "integrated": -25.4,
+  "peak": -12.6,
+  "master_gain": 11.4
+ }
+}

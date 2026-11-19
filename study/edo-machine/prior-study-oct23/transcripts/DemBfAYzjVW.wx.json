@@ -1,0 +1,907 @@
+[
+ {
+  "text": "American",
+  "start": 0.111,
+  "end": 0.552
+ },
+ {
+  "text": "investors",
+  "start": 0.592,
+  "end": 1.173
+ },
+ {
+  "text": "outspent",
+  "start": 1.353,
+  "end": 1.814
+ },
+ {
+  "text": "Chinese",
+  "start": 1.914,
+  "end": 2.374
+ },
+ {
+  "text": "investors",
+  "start": 2.435,
+  "end": 2.955
+ },
+ {
+  "text": "on",
+  "start": 3.095,
+  "end": 3.176
+ },
+ {
+  "text": "AI",
+  "start": 3.356,
+  "end": 3.636
+ },
+ {
+  "text": "23",
+  "start": 3.957,
+  "end": 4.377
+ },
+ {
+  "text": "to",
+  "start": 4.417,
+  "end": 4.478
+ },
+ {
+  "text": "1",
+  "start": 4.738,
+  "end": 4.858
+ },
+ {
+  "text": "last",
+  "start": 4.938,
+  "end": 5.199
+ },
+ {
+  "text": "year,",
+  "start": 5.239,
+  "end": 5.479
+ },
+ {
+  "text": "and",
+  "start": 5.779,
+  "end": 5.86
+ },
+ {
+  "text": "China's",
+  "start": 5.9,
+  "end": 6.26
+ },
+ {
+  "text": "best",
+  "start": 6.36,
+  "end": 6.661
+ },
+ {
+  "text": "AI",
+  "start": 6.781,
+  "end": 7.121
+ },
+ {
+  "text": "is",
+  "start": 7.282,
+  "end": 7.362
+ },
+ {
+  "text": "still",
+  "start": 7.442,
+  "end": 7.702
+ },
+ {
+  "text": "less",
+  "start": 7.762,
+  "end": 7.943
+ },
+ {
+  "text": "than",
+  "start": 7.983,
+  "end": 8.143
+ },
+ {
+  "text": "3%",
+  "start": 8.163,
+  "end": 8.944
+ },
+ {
+  "text": "behind.",
+  "start": 8.984,
+  "end": 9.385
+ },
+ {
+  "text": "That's",
+  "start": 9.805,
+  "end": 9.986
+ },
+ {
+  "text": "from",
+  "start": 10.026,
+  "end": 10.166
+ },
+ {
+  "text": "Stanford's",
+  "start": 10.226,
+  "end": 10.727
+ },
+ {
+  "text": "AI",
+  "start": 10.867,
+  "end": 11.147
+ },
+ {
+  "text": "Index,",
+  "start": 11.207,
+  "end": 11.608
+ },
+ {
+  "text": "and",
+  "start": 11.928,
+  "end": 12.009
+ },
+ {
+  "text": "it",
+  "start": 12.049,
+  "end": 12.109
+ },
+ {
+  "text": "should",
+  "start": 12.149,
+  "end": 12.329
+ },
+ {
+  "text": "scare",
+  "start": 12.389,
+  "end": 12.69
+ },
+ {
+  "text": "a",
+  "start": 12.77,
+  "end": 12.79
+ },
+ {
+  "text": "lot",
+  "start": 12.95,
+  "end": 13.19
+ },
+ {
+  "text": "of",
+  "start": 13.21,
+  "end": 13.27
+ },
+ {
+  "text": "people",
+  "start": 13.331,
+  "end": 13.651
+ },
+ {
+  "text": "in",
+  "start": 13.671,
+  "end": 13.731
+ },
+ {
+  "text": "Silicon",
+  "start": 13.791,
+  "end": 14.152
+ },
+ {
+  "text": "Valley.",
+  "start": 14.212,
+  "end": 14.572
+ },
+ {
+  "text": "Americans",
+  "start": 15.053,
+  "end": 15.553
+ },
+ {
+  "text": "love",
+  "start": 15.713,
+  "end": 15.973
+ },
+ {
+  "text": "calling",
+  "start": 16.033,
+  "end": 16.354
+ },
+ {
+  "text": "this",
+  "start": 16.394,
+  "end": 16.594
+ },
+ {
+  "text": "the",
+  "start": 16.754,
+  "end": 16.874
+ },
+ {
+  "text": "new",
+  "start": 16.954,
+  "end": 17.194
+ },
+ {
+  "text": "space",
+  "start": 17.274,
+  "end": 17.634
+ },
+ {
+  "text": "race,",
+  "start": 17.714,
+  "end": 17.954
+ },
+ {
+  "text": "because",
+  "start": 18.235,
+  "end": 18.475
+ },
+ {
+  "text": "they",
+  "start": 18.535,
+  "end": 18.695
+ },
+ {
+  "text": "know",
+  "start": 18.775,
+  "end": 18.995
+ },
+ {
+  "text": "how",
+  "start": 19.055,
+  "end": 19.195
+ },
+ {
+  "text": "that",
+  "start": 19.235,
+  "end": 19.415
+ },
+ {
+  "text": "one",
+  "start": 19.515,
+  "end": 19.595
+ },
+ {
+  "text": "ended.",
+  "start": 19.655,
+  "end": 19.915
+ },
+ {
+  "text": "The",
+  "start": 20.276,
+  "end": 20.376
+ },
+ {
+  "text": "Soviets",
+  "start": 20.436,
+  "end": 20.856
+ },
+ {
+  "text": "launched",
+  "start": 20.936,
+  "end": 21.236
+ },
+ {
+  "text": "Sputnik",
+  "start": 21.316,
+  "end": 21.756
+ },
+ {
+  "text": "first,",
+  "start": 21.856,
+  "end": 22.237
+ },
+ {
+  "text": "but",
+  "start": 22.537,
+  "end": 22.657
+ },
+ {
+  "text": "America",
+  "start": 22.697,
+  "end": 23.157
+ },
+ {
+  "text": "landed",
+  "start": 23.217,
+  "end": 23.537
+ },
+ {
+  "text": "on",
+  "start": 23.577,
+  "end": 23.657
+ },
+ {
+  "text": "the",
+  "start": 23.677,
+  "end": 23.757
+ },
+ {
+  "text": "moon,",
+  "start": 23.797,
+  "end": 24.017
+ },
+ {
+  "text": "and",
+  "start": 24.398,
+  "end": 24.498
+ },
+ {
+  "text": "in",
+  "start": 24.538,
+  "end": 24.598
+ },
+ {
+  "text": "1991,",
+  "start": 24.718,
+  "end": 25.558
+ },
+ {
+  "text": "the",
+  "start": 25.838,
+  "end": 25.938
+ },
+ {
+  "text": "Soviet",
+  "start": 26.018,
+  "end": 26.419
+ },
+ {
+  "text": "Union",
+  "start": 26.539,
+  "end": 26.799
+ },
+ {
+  "text": "broke",
+  "start": 26.919,
+  "end": 27.159
+ },
+ {
+  "text": "apart.",
+  "start": 27.219,
+  "end": 27.539
+ },
+ {
+  "text": "In",
+  "start": 27.999,
+  "end": 28.079
+ },
+ {
+  "text": "January",
+  "start": 28.139,
+  "end": 28.62
+ },
+ {
+  "text": "last",
+  "start": 28.7,
+  "end": 28.96
+ },
+ {
+  "text": "year,",
+  "start": 29.02,
+  "end": 29.2
+ },
+ {
+  "text": "a",
+  "start": 29.54,
+  "end": 29.58
+ },
+ {
+  "text": "Chinese",
+  "start": 29.64,
+  "end": 30.04
+ },
+ {
+  "text": "lab",
+  "start": 30.12,
+  "end": 30.381
+ },
+ {
+  "text": "called",
+  "start": 30.461,
+  "end": 30.681
+ },
+ {
+  "text": "DeepSeek",
+  "start": 30.801,
+  "end": 31.401
+ },
+ {
+  "text": "released",
+  "start": 31.581,
+  "end": 31.941
+ },
+ {
+  "text": "a",
+  "start": 32.001,
+  "end": 32.021
+ },
+ {
+  "text": "model",
+  "start": 32.081,
+  "end": 32.382
+ },
+ {
+  "text": "that",
+  "start": 32.422,
+  "end": 32.542
+ },
+ {
+  "text": "caught",
+  "start": 32.622,
+  "end": 32.882
+ },
+ {
+  "text": "up",
+  "start": 32.922,
+  "end": 33.002
+ },
+ {
+  "text": "with",
+  "start": 33.062,
+  "end": 33.182
+ },
+ {
+  "text": "the",
+  "start": 33.222,
+  "end": 33.322
+ },
+ {
+  "text": "best",
+  "start": 33.422,
+  "end": 33.722
+ },
+ {
+  "text": "American",
+  "start": 33.822,
+  "end": 34.302
+ },
+ {
+  "text": "AI,",
+  "start": 34.423,
+  "end": 34.743
+ },
+ {
+  "text": "and",
+  "start": 35.063,
+  "end": 35.143
+ },
+ {
+  "text": "NVIDIA",
+  "start": 35.223,
+  "end": 35.663
+ },
+ {
+  "text": "lost",
+  "start": 35.723,
+  "end": 35.963
+ },
+ {
+  "text": "almost",
+  "start": 36.063,
+  "end": 36.303
+ },
+ {
+  "text": "$600",
+  "start": 36.323,
+  "end": 36.524
+ },
+ {
+  "text": "billion",
+  "start": 36.544,
+  "end": 36.804
+ },
+ {
+  "text": "in",
+  "start": 36.844,
+  "end": 36.904
+ },
+ {
+  "text": "one",
+  "start": 36.944,
+  "end": 37.004
+ },
+ {
+  "text": "day.",
+  "start": 37.024,
+  "end": 37.104
+ },
+ {
+  "text": "Mark",
+  "start": 40.726,
+  "end": 40.946
+ },
+ {
+  "text": "Andreessen",
+  "start": 40.986,
+  "end": 41.527
+ },
+ {
+  "text": "called",
+  "start": 41.607,
+  "end": 41.827
+ },
+ {
+  "text": "it",
+  "start": 41.887,
+  "end": 41.927
+ },
+ {
+  "text": "AI's",
+  "start": 42.127,
+  "end": 42.507
+ },
+ {
+  "text": "Sputnik",
+  "start": 42.628,
+  "end": 43.108
+ },
+ {
+  "text": "moment.",
+  "start": 43.128,
+  "end": 43.368
+ },
+ {
+  "text": "But",
+  "start": 44.049,
+  "end": 44.169
+ },
+ {
+  "text": "China",
+  "start": 44.269,
+  "end": 44.629
+ },
+ {
+  "text": "isn't",
+  "start": 44.829,
+  "end": 45.09
+ },
+ {
+  "text": "the",
+  "start": 45.13,
+  "end": 45.23
+ },
+ {
+  "text": "Soviet",
+  "start": 45.27,
+  "end": 45.65
+ },
+ {
+  "text": "Union.",
+  "start": 45.77,
+  "end": 46.03
+ },
+ {
+  "text": "The",
+  "start": 47.291,
+  "end": 47.391
+ },
+ {
+  "text": "Soviet",
+  "start": 47.431,
+  "end": 47.792
+ },
+ {
+  "text": "economy",
+  "start": 47.832,
+  "end": 48.272
+ },
+ {
+  "text": "couldn't",
+  "start": 48.352,
+  "end": 48.612
+ },
+ {
+  "text": "keep",
+  "start": 48.652,
+  "end": 48.873
+ },
+ {
+  "text": "up,",
+  "start": 48.993,
+  "end": 49.073
+ },
+ {
+  "text": "and",
+  "start": 49.413,
+  "end": 49.493
+ },
+ {
+  "text": "China",
+  "start": 49.553,
+  "end": 49.853
+ },
+ {
+  "text": "makes",
+  "start": 49.893,
+  "end": 50.074
+ },
+ {
+  "text": "almost",
+  "start": 50.174,
+  "end": 50.454
+ },
+ {
+  "text": "a",
+  "start": 50.534,
+  "end": 50.554
+ },
+ {
+  "text": "third",
+  "start": 50.714,
+  "end": 51.014
+ },
+ {
+  "text": "of",
+  "start": 51.054,
+  "end": 51.114
+ },
+ {
+  "text": "everything",
+  "start": 51.355,
+  "end": 51.775
+ },
+ {
+  "text": "manufactured",
+  "start": 51.815,
+  "end": 52.475
+ },
+ {
+  "text": "on",
+  "start": 52.496,
+  "end": 52.556
+ },
+ {
+  "text": "the",
+  "start": 52.576,
+  "end": 52.656
+ },
+ {
+  "text": "planet.",
+  "start": 52.716,
+  "end": 53.076
+ },
+ {
+  "text": "China",
+  "start": 53.436,
+  "end": 53.737
+ },
+ {
+  "text": "also",
+  "start": 53.817,
+  "end": 54.097
+ },
+ {
+  "text": "uses",
+  "start": 54.217,
+  "end": 54.457
+ },
+ {
+  "text": "more",
+  "start": 54.537,
+  "end": 54.657
+ },
+ {
+  "text": "than",
+  "start": 54.697,
+  "end": 54.837
+ },
+ {
+  "text": "twice",
+  "start": 54.937,
+  "end": 55.338
+ },
+ {
+  "text": "as",
+  "start": 55.398,
+  "end": 55.478
+ },
+ {
+  "text": "much",
+  "start": 55.538,
+  "end": 55.698
+ },
+ {
+  "text": "electricity",
+  "start": 55.758,
+  "end": 56.379
+ },
+ {
+  "text": "as",
+  "start": 56.439,
+  "end": 56.519
+ },
+ {
+  "text": "America,",
+  "start": 56.579,
+  "end": 57.059
+ },
+ {
+  "text": "and",
+  "start": 57.339,
+  "end": 57.439
+ },
+ {
+  "text": "AI",
+  "start": 57.6,
+  "end": 58.0
+ },
+ {
+  "text": "runs",
+  "start": 58.12,
+  "end": 58.36
+ },
+ {
+  "text": "on",
+  "start": 58.42,
+  "end": 58.5
+ },
+ {
+  "text": "electricity.",
+  "start": 58.56,
+  "end": 59.121
+ },
+ {
+  "text": "America",
+  "start": 59.541,
+  "end": 59.962
+ },
+ {
+  "text": "still",
+  "start": 60.062,
+  "end": 60.322
+ },
+ {
+  "text": "has",
+  "start": 60.382,
+  "end": 60.542
+ },
+ {
+  "text": "the",
+  "start": 60.582,
+  "end": 60.662
+ },
+ {
+  "text": "money",
+  "start": 60.722,
+  "end": 60.982
+ },
+ {
+  "text": "and",
+  "start": 61.223,
+  "end": 61.363
+ },
+ {
+  "text": "the",
+  "start": 61.403,
+  "end": 61.463
+ },
+ {
+  "text": "best",
+  "start": 61.523,
+  "end": 61.743
+ },
+ {
+  "text": "chips,",
+  "start": 61.823,
+  "end": 62.103
+ },
+ {
+  "text": "and",
+  "start": 62.524,
+  "end": 62.624
+ },
+ {
+  "text": "that's",
+  "start": 62.644,
+  "end": 62.844
+ },
+ {
+  "text": "a",
+  "start": 62.884,
+  "end": 62.924
+ },
+ {
+  "text": "real",
+  "start": 63.064,
+  "end": 63.304
+ },
+ {
+  "text": "lead.",
+  "start": 63.384,
+  "end": 63.604
+ },
+ {
+  "text": "So",
+  "start": 64.125,
+  "end": 64.425
+ },
+ {
+  "text": "does",
+  "start": 64.585,
+  "end": 64.785
+ },
+ {
+  "text": "China",
+  "start": 64.865,
+  "end": 65.186
+ },
+ {
+  "text": "go",
+  "start": 65.226,
+  "end": 65.386
+ },
+ {
+  "text": "the",
+  "start": 65.406,
+  "end": 65.486
+ },
+ {
+  "text": "way",
+  "start": 65.506,
+  "end": 65.646
+ },
+ {
+  "text": "of",
+  "start": 65.666,
+  "end": 65.746
+ },
+ {
+  "text": "the",
+  "start": 65.766,
+  "end": 65.846
+ },
+ {
+  "text": "Soviet",
+  "start": 65.906,
+  "end": 66.287
+ },
+ {
+  "text": "Union?",
+  "start": 66.407,
+  "end": 66.667
+ },
+ {
+  "text": "Or",
+  "start": 67.087,
+  "end": 67.227
+ },
+ {
+  "text": "are",
+  "start": 67.408,
+  "end": 67.508
+ },
+ {
+  "text": "we",
+  "start": 67.548,
+  "end": 67.648
+ },
+ {
+  "text": "about",
+  "start": 67.708,
+  "end": 67.908
+ },
+ {
+  "text": "to",
+  "start": 67.928,
+  "end": 68.008
+ },
+ {
+  "text": "crown",
+  "start": 68.068,
+  "end": 68.328
+ },
+ {
+  "text": "a",
+  "start": 68.368,
+  "end": 68.448
+ },
+ {
+  "text": "new",
+  "start": 68.508,
+  "end": 68.669
+ },
+ {
+  "text": "champion?",
+  "start": 68.709,
+  "end": 69.129
+ }
+]

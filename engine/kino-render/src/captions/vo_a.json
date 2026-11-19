@@ -1,0 +1,1052 @@
+{
+ "version": 1,
+ "mediaId": "642230b4-131f-45f6-844d-a73860b23346",
+ "ownerId": "/captions/vo_a.json",
+ "segments": [
+  {
+   "id": "p01",
+   "from": 176,
+   "durationInFrames": 19,
+   "zIndex": 5,
+   "words": [
+    {
+     "text": "Crash",
+     "from": 0,
+     "durationInFrames": 19,
+     "size": "L"
+    },
+    {
+     "text": "a",
+     "from": 8,
+     "durationInFrames": 11
+    },
+    {
+     "text": "car",
+     "from": 10,
+     "durationInFrames": 9
+    }
+   ],
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {}
+  },
+  {
+   "id": "p02",
+   "from": 195,
+   "durationInFrames": 36,
+   "zIndex": 5,
+   "words": [
+    {
+     "text": "and",
+     "from": 0,
+     "durationInFrames": 36
+    },
+    {
+     "text": "the",
+     "from": 3,
+     "durationInFrames": 33
+    },
+    {
+     "text": "whole",
+     "from": 7,
+     "durationInFrames": 29
+    },
+    {
+     "text": "city",
+     "from": 15,
+     "durationInFrames": 21,
+     "size": "L"
+    },
+    {
+     "text": "reacts.",
+     "from": 22,
+     "durationInFrames": 14,
+     "size": "L",
+     "mark": "yellow"
+    }
+   ],
+   "layout": {
+    "mode": "center",
+    "y": 0.22
+   },
+   "style": {}
+  },
+  {
+   "id": "p03",
+   "from": 231,
+   "durationInFrames": 16,
+   "zIndex": 5,
+   "words": [
+    {
+     "text": "Cops.",
+     "from": 0,
+     "durationInFrames": 16,
+     "size": "XL"
+    }
+   ],
+   "layout": {
+    "mode": "free",
+    "x": 0.7,
+    "y": 0.5,
+    "align": "left"
+   },
+   "style": {}
+  },
+  {
+   "id": "p04",
+   "from": 247,
+   "durationInFrames": 14,
+   "zIndex": 5,
+   "words": [
+    {
+     "text": "Crowds.",
+     "from": 0,
+     "durationInFrames": 14,
+     "size": "XL"
+    }
+   ],
+   "layout": {
+    "mode": "free",
+    "x": 0.3,
+    "y": 0.5,
+    "align": "right"
+   },
+   "style": {}
+  },
+  {
+   "id": "p05",
+   "from": 261,
+   "durationInFrames": 19,
+   "zIndex": 5,
+   "words": [
+    {
+     "text": "Fire.",
+     "from": 0,
+     "durationInFrames": 19,
+     "size": "XL",
+     "mark": "black",
+     "slam": true
+    }
+   ],
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {}
+  },
+  {
+   "id": "p06",
+   "from": 280,
+   "durationInFrames": 30,
+   "zIndex": 5,
+   "words": [
+    {
+     "text": "Rockstar",
+     "from": 0,
+     "durationInFrames": 30,
+     "mark": "black",
+     "size": "L"
+    },
+    {
+     "text": "spent",
+     "from": 13,
+     "durationInFrames": 17,
+     "mark": "black"
+    },
+    {
+     "text": "years",
+     "from": 21,
+     "durationInFrames": 9,
+     "mark": "black"
+    }
+   ],
+   "layout": {
+    "mode": "stack",
+    "x": 0.06,
+    "y": 0.24,
+    "align": "left"
+   },
+   "style": {}
+  },
+  {
+   "id": "p07",
+   "from": 310,
+   "durationInFrames": 25,
+   "zIndex": 5,
+   "words": [
+    {
+     "text": "hand-building",
+     "from": 0,
+     "durationInFrames": 25,
+     "color": "black",
+     "size": "L"
+    }
+   ],
+   "layout": {
+    "mode": "center",
+    "y": 0.16
+   },
+   "style": {}
+  },
+  {
+   "id": "p08",
+   "from": 335,
+   "durationInFrames": 37,
+   "zIndex": 5,
+   "words": [
+    {
+     "text": "every",
+     "from": 0,
+     "durationInFrames": 37,
+     "color": "black"
+    },
+    {
+     "text": "one",
+     "from": 8,
+     "durationInFrames": 29,
+     "color": "black"
+    },
+    {
+     "text": "of",
+     "from": 12,
+     "durationInFrames": 25,
+     "color": "black"
+    },
+    {
+     "text": "those",
+     "from": 14,
+     "durationInFrames": 23,
+     "color": "black"
+    },
+    {
+     "text": "reactions.",
+     "from": 19,
+     "durationInFrames": 18,
+     "color": "black",
+     "size": "L",
+     "mark": "yellow"
+    }
+   ],
+   "layout": {
+    "mode": "center",
+    "y": 0.16
+   },
+   "style": {}
+  },
+  {
+   "id": "p09",
+   "from": 372,
+   "durationInFrames": 41,
+   "zIndex": 5,
+   "words": [
+    {
+     "text": "AI",
+     "from": 0,
+     "durationInFrames": 41,
+     "color": "black"
+    },
+    {
+     "text": "is",
+     "from": 7,
+     "durationInFrames": 34,
+     "color": "black"
+    },
+    {
+     "text": "now",
+     "from": 10,
+     "durationInFrames": 31,
+     "color": "black"
+    },
+    {
+     "text": "learning",
+     "from": 14,
+     "durationInFrames": 27,
+     "color": "black",
+     "size": "L",
+     "mark": "yellow"
+    },
+    {
+     "text": "them",
+     "from": 21,
+     "durationInFrames": 20,
+     "color": "black"
+    },
+    {
+     "text": "on",
+     "from": 25,
+     "durationInFrames": 16,
+     "color": "black"
+    },
+    {
+     "text": "its",
+     "from": 28,
+     "durationInFrames": 13,
+     "color": "black"
+    },
+    {
+     "text": "own.",
+     "from": 35,
+     "durationInFrames": 6,
+     "color": "black"
+    }
+   ],
+   "layout": {
+    "mode": "center",
+    "y": 0.17
+   },
+   "style": {}
+  },
+  {
+   "id": "p10",
+   "from": 413,
+   "durationInFrames": 21,
+   "zIndex": 5,
+   "words": [
+    {
+     "text": "Just",
+     "from": 0,
+     "durationInFrames": 21,
+     "mark": "black"
+    },
+    {
+     "text": "by",
+     "from": 5,
+     "durationInFrames": 16,
+     "mark": "black"
+    },
+    {
+     "text": "watching.",
+     "from": 9,
+     "durationInFrames": 12,
+     "mark": "black",
+     "size": "L"
+    }
+   ],
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {}
+  },
+  {
+   "id": "p11",
+   "from": 434,
+   "durationInFrames": 36,
+   "zIndex": 5,
+   "words": [
+    {
+     "text": "It's",
+     "from": 0,
+     "durationInFrames": 36
+    },
+    {
+     "text": "called",
+     "from": 4,
+     "durationInFrames": 32
+    },
+    {
+     "text": "a",
+     "from": 10,
+     "durationInFrames": 26
+    },
+    {
+     "text": "world",
+     "from": 13,
+     "durationInFrames": 23,
+     "size": "XL"
+    },
+    {
+     "text": "model.",
+     "from": 25,
+     "durationInFrames": 11,
+     "size": "XL",
+     "slam": true
+    }
+   ],
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {}
+  },
+  {
+   "id": "p12",
+   "from": 470,
+   "durationInFrames": 52,
+   "zIndex": 5,
+   "words": [
+    {
+     "text": "A",
+     "from": 0,
+     "durationInFrames": 52,
+     "mark": "black"
+    },
+    {
+     "text": "simulator",
+     "from": 3,
+     "durationInFrames": 49,
+     "mark": "black",
+     "size": "L"
+    },
+    {
+     "text": "inside",
+     "from": 19,
+     "durationInFrames": 33,
+     "mark": "black"
+    },
+    {
+     "text": "the",
+     "from": 29,
+     "durationInFrames": 23,
+     "mark": "black"
+    },
+    {
+     "text": "AI.",
+     "from": 33,
+     "durationInFrames": 19,
+     "mark": "black"
+    }
+   ],
+   "layout": {
+    "mode": "center",
+    "y": 0.14
+   },
+   "style": {}
+  },
+  {
+   "id": "p13",
+   "from": 522,
+   "durationInFrames": 20,
+   "zIndex": 5,
+   "words": [
+    {
+     "text": "You",
+     "from": 0,
+     "durationInFrames": 20,
+     "color": "black"
+    },
+    {
+     "text": "have",
+     "from": 4,
+     "durationInFrames": 16,
+     "color": "black"
+    },
+    {
+     "text": "one",
+     "from": 9,
+     "durationInFrames": 11,
+     "color": "black",
+     "size": "L"
+    },
+    {
+     "text": "too.",
+     "from": 12,
+     "durationInFrames": 8,
+     "color": "black",
+     "size": "L"
+    }
+   ],
+   "layout": {
+    "mode": "stack",
+    "x": 0.94,
+    "y": 0.5,
+    "align": "right"
+   },
+   "style": {}
+  },
+  {
+   "id": "p14",
+   "from": 542,
+   "durationInFrames": 34,
+   "zIndex": 5,
+   "words": [
+    {
+     "text": "You",
+     "from": 0,
+     "durationInFrames": 34,
+     "color": "black"
+    },
+    {
+     "text": "know",
+     "from": 4,
+     "durationInFrames": 30,
+     "color": "black"
+    },
+    {
+     "text": "a",
+     "from": 10,
+     "durationInFrames": 24,
+     "color": "black"
+    },
+    {
+     "text": "glass",
+     "from": 12,
+     "durationInFrames": 22,
+     "color": "black",
+     "size": "L"
+    },
+    {
+     "text": "will",
+     "from": 19,
+     "durationInFrames": 15,
+     "color": "black"
+    },
+    {
+     "text": "shatter",
+     "from": 23,
+     "durationInFrames": 11,
+     "color": "red",
+     "size": "L"
+    }
+   ],
+   "layout": {
+    "mode": "free",
+    "x": 0.6,
+    "y": 0.3,
+    "align": "left"
+   },
+   "style": {}
+  },
+  {
+   "id": "p15",
+   "from": 576,
+   "durationInFrames": 38,
+   "zIndex": 5,
+   "words": [
+    {
+     "text": "before",
+     "from": 0,
+     "durationInFrames": 38,
+     "color": "black"
+    },
+    {
+     "text": "it",
+     "from": 8,
+     "durationInFrames": 30,
+     "color": "black"
+    },
+    {
+     "text": "hits",
+     "from": 10,
+     "durationInFrames": 28,
+     "color": "black"
+    },
+    {
+     "text": "the",
+     "from": 15,
+     "durationInFrames": 23,
+     "color": "black"
+    },
+    {
+     "text": "floor.",
+     "from": 18,
+     "durationInFrames": 20,
+     "color": "black",
+     "size": "L"
+    }
+   ],
+   "layout": {
+    "mode": "free",
+    "x": 0.6,
+    "y": 0.3,
+    "align": "left"
+   },
+   "style": {}
+  },
+  {
+   "id": "p16",
+   "from": 614,
+   "durationInFrames": 49,
+   "zIndex": 5,
+   "words": [
+    {
+     "text": "ChatGPT",
+     "from": 0,
+     "durationInFrames": 49,
+     "size": "L"
+    },
+    {
+     "text": "predicts",
+     "from": 22,
+     "durationInFrames": 27
+    },
+    {
+     "text": "the",
+     "from": 30,
+     "durationInFrames": 19
+    },
+    {
+     "text": "next",
+     "from": 32,
+     "durationInFrames": 17
+    },
+    {
+     "text": "word.",
+     "from": 39,
+     "durationInFrames": 10,
+     "size": "L",
+     "mark": "white"
+    }
+   ],
+   "layout": {
+    "mode": "stack",
+    "x": 0.03,
+    "y": 0.5,
+    "align": "left"
+   },
+   "style": {}
+  },
+  {
+   "id": "p17",
+   "from": 663,
+   "durationInFrames": 55,
+   "zIndex": 5,
+   "words": [
+    {
+     "text": "A",
+     "from": 0,
+     "durationInFrames": 55
+    },
+    {
+     "text": "world",
+     "from": 2,
+     "durationInFrames": 53
+    },
+    {
+     "text": "model",
+     "from": 10,
+     "durationInFrames": 45
+    },
+    {
+     "text": "predicts",
+     "from": 25,
+     "durationInFrames": 30
+    },
+    {
+     "text": "the",
+     "from": 34,
+     "durationInFrames": 21
+    },
+    {
+     "text": "next",
+     "from": 36,
+     "durationInFrames": 19
+    },
+    {
+     "text": "moment.",
+     "from": 43,
+     "durationInFrames": 12,
+     "size": "L",
+     "mark": "red"
+    }
+   ],
+   "layout": {
+    "mode": "center",
+    "y": 0.18
+   },
+   "style": {}
+  },
+  {
+   "id": "p18",
+   "from": 718,
+   "durationInFrames": 14,
+   "zIndex": 5,
+   "words": [
+    {
+     "text": "Why",
+     "from": 0,
+     "durationInFrames": 14,
+     "mark": "black"
+    },
+    {
+     "text": "now?",
+     "from": 5,
+     "durationInFrames": 9,
+     "mark": "black",
+     "size": "XL"
+    }
+   ],
+   "layout": {
+    "mode": "free",
+    "x": 0.06,
+    "y": 0.5,
+    "align": "left"
+   },
+   "style": {}
+  },
+  {
+   "id": "p19",
+   "from": 732,
+   "durationInFrames": 24,
+   "zIndex": 5,
+   "words": [
+    {
+     "text": "We're",
+     "from": 0,
+     "durationInFrames": 24,
+     "color": "black"
+    },
+    {
+     "text": "out",
+     "from": 5,
+     "durationInFrames": 19,
+     "color": "black"
+    },
+    {
+     "text": "of",
+     "from": 9,
+     "durationInFrames": 15,
+     "color": "black"
+    },
+    {
+     "text": "internet.",
+     "from": 12,
+     "durationInFrames": 12,
+     "color": "red",
+     "size": "L"
+    }
+   ],
+   "layout": {
+    "mode": "free",
+    "x": 0.94,
+    "y": 0.3,
+    "align": "right"
+   },
+   "style": {}
+  },
+  {
+   "id": "p20",
+   "from": 756,
+   "durationInFrames": 72,
+   "zIndex": 5,
+   "words": [
+    {
+     "text": "OpenAI's",
+     "from": 0,
+     "durationInFrames": 72,
+     "mark": "black"
+    },
+    {
+     "text": "co-founder",
+     "from": 14,
+     "durationInFrames": 58,
+     "mark": "black"
+    },
+    {
+     "text": "says",
+     "from": 29,
+     "durationInFrames": 43,
+     "mark": "black"
+    },
+    {
+     "text": "we",
+     "from": 39,
+     "durationInFrames": 33,
+     "mark": "black"
+    },
+    {
+     "text": "hit",
+     "from": 44,
+     "durationInFrames": 28,
+     "mark": "black"
+    },
+    {
+     "text": "peak",
+     "from": 52,
+     "durationInFrames": 20,
+     "mark": "red",
+     "size": "L"
+    },
+    {
+     "text": "data.",
+     "from": 60,
+     "durationInFrames": 12,
+     "mark": "red",
+     "size": "L"
+    }
+   ],
+   "layout": {
+    "mode": "free",
+    "x": 0.95,
+    "y": 0.3,
+    "align": "right"
+   },
+   "style": {}
+  },
+  {
+   "id": "p21",
+   "from": 828,
+   "durationInFrames": 25,
+   "zIndex": 5,
+   "words": [
+    {
+     "text": "And",
+     "from": 0,
+     "durationInFrames": 25,
+     "color": "black"
+    },
+    {
+     "text": "a",
+     "from": 3,
+     "durationInFrames": 22,
+     "color": "black"
+    },
+    {
+     "text": "robot",
+     "from": 4,
+     "durationInFrames": 21,
+     "color": "black"
+    },
+    {
+     "text": "can't",
+     "from": 13,
+     "durationInFrames": 12,
+     "color": "black",
+     "size": "L"
+    },
+    {
+     "text": "learn",
+     "from": 19,
+     "durationInFrames": 6,
+     "color": "black",
+     "size": "L"
+    }
+   ],
+   "layout": {
+    "mode": "center",
+    "y": 0.16
+   },
+   "style": {}
+  },
+  {
+   "id": "p22",
+   "from": 853,
+   "durationInFrames": 13,
+   "zIndex": 5,
+   "words": [
+    {
+     "text": "by",
+     "from": 0,
+     "durationInFrames": 13,
+     "mark": "black"
+    },
+    {
+     "text": "crashing",
+     "from": 3,
+     "durationInFrames": 10,
+     "mark": "black",
+     "size": "L"
+    }
+   ],
+   "layout": {
+    "mode": "center",
+    "y": 0.16
+   },
+   "style": {}
+  },
+  {
+   "id": "p23",
+   "from": 866,
+   "durationInFrames": 31,
+   "zIndex": 5,
+   "words": [
+    {
+     "text": "a",
+     "from": 0,
+     "durationInFrames": 31,
+     "mark": "black"
+    },
+    {
+     "text": "million",
+     "from": 2,
+     "durationInFrames": 29,
+     "mark": "black",
+     "size": "XL"
+    },
+    {
+     "text": "real",
+     "from": 11,
+     "durationInFrames": 20,
+     "mark": "black"
+    },
+    {
+     "text": "cars.",
+     "from": 17,
+     "durationInFrames": 14,
+     "mark": "black"
+    }
+   ],
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {}
+  },
+  {
+   "id": "p24",
+   "from": 897,
+   "durationInFrames": 54,
+   "zIndex": 5,
+   "words": [
+    {
+     "text": "It",
+     "from": 0,
+     "durationInFrames": 54,
+     "mark": "black"
+    },
+    {
+     "text": "has",
+     "from": 3,
+     "durationInFrames": 51,
+     "mark": "black"
+    },
+    {
+     "text": "to",
+     "from": 7,
+     "durationInFrames": 47,
+     "mark": "black"
+    },
+    {
+     "text": "rehearse",
+     "from": 10,
+     "durationInFrames": 44,
+     "mark": "black",
+     "size": "L"
+    },
+    {
+     "text": "in",
+     "from": 20,
+     "durationInFrames": 34,
+     "mark": "black"
+    },
+    {
+     "text": "its",
+     "from": 23,
+     "durationInFrames": 31,
+     "mark": "black"
+    },
+    {
+     "text": "head",
+     "from": 28,
+     "durationInFrames": 26,
+     "mark": "black",
+     "size": "L"
+    },
+    {
+     "text": "first.",
+     "from": 35,
+     "durationInFrames": 19,
+     "mark": "black"
+    }
+   ],
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {}
+  },
+  {
+   "id": "p25",
+   "from": 951,
+   "durationInFrames": 52,
+   "zIndex": 5,
+   "words": [
+    {
+     "text": "This",
+     "from": 0,
+     "durationInFrames": 52,
+     "mark": "black"
+    },
+    {
+     "text": "split",
+     "from": 5,
+     "durationInFrames": 47,
+     "mark": "red",
+     "size": "XL",
+     "slam": true
+    },
+    {
+     "text": "the",
+     "from": 15,
+     "durationInFrames": 37,
+     "mark": "black"
+    },
+    {
+     "text": "biggest",
+     "from": 18,
+     "durationInFrames": 34,
+     "mark": "black"
+    },
+    {
+     "text": "names",
+     "from": 28,
+     "durationInFrames": 24,
+     "mark": "black"
+    },
+    {
+     "text": "in",
+     "from": 37,
+     "durationInFrames": 15,
+     "mark": "black"
+    },
+    {
+     "text": "AI.",
+     "from": 41,
+     "durationInFrames": 11,
+     "mark": "black"
+    }
+   ],
+   "layout": {
+    "mode": "center",
+    "y": 0.84
+   },
+   "style": {}
+  },
+  {
+   "id": "p26",
+   "from": 1003,
+   "durationInFrames": 46,
+   "zIndex": 5,
+   "words": [
+    {
+     "text": "And",
+     "from": 0,
+     "durationInFrames": 46,
+     "mark": "black"
+    },
+    {
+     "text": "GTA",
+     "from": 3,
+     "durationInFrames": 43,
+     "mark": "black",
+     "size": "XL"
+    },
+    {
+     "text": "explains",
+     "from": 18,
+     "durationInFrames": 28,
+     "mark": "black"
+    },
+    {
+     "text": "it",
+     "from": 29,
+     "durationInFrames": 17,
+     "mark": "black"
+    },
+    {
+     "text": "perfectly.",
+     "from": 32,
+     "durationInFrames": 14,
+     "mark": "black"
+    }
+   ],
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {}
+  }
+ ]
+}

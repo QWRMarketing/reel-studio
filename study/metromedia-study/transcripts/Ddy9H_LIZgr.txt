@@ -1,0 +1,14 @@
+Anthropic named Claude after this man who used to juggle on unicycles. Meet Claude Shannon.
+He was an eccentric genius who built a trumpet that shot fire and a wearable computer to beat
+roulette tables in Vegas. But arguably his most important innovation was figuring out
+how to turn information into something you can measure with math. Claude's eccentricity
+showed up early. As a student, he couldn't decide between math or engineering, so he
+pursued a dual degree, a decision that would turn out to matter more than he knew. And
+after graduating, that mix of theory and hands-on building led him to bell labs, one of the
+most advanced research labs at the time. He worked on anti-aircraft guns and secure
+phone lines, but spent most of his free time wondering whether machines would one day think
+for themselves. Eight years in, he published a paper called "The Mathematical Theory
+of Communication." It showed how to turn information, a phone call, a photograph into
+a number you could calculate, transmit, and reconstruct. And that idea has gone on to
+shape how digital communication works today. The math laid the foundation for technology
+like phones, the internet, and ultimately AI, which is why

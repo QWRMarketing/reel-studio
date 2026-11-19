@@ -1,0 +1,311 @@
+{
+ "version": 1,
+ "mediaId": "VO_MEDIA_ID",
+ "ownerId": "/captions/VO_MEDIA_ID.json",
+ "segments": [
+  {
+   "id": "s00-ill-say-it",
+   "from": 4,
+   "durationInFrames": 28,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "I'll",
+     "from": 1,
+     "durationInFrames": 4
+    },
+    {
+     "text": "say",
+     "from": 7,
+     "durationInFrames": 5
+    },
+    {
+     "text": "it.",
+     "from": 13,
+     "durationInFrames": 3
+    }
+   ],
+   "style": {
+    "top": "50%"
+   },
+   "serif": []
+  },
+  {
+   "id": "s01-the-biggest-scam",
+   "from": 32,
+   "durationInFrames": 26,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "The",
+     "from": 1,
+     "durationInFrames": 3
+    },
+    {
+     "text": "biggest",
+     "from": 7,
+     "durationInFrames": 10
+    },
+    {
+     "text": "scam",
+     "from": 18,
+     "durationInFrames": 8
+    }
+   ],
+   "style": {
+    "top": "50%"
+   },
+   "serif": [
+    2
+   ]
+  },
+  {
+   "id": "s02-in-business-is-a-consulting-firm",
+   "from": 58,
+   "durationInFrames": 53,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "in",
+     "from": 1,
+     "durationInFrames": 3
+    },
+    {
+     "text": "business",
+     "from": 5,
+     "durationInFrames": 12
+    },
+    {
+     "text": "is",
+     "from": 20,
+     "durationInFrames": 3
+    },
+    {
+     "text": "a",
+     "from": 24,
+     "durationInFrames": 1
+    },
+    {
+     "text": "consulting",
+     "from": 26,
+     "durationInFrames": 18
+    },
+    {
+     "text": "firm",
+     "from": 46,
+     "durationInFrames": 7
+    }
+   ],
+   "style": {
+    "top": "50%"
+   },
+   "serif": [
+    5
+   ]
+  },
+  {
+   "id": "s03-that-companies-pay-millions",
+   "from": 111,
+   "durationInFrames": 29,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "that",
+     "from": 1,
+     "durationInFrames": 4
+    },
+    {
+     "text": "companies",
+     "from": 6,
+     "durationInFrames": 12
+    },
+    {
+     "text": "pay",
+     "from": 20,
+     "durationInFrames": 6
+    },
+    {
+     "text": "millions",
+     "from": 32,
+     "durationInFrames": 15
+    }
+   ],
+   "style": {
+    "top": "50%"
+   },
+   "serif": [
+    3
+   ],
+   "red": [
+    3
+   ]
+  },
+  {
+   "id": "s04-to-tell-them-who-to-fire",
+   "from": 158,
+   "durationInFrames": 55,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "to",
+     "from": 1,
+     "durationInFrames": 3
+    },
+    {
+     "text": "tell",
+     "from": 6,
+     "durationInFrames": 5
+    },
+    {
+     "text": "them",
+     "from": 12,
+     "durationInFrames": 4
+    },
+    {
+     "text": "who",
+     "from": 17,
+     "durationInFrames": 4
+    },
+    {
+     "text": "to",
+     "from": 22,
+     "durationInFrames": 2
+    },
+    {
+     "text": "fire.",
+     "from": 30,
+     "durationInFrames": 10
+    }
+   ],
+   "style": {
+    "display": "none"
+   },
+   "serif": [
+    5
+   ]
+  },
+  {
+   "id": "s05-its-mckinsey-and-it-once",
+   "from": 213,
+   "durationInFrames": 43,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "It's",
+     "from": 1,
+     "durationInFrames": 3
+    },
+    {
+     "text": "McKinsey,",
+     "from": 6,
+     "durationInFrames": 15
+    },
+    {
+     "text": "and",
+     "from": 30,
+     "durationInFrames": 3
+    },
+    {
+     "text": "it",
+     "from": 33,
+     "durationInFrames": 2
+    },
+    {
+     "text": "once",
+     "from": 39,
+     "durationInFrames": 4
+    }
+   ],
+   "style": {
+    "display": "none"
+   },
+   "key": [
+    1,
+    1
+   ],
+   "serif": [
+    1
+   ]
+  },
+  {
+   "id": "s06-did-the-math",
+   "from": 274,
+   "durationInFrames": 1,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "did",
+     "from": 0,
+     "durationInFrames": 4
+    },
+    {
+     "text": "the",
+     "from": 0,
+     "durationInFrames": 2
+    },
+    {
+     "text": "math",
+     "from": 0,
+     "durationInFrames": 7
+    }
+   ],
+   "style": {
+    "display": "none"
+   },
+   "serif": [
+    2
+   ]
+  },
+  {
+   "id": "s07-on-paying-a-pharmacy-chain-14810",
+   "from": 275,
+   "durationInFrames": 111,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "on",
+     "from": 1,
+     "durationInFrames": 2
+    },
+    {
+     "text": "paying",
+     "from": 4,
+     "durationInFrames": 9
+    },
+    {
+     "text": "a",
+     "from": 14,
+     "durationInFrames": 1
+    },
+    {
+     "text": "pharmacy",
+     "from": 16,
+     "durationInFrames": 14
+    },
+    {
+     "text": "chain",
+     "from": 30,
+     "durationInFrames": 9
+    },
+    {
+     "text": "$14,810",
+     "from": 48,
+     "durationInFrames": 35
+    }
+   ],
+   "style": {
+    "top": "82%"
+   },
+   "key": [
+    5,
+    5
+   ],
+   "serif": [
+    5
+   ],
+   "red": [
+    5
+   ]
+  }
+ ]
+}

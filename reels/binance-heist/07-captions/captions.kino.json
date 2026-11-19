@@ -1,0 +1,2104 @@
+{
+ "version": 1,
+ "mediaId": "VO_MEDIA_ID",
+ "ownerId": "/captions/VO_MEDIA_ID.json",
+ "segments": [
+  {
+   "id": "s00-last-week-hackers-stole-63-billion-dolla",
+   "from": 2,
+   "durationInFrames": 131,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "Last",
+     "from": 1,
+     "durationInFrames": 7
+    },
+    {
+     "text": "week,",
+     "from": 9,
+     "durationInFrames": 6
+    },
+    {
+     "text": "hackers",
+     "from": 26,
+     "durationInFrames": 11
+    },
+    {
+     "text": "stole",
+     "from": 37,
+     "durationInFrames": 8
+    },
+    {
+     "text": "6.3",
+     "from": 49,
+     "durationInFrames": 19
+    },
+    {
+     "text": "billion",
+     "from": 75,
+     "durationInFrames": 15
+    },
+    {
+     "text": "dollars",
+     "from": 90,
+     "durationInFrames": 12
+    },
+    {
+     "text": "from",
+     "from": 102,
+     "durationInFrames": 4
+    },
+    {
+     "text": "Binance.",
+     "from": 108,
+     "durationInFrames": 13
+    }
+   ],
+   "style": {
+    "top": "50%"
+   },
+   "key": [
+    4,
+    4
+   ]
+  },
+  {
+   "id": "s01-most-of-it-was-gone-in-twenty-minutes",
+   "from": 186,
+   "durationInFrames": 2,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "Most",
+     "from": 0,
+     "durationInFrames": 6
+    },
+    {
+     "text": "of",
+     "from": 0,
+     "durationInFrames": 1
+    },
+    {
+     "text": "it",
+     "from": 0,
+     "durationInFrames": 2
+    },
+    {
+     "text": "was",
+     "from": 0,
+     "durationInFrames": 3
+    },
+    {
+     "text": "gone",
+     "from": 0,
+     "durationInFrames": 6
+    },
+    {
+     "text": "in",
+     "from": 0,
+     "durationInFrames": 2
+    },
+    {
+     "text": "twenty",
+     "from": 0,
+     "durationInFrames": 4
+    },
+    {
+     "text": "minutes.",
+     "from": 0,
+     "durationInFrames": 9
+    }
+   ],
+   "style": {
+    "display": "none"
+   }
+  },
+  {
+   "id": "s02-and-the-way-in-was-a-fake-job-interview",
+   "from": 188,
+   "durationInFrames": 24,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "And",
+     "from": 1,
+     "durationInFrames": 3
+    },
+    {
+     "text": "the",
+     "from": 4,
+     "durationInFrames": 3
+    },
+    {
+     "text": "way",
+     "from": 8,
+     "durationInFrames": 5
+    },
+    {
+     "text": "in",
+     "from": 15,
+     "durationInFrames": 2
+    },
+    {
+     "text": "was",
+     "from": 18,
+     "durationInFrames": 4
+    },
+    {
+     "text": "a",
+     "from": 23,
+     "durationInFrames": 1
+    },
+    {
+     "text": "fake",
+     "from": 27,
+     "durationInFrames": 7
+    },
+    {
+     "text": "job",
+     "from": 34,
+     "durationInFrames": 8
+    },
+    {
+     "text": "interview.",
+     "from": 42,
+     "durationInFrames": 10
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s03-i-read-their-report-and-honestly",
+   "from": 250,
+   "durationInFrames": 50,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "I",
+     "from": 1,
+     "durationInFrames": 2
+    },
+    {
+     "text": "read",
+     "from": 5,
+     "durationInFrames": 3
+    },
+    {
+     "text": "their",
+     "from": 9,
+     "durationInFrames": 5
+    },
+    {
+     "text": "report,",
+     "from": 14,
+     "durationInFrames": 11
+    },
+    {
+     "text": "and",
+     "from": 26,
+     "durationInFrames": 4
+    },
+    {
+     "text": "honestly,",
+     "from": 37,
+     "durationInFrames": 13
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s04-it-plays-like-a-heist-movie",
+   "from": 300,
+   "durationInFrames": 46,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "it",
+     "from": 1,
+     "durationInFrames": 1
+    },
+    {
+     "text": "plays",
+     "from": 4,
+     "durationInFrames": 6
+    },
+    {
+     "text": "like",
+     "from": 10,
+     "durationInFrames": 4
+    },
+    {
+     "text": "a",
+     "from": 16,
+     "durationInFrames": 1
+    },
+    {
+     "text": "heist",
+     "from": 19,
+     "durationInFrames": 9
+    },
+    {
+     "text": "movie.",
+     "from": 29,
+     "durationInFrames": 8
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s05-june",
+   "from": 346,
+   "durationInFrames": 20,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "June.",
+     "from": 1,
+     "durationInFrames": 8
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s06-an-engineer-searches-for-an-ai-coding-to",
+   "from": 366,
+   "durationInFrames": 72,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "An",
+     "from": 1,
+     "durationInFrames": 2
+    },
+    {
+     "text": "engineer",
+     "from": 5,
+     "durationInFrames": 11
+    },
+    {
+     "text": "searches",
+     "from": 17,
+     "durationInFrames": 9
+    },
+    {
+     "text": "for",
+     "from": 28,
+     "durationInFrames": 3
+    },
+    {
+     "text": "an",
+     "from": 32,
+     "durationInFrames": 2
+    },
+    {
+     "text": "AI",
+     "from": 37,
+     "durationInFrames": 7
+    },
+    {
+     "text": "coding",
+     "from": 46,
+     "durationInFrames": 10
+    },
+    {
+     "text": "tool",
+     "from": 56,
+     "durationInFrames": 8
+    }
+   ],
+   "style": {
+    "top": "50%"
+   },
+   "key": [
+    5,
+    5
+   ]
+  },
+  {
+   "id": "s07-and-installs-a-fake-download",
+   "from": 438,
+   "durationInFrames": 53,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "and",
+     "from": 1,
+     "durationInFrames": 3
+    },
+    {
+     "text": "installs",
+     "from": 5,
+     "durationInFrames": 13
+    },
+    {
+     "text": "a",
+     "from": 20,
+     "durationInFrames": 1
+    },
+    {
+     "text": "fake",
+     "from": 25,
+     "durationInFrames": 7
+    },
+    {
+     "text": "download.",
+     "from": 33,
+     "durationInFrames": 14
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s08-binance-catches-it-but-the-hackers-now-k",
+   "from": 562,
+   "durationInFrames": 1,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "Binance",
+     "from": 0,
+     "durationInFrames": 13
+    },
+    {
+     "text": "catches",
+     "from": 0,
+     "durationInFrames": 10
+    },
+    {
+     "text": "it,",
+     "from": 0,
+     "durationInFrames": 1
+    },
+    {
+     "text": "but",
+     "from": 0,
+     "durationInFrames": 3
+    },
+    {
+     "text": "the",
+     "from": 0,
+     "durationInFrames": 2
+    },
+    {
+     "text": "hackers",
+     "from": 0,
+     "durationInFrames": 10
+    },
+    {
+     "text": "now",
+     "from": 0,
+     "durationInFrames": 4
+    },
+    {
+     "text": "know",
+     "from": 0,
+     "durationInFrames": 6
+    }
+   ],
+   "style": {
+    "display": "none"
+   }
+  },
+  {
+   "id": "s09-who-runs-the-wallets",
+   "from": 563,
+   "durationInFrames": 42,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "who",
+     "from": 1,
+     "durationInFrames": 5
+    },
+    {
+     "text": "runs",
+     "from": 8,
+     "durationInFrames": 6
+    },
+    {
+     "text": "the",
+     "from": 16,
+     "durationInFrames": 2
+    },
+    {
+     "text": "wallets.",
+     "from": 19,
+     "durationInFrames": 11
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s10-september",
+   "from": 629,
+   "durationInFrames": 1,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "September.",
+     "from": 0,
+     "durationInFrames": 13
+    }
+   ],
+   "style": {
+    "display": "none"
+   }
+  },
+  {
+   "id": "s11-another-engineer-gets-two-rounds-of-inte",
+   "from": 630,
+   "durationInFrames": 65,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "Another",
+     "from": 1,
+     "durationInFrames": 8
+    },
+    {
+     "text": "engineer",
+     "from": 10,
+     "durationInFrames": 8
+    },
+    {
+     "text": "gets",
+     "from": 19,
+     "durationInFrames": 5
+    },
+    {
+     "text": "two",
+     "from": 27,
+     "durationInFrames": 4
+    },
+    {
+     "text": "rounds",
+     "from": 33,
+     "durationInFrames": 6
+    },
+    {
+     "text": "of",
+     "from": 40,
+     "durationInFrames": 2
+    },
+    {
+     "text": "interviews,",
+     "from": 43,
+     "durationInFrames": 11
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s12-then-a-take-home-coding-test",
+   "from": 695,
+   "durationInFrames": 61,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "then",
+     "from": 1,
+     "durationInFrames": 7
+    },
+    {
+     "text": "a",
+     "from": 12,
+     "durationInFrames": 1
+    },
+    {
+     "text": "take-home",
+     "from": 16,
+     "durationInFrames": 15
+    },
+    {
+     "text": "coding",
+     "from": 32,
+     "durationInFrames": 9
+    },
+    {
+     "text": "test.",
+     "from": 41,
+     "durationInFrames": 9
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s13-the-test-is-the-hack",
+   "from": 756,
+   "durationInFrames": 44,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "The",
+     "from": 1,
+     "durationInFrames": 3
+    },
+    {
+     "text": "test",
+     "from": 5,
+     "durationInFrames": 10
+    },
+    {
+     "text": "is",
+     "from": 17,
+     "durationInFrames": 2
+    },
+    {
+     "text": "the",
+     "from": 21,
+     "durationInFrames": 2
+    },
+    {
+     "text": "hack.",
+     "from": 24,
+     "durationInFrames": 9
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s14-october",
+   "from": 801,
+   "durationInFrames": 20,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "October.",
+     "from": 1,
+     "durationInFrames": 12
+    }
+   ],
+   "style": {
+    "display": "none"
+   }
+  },
+  {
+   "id": "s15-they-use-binances-own-ai-tool",
+   "from": 821,
+   "durationInFrames": 54,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "They",
+     "from": 1,
+     "durationInFrames": 4
+    },
+    {
+     "text": "use",
+     "from": 7,
+     "durationInFrames": 3
+    },
+    {
+     "text": "Binance's",
+     "from": 11,
+     "durationInFrames": 16
+    },
+    {
+     "text": "own",
+     "from": 32,
+     "durationInFrames": 4
+    },
+    {
+     "text": "AI",
+     "from": 39,
+     "durationInFrames": 8
+    },
+    {
+     "text": "tool",
+     "from": 48,
+     "durationInFrames": 7
+    }
+   ],
+   "style": {
+    "display": "none"
+   },
+   "key": [
+    4,
+    4
+   ]
+  },
+  {
+   "id": "s16-to-take-over-two-more-laptops",
+   "from": 878,
+   "durationInFrames": 52,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "to",
+     "from": 0,
+     "durationInFrames": 3
+    },
+    {
+     "text": "take",
+     "from": 2,
+     "durationInFrames": 5
+    },
+    {
+     "text": "over",
+     "from": 8,
+     "durationInFrames": 5
+    },
+    {
+     "text": "two",
+     "from": 15,
+     "durationInFrames": 4
+    },
+    {
+     "text": "more",
+     "from": 20,
+     "durationInFrames": 5
+    },
+    {
+     "text": "laptops.",
+     "from": 26,
+     "durationInFrames": 15
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s17-then-they-slip-a-script",
+   "from": 930,
+   "durationInFrames": 28,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "Then",
+     "from": 1,
+     "durationInFrames": 3
+    },
+    {
+     "text": "they",
+     "from": 5,
+     "durationInFrames": 4
+    },
+    {
+     "text": "slip",
+     "from": 10,
+     "durationInFrames": 6
+    },
+    {
+     "text": "a",
+     "from": 17,
+     "durationInFrames": 1
+    },
+    {
+     "text": "script",
+     "from": 19,
+     "durationInFrames": 9
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s18-into-the-system-that-approves-withdrawal",
+   "from": 958,
+   "durationInFrames": 83,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "into",
+     "from": 1,
+     "durationInFrames": 5
+    },
+    {
+     "text": "the",
+     "from": 7,
+     "durationInFrames": 3
+    },
+    {
+     "text": "system",
+     "from": 11,
+     "durationInFrames": 10
+    },
+    {
+     "text": "that",
+     "from": 30,
+     "durationInFrames": 3
+    },
+    {
+     "text": "approves",
+     "from": 35,
+     "durationInFrames": 16
+    },
+    {
+     "text": "withdrawals.",
+     "from": 53,
+     "durationInFrames": 18
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s19-nobody-steals-a-key",
+   "from": 1041,
+   "durationInFrames": 36,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "Nobody",
+     "from": 1,
+     "durationInFrames": 8
+    },
+    {
+     "text": "steals",
+     "from": 9,
+     "durationInFrames": 8
+    },
+    {
+     "text": "a",
+     "from": 18,
+     "durationInFrames": 2
+    },
+    {
+     "text": "key.",
+     "from": 21,
+     "durationInFrames": 7
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s20-binances-own-system-signs-every-transfer",
+   "from": 1077,
+   "durationInFrames": 83,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "Binance's",
+     "from": 1,
+     "durationInFrames": 15
+    },
+    {
+     "text": "own",
+     "from": 20,
+     "durationInFrames": 4
+    },
+    {
+     "text": "system",
+     "from": 26,
+     "durationInFrames": 10
+    },
+    {
+     "text": "signs",
+     "from": 38,
+     "durationInFrames": 7
+    },
+    {
+     "text": "every",
+     "from": 52,
+     "durationInFrames": 8
+    },
+    {
+     "text": "transfer.",
+     "from": 62,
+     "durationInFrames": 13
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s21-billions-start-leaving-across-ten-blockc",
+   "from": 1160,
+   "durationInFrames": 40,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "Billions",
+     "from": 1,
+     "durationInFrames": 14
+    },
+    {
+     "text": "start",
+     "from": 17,
+     "durationInFrames": 7
+    },
+    {
+     "text": "leaving,",
+     "from": 25,
+     "durationInFrames": 8
+    },
+    {
+     "text": "across",
+     "from": 42,
+     "durationInFrames": 9
+    },
+    {
+     "text": "ten",
+     "from": 54,
+     "durationInFrames": 9
+    },
+    {
+     "text": "blockchains.",
+     "from": 64,
+     "durationInFrames": 17
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s22-binance-switches-withdrawals-off",
+   "from": 1251,
+   "durationInFrames": 50,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "Binance",
+     "from": 1,
+     "durationInFrames": 11
+    },
+    {
+     "text": "switches",
+     "from": 13,
+     "durationInFrames": 9
+    },
+    {
+     "text": "withdrawals",
+     "from": 23,
+     "durationInFrames": 13
+    },
+    {
+     "text": "off.",
+     "from": 39,
+     "durationInFrames": 4
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s23-the-wallet-keeps-draining-for-hours",
+   "from": 1301,
+   "durationInFrames": 55,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "The",
+     "from": 1,
+     "durationInFrames": 2
+    },
+    {
+     "text": "wallet",
+     "from": 4,
+     "durationInFrames": 10
+    },
+    {
+     "text": "keeps",
+     "from": 15,
+     "durationInFrames": 6
+    },
+    {
+     "text": "draining",
+     "from": 23,
+     "durationInFrames": 9
+    },
+    {
+     "text": "for",
+     "from": 33,
+     "durationInFrames": 3
+    },
+    {
+     "text": "hours.",
+     "from": 36,
+     "durationInFrames": 10
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s24-the-fbi-names-the-thief",
+   "from": 1404,
+   "durationInFrames": 1,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "The",
+     "from": 0,
+     "durationInFrames": 3
+    },
+    {
+     "text": "FBI",
+     "from": 0,
+     "durationInFrames": 9
+    },
+    {
+     "text": "names",
+     "from": 0,
+     "durationInFrames": 6
+    },
+    {
+     "text": "the",
+     "from": 0,
+     "durationInFrames": 3
+    },
+    {
+     "text": "thief:",
+     "from": 0,
+     "durationInFrames": 7
+    }
+   ],
+   "style": {
+    "display": "none"
+   },
+   "key": [
+    1,
+    1
+   ]
+  },
+  {
+   "id": "s25-north-korea",
+   "from": 1405,
+   "durationInFrames": 27,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "North",
+     "from": 1,
+     "durationInFrames": 7
+    },
+    {
+     "text": "Korea.",
+     "from": 9,
+     "durationInFrames": 11
+    }
+   ],
+   "style": {
+    "top": "50%"
+   },
+   "key": [
+    1,
+    1
+   ]
+  },
+  {
+   "id": "s26-north-korea-calls-that-absurd",
+   "from": 1480,
+   "durationInFrames": 2,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "North",
+     "from": 0,
+     "durationInFrames": 4
+    },
+    {
+     "text": "Korea",
+     "from": 0,
+     "durationInFrames": 6
+    },
+    {
+     "text": "calls",
+     "from": 0,
+     "durationInFrames": 6
+    },
+    {
+     "text": "that",
+     "from": 0,
+     "durationInFrames": 4
+    },
+    {
+     "text": "absurd.",
+     "from": 0,
+     "durationInFrames": 11
+    }
+   ],
+   "style": {
+    "display": "none"
+   },
+   "key": [
+    1,
+    1
+   ]
+  },
+  {
+   "id": "s27-for-north-korea-this-is-a-job",
+   "from": 1482,
+   "durationInFrames": 46,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "For",
+     "from": 1,
+     "durationInFrames": 3
+    },
+    {
+     "text": "North",
+     "from": 5,
+     "durationInFrames": 6
+    },
+    {
+     "text": "Korea,",
+     "from": 12,
+     "durationInFrames": 6
+    },
+    {
+     "text": "this",
+     "from": 19,
+     "durationInFrames": 4
+    },
+    {
+     "text": "is",
+     "from": 25,
+     "durationInFrames": 2
+    },
+    {
+     "text": "a",
+     "from": 29,
+     "durationInFrames": 1
+    },
+    {
+     "text": "job.",
+     "from": 31,
+     "durationInFrames": 9
+    }
+   ],
+   "style": {
+    "top": "50%"
+   },
+   "key": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "s28-the-state-picks-its-best-maths-kids-at-e",
+   "from": 1563,
+   "durationInFrames": 45,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "The",
+     "from": 0,
+     "durationInFrames": 3
+    },
+    {
+     "text": "state",
+     "from": 0,
+     "durationInFrames": 8
+    },
+    {
+     "text": "picks",
+     "from": 0,
+     "durationInFrames": 6
+    },
+    {
+     "text": "its",
+     "from": 0,
+     "durationInFrames": 3
+    },
+    {
+     "text": "best",
+     "from": 0,
+     "durationInFrames": 7
+    },
+    {
+     "text": "maths",
+     "from": 2,
+     "durationInFrames": 9
+    },
+    {
+     "text": "kids",
+     "from": 14,
+     "durationInFrames": 6
+    },
+    {
+     "text": "at",
+     "from": 22,
+     "durationInFrames": 1
+    },
+    {
+     "text": "eleven.",
+     "from": 28,
+     "durationInFrames": 6
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s29-and-this-is-where-it-gets-crazy",
+   "from": 1608,
+   "durationInFrames": 45,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "And",
+     "from": 1,
+     "durationInFrames": 2
+    },
+    {
+     "text": "this",
+     "from": 4,
+     "durationInFrames": 4
+    },
+    {
+     "text": "is",
+     "from": 10,
+     "durationInFrames": 2
+    },
+    {
+     "text": "where",
+     "from": 13,
+     "durationInFrames": 4
+    },
+    {
+     "text": "it",
+     "from": 18,
+     "durationInFrames": 1
+    },
+    {
+     "text": "gets",
+     "from": 20,
+     "durationInFrames": 4
+    },
+    {
+     "text": "crazy.",
+     "from": 27,
+     "durationInFrames": 12
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s30-they-barely-need-prodigies-anymore",
+   "from": 1653,
+   "durationInFrames": 67,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "They",
+     "from": 1,
+     "durationInFrames": 5
+    },
+    {
+     "text": "barely",
+     "from": 10,
+     "durationInFrames": 9
+    },
+    {
+     "text": "need",
+     "from": 21,
+     "durationInFrames": 4
+    },
+    {
+     "text": "prodigies",
+     "from": 27,
+     "durationInFrames": 15
+    },
+    {
+     "text": "anymore.",
+     "from": 44,
+     "durationInFrames": 11
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s31-one-ai-agent-maps-the-network",
+   "from": 1720,
+   "durationInFrames": 62,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "One",
+     "from": 1,
+     "durationInFrames": 4
+    },
+    {
+     "text": "AI",
+     "from": 9,
+     "durationInFrames": 7
+    },
+    {
+     "text": "agent",
+     "from": 18,
+     "durationInFrames": 8
+    },
+    {
+     "text": "maps",
+     "from": 27,
+     "durationInFrames": 9
+    },
+    {
+     "text": "the",
+     "from": 37,
+     "durationInFrames": 2
+    },
+    {
+     "text": "network.",
+     "from": 41,
+     "durationInFrames": 10
+    }
+   ],
+   "style": {
+    "top": "50%"
+   },
+   "key": [
+    1,
+    1
+   ]
+  },
+  {
+   "id": "s32-one-finds-the-weak-spot",
+   "from": 1782,
+   "durationInFrames": 47,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "One",
+     "from": 1,
+     "durationInFrames": 4
+    },
+    {
+     "text": "finds",
+     "from": 9,
+     "durationInFrames": 9
+    },
+    {
+     "text": "the",
+     "from": 19,
+     "durationInFrames": 3
+    },
+    {
+     "text": "weak",
+     "from": 22,
+     "durationInFrames": 6
+    },
+    {
+     "text": "spot.",
+     "from": 29,
+     "durationInFrames": 9
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s33-one-writes-the-break-in",
+   "from": 1829,
+   "durationInFrames": 45,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "One",
+     "from": 1,
+     "durationInFrames": 4
+    },
+    {
+     "text": "writes",
+     "from": 8,
+     "durationInFrames": 8
+    },
+    {
+     "text": "the",
+     "from": 18,
+     "durationInFrames": 3
+    },
+    {
+     "text": "break-in.",
+     "from": 22,
+     "durationInFrames": 11
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s34-one-takes-the-data",
+   "from": 1874,
+   "durationInFrames": 38,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "One",
+     "from": 1,
+     "durationInFrames": 4
+    },
+    {
+     "text": "takes",
+     "from": 7,
+     "durationInFrames": 7
+    },
+    {
+     "text": "the",
+     "from": 15,
+     "durationInFrames": 3
+    },
+    {
+     "text": "data.",
+     "from": 19,
+     "durationInFrames": 8
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s35-a-boss-agent-hands-out-the-jobs",
+   "from": 1912,
+   "durationInFrames": 67,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "A",
+     "from": 1,
+     "durationInFrames": 1
+    },
+    {
+     "text": "boss",
+     "from": 4,
+     "durationInFrames": 10
+    },
+    {
+     "text": "agent",
+     "from": 17,
+     "durationInFrames": 7
+    },
+    {
+     "text": "hands",
+     "from": 26,
+     "durationInFrames": 8
+    },
+    {
+     "text": "out",
+     "from": 36,
+     "durationInFrames": 4
+    },
+    {
+     "text": "the",
+     "from": 40,
+     "durationInFrames": 3
+    },
+    {
+     "text": "jobs.",
+     "from": 44,
+     "durationInFrames": 11
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s36-last-month-one-hackers-swarm-broke",
+   "from": 1979,
+   "durationInFrames": 53,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "Last",
+     "from": 1,
+     "durationInFrames": 6
+    },
+    {
+     "text": "month,",
+     "from": 9,
+     "durationInFrames": 6
+    },
+    {
+     "text": "one",
+     "from": 27,
+     "durationInFrames": 3
+    },
+    {
+     "text": "hacker's",
+     "from": 31,
+     "durationInFrames": 11
+    },
+    {
+     "text": "swarm",
+     "from": 45,
+     "durationInFrames": 9
+    },
+    {
+     "text": "broke",
+     "from": 55,
+     "durationInFrames": 4
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s37-into-over-100-company-websites-for-about",
+   "from": 2106,
+   "durationInFrames": 52,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "into",
+     "from": 0,
+     "durationInFrames": 5
+    },
+    {
+     "text": "over",
+     "from": 0,
+     "durationInFrames": 5
+    },
+    {
+     "text": "100",
+     "from": 0,
+     "durationInFrames": 16
+    },
+    {
+     "text": "company",
+     "from": 0,
+     "durationInFrames": 8
+    },
+    {
+     "text": "websites,",
+     "from": 0,
+     "durationInFrames": 13
+    },
+    {
+     "text": "for",
+     "from": 2,
+     "durationInFrames": 3
+    },
+    {
+     "text": "about",
+     "from": 7,
+     "durationInFrames": 4
+    },
+    {
+     "text": "fifty",
+     "from": 25,
+     "durationInFrames": 4
+    },
+    {
+     "text": "dollars",
+     "from": 29,
+     "durationInFrames": 4
+    },
+    {
+     "text": "each.",
+     "from": 35,
+     "durationInFrames": 6
+    }
+   ],
+   "style": {
+    "top": "50%"
+   },
+   "key": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "s38-and-heres-what-i-cant-get-over",
+   "from": 2158,
+   "durationInFrames": 45,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "And",
+     "from": 1,
+     "durationInFrames": 3
+    },
+    {
+     "text": "here's",
+     "from": 6,
+     "durationInFrames": 5
+    },
+    {
+     "text": "what",
+     "from": 12,
+     "durationInFrames": 3
+    },
+    {
+     "text": "I",
+     "from": 16,
+     "durationInFrames": 1
+    },
+    {
+     "text": "can't",
+     "from": 18,
+     "durationInFrames": 6
+    },
+    {
+     "text": "get",
+     "from": 25,
+     "durationInFrames": 3
+    },
+    {
+     "text": "over.",
+     "from": 30,
+     "durationInFrames": 6
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s39-in-india-three-out",
+   "from": 2203,
+   "durationInFrames": 25,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "In",
+     "from": 1,
+     "durationInFrames": 2
+    },
+    {
+     "text": "India,",
+     "from": 5,
+     "durationInFrames": 10
+    },
+    {
+     "text": "three",
+     "from": 28,
+     "durationInFrames": 8
+    },
+    {
+     "text": "out",
+     "from": 39,
+     "durationInFrames": 2
+    }
+   ],
+   "style": {
+    "top": "50%"
+   },
+   "key": [
+    1,
+    1
+   ]
+  },
+  {
+   "id": "s40-of-four-security-teams-say-theyre-missin",
+   "from": 2341,
+   "durationInFrames": 1,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "of",
+     "from": 0,
+     "durationInFrames": 2
+    },
+    {
+     "text": "four",
+     "from": 0,
+     "durationInFrames": 7
+    },
+    {
+     "text": "security",
+     "from": 0,
+     "durationInFrames": 12
+    },
+    {
+     "text": "teams",
+     "from": 0,
+     "durationInFrames": 8
+    },
+    {
+     "text": "say",
+     "from": 0,
+     "durationInFrames": 4
+    },
+    {
+     "text": "they're",
+     "from": 0,
+     "durationInFrames": 5
+    },
+    {
+     "text": "missing",
+     "from": 0,
+     "durationInFrames": 10
+    },
+    {
+     "text": "critical",
+     "from": 0,
+     "durationInFrames": 10
+    },
+    {
+     "text": "skills.",
+     "from": 0,
+     "durationInFrames": 10
+    }
+   ],
+   "style": {
+    "display": "none"
+   }
+  },
+  {
+   "id": "s41-almost-half-froze-hiring-anyway",
+   "from": 2405,
+   "durationInFrames": 1,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "Almost",
+     "from": 0,
+     "durationInFrames": 8
+    },
+    {
+     "text": "half",
+     "from": 0,
+     "durationInFrames": 7
+    },
+    {
+     "text": "froze",
+     "from": 0,
+     "durationInFrames": 9
+    },
+    {
+     "text": "hiring",
+     "from": 0,
+     "durationInFrames": 11
+    },
+    {
+     "text": "anyway.",
+     "from": 0,
+     "durationInFrames": 9
+    }
+   ],
+   "style": {
+    "display": "none"
+   }
+  },
+  {
+   "id": "s42-so-young-engineers-are-job-hunting",
+   "from": 2406,
+   "durationInFrames": 53,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "So",
+     "from": 1,
+     "durationInFrames": 5
+    },
+    {
+     "text": "young",
+     "from": 7,
+     "durationInFrames": 5
+    },
+    {
+     "text": "engineers",
+     "from": 14,
+     "durationInFrames": 11
+    },
+    {
+     "text": "are",
+     "from": 27,
+     "durationInFrames": 2
+    },
+    {
+     "text": "job",
+     "from": 30,
+     "durationInFrames": 7
+    },
+    {
+     "text": "hunting.",
+     "from": 38,
+     "durationInFrames": 7
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s43-and-the-recruiter",
+   "from": 2459,
+   "durationInFrames": 20,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "And",
+     "from": 1,
+     "durationInFrames": 2
+    },
+    {
+     "text": "the",
+     "from": 4,
+     "durationInFrames": 2
+    },
+    {
+     "text": "recruiter",
+     "from": 7,
+     "durationInFrames": 12
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s44-who-calls-back-first-is-north-korea",
+   "from": 2479,
+   "durationInFrames": 79,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "who",
+     "from": 1,
+     "durationInFrames": 2
+    },
+    {
+     "text": "calls",
+     "from": 5,
+     "durationInFrames": 6
+    },
+    {
+     "text": "back",
+     "from": 13,
+     "durationInFrames": 4
+    },
+    {
+     "text": "first",
+     "from": 19,
+     "durationInFrames": 8
+    },
+    {
+     "text": "is",
+     "from": 41,
+     "durationInFrames": 4
+    },
+    {
+     "text": "North",
+     "from": 49,
+     "durationInFrames": 6
+    },
+    {
+     "text": "Korea.",
+     "from": 57,
+     "durationInFrames": 11
+    }
+   ],
+   "style": {
+    "top": "50%"
+   },
+   "key": [
+    6,
+    6
+   ]
+  },
+  {
+   "id": "s45-a-fake-interview",
+   "from": 2558,
+   "durationInFrames": 24,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "A",
+     "from": 1,
+     "durationInFrames": 2
+    },
+    {
+     "text": "fake",
+     "from": 5,
+     "durationInFrames": 7
+    },
+    {
+     "text": "interview,",
+     "from": 13,
+     "durationInFrames": 11
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s46-a-fake-coding-test-a-hacked-laptop",
+   "from": 2582,
+   "durationInFrames": 84,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "a",
+     "from": 1,
+     "durationInFrames": 1
+    },
+    {
+     "text": "fake",
+     "from": 5,
+     "durationInFrames": 7
+    },
+    {
+     "text": "coding",
+     "from": 14,
+     "durationInFrames": 9
+    },
+    {
+     "text": "test,",
+     "from": 24,
+     "durationInFrames": 9
+    },
+    {
+     "text": "a",
+     "from": 35,
+     "durationInFrames": 1
+    },
+    {
+     "text": "hacked",
+     "from": 38,
+     "durationInFrames": 7
+    },
+    {
+     "text": "laptop:",
+     "from": 47,
+     "durationInFrames": 32
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s47-30000-of-them-so-far",
+   "from": 2666,
+   "durationInFrames": 14,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "30,000",
+     "from": 1,
+     "durationInFrames": 7
+    },
+    {
+     "text": "of",
+     "from": 8,
+     "durationInFrames": 2
+    },
+    {
+     "text": "them",
+     "from": 11,
+     "durationInFrames": 4
+    },
+    {
+     "text": "so",
+     "from": 16,
+     "durationInFrames": 5
+    },
+    {
+     "text": "far.",
+     "from": 22,
+     "durationInFrames": 7
+    }
+   ],
+   "style": {
+    "top": "50%"
+   },
+   "key": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "s48-so-if-a-stranger-sends-you-a-coding-test",
+   "from": 2704,
+   "durationInFrames": 66,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "So",
+     "from": 1,
+     "durationInFrames": 3
+    },
+    {
+     "text": "if",
+     "from": 6,
+     "durationInFrames": 2
+    },
+    {
+     "text": "a",
+     "from": 9,
+     "durationInFrames": 1
+    },
+    {
+     "text": "stranger",
+     "from": 11,
+     "durationInFrames": 12
+    },
+    {
+     "text": "sends",
+     "from": 24,
+     "durationInFrames": 5
+    },
+    {
+     "text": "you",
+     "from": 30,
+     "durationInFrames": 3
+    },
+    {
+     "text": "a",
+     "from": 34,
+     "durationInFrames": 1
+    },
+    {
+     "text": "coding",
+     "from": 36,
+     "durationInFrames": 8
+    },
+    {
+     "text": "test,",
+     "from": 45,
+     "durationInFrames": 8
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s49-open-it-like-it-came-from-north-korea",
+   "from": 2770,
+   "durationInFrames": 56,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "open",
+     "from": 1,
+     "durationInFrames": 6
+    },
+    {
+     "text": "it",
+     "from": 8,
+     "durationInFrames": 1
+    },
+    {
+     "text": "like",
+     "from": 10,
+     "durationInFrames": 4
+    },
+    {
+     "text": "it",
+     "from": 16,
+     "durationInFrames": 2
+    },
+    {
+     "text": "came",
+     "from": 19,
+     "durationInFrames": 6
+    },
+    {
+     "text": "from",
+     "from": 26,
+     "durationInFrames": 4
+    },
+    {
+     "text": "North",
+     "from": 31,
+     "durationInFrames": 6
+    },
+    {
+     "text": "Korea.",
+     "from": 39,
+     "durationInFrames": 9
+    }
+   ],
+   "style": {
+    "top": "50%"
+   },
+   "key": [
+    7,
+    7
+   ]
+  },
+  {
+   "id": "s50-thats-how-63-billion-dollars-walked-out-",
+   "from": 2826,
+   "durationInFrames": 123,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "That's",
+     "from": 1,
+     "durationInFrames": 5
+    },
+    {
+     "text": "how",
+     "from": 7,
+     "durationInFrames": 4
+    },
+    {
+     "text": "6.3",
+     "from": 15,
+     "durationInFrames": 19
+    },
+    {
+     "text": "billion",
+     "from": 38,
+     "durationInFrames": 23
+    },
+    {
+     "text": "dollars",
+     "from": 61,
+     "durationInFrames": 3
+    },
+    {
+     "text": "walked",
+     "from": 64,
+     "durationInFrames": 9
+    },
+    {
+     "text": "out",
+     "from": 75,
+     "durationInFrames": 3
+    },
+    {
+     "text": "of",
+     "from": 79,
+     "durationInFrames": 2
+    },
+    {
+     "text": "Binance.",
+     "from": 82,
+     "durationInFrames": 14
+    }
+   ],
+   "style": {
+    "top": "50%"
+   },
+   "key": [
+    2,
+    2
+   ]
+  }
+ ]
+}

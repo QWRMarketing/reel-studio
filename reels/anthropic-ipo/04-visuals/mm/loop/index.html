@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The loop</title>
+<meta name="viewport" content="width=1920, height=1080">
+<style>
+/* ONE world: the warm dark studio of the blob piece. Anthropic sits at the centre on a dark lacquer disc; its seven
+   suppliers are white cards on a ring. Chips flow in, share certificates flow out, then the shares get stamped. */
+@font-face { font-family: "Heros"; src: url("./texgyreheros-bold.otf"); font-weight: 700; }
+@font-face { font-family: "ISerif"; src: url("./InstrumentSerif-Italic.ttf"); font-style: italic; }
+:root { --red: #DF052A; --clay: #D97757; --cream: #F3EEE4; }
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+#main { position: absolute; inset: 0; overflow: hidden; background: radial-gradient(ellipse 70% 80% at 50% 50%, #2a1d17 0%, #140e0b 55%, #070505 100%); font-family: Heros, sans-serif; }
+#cam { position: absolute; inset: 0; transform-origin: 960px 480px; }
+#floor { position: absolute; left: -400px; top: 420px; width: 2720px; height: 1100px; transform: perspective(900px) rotateX(64deg); transform-origin: 50% 0;
+  background: repeating-linear-gradient(90deg, rgba(255,210,170,0.05) 0 2px, rgba(0,0,0,0) 2px 120px), repeating-linear-gradient(0deg, rgba(255,210,170,0.05) 0 2px, rgba(0,0,0,0) 2px 120px);
+  -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,0.9), rgba(0,0,0,0) 70%); }
+#ring { position: absolute; left: 960px; top: 480px; width: 0; height: 0; }
+svg#paths { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; }
+.path { fill: none; stroke: rgba(217,119,87,0.55); stroke-width: 3; stroke-dasharray: 9 10; }
+.path2 { fill: none; stroke: rgba(243,238,228,0.35); stroke-width: 3; stroke-dasharray: 2 12; stroke-linecap: round; }
+.tile { position: absolute; width: 250px; height: 132px; margin: -66px 0 0 -125px; border-radius: 18px; background: #FCFCFC;
+  box-shadow: 0 26px 50px rgba(0,0,0,0.55), inset 0 0 0 1px rgba(0,0,0,0.06); }
+.tile img { position: absolute; left: 28px; right: 28px; top: 28px; bottom: 28px; width: 194px; height: 76px; object-fit: contain; }
+.stamp { position: absolute; left: 50%; top: 100%; margin: -20px 0 0 -82px; width: 164px; height: 46px; border: 4px solid var(--red); border-radius: 8px;
+  color: var(--red); font-size: 25px; letter-spacing: 0.08em; text-align: center; line-height: 38px; background: rgba(252,252,252,0.92); transform: rotate(-7deg); }
+#core { position: absolute; left: 960px; top: 480px; width: 320px; height: 320px; margin: -160px 0 0 -160px; border-radius: 50%;
+  background: radial-gradient(circle at 38% 32%, #3a2a22 0%, #171211 60%, #0b0909 100%); box-shadow: 0 40px 90px rgba(0,0,0,0.7), inset 0 0 0 6px rgba(217,119,87,0.75), inset 0 0 60px rgba(217,119,87,0.25); }
+#core img { position: absolute; left: 90px; top: 78px; width: 140px; height: 140px; }
+#core .wm { position: absolute; left: 0; right: 0; top: 226px; text-align: center; color: var(--cream); font-size: 22px; letter-spacing: 0.32em; }
+#money { position: absolute; left: 0; right: 0; top: 818px; text-align: center; color: #fff; }
+#money .n { font-family: ISerif; font-style: italic; font-size: 104px; line-height: 1; }
+#money .u { font-size: 38px; letter-spacing: 0.04em; margin-left: 14px; }
+.chip { position: absolute; left: 0; top: 0; width: 46px; height: 46px; margin: -23px 0 0 -23px; border-radius: 7px; background: linear-gradient(145deg, #2b2a2c, #0d0c0d);
+  box-shadow: 0 8px 14px rgba(0,0,0,0.6), inset 0 0 0 2px rgba(200,170,90,0.7); }
+.cert { position: absolute; left: 0; top: 0; width: 70px; height: 48px; margin: -24px 0 0 -35px; border-radius: 4px; background: var(--cream);
+  box-shadow: 0 8px 14px rgba(0,0,0,0.5), inset 0 0 0 3px rgba(150,120,80,0.45); }
+.cert::after { content: ""; position: absolute; left: 10px; right: 10px; top: 14px; height: 4px; background: rgba(120,90,60,0.5); box-shadow: 0 9px 0 rgba(120,90,60,0.35), 0 18px 0 rgba(120,90,60,0.25); }
+#bigstamp { position: absolute; left: 960px; top: 480px; width: 900px; height: 160px; margin: -80px 0 0 -450px; white-space: nowrap; border: 12px solid var(--red); border-radius: 18px;
+  color: var(--red); font-size: 92px; letter-spacing: 0.05em; text-align: center; line-height: 136px; background: rgba(20,14,12,0.35); }
+#vig { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 78% 72% at 50% 50%, rgba(0,0,0,0) 50%, rgba(0,0,0,0.72) 100%); }
+</style>
+</head>
+<body>
+<div id="main">
+  <div id="cam">
+    <div id="floor"></div>
+    <svg id="paths"></svg>
+    <div id="ring"></div>
+    <div id="core"><img src="./logos/anthropic_mark.svg"><div class="wm">ANTHROPIC</div></div>
+    <div id="flow"></div>
+    <div id="bigstamp">NON-VOTING</div>
+  </div>
+  <div id="money"><span class="n" id="mn">$0</span><span class="u">BILLION</span></div>
+  <div id="vig"></div>
+</div>
+<script src="./runtime/vendor/gsap.min.js"></script>
+<script src="./runtime/motion.js"></script>
+<script>
+const FPS = 24, DUR = 194;
+const M = Motion.film({ fps: FPS, duration: DUR / FPS, width: 1920, height: 1080, clock: 'smooth' });
+/* word onsets in this piece's frames (reel 27.82 s = frame 0) */
+const W = { its: 0, suppliers: 10, buying: 27, twentysix: 34, billion: 49, stock: 75, buys: 91, chips: 101, they: 115, shares: 130, Shares: 148, cant: 164, vote: 175 };
+const LOGOS = ['Nvidia_logo.svg', 'Google_2015_logo.svg', 'AMD_Logo.svg', 'Microsoft_logo_(2012).svg', 'Broadcom_logo_(2016-present).svg', 'Micron_Technology_logo_2024.svg', 'TSMC_wordmark.svg'];
+const CX = 960, CY = 480, RX = 700, RY = 300;
+const pos = LOGOS.map((_, i) => { const a = -Math.PI / 2 + i * 2 * Math.PI / LOGOS.length; return [CX + RX * Math.cos(a), CY + RY * Math.sin(a)]; });
+const ring = document.getElementById('ring'), flow = document.getElementById('flow'), paths = document.getElementById('paths');
+LOGOS.forEach((s, i) => {
+  ring.insertAdjacentHTML('beforeend', `<div class="tile" id="t${i}" style="left:${pos[i][0] - CX}px;top:${pos[i][1] - CY}px"><img src="./logos/${s}"><div class="stamp" id="s${i}">NO VOTE</div></div>`);
+});
+/* two curved lanes per supplier: chips in (clay dashes), shares out (cream dots) */
+const lane = (i, side) => {
+  const [x, y] = pos[i], mx = (x + CX) / 2, my = (y + CY) / 2, dx = y - CY, dy = -(x - CX), k = 0.16 * side;
+  return { d: `M ${x} ${y} Q ${mx + dx * k} ${my + dy * k} ${CX} ${CY}`, x0: x, y0: y, cx: mx + dx * k, cy: my + dy * k };
+};
+const bez = (L, u) => [(1 - u) * (1 - u) * L.x0 + 2 * (1 - u) * u * L.cx + u * u * CX, (1 - u) * (1 - u) * L.y0 + 2 * (1 - u) * u * L.cy + u * u * CY];
+const lin = LOGOS.map((_, i) => lane(i, 1)), lout = LOGOS.map((_, i) => lane(i, -1));
+lin.forEach((L, i) => paths.insertAdjacentHTML('beforeend', `<path class="path" id="pi${i}" d="${L.d}" pathLength="100" stroke-dashoffset="100"/>`));
+lout.forEach((L, i) => paths.insertAdjacentHTML('beforeend', `<path class="path2" id="po${i}" d="${L.d}" pathLength="100" stroke-dashoffset="100"/>`));
+
+/* 1. the centre lands, then the seven suppliers crash in on "suppliers" (from 3.5x, decelerating) */
+M.enter('#core', { at: 0, frames: 8, ease: 'crashIn', from: { scale: 2.6, opacity: 0, blur: 10 } });
+LOGOS.forEach((_, i) => M.enter('#t' + i, { at: 6 + i * 2, frames: 7, ease: 'crashIn', from: { scale: 3.5, opacity: 0, blur: 8 }, smear: { axis: 'y', px: 22, frames: 2 } }));
+LOGOS.forEach((_, i) => M.hide('#s' + i, 0));
+/* 2. $26 billion: the count lands on "dollars" */
+M.enter('#money', { at: W.twentysix - 2, frames: 6, ease: 'softLand', from: { y: 30, opacity: 0 } });
+M.count('#mn', { at: W.twentysix, from: 0, to: 26, frames: 22, round: true, format: (v) => '$' + v, skip: .1, seed: 4 });
+M.kf('#core', 'scale', [[W.twentysix, 1], [W.twentysix + 22, 1.06, 'softInOut'], [W.stock + 6, 1, 'softInOut']]);
+/* 3. "It buys their chips": clay lanes draw from each supplier into the centre, chips ride them in */
+lin.forEach((L, i) => {
+  const a = W.buys - 6 + i * 2;
+  M.kf('#pi' + i, 'attr:stroke-dashoffset', [[a, 100], [a + 10, 0, 'softLand']]);
+  for (let c = 0; c < 3; c++) {
+    const id = `c${i}_${c}`, at = W.buys + i * 2 + c * 6;
+    flow.insertAdjacentHTML('beforeend', `<div class="chip" id="${id}"></div>`);
+    const pts = [0, .25, .5, .75, 1].map((u) => bez(L, u));
+    M.kf('#' + id, 'x', pts.map((p, k) => [at + k * 3, p[0]]));
+    M.kf('#' + id, 'y', pts.map((p, k) => [at + k * 3, p[1]]));
+    M.kf('#' + id, 'scale', [[at, 0.6], [at + 4, 1.1], [at + 12, 0.4, 'accelExit']]);
+    M.show('#' + id, at, at + 12);
+  }
+});
+/* 4. "They buy its shares": cream lanes, certificates ride OUT to every supplier; the ring turns: a loop */
+lout.forEach((L, i) => {
+  const a = W.they - 4 + i * 2;
+  M.kf('#po' + i, 'attr:stroke-dashoffset', [[a, -100], [a + 10, 0, 'softLand']]);
+  for (let c = 0; c < 2; c++) {
+    const id = `d${i}_${c}`, at = W.they + 2 + i * 2 + c * 7;
+    flow.insertAdjacentHTML('beforeend', `<div class="cert" id="${id}"></div>`);
+    const pts = [1, .75, .5, .25, 0].map((u) => bez(L, u));
+    const park = c ? [] : [[at + 16, pts[4][0] + 120], [at + 16, pts[4][1] - 58]];
+    M.kf('#' + id, 'x', pts.map((p, k) => [at + k * 3, p[0]]).concat(c ? [] : [[at + 16, pts[4][0] + 120, 'softLand']]));
+    M.kf('#' + id, 'y', pts.map((p, k) => [at + k * 3, p[1]]).concat(c ? [] : [[at + 16, pts[4][1] - 58, 'softLand']]));
+    M.kf('#' + id, 'scale', [[at, 0.5], [at + 6, 1.15], [at + 12, 0.9]]);
+    M.kf('#' + id, 'rotation', [[at, -20], [at + 12, 8]]);
+    M.show('#' + id, at, c ? at + 12 : DUR);   /* the first certificate stays on its supplier card */
+  }
+});
+/* 5. "Shares that can't vote": every card gets a red NO VOTE stamp, then the centre is stamped NON-VOTING */
+LOGOS.forEach((_, i) => M.enter('#s' + i, { at: W.cant - 4 + i, frames: 5, ease: 'crashIn', from: { scale: 2.6, opacity: 0 } }));
+M.enter('#bigstamp', { at: W.vote - 2, frames: 6, ease: 'crashIn', from: { scale: 3.2, opacity: 0, rotation: 6 }, smear: { axis: 'x', px: 30, frames: 2 } });
+M.kf('#bigstamp', 'rotation', [[W.vote + 4, -6], [DUR, -7]]);
+M.hide('#money', W.Shares);
+/* camera: settle, drift and turn through the loop, then push into the stamp (hands off to the single share) */
+M.kf('#cam', 'scale', [[0, 1.12], [20, 1.0, 'softLand'], [W.they, 0.97], [W.Shares, 1.0, 'softInOut'], [W.vote + 6, 1.04], [DUR, 1.45, 'accelExit']]);
+M.kf('#cam', 'rotation', [[0, 0], [W.buys, 0], [W.Shares, -5, 'softInOut'], [DUR, -2]]);
+M.kf('#cam', 'filter', [[0, 'blur(0px)'], [DUR - 5, 'blur(0px)'], [DUR, 'blur(10px)']]);
+M.mark(W.suppliers, 'snap', 'seven suppliers'); M.mark(W.vote, 'snap', 'non-voting');
+window.__ready = Motion.loaded();
+</script>
+</body>
+</html>

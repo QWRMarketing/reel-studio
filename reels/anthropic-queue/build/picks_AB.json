@@ -1,0 +1,128 @@
+[
+  {
+    "beat": "A01",
+    "pick": null,
+    "alt": {"media_id": "1e606692-dd7d-45ed-9c17-4253feafcdd1", "filename": "stock_M10.mp4", "start": 10.5, "end": 13.0, "w": null, "h": null, "crop_x_pct": 84, "crop_y_pct": 50, "score": 2, "why": "Only clean, cinematic 'trading screen' in the library: macro of a glowing red price line on a dark monitor with the price axis on the right edge. But the line is red and falling, which fights 'listed this week', and the same file is the B07 pick."},
+    "note": "MISSING. No clean exchange floor, bell or ticker wall in the library. Rejected: 8a114963 (trading floor; Journeyman.tv bug, 4:3 pillarbox, 'Produced by ABC Australia'), 9a817d6d (NYSE floor; Reuters news package with text overlays and Circle branding), d9fbeefe (WION chyrons), 4111a617 (ticker graphic). Second fallback, score 2: 03967af9 'A Night Walk in Taipei' 834.5-837.0 s, 1920x1080, crop_x ~22: low-angle night shot up a lit skyscraper (finance-tower feel, walking-tour footage). Alt dimensions: Kino reports height >= 1080 and long edge < 3840 but not exactly 1920x1080; treat as 16:9 and probe before use. Need: real exchange / ticker / opening-bell shot."
+  },
+  {
+    "beat": "A02",
+    "pick": {"media_id": "21948724-8b99-4647-a973-8c0324c104db", "filename": "stock_L4.mp4", "start": 7.0, "end": 9.3, "w": 1920, "h": 1080, "crop_x_pct": 36, "crop_y_pct": 50, "score": 4, "why": "Real wafer tilting inside a fab tool under warm yellow litho light; an iridescent streak sweeps across the die grid as it turns. Shallow focus, no text, no people."},
+    "alt": {"media_id": "9cf412a7-298c-4c63-8d43-a477c1c57af8", "filename": "stock_L3.mp4", "start": 2.8, "end": 5.0, "w": 1920, "h": 1080, "crop_x_pct": 65, "crop_y_pct": 48, "score": 4, "why": "Robot arm swings a purple wafer upright towards camera; wafer is ~25 % of frame width so it fits a 9:16 crop whole. Higher-key, brighter yellow than the pick."},
+    "note": "Pick: one continuous shot, no cut in 6.7-9.3 s. The wafer is large (x ~15-90 %, y ~25-100 %), so a 9:16 crop shows a slice of the disc, not the whole thing; crop_x 36 keeps the rainbow streak (x ~20-30 % at 8.7 s) and the disc edge. The disc covers the centre band: pale yellow-lilac and bright, so a white caption needs a shadow or the shot pulled down a stop. Alt: whole wafer in crop, flat purple surface behind the caption (verified on a 4-frame sheet only). Rejected: cd0df521 (burned-in bilingual captions), 782e6abc (channel bug top-left)."
+  },
+  {
+    "beat": "A03",
+    "pick": {"media_id": "d29d8a62-677b-4ffa-ae9f-e5889c2b4426", "filename": "money_machine.mp4", "start": 6.5, "end": 9.0, "w": 1280, "h": 720, "crop_x_pct": 50, "crop_y_pct": 50, "score": 4, "why": "Tight frontal close-up of a counting machine dropping $100 bills onto a growing stack; fast mechanical motion, bills fill the frame, dark surround."},
+    "alt": {"media_id": "c981acd8-e892-44b3-9c42-2d21c992d627", "filename": "counting_money.mp4", "start": 0.5, "end": 3.0, "w": 1920, "h": 1080, "crop_x_pct": 22, "crop_y_pct": 50, "score": 3, "why": "Overhead of hands laying out stacks of bills and coins on dark wood. Warmer and darker, but reads 'household budget', not $26 billion."},
+    "note": "Pick is only 1280x720: a 9:16 crop is ~405 px wide, so it will be soft at 1080 wide; add grain or keep it brief. Subject centred (x 50 %); bills run through the centre band (busy, mid-grey; caption needs a shadow). Not low-key; grade down. Checked on a 4-frame sheet, no logo seen. The moodiest money clip (f7cf6be8, burning stacks) is reserved for B03."
+  },
+  {
+    "beat": "A04",
+    "pick": {"media_id": "aca2de43-a3a4-41cf-956a-f572f9163df4", "filename": "NvDRMrODMGQ - Desk B-roll - Videomaking, Photo, Gaming - Desk Setup(4K).mp4", "start": 28.3, "end": 28.85, "w": 3840, "h": 2160, "crop_x_pct": 54, "crop_y_pct": 50, "score": 3, "why": "Small stone monk statue with both hands over its mouth ('speak no evil') against a near-black background, shallow focus, soft side light. A voiceless figure for 'None of it votes'."},
+    "alt": null,
+    "note": "Metaphor pick, not a ballot. Checked at full frame (28.79 s): clean, no logo or text. The mouth-covered statue is on screen for only ~0.5 s (roughly 28.3-28.85 s; ears-covered statue before at 27.6-28.2 and again after at 28.9-29.5, different shot from 29.7). Use it as a half-second hit or slow it 50 %; trim to the exact cut points on the timeline. Statue centred at x ~54 %; face at y 25-50 %, hands on the mouth at y ~45-52 %, i.e. right in the caption band, so put the caption lower or shift crop_y. w/h inferred from Kino's 4K filter (long edge >= 3840). No clean ballot box / gavel / voting booth exists: fa7dde57 and e29f80d4 carry an AP bug, bd1dfb6c (gavel) is excluded."
+  },
+  {
+    "beat": "A05",
+    "pick": {"media_id": "785b2465-c362-4845-b53e-4cb5364da29e", "filename": "Zoom_into_microchip.webm", "start": 63.0, "end": 65.5, "w": 1920, "h": 1080, "crop_x_pct": 50, "crop_y_pct": 50, "score": 4, "why": "Real decapped chip: slow push-in on a bare die ringed by gold bond wires that glint as the light moves. Specific and physical, not CG."},
+    "alt": {"media_id": "2c59620c-c3a6-44bd-88e7-c088c5ec47af", "filename": "2026-11-04T10-38-58-487Z-c2434eba-2dea-4412-b3be-58735161ee1b-Mixkit high-tech circuit board.mp4", "start": 5.5, "end": 8.0, "w": 1280, "h": 720, "crop_x_pct": 30, "crop_y_pct": 50, "score": 3, "why": "Dark blue board with amber-lit capacitors, slow glide, shallow focus. CG render and only 720p."},
+    "note": "Pick checked at full frame (64.0 s): clean, no logo. Die spans x 25-77 %, y 3-82 %, so a 9:16 crop shows the die centre with bond wires top and bottom; centre band is the even grey-beige die surface. Slightly soft (microscope video upscaled). Continuous zoom, any 2.5 s inside 60-68 s works; before ~55 s a white background shows, after ~72 s it cuts to an SEM image with a text label - avoid. Rejected: e295e340 (glowing green 'GPU' label), 6bc007a7 (pink CG glyph on chip)."
+  },
+  {
+    "beat": "A06",
+    "pick": {"media_id": "4928c0ba-1312-4c11-8d22-0f39420f8c32", "filename": "stock_L6.mp4", "start": 5.5, "end": 8.0, "w": 1920, "h": 1080, "crop_x_pct": 18, "crop_y_pct": 50, "score": 3, "why": "Teal-graded macro glide over a real PCB with black packaged ICs that pass for memory chips; dark, shallow focus, slow move."},
+    "alt": {"media_id": "082926bc-107d-40d7-9ece-1841965d5c6c", "filename": "Macro closeup video of microchips [U_OexTUIyik].mp4", "start": 5.5, "end": 8.0, "w": 1920, "h": 1080, "crop_x_pct": 68, "crop_y_pct": 55, "score": 3, "why": "Blue-lit macro tracking shot across capacitors and an IC package, very shallow focus. Components are power parts, not memory."},
+    "note": "WEAK: no usable RAM / DIMM / hard-drive shot. The only clips showing RAM sticks (12da2a77, 2b499ea4) are excluded; 07844243 / b2181805 are a CPU going into a socket with legible RYZEN branding. Pick: black IC package at x ~10-25 %, y ~45-60 % around 6 s (inside the centre band; dark, caption reads over it). Printed part codes (IC402, C233) are legible. Both checked on 4-frame sheets only."
+  },
+  {
+    "beat": "A07",
+    "pick": {"media_id": "e458ae48-3a40-4922-abab-90a89e7dd60f", "filename": "r4_DC_Gr8j73EpMkw.mp4", "start": 30.0, "end": 32.5, "w": null, "h": null, "crop_x_pct": 48, "crop_y_pct": 50, "score": 4, "why": "Slow push down a glass-doored server aisle, cyan floor strips, blinking LEDs, loose cables on the floor, one-point perspective that crops naturally to 9:16."},
+    "alt": {"media_id": "15f8f40b-e383-4f0f-9c5c-497f056ed181", "filename": "r3_AB_DFKdU6AIseI.mp4", "start": 8.5, "end": 11.0, "w": 1920, "h": 1080, "crop_x_pct": 50, "crop_y_pct": 50, "score": 3, "why": "Dark push-in on a GPU server chassis with blue-lit fans, centred. Vendor CG render, slightly glossy."},
+    "note": "Pick checked at full frame (31.0 s): clean, no logo. Vanishing point at x ~48 %; racks on both sides survive the crop. The centre band is the bright back wall and glass door of the aisle (pale blue-white): a white caption needs a shadow or the shot darkened. Cool/blue, not warm. Dimensions: not returned by Kino; frame aspect is ~1.9:1 and height is between 700 and 1079 px (not 1920x1080) - probe before building the crop. Rejected: bab30eee (CNBC bug), e93ecc6f (Nat Geo bug), 2d55d375 (excluded)."
+  },
+  {
+    "beat": "A08",
+    "pick": {"media_id": "b5a85848-7d6e-4b18-abbc-2ed03c06a2df", "filename": "TSMC’s $100 Billion Expansion 🇹🇼 ｜ Taiwan’s Massive Chip Factories & R&D in 4K [ZXydSmOl0Jc].mp4", "start": 118.5, "end": 121.0, "w": 1920, "h": 1080, "crop_x_pct": 50, "crop_y_pct": 50, "score": 3, "why": "Slow drone orbit of a giant windowless industrial hall, roof packed with pipes and exhaust stacks, cars tiny below. Real scale, no people."},
+    "alt": {"media_id": "6e236870-b5e3-4790-99f5-17dcb8f98980", "filename": "TSMC Phoenix Construction Update #3 - Oct. 5, 2023 - Phoenix, AZ (4K) CHIP PLANT [txtHOahEdrU].mp4", "start": 229.0, "end": 231.5, "w": 1920, "h": 1080, "crop_x_pct": 55, "crop_y_pct": 50, "score": 2, "why": "Desert megasite with tower cranes and steel frames. Carries a drone-operator watermark in the top-left corner (x 0-12 %): only usable because a centred 9:16 crop cuts it off."},
+    "note": "WEAK. Pick checked at full frame (120.0 s): no channel logo or caption. Flat overcast daylight, not moody; grade hard or use briefly. It is a TSMC fab, not an Amazon/Google site: a small red TSMC sign sits on the facade at x ~8 %, y ~47 % (outside a crop centred at 50 %). The building spans the full width, so the 9:16 crop shows facade + roof plant + excavation below; centre band = grey facade/roof edge, even. Alt has a watermark in-frame: never crop left of x 20 %, and drop it if the owner wants zero watermarked sources."
+  },
+  {
+    "beat": "A09",
+    "pick": {"media_id": "25484d47-9adf-4cdb-a65c-c8d49b611e2a", "filename": "Military Police Photography In Criminal Investigations - 1965 - CharlieDeanArchives [2N8ORS8ZSto].mp4", "start": 681.5, "end": 684.0, "w": null, "h": null, "crop_x_pct": 50, "crop_y_pct": 55, "score": 3, "why": "1965 film: an empty, almost black room with one hard pool of light on the floor and a crate in the gloom. Silent, deep shadows, real film texture."},
+    "alt": null,
+    "note": "WEAK stand-in: an empty dark room, not a boardroom (no table, no chairs). Checked at full frame (683.0 s): no logo, no text. 4:3 source, height under 700 px per Kino (probably 480p-class; exact size not returned) - it will be soft, but the image is nearly all shadow. Light pool at x 20-85 %, y 45-80 %; crate at x 32-55 %, y 5-30 %. The pool's top edge touches the centre band (grey-blue floor), caption still reads. Static shot, holds 679-688 s. Missing: a true empty boardroom / empty chairs. Rejected: 695a7d20 (centre 'STOCK FOOTAGE ID' watermark), 2051b2bd (Artifacti watermark + red FREE banner), afe97adc (flat CG), 078703f6 (interview with logo)."
+  },
+  {
+    "beat": "A10",
+    "pick": {"media_id": "aca2de43-a3a4-41cf-956a-f572f9163df4", "filename": "NvDRMrODMGQ - Desk B-roll - Videomaking, Photo, Gaming - Desk Setup(4K).mp4", "start": 21.2, "end": 22.6, "w": 3840, "h": 2160, "crop_x_pct": 42, "crop_y_pct": 45, "score": 3, "why": "Push-in on bare Edison bulbs glowing amber against dark wood: warm practical light, deep shadow, 'a single light'."},
+    "alt": {"media_id": "03967af9-ea6e-4d65-b754-24f5e74aab31", "filename": "A Night Walk in Taipei - Taiwan 4K HDR Virtual Walking Tour in Xinyi District near 101 (Sony FX3) [A32gfQlOZ-w].mp4", "start": 893.0, "end": 895.5, "w": 1920, "h": 1080, "crop_x_pct": 50, "crop_y_pct": 50, "score": 3, "why": "Night walk towards a symmetrical, warmly lit grand entrance with a few small figures going in: 'went somewhere else' as a doorway."},
+    "note": "No key-in-lock or door shot exists. Pick: the bulb shot runs only ~1.4 s (cut in between 20.8 and 21.3 s, cut out between 22.4 and 22.9 s) - trim to the cuts. Bulbs sit at x ~30-60 % and fill most of the height by 22 s, so they are bright behind the caption band; the right half of the frame is a pale lit wall. No logo in the frames seen (6-frame sheet). Second use of aca2de43 (also A04). Alt: entrance centred at x ~50 % at 894 s (walking camera, check x on the frame used); small unrecognisable pedestrians; 4-6 frame sheet only."
+  },
+  {
+    "beat": "A11",
+    "pick": {"media_id": "1165ccfa-bb1f-4cb3-8457-81a8daa54955", "filename": "The Chip Designers Leading India's Semiconductor Surge ｜ TaiwanPlus News [az6mpg3XHJE].mp4", "start": 52.2, "end": 53.1, "w": 1920, "h": 1080, "crop_x_pct": 52, "crop_y_pct": 50, "score": 3, "why": "Close-up of an open palm holding one tiny green chip, shallow focus, no face: 'a single thing, held in a hand'."},
+    "alt": null,
+    "note": "Source is a TaiwanPlus News package, so treat with care: the full frame at 52.5 s is clean (no bug, chyron or caption anywhere), but the owner's 'no news footage' rule may still rule it out on provenance. The palm shot is short: it starts after 51.9 s and cuts to a second, wider angle by ~53.3 s (a third angle at ~54 s); those later angles (53.3-55.5 s) can extend it. Chip at x ~52 %, y ~53 % (inside the caption band - shift crop_y so the chip sits at ~62 %, or caption above it); palm spans x 0-88 %. Flat daylight office light, needs a grade. Missing: a cinematic envelope / certificate / coin-in-palm shot."
+  },
+  {
+    "beat": "B01",
+    "pick": null,
+    "alt": null,
+    "note": "MISSING. Three searches (balance scale / scales tipping / chess piece / lever / domino / king, crown) returned nothing usable: only motion-graphic renders with text overlays (65e274ac, e6059425, 471cc570) and Jensen keynote split-screens. Need: a balance scale tipping, or a hand moving one chess piece, dark background."
+  },
+  {
+    "beat": "B02",
+    "pick": null,
+    "alt": null,
+    "note": "MISSING. No empty wallet / safe / vault / cash drawer in the library. Nearest results: e33b1c47 (filing cabinet; 'THAMES NEWS' overlay - rejected), 0be64047 (movie trailer montage). Need: an empty safe, or a drawer sliding shut."
+  },
+  {
+    "beat": "B03",
+    "pick": {"media_id": "f7cf6be8-9798-44b7-b134-e8d0afa626bd", "filename": "6623401_Burning Money Money Flame Dollar Bill_By_Brad_Day_Artlist_HD.mp4", "start": 4.0, "end": 6.5, "w": 1920, "h": 1080, "crop_x_pct": 35, "crop_y_pct": 50, "score": 5, "why": "Banded $100 stacks burning in near-darkness, cold blue shadows against orange flame, shallow focus, slow motion. Artlist stock, clean."},
+    "alt": {"media_id": "0155c673-2d34-45df-9d0c-353dc30f09ff", "filename": "254792_Recession Fire Bankrupt Flame_By_Videophilia_Artlist_HD.mp4", "start": 2.0, "end": 4.5, "w": 1920, "h": 1080, "crop_x_pct": 30, "crop_y_pct": 50, "score": 3, "why": "Warm, dark macro of banknotes burning. They are euros (a 100 is legible), which clashes with 'Not one dollar'."},
+    "note": "Pick: tall flame on the left stack at x 25-45 % around 5 s, second flame at x ~80 %; crop on the left one. Centre band is dark blue bills, caption reads cleanly. Any 2.5 s of the 14 s clip works (4-frame sheet, no logo). It is a burning pile, not a single bill - no single-bill or spinning-coin shot exists."
+  },
+  {
+    "beat": "B04",
+    "pick": null,
+    "alt": {"media_id": "7776ba2a-5b27-465e-a7d6-d1e9ec8ff37b", "filename": "f_paypal.mp4", "start": 333.0, "end": 335.5, "w": 1920, "h": 1080, "crop_x_pct": 45, "crop_y_pct": 50, "score": 2, "why": "Dark wood-panelled room, men in suits around a long table under a chandelier, warm practicals and deep shadows. Visually the exact brief, but it is a Hollywood feature-film scene inside someone else's finished documentary edit."},
+    "note": "MISSING as a clean pick. The alt is demoted on provenance, not looks: f_paypal.mp4 is a finished third-party edit (logo cards, text overlays elsewhere in it), and this shot is a recognisable copyrighted mob-meeting film scene. No logo or caption inside 333-341 s; the shot before it (to ~331 s) is a Yelp logo card. The table runs the full frame width, so a 9:16 crop keeps chandelier + table centre + 5-6 men (x 30-60 %); centre band is the dark far wall, clean. Owner's call whether to use it. Nothing else fits: 65c8fd4e has a channel bug, 29995d8e is a filmed panel with a banner, f14eb75f has a Doordarshan bug. Need: a long table under a lamp / council chamber."
+  },
+  {
+    "beat": "B05",
+    "pick": null,
+    "alt": null,
+    "note": "MISSING. Searches for old library / quiet study / hands folded / figures from behind returned only talking-head interviews (f0602d4d with TaiwanPlus bug, 078703f6, 9bbe1935 with VPRO bug) and conference panels. Need: an old library, or a figure seen from behind in a study."
+  },
+  {
+    "beat": "B06",
+    "pick": null,
+    "alt": {"media_id": "40a4d82a-6fc9-4900-885b-9f63e8122102", "filename": "stock_L8.mp4", "start": 12.0, "end": 14.5, "w": 1920, "h": 1080, "crop_x_pct": 57, "crop_y_pct": 50, "score": 2, "why": "Slow pan over printed forms on a desk under a lantern: warm practical light, shallow focus, paper texture, red pencil on the page. Demoted: the papers are legible Japanese military forms, and the clip is a near-twin of 3cbbc7ec, already used in the sister film."},
+    "note": "MISSING as a clean pick. Alt details: the shot pans right, so the red pencil drifts left (x ~85 % at 2.6 s, ~59 % at 13 s, ~50 % at 18 s; y ~42 %); centre band is pale paper, caption needs a shadow; lantern enters top-right after ~12 s. Second fallback, score 2: 950a23be 'FBI Training: Document Examination - 1969' 581.5-584.0 s, 4:3, height under 700 px, crop_x ~55: macro of a hand with a pen marking a typed sheet - real archive texture but bright, flat and low-res. 3b1073ca (APPROVED stamp) is excluded; f17ab820 is a YouTube explainer with diagram cards. Need: a thick English printed document / pages turning / a pen signing."
+  },
+  {
+    "beat": "B07",
+    "pick": {"media_id": "1e606692-dd7d-45ed-9c17-4253feafcdd1", "filename": "stock_M10.mp4", "start": 2.5, "end": 5.0, "w": null, "h": null, "crop_x_pct": 60, "crop_y_pct": 50, "score": 4, "why": "Macro of a red price line dropping off a cliff on a black monitor, soft focus fall-off, slow drift. Dark, simple, on-message for 'may not maximize stockholder value'."},
+    "alt": null,
+    "note": "The line falls rather than flattens. Drop at x ~55-62 % around 3.5 s; the centre band is mostly black with the red line crossing it, caption reads. No numbers or labels in this window (price labels appear only at the right edge after ~10 s). Checked on a 6-frame sheet, no logo. Dimensions not returned by Kino: height >= 1080, long edge < 3840, not exactly 1920x1080 - probe before use. No hourglass in the library."
+  },
+  {
+    "beat": "B08",
+    "pick": {"media_id": "92aba3fb-7028-4cbc-a8e7-508f9486cca3", "filename": "Mumbai, India - 4K HDR Night Walking Tour [0UWkt9BgkXQ].mp4", "start": 1167.0, "end": 1169.5, "w": 1920, "h": 1080, "crop_x_pct": 40, "crop_y_pct": 58, "score": 3, "why": "Night: a dense crowd of commuters seen from behind waiting to cross, sodium street lamps, black sky, a red van and a taxi passing. The public, anonymous."},
+    "alt": {"media_id": "03acf6e0-13d2-4c45-8115-40da660f9c50", "filename": "[4K60fps]Shenzhen ： Walking in Huaqiangbei, an area full of electronics products [wr6dzeZL7g4].mp4", "start": 16.5, "end": 19.0, "w": 1920, "h": 1080, "crop_x_pct": 60, "crop_y_pct": 60, "score": 2, "why": "Scooters and pedestrians streaming over a zebra crossing. Flat overcast daylight, wide-angle POV, signage everywhere."},
+    "note": "Pick checked at full frame (1168.0 s): no logo or text. Walking-tour footage (wide lens, eye level), not an overhead; dark enough to grade moody. Crowd fills x 0-100 %, densest at x 15-55 %; heads at y 50-70 %, black sky above y 40 %. The 45-55 % band is the street-lamp/tree line and the tops of heads, fairly dark. Mostly backs of heads; a man at x ~70 % stands in profile holding a lit phone, and a few faces turn around 1162 s - avoid that. No aerial crowd shot exists."
+  },
+  {
+    "beat": "B09",
+    "pick": null,
+    "alt": null,
+    "note": "Built slate. Backup: none that is clean. No match-strike or spotlight shot exists. Checked: 10d1c1a1 (bulb lighting up) is excluded; c37270e4 (press flashbulbs) has a 'K' logo box and burned-in timecode. If a backup is essential, aca2de43 21.2-22.6 s (Edison bulbs, 4K, crop_x 42) works only if A10 does not use it (aca2de43 is already on A04 and A10)."
+  },
+  {
+    "beat": "B10",
+    "pick": {"media_id": "978e9b36-0788-4b02-b528-b8e47933940e", "filename": "EN_GFQXFbpYwDM.mp4", "start": 9.5, "end": 12.0, "w": 1920, "h": 1080, "crop_x_pct": 42, "crop_y_pct": 55, "score": 3, "why": "Drone pull-back from two cooling towers pouring backlit steam, low sun, long shadows; the towers stack vertically into a 9:16 crop."},
+    "alt": {"media_id": "90346963-4126-4bd2-af5b-926f929cb09c", "filename": "6204056_Drone Power Station Electric Transmission Towers_By_Oleh_Ibrahimov_Artlist_HD.mp4", "start": 7.5, "end": 10.0, "w": 1920, "h": 1080, "crop_x_pct": 35, "crop_y_pct": 40, "score": 3, "why": "Drone flies up to and through a high-voltage pylon, lines running to the horizon. Clean Artlist stock, but flat overcast daylight."},
+    "note": "Pick checked at full frame (11.0 s): no logo or text. Towers at x 28-58 %, y 35-90 %; steam fills the top third; the centre band is tower body and tree line (dark grey/ochre/green), caption reads. Daylight, not night: haze and backlight give some mood, grade down. Alt: pylon at x 20-50 %, blown-out white sky behind it (poor caption contrast in the upper half); 4-frame sheet only. Rejected: 8e644003 (letterboxed film/VFX clips, not a power plant), 65c8fd4e (channel bug), 50460390 (burned-in subtitles)."
+  }
+]

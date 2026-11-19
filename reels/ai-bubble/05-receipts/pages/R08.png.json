@@ -1,0 +1,428 @@
+{
+ "url": "https://www.idc.com/resource-center/blog/smartphone-shipments-set-for-record-16-7-drop-in-2026-as-the-memory-crisis-hits-full-force/",
+ "final_url": "https://www.idc.com/resource-center/blog/smartphone-shipments-set-for-record-16-7-drop-in-2026-as-the-memory-crisis-hits-full-force/",
+ "boxes": [
+  {
+   "phrase": "The era of the cheap smartphone has ended",
+   "x": 579,
+   "y": 542,
+   "w": 277,
+   "h": 21
+  },
+  {
+   "phrase": "The era of the cheap smartphone has ended",
+   "x": 325,
+   "y": 567,
+   "w": 50,
+   "h": 21
+  }
+ ],
+ "quotes": [
+  {
+   "phrase": "The era of the cheap smartphone has ended",
+   "exact": "The era of the cheap smartphone has ended",
+   "sentence": "The era of the cheap smartphone has ended."
+  }
+ ],
+ "taken": "2026-11-06 13:00",
+ "source": {
+  "site": "IDC",
+  "title": "Smartphone Shipments Set for Record 16.7% Drop in 2026, as the Memory Crisis Hits Full Force",
+  "published": "2026-08-26T16:30:00+00:00",
+  "author": "Nabila Popal, Francisco Jeronimo and Ryan Reith"
+ },
+ "lines": [
+  {
+   "x": 269,
+   "y": -16,
+   "w": 629,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 269,
+   "y": 5,
+   "w": 618,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 269,
+   "y": 26,
+   "w": 587,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 269,
+   "y": 48,
+   "w": 613,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 269,
+   "y": 69,
+   "w": 619,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 269,
+   "y": 90,
+   "w": 585,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 269,
+   "y": 111,
+   "w": 304,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 269,
+   "y": 162,
+   "w": 617,
+   "h": 28,
+   "size": 22.4,
+   "weight": "700"
+  },
+  {
+   "x": 269,
+   "y": 203,
+   "w": 635,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 269,
+   "y": 224,
+   "w": 617,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 269,
+   "y": 246,
+   "w": 578,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 269,
+   "y": 267,
+   "w": 629,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 269,
+   "y": 288,
+   "w": 595,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 269,
+   "y": 310,
+   "w": 643,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 269,
+   "y": 331,
+   "w": 639,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 269,
+   "y": 352,
+   "w": 547,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 289,
+   "y": 399,
+   "w": 20,
+   "h": 55,
+   "size": 48,
+   "weight": "400"
+  },
+  {
+   "x": 325,
+   "y": 439,
+   "w": 553,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 325,
+   "y": 465,
+   "w": 555,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 325,
+   "y": 491,
+   "w": 546,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 325,
+   "y": 516,
+   "w": 545,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 325,
+   "y": 542,
+   "w": 531,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 325,
+   "y": 567,
+   "w": 560,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 325,
+   "y": 593,
+   "w": 510,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 325,
+   "y": 619,
+   "w": 57,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 325,
+   "y": 656,
+   "w": 16,
+   "h": 19,
+   "size": 15,
+   "weight": "400"
+  },
+  {
+   "x": 341,
+   "y": 656,
+   "w": 142,
+   "h": 19,
+   "size": 15,
+   "weight": "700"
+  },
+  {
+   "x": 483,
+   "y": 656,
+   "w": 350,
+   "h": 19,
+   "size": 15,
+   "weight": "400"
+  },
+  {
+   "x": 962,
+   "y": 61,
+   "w": 67,
+   "h": 21,
+   "size": 16,
+   "weight": "600"
+  },
+  {
+   "x": 971,
+   "y": 85,
+   "w": 187,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 1188,
+   "y": 85,
+   "w": 61,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 971,
+   "y": 135,
+   "w": 167,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 1169,
+   "y": 135,
+   "w": 96,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 971,
+   "y": 186,
+   "w": 186,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 1187,
+   "y": 186,
+   "w": 72,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 1290,
+   "y": 186,
+   "w": 93,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 971,
+   "y": 236,
+   "w": 56,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 971,
+   "y": 286,
+   "w": 351,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 1353,
+   "y": 286,
+   "w": 28,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 971,
+   "y": 337,
+   "w": 135,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 1136,
+   "y": 337,
+   "w": 212,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 971,
+   "y": 387,
+   "w": 96,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 1097,
+   "y": 387,
+   "w": 71,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 1199,
+   "y": 387,
+   "w": 188,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 971,
+   "y": 438,
+   "w": 126,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 1128,
+   "y": 438,
+   "w": 216,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 971,
+   "y": 488,
+   "w": 148,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 1150,
+   "y": 488,
+   "w": 179,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 971,
+   "y": 538,
+   "w": 232,
+   "h": 21,
+   "size": 16,
+   "weight": "400"
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Capital is returning to atoms (motionmaxxing test #2)</title>
+<meta name="viewport" content="width=1920, height=1080">
+<style>
+/* One face (Heros, the series' Helvetica stand-in). One accent with ONE meaning: ACCENT = "physical / hard" (red). */
+@font-face { font-family: "Heros"; font-weight: 400; src: url(./fonts/texgyreheros-regular.otf) format("opentype"); }
+@font-face { font-family: "Heros"; font-weight: 700; src: url(./fonts/texgyreheros-bold.otf) format("opentype"); }
+:root { --ink: #151515; --ink-soft: #6b6862; --red: #d8141c; --steel: #1c1c1f; }
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+#main { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; background: #000; font-family: "Heros", sans-serif; color: var(--ink); }
+.scene { position: absolute; inset: 0; overflow: hidden; }
+.cam { position: absolute; inset: 0; transform-origin: 960px 470px; }
+/* grounds: real scans, never a swatch */
+.paper { background: #f3f2ee url(./media/paper001.jpg) center / 1100px; }
+.concrete { background: #b9b7b2 url(./media/concrete034.jpg) center / 820px; }
+/* light, in screen space over each world */
+.light-paper { position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(ellipse 70% 60% at 45% 38%, rgba(255,255,255,.22), rgba(255,255,255,0) 70%), radial-gradient(ellipse 80% 75% at 50% 50%, rgba(0,0,0,0) 55%, rgba(40,36,30,.22) 100%); }
+.light-concrete { position: absolute; inset: 0; pointer-events: none; --kx: 38%; --ky: 32%;
+  background: radial-gradient(ellipse 55% 50% at var(--kx) var(--ky), rgba(255,243,226,.26), rgba(255,243,226,0) 70%), radial-gradient(ellipse 85% 80% at 50% 48%, rgba(0,0,0,0) 45%, rgba(10,10,12,.48) 100%); }
+/* type */
+.line { position: absolute; left: 0; width: 1920px; text-align: center; white-space: pre; }
+.big { font-weight: 700; font-size: 112px; line-height: 130px; letter-spacing: -0.035em; }
+.small { font-weight: 400; font-size: 52px; line-height: 64px; letter-spacing: -0.015em; color: var(--ink-soft); }
+.glyph { position: absolute; font-weight: 400; color: rgba(21,21,21,.46); white-space: pre; letter-spacing: -0.02em; }
+/* objects: dark steel line objects lying on concrete, lit from the top left */
+.obj { position: absolute; transform-origin: 50% 50%; filter: drop-shadow(10px 16px 9px rgba(0,0,0,.34)) drop-shadow(1px 2px 1px rgba(0,0,0,.25)); }
+.obj svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.cube { position: absolute; width: 60px; height: 60px; border-radius: 5px; background: linear-gradient(160deg, #3c3c41, #232327);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.2), 5px 8px 9px rgba(0,0,0,.34); }
+.cube svg { position: absolute; left: 13px; top: 13px; width: 34px; height: 34px; }
+.count { position: absolute; z-index: 2; width: 600px; text-align: center; font-weight: 700; font-size: 76px; line-height: 80px; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+.under { position: absolute; width: 600px; text-align: center; font-weight: 400; font-size: 40px; line-height: 48px; color: var(--ink-soft); white-space: pre; }
+</style>
+</head>
+<body>
+<div id="main">
+
+  <!-- 1  HOOK (paper: code is weightless) -->
+  <section id="sP" class="scene paper"><div id="camP" class="cam">
+    <div id="gPa" style="position:absolute;inset:0"></div><div id="gPb" style="position:absolute;inset:0"></div>
+    <div id="p1a" class="line small" style="top:452px">That's why investors keep saying it.</div>
+    <div id="p1b" class="line big" style="top:470px">Capital is returning to</div>
+  </div><div class="light-paper"></div></section>
+
+  <!-- 2  TURN (concrete: atoms have mass) -->
+  <section id="sA" class="scene"><div id="floor" class="concrete" style="position:absolute;left:0;top:0;width:9600px;height:1080px">
+    <div id="wInto" class="line small" style="top:96px">Into hard tech.</div>
+  </div><div id="lA" class="light-concrete"></div></section>
+
+  <!-- 3  PROOF (concrete: the money piles up) -->
+  <section id="sB" class="scene concrete"><div id="camB" class="cam">
+    <div id="tB" class="line small" style="top:56px">Physical AI raised</div>
+    <div id="piles" style="position:absolute;inset:0;z-index:1"><div id="pile1"></div><div id="pile2"></div></div>
+    <div id="n1" class="count" style="left:-126px;top:830px;text-align:right">$0 billion</div>
+    <div id="n2" class="count" style="left:1446px;top:830px;text-align:left">$0 billion</div>
+    <div id="l1" class="under" style="left:360px;top:916px">first half of 2025</div>
+    <div id="l2" class="under" style="left:960px;top:916px">first half of 2026</div>
+  </div><div id="lB" class="light-concrete"></div></section>
+
+  <!-- 4  TURN (paper: code got cheap) -->
+  <section id="sP2" class="scene paper"><div id="camP2" class="cam">
+    <div id="gP2a" style="position:absolute;inset:0"></div><div id="gP2b" style="position:absolute;inset:0"></div>
+    <div id="p2" class="line big" style="top:470px">Code is getting cheap.</div>
+  </div><div class="light-paper"></div></section>
+
+  <!-- 5  CLOSE (concrete: hard is the moat) -->
+  <section id="sH" class="scene concrete"><div id="camH" class="cam">
+    <div id="ringG" style="position:absolute;inset:0;transform-origin:960px 470px">
+      <svg id="ringSvg" width="1920" height="1080" style="position:absolute;left:0;top:0;overflow:visible">
+        <circle id="ringC" cx="960" cy="470" r="330" fill="none" stroke="#d8141c" stroke-width="4" stroke-linecap="round"
+          stroke-dasharray="2073.5" style="stroke-dashoffset:2073.5" transform="rotate(-90 960 470)"/>
+      </svg>
+    </div>
+  </div>
+  <div id="h1" class="line big" style="top:860px">Atoms are still hard.</div>
+  <div id="h2" class="line big" style="top:860px">And hard is the new moat.</div>
+  <div id="lH" class="light-concrete"></div></section>
+
+</div>
+
+<script src="./runtime/vendor/gsap.min.js"></script>
+<script src="./runtime/motion.js"></script>
+<script src="./icons.js"></script>
+<script>
+/* SEEK CONTRACT: everything visible is a pure function of t; authored only through Motion calls. Layout is built once,
+   before the timeline, from fixed numbers (no Math.random, no Date). */
+const M = Motion.film({ fps: 30, duration: 17.4, width: 1920, height: 1080, clock: 'smooth' });
+const RED = '#d8141c', STEEL = '#1c1c1f';
+const $ = (s) => document.querySelector(s);
+const hash = (k) => { const a = Math.sin(k * 12.9898 + 78.233) * 43758.5453; return a - Math.floor(a); };   // fixed per index
+const icon = (name, color, sw, extra = '') =>
+  `<svg viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round">${ICONS[name]}${extra}</svg>`;
+const NUCLEUS = `<circle cx="12" cy="12" r="1.7" fill="${RED}" stroke="none"/>`;
+const add = (parent, html, css, cls) => { const d = document.createElement('div'); if (cls) d.className = cls; d.style.cssText = css; d.innerHTML = html; parent.appendChild(d); return d; };
+const redLast = (host) => { const w = (typeof host === 'string' ? document.querySelector(host) : host).querySelectorAll('.mw'); w[w.length - 1].style.color = RED; };   // the accent word stays red
+
+/* ---------- code glyph fields (paper) ---------- */
+const GLYPHS = ['{ }', '</>', '=>', ';', '( )', '[ ]', '#', '&&', '!=', '++', '//', '::', 'fn', 'if', 'let', 'return', 'import', 'async', 'await',
+  'null', 'true', '.map()', 'npm i', 'git push', '<div>', '0x1f', '===', 'const', '?.', '{ }', '=>', '</>', 'def', 'try',
+  'else', 'for', '[0]', '{}', '=', '>>', 'self', 'print()', 'pip', '++i', '/* */', 'export', 'type', 'void'];
+const field = (hostA, hostB, prefix) => GLYPHS.map((g, i) => {
+  const x = 60 + hash(i + 1) * 1760, band = hash(i + 50);
+  const y = band < 0.5 ? 40 + band * 2 * 300 : 650 + (band - 0.5) * 2 * 380;           // keep the reading band (y 360-640) clear
+  const size = 26 + Math.round(hash(i + 90) * 30);                                      // texture, never headline-sized
+  return add(i % 2 ? hostB : hostA, g, `left:${x.toFixed(0)}px;top:${y.toFixed(0)}px;font-size:${size}px`, 'glyph ' + prefix);
+});
+const g1 = field($('#gPa'), $('#gPb'), 'g1');
+const g2 = field($('#gP2a'), $('#gP2b'), 'g2');
+
+/* ---------- concrete floor: the atom and five hard-tech objects ---------- */
+const NOUNS = [['cpu', 'Chips.'], ['radiation', 'Reactors.'], ['rocket', 'Rockets.'], ['shield', 'Defence.'], ['bot', 'Humanoids.']];
+const PITCH = 1400;                                   // neighbours stay fully off-frame between whips
+const stationX = (i) => 960 + i * PITCH;
+const floor = $('#floor');
+const atomA = add(floor, icon('atom', STEEL, 1.5, NUCLEUS), `left:${stationX(0) - 170}px;top:300px;width:340px;height:340px`, 'obj');
+const wAtoms = add(floor, 'atoms.', `left:${stationX(0) - 960}px;top:690px`, 'line big');
+const objs = NOUNS.map(([ic, word], k) => {
+  const i = k + 1;
+  const o = add(floor, icon(ic, STEEL, 1.5), `left:${stationX(i) - 170}px;top:300px;width:340px;height:340px`, 'obj');
+  const w = add(floor, word, `left:${stationX(i) - 960}px;top:690px`, 'line big');
+  return { o, w };
+});
+
+/* ---------- piles of hard-tech blocks ---------- */
+const CUBE = 66;          // pitch (60 px block + 6 gap)
+const BASE = 900;         // bottom of the lowest row
+const pile = (host, cx, n) => Array.from({ length: n }, (_, i) => {
+  const col = i % 5, row = Math.floor(i / 5);
+  const ic = NOUNS[(i * 3 + row) % 5][0];
+  return { el: add(host, icon(ic, '#d6d3cc', 1.8), `left:${cx - 162 + col * CUBE}px;top:${BASE - (row + 1) * CUBE + 6}px`, 'cube'), row };
+});
+const p1 = pile($('#pile1'), 660, 26);
+const p2 = pile($('#pile2'), 1260, 47);
+
+/* ---------- the moat: five objects around the atom ---------- */
+const ringG = $('#ringG');
+const atomH = add($('#camH'), icon('atom', STEEL, 1.5, NUCLEUS), 'left:770px;top:280px;width:380px;height:380px', 'obj');
+$('#camH').insertBefore(atomH, ringG);
+const ringObjs = NOUNS.map(([ic], k) => {
+  const a = (-90 + k * 72) * Math.PI / 180, x = 960 + 330 * Math.cos(a), y = 470 + 330 * Math.sin(a);
+  return { el: add(ringG, icon(ic, STEEL, 1.6), `left:${x - 66}px;top:${y - 66}px;width:132px;height:132px`, 'obj'), ux: Math.cos(a), uy: Math.sin(a) };
+});
+
+/* =================== TIMELINE (30 fps) =================== */
+/* scenes: hard cuts on motion */
+M.cut(86, { hide: ['#sP'], show: ['#sA'], label: 'atoms: paper to concrete' });
+M.cut(184, { hide: ['#sA'], show: ['#sB'], label: 'into the piles' });
+M.cut(360, { hide: ['#sB'], show: ['#sP2'], label: 'code is getting cheap' });
+M.cut(400, { hide: ['#sP2'], show: ['#sH'], label: 'atoms are still hard' });
+
+/* 1  HOOK 0-86: code drifts up, weightless; the claim builds at speech rhythm and accelerates into the cut */
+M.drift('#gPa', { prop: 'y', from: 40, to: -300, start: 0, end: 86 });     // weightless, two depths
+M.drift('#gPb', { prop: 'y', from: 20, to: -150, start: 0, end: 86 });
+M.drift('#camP', { prop: 'scale', from: 1.0, to: 1.035, start: 0, end: 80 });
+M.words('#p1a', { at: 3, mech: 'rise', dist: 40, gaps: [5, 5, 6, 5, 5], frames: 12 });
+M.exit('#p1a', { at: 40, frames: 12, ease: 'accelExit', to: { y: -60 }, hide: true });
+M.words('#p1b', { at: 44, mech: 'rise', dist: 70, gaps: [8, 6, 8], frames: 13, fixedSlots: false });
+M.kf('#p1b', 'y', [[0, 0], [74, 0], [86, 46, 'gentleIn']]);                              // leans into the drop
+
+/* 2  TURN 86-184: the atom crashes onto concrete; the camera whips across the floor, one object per word */
+M.enter(atomA, { at: 86, frames: 18, ease: 'snapSettle', from: { scale: 3.5 } });
+M.mark(86, 'logo', 'atom crash-in');
+M.words(wAtoms, { at: 87, mech: 'rise', dist: 60, frames: 12 }); redLast(wAtoms);
+M.words('#wInto', { at: 104, mech: 'rise', dist: 36, gaps: [4, 5], frames: 11 });
+const ARRIVE = [128, 140, 152, 164, 176];
+const floorX = [[0, 0], [86, 0], [121, -30, 'cruise']];
+ARRIVE.forEach((f, k) => {
+  const i = k + 1;
+  floorX.push([f, -i * PITCH, 'whip'], [f + 5, -i * PITCH - 15, 'cruise']);
+  M.enter(objs[k].o, { at: f - 3, frames: 9, ease: 'snapSettle', from: { scale: 1.8 } });   // lands as the camera arrives
+  M.words(objs[k].w, { at: f - 1, mech: 'rise', dist: 50, frames: 10 });
+  M.mark(f, 'whip', NOUNS[k][1]);
+});
+floorX.push([184, -5 * PITCH - 40, 'cruise']);
+M.kf('#floor', 'x', floorX);
+
+/* 3  PROOF 184-360: the objects fall as blocks into two piles; the counters ride the pile tops */
+// camera: close on the 2025 pile while it builds, then pulls back to reveal the 2026 pile beside it
+const B = (sc, px, py) => ({ scale: sc, x: 960 - 960 - sc * (px - 960), y: 540 - 470 - sc * (py - 470) });   // page point (px,py) at frame centre, origin 960 470
+const BK = [[184, B(1.38, 660, 610)], [262, B(1.33, 660, 600), 'cruise'], [282, B(1.0, 960, 560), 'glide'], [360, B(1.04, 960, 560), 'cruise']];
+for (const p of ['scale', 'x', 'y']) M.kf('#camB', p, BK.map(([f, v, e]) => (e ? [f, v[p], e] : [f, v[p]])));
+M.words('#tB', { at: 186, mech: 'rise', dist: 36, gaps: [5, 6], frames: 11 });
+const drop = (list, at, gapsCycle) => {
+  let f = at;
+  list.forEach(({ el, row }, i) => {
+    M.enter(el, { at: f, frames: 9, ease: 'whip', from: { y: -420 - row * 24 } });
+    f += gapsCycle[i % gapsCycle.length];
+  });
+  return f;
+};
+const end1 = drop(p1, 176, [3, 2, 3, 2, 2, 3, 2]);   // starts before the cut: the beat opens already falling
+M.count('#n1', { at: 178, from: 0, to: 26, frames: end1 - 178 + 6, format: (v) => `$${v} billion` });
+M.words('#l1', { at: 212, mech: 'rise', dist: 30, gaps: 3, frames: 10 });
+const end2 = drop(p2, 262, [2, 1, 2, 2, 1, 2]);
+M.count('#n2', { at: 262, from: 0, to: 47, frames: end2 - 262 + 6, format: (v) => `$${v} billion` });
+M.words('#l2', { at: 268, mech: 'rise', dist: 30, gaps: 3, frames: 10 });
+// each readout sits beside its pile and rises with the pile's top row (blocks never fall through it)
+M.show('#n1', 178); M.show('#n2', 262);
+M.kf('#n1', 'y', [[0, 0], [178, 0], [end1 + 6, -330, 'cruise']]);
+M.kf('#n2', 'y', [[0, 0], [262, 0], [end2 + 6, -594, 'cruise']]);
+
+/* 4  TURN 360-400: back on paper; on "cheap." the code scatters away, weightless */
+M.drift('#gP2a', { prop: 'y', from: 0, to: -110, start: 360, end: 400 });
+M.drift('#gP2b', { prop: 'y', from: 0, to: -55, start: 360, end: 400 });
+M.words('#p2', { at: 361, mech: 'rise', dist: 60, gaps: [6, 6, 8], frames: 12, fixedSlots: false });
+g2.forEach((el, i) => {
+  const dx = (hash(i + 7) - 0.5) * 500, dy = -260 - hash(i + 3) * 420;
+  M.exit(el, { at: 380 + (i % 9), frames: 13, ease: 'accelExit', to: { x: dx, y: dy, rotation: (hash(i) - 0.5) * 50, scale: 0.6 }, hide: true });
+});
+
+/* 5  CLOSE 400-522: the atom takes the hit and doesn't move; the five objects ring it; the moat draws */
+M.words('#h1', { at: 402, mech: 'rise', dist: 60, gaps: [8, 6, 8], frames: 12, fixedSlots: false }); redLast('#h1');
+M.kf('#camH', 'x', [[400, 0], [424, 0], [425, 18], [426, -12], [427, 6], [428, 0]]);    // the hit on "hard."
+M.mark(424, 'press', 'hard');
+M.exit('#h1', { at: 440, frames: 10, ease: 'accelExit', to: { y: -50 }, hide: true });
+M.words('#h2', { at: 448, mech: 'rise', dist: 60, gaps: [6, 6, 6, 6, 8], frames: 12, fixedSlots: false }); redLast('#h2');
+M.kf('#camH', 'scale', [[400, 1.0], [444, 1.03, 'cruise'], [468, 0.8, 'glide'], [522, 0.77, 'cruise']]);
+ringObjs.forEach(({ el, ux, uy }, k) => M.enter(el, { at: 446 + k * 2, frames: 16, ease: 'softLand', from: { x: ux * 720, y: uy * 720, scale: 1.3 } }));
+M.kf('#ringC', 'strokeDashoffset', [[0, 2073.5], [468, 2073.5], [488, 0, 'softInOut']]);
+M.kf('#ringG', 'rotation', [[0, 0], [468, 0], [522, 12, 'cruise']]);
+
+/* the key light travels slowly across the concrete in every concrete beat */
+const pct = (v) => v + '%';
+M.kf('#lA', '--kx', [[0, 30], [86, 30], [184, 46, 'cruise']], { fmt: pct });
+M.kf('#lB', '--kx', [[0, 32], [176, 32], [360, 52, 'cruise']], { fmt: pct });
+M.kf('#lH', '--kx', [[0, 34], [400, 34], [522, 50, 'cruise']], { fmt: pct });
+M.kf('#lH', '--ky', [[0, 30], [400, 30], [522, 40, 'cruise']], { fmt: pct });
+
+window.__ready = Motion.loaded().then(() => { if (/selftest/.test(location.search)) Motion.selfTest(M, { samples: 30 }); });
+</script>
+</body>
+</html>

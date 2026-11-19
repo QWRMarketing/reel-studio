@@ -1,0 +1,64 @@
+{
+ "A": {
+  "vo": "03-voice\\vo.wav",
+  "duration": 84.866,
+  "body_start": 5.019,
+  "clips": [
+   {
+    "id": "CLIP1",
+    "speaker": "Gene Berdichevsky (ex-Tesla)",
+    "film_in": 99.65,
+    "film_out": 108.45,
+    "start": 10.651,
+    "end": 19.451
+   },
+   {
+    "id": "CLIP2",
+    "speaker": "Arbor co-founder (ex-SpaceX)",
+    "film_in": 239.95,
+    "film_out": 244.15,
+    "start": 24.846,
+    "end": 29.046
+   },
+   {
+    "id": "CLIP3",
+    "speaker": "Gene Berdichevsky",
+    "film_in": 443.45,
+    "film_out": 445.35,
+    "start": 76.352,
+    "end": 78.252
+   }
+  ]
+ },
+ "B": {
+  "vo": "version-B\\03-voice\\vo.wav",
+  "duration": 85.656,
+  "body_start": 5.809,
+  "clips": [
+   {
+    "id": "CLIP1",
+    "speaker": "Gene Berdichevsky (ex-Tesla)",
+    "film_in": 99.65,
+    "film_out": 108.45,
+    "start": 11.442,
+    "end": 20.242
+   },
+   {
+    "id": "CLIP2",
+    "speaker": "Arbor co-founder (ex-SpaceX)",
+    "film_in": 239.95,
+    "film_out": 244.15,
+    "start": 25.637,
+    "end": 29.837
+   },
+   {
+    "id": "CLIP3",
+    "speaker": "Gene Berdichevsky",
+    "film_in": 443.45,
+    "film_out": 445.35,
+    "start": 77.142,
+    "end": 79.042
+   }
+  ]
+ }
+}

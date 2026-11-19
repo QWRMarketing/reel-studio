@@ -1,0 +1,82 @@
+# research_B: founders, mechanism, India link (checked 2026-11-17)
+
+Method note: WebSearch gave summaries; I opened pages with WebFetch where they loaded. Forbes, Inc, Business Wire,
+GeekWire and Aviation Week's paywall-adjacent pages: Forbes/Inc/BusinessWire/GeekWire returned 403, so those claims are
+marked "via search summary". Nothing from archive/bypass sites. Many small startups (Long Wall, Type III, Lightmill,
+Float Cargo, Lazarus, Celestial) returned NOTHING usable: treat as unverified, ask for the video description or
+the companies' own sites. Verdict "unverified" = I could not find it, not "false".
+
+Columns: # | claim | verdict | safe VO wording | figure + who measured + share of what | source URL | date | type
+
+## A. Berdichevsky, Sila, early Tesla
+| # | claim | verdict | safe VO wording | figure / who / share of what | source | date | type |
+|---|---|---|---|---|---|---|---|
+| A1 | Tesla employee #7 | true (his own account, repeated by TechCrunch/Fortune) | "He was Tesla's seventh employee." | #7 of Tesla Motors; self-reported, TechCrunch + Fortune repeat it | https://techcrunch.com/2021/10/01/battery-chemistry-company-silas-founder-gene-berdichevsky-on-the-science-of-scaling-up/ ; https://fortune.com/2026/05/14/silicon-anode-battery-supply-chain-china-graphite-tesla-gene-berdichevsky/ (his own op-ed) | 2021-10-01; 2026-05-14 | press + primary (own words) |
+| A2 | Age ~20, no degree, left Stanford | partly. Left/ did not finish: his podcast says he dropped out; Forbes says he joined "at the end of his junior year". Age 20 NOT found | "He joined Tesla as a Stanford student, before finishing." Avoid "20". | joined 2004 (Forbes); age not stated in any page I opened | https://www.forbes.com/sites/alejandrocremades/2019/07/28/he-was-employee-number-7-at-tesla-and-now-has-built-a-1-billion-business-that-makes-your-phone-or-car-run-longer/ (via search summary, 403); https://mcj.vc/inevitable-podcast/gene-berdichevsky | 2019-07-28 | press / podcast |
+| A3 | Owned the Roadster battery | true | "He led the Roadster's battery pack." | "Principal Engineer on the Roadster battery" (TechCrunch, Fortune); Forbes: tech lead for battery system architecture | same as A1 | 2021, 2026 | press |
+| A4 | Early Tesla glued laptop cells together | partly. "Supergluing laptop batteries together" appears in one profile (via search summary, source page not opened). Roadster pack used laptop-format 18650 cells: confirmed. | "Early Teslas ran on the same 18650 cells that sit in laptops." Skip "glued" unless you hear him say it. | 6,831 cells in 11 sheets (Tesla Roadster pack documents/Scribd, enthusiasts: secondary); supplier never officially named | https://chargedevs.com/features/new-book-excerpt-the-early-days-of-tesla/ (found, not opened) | various | secondary |
+| A5 | Sila founded 2011, silicon anode "Titan Silicon" | true | "Sila: a silicon battery material, founded 2011." | Titan Silicon launched 2021; 20-40% more energy density than graphite (Sila's own claim) | https://silanano.com/press/press-releases/sila-secures-300-million-in-private-funding-to-ramp-gigascale-anode-manufacturing-and-strengthen-americas-technology-sovereignty | 2026-07-21 | primary |
+| A6 | Latest funding | true | "Sila raised 300 million dollars in July 2026." | $300M; led by Atreides + Sutter Hill; valuation NOT disclosed by Sila | same | 2026-07-21 | primary |
+| A7 | Valuation | conflict | Do not give a figure, or say "reportedly over 2 billion" | Sacra ~$2.33B (post-money est.); Caplight est. $3.3B (tied to 2024 round); SP-Edge $2.0B (2024 round). Forbes 2019 "$1B business" | https://sacra.com/c/sila-nanotechnologies/ | 2026 | secondary |
+| A8 | Factory at Moses Lake | true | "A plant in Moses Lake, Washington, running since late 2025." | 160-acre site; Phase 1 = 2 GWh; plan up to 250 GWh over five years (Sila's plan, not delivered) | Sila release above; Fortune op-ed | 2026-07-21 | primary |
+| A9 | US govt help | partly | "Washington has offered up to 1.4 billion in loans, not final." | DOE $100M award Oct 2022 for Moses Lake; Electrive Aug 2026: up to $1.4B offered, conditional | https://electrive.com/2026/08/11/us-government-offers-sila-up-to-1-4-billion-in-funding ; https://assemblymag.com/articles/97536-energy-department-invests-100-million-ev-battery-start-up | 2026-08-11 | press |
+
+## B. Featured founders
+| # | claim | verdict | safe VO wording | figure / who / share of what | source | date | type |
+|---|---|---|---|---|---|---|---|
+| B1 | Arbor (Brad Hartwig): sCO2 turbine powers ~20,000 homes | unverified as stated. Arbor's own unit HALCYON is 25 MW; 25 MW / ~1.2 kW avg US home is ~20,000 (my arithmetic; a 5 MW Arbor-Microsoft project was described as ~4,000 US homes = same ratio, secondary) | "Arbor's first big unit is 25 megawatts. Rough maths: a city's worth of homes." | 25 MW per HALCYON unit (POWER magazine, TechCrunch). The 20,000 homes figure is not in any Arbor source I found | https://www.powermag.com/the-power-interview-former-spacex-exec-drives-arbors-turbine-innovation/ ; https://techcrunch.com/2026/03/25/arbor-energy-just-landed-a-billion-dollar-order-to-bring-rocket-turbine-tech-to-the-power-grid/ | 2025-10; 2026-03-25 | press |
+| B2 | Arbor: "around 300 kW" turbine | unverified. No Arbor source gives 300 kW. Published sizes: 1 MW pilot ATLAS, 25 MW HALCYON. So 300 kW is likely a test/lab piece or a film error; a 300 kW unit cannot power 20,000 homes (you were right) | Use 25 MW only. Don't repeat 300 kW or "dinner plate". | ATLAS 1 MW pilot; HALCYON 25 MW online "by 2028" (company) | POWER mag above | 2025-10 | press |
+| B3 | Arbor basics | true | "Arbor: ex-SpaceX engineer, turbines that run on the same idea as rockets." | founded 2022, El Segundo; $55M Series A Oct 2025 (Lowercarbon, Voyager, Gigascale); GridMarket deal up to 5 GW = up to 200 x 25 MW units, price undisclosed ("single-digit billions" unnamed source); Frontier $41M carbon-removal offtake. Hartwig: SpaceX turbomachinery engineer; exact title not found | https://www.esgtoday.com/clean-energy-startup-arbor-raises-55-million-to-deploy-zero-emission-turbines/ ; TechCrunch above | 2025-10-21; 2026-03-25 | press |
+| B4 | Flapping Airplanes (Aidan Smith, ex-Neuralink) | true, founder role partly | "A lab trying to train AI on far less data. One founder worked at Neuralink." | $180M seed announced 2026-01-28 (GV, Sequoia, Index). Smith: Thiel Fellow, Georgia Tech, ML and speech at Neuralink (his own site). Reports of a later $1B at $6B: weak sources, unconfirmed. Founded with Ben and Asher Spector | https://techcrunch.com/2026/02/16/flapping-airplanes-on-the-future-of-ai-we-want-to-try-really-radically-different-things/ | 2026-02-16 | press |
+| B5 | Clippership (Nico Cymbalist, ex-Tesla): wind-powered autonomous cargo | true. Founders: Nico, Luca Cymbalist + Kai Matsuka; Nico also ex-Mercedes F1 aero | "Cargo ships with wings and a robot captain." Add "first one is small." | first ship 24 m, 75 pallets, rigid fold-down wings, built at KM Yachtbuilders (NL); launch planned late 2026, unconfirmed; first voyages crewed | https://www.marinelog.com/news/clippership-orders-its-first-autonomous-wind-powered-cargo-ship/ | 2025 | press |
+| B6 | Lightmill (Owen Murphy, ex-Neuralink): "first generalized 3D laser mill" | unverified. Only a tiny profile: SF, founded 2025, 2-10 staff, large-format laser milling of metal; no funding found | Avoid "first". | none | https://siliconvalleyinvestclub.com/companies/lightmill/ | 2026 | secondary |
+| B7 | Long Wall (O'Hanley), Type III (Dan Moore), Float Cargo (Lenahan, rigid airship), Lazarus (Kitromelides/Malcolm, missile defense), Celestial (Hollin/Vacca) | unverified: searches returned nothing on any of them (Celestial AI is a different company, CEO David Lazovsky) | Do not name numbers or products for these. | none | none found | n/a | n/a |
+| B8 | The Bot Company (Paril Jain, ex-Tesla) | true | "A home-robot startup from the Cruise founder and a Tesla AI lead." | founded 2024; $150M at $550M (May 2024, via Benzinga/Reuters); $150M at $2B led by Greenoaks (2025-03-24, Reuters via The Robot Report); Bloomberg 2025-10-28: eyeing $4B, talks only, close unconfirmed. Jain = CTO, ex-Tesla "tech lead and AI manager" (not Optimus head, not verified) | https://www.therobotreport.com/the-bot-company-led-by-kyle-vogt-brings-in-another-150m/ ; https://www.bloomberg.com/news/articles/2025-10-28/cruise-founder-kyle-vogt-s-robotics-startup-eyes-4-billion-valuation | 2025-03-24; 2025-10-28 | press |
+
+## C. Quotes
+| # | claim | verdict | safe VO wording | notes | source | date | type |
+|---|---|---|---|---|---|---|---|
+| C1 | "Never work on a medium-hard problem" | unverified: no source found for the exact phrase or speaker | Attribute only to the film: "as one founder in the film puts it" | exact-phrase search found nothing | none | n/a | n/a |
+| C2 | Musk's "The Algorithm": question requirements, delete, simplify, accelerate, automate | true as a process; wording varies | "Musk's rule: delete the part before you improve it." | Aviation Week credits the name "The Algorithm" to ex-SpaceX manufacturing lead Tim Berry (AIAA forum, July 2024). Musk laid out the 5 steps on camera to Tim Dodd (Everyday Astronaut) at Starbase, filmed 2021 | https://aviationweek.com/space/commercial-space/algorithm-spacexs-five-step-process-better-engineering ; https://everydayastronaut.com/starbase-tour-and-interview-with-elon-musk/ | 2024-08-23; 2021-08 | press / primary video |
+| C3 | "The best part is no part" | unverified as Musk's exact words in a source I opened; not in the Aviation Week piece; widely repeated | Say "the best part is no part, in Musk's words" only after listening to the Everyday Astronaut tour video | check timestamp ~13:25 (secondary claim) | https://everydayastronaut.com/starbase-tour-and-interview-with-elon-musk/ | 2021 | primary (unchecked) |
+| C4 | Musk deleting a finished prototype ("no, delete") | unverified: no source | Keep as the film's anecdote | | none | n/a | n/a |
+| C5 | "critical path" at SpaceX | unverified | | no result tied the phrase to a source | none | n/a | n/a |
+
+## D. India link
+| # | claim | verdict | safe VO wording | figure / who / share of what | source | date | type |
+|---|---|---|---|---|---|---|---|
+| D1 | Paril Jain is Indian / IIT | unverified. No credible source on his origin, education or nationality found. Do NOT say it | Don't use. | none | none | n/a | n/a |
+| D2 | K2 Space (Karan and Neel Kunjur) Indian-origin | partly. ICONIQ's own interview blurb says their path runs "from their grandfather's factory floor in India" to their satellite factory. Birthplace/citizenship not stated | "The brothers who started K2 trace their roots to a grandfather's factory in India." (cite ICONIQ) | K2: founded 2022; Series C $250M at $3B (Dec 2025); Series D $500M at $6.8B (30 Jul 2026, Kleiner + ICONIQ); company says >$1B raised in total. Roles: Karan CEO (ex-BCG ~a decade per one profile; check - SpaceX claim for Karan unverified), Neel CTO, ex-SpaceX Dragon avionics | https://www.iconiq.com/videos/karan-and-neel-kunjur-on-building-satellites-the-industry-said-were-impossible ; https://www.vcaonline.com/news/2026073002/k2-space-raises-500m-series-d-at-6-8b-valuation-to-scale-large-high-power-satellites/ | 2026-07-30 | primary + press |
+| D3 | Skyroot: first private Indian rocket, Vikram-S, Nov 2022 | true | "In November 2022, Skyroot flew India's first private rocket." | Vikram-S launched 2022-11-18, ~11:30 IST, Sriharikota, ~89.5 km, suborbital (ISRO Mission Prarambh page) | https://www.isro.gov.in/mission_prarambh.html | 2022-11-18 | primary |
+| D4 | Skyroot reached orbit | true | "In July 2026, Vikram-1 reached orbit." | Vikram-1 launch 2026-07-18, 12:05 IST, ~450 km at 60 degrees, carried 4 payloads; "India's first private orbital launch" (Al Jazeera, Satellite Today, YourStory) | https://www.aljazeera.com/amp/news/2026/7/18/india-achieves-milestone-with-launch-of-first-private-sector-orbital-rocket ; https://satellitetoday.com/launch/2026/07/20/skyroot-aerospace-makes-history-for-india-with-first-launch-success/ | 2026-07-18 | press |
+| D5 | Skyroot valuation | true, basis differs | "Skyroot became India's first space unicorn in May 2026." | ~$60M raised ~2026-05-07 at ~$1.1B (GIC, Sherpalo; pre vs post-money differs by outlet; one aggregator says $1.2B); previous ~$519M in 2023 | https://telanganatoday.com/skyroot-aerospace-becomes-indias-first-space-tech-unicorn-raises-60-million | 2026-05 | press |
+| D6 | Skyroot founders ex-ISRO | unverified here | Pawan Kumar Chandana (CEO) and Naga Bharath Daka (COO) are named co-founders; the ISRO past is widely reported but I did not retrieve a page saying it. Check before saying it | | https://www.skyroot.in/mission-prarambh | 2022 | primary |
+| D7 | Flipkart mafia size | conflict | "Over 150 startups founded by Flipkart alumni, by one count." | TheOrg: 156 companies, $10.27B raised (Feb 2023). Inc42/Nucleus42: 207+ (older). Tice: 44 (outlier, different definition). PrivateCircle 2024: $24.6B collective valuation, 32,000 jobs | https://inc42.com/features/flipkart-mafia/ ; https://theorg.com/iterate/inside-the-flipkart-mafia-five-companies-founded-by-former-employees-of | 2023-2024 | secondary |
+| D8 | India deep-tech funding vs software | partly | "AI took about 9 of every 10 rupees of India's deep-tech funding in 2025." Hardware share not published | Nasscom-Zinnov: deeptech $2.3B in 2025 (+37% on $1.6B); AI = 84% of deeptech startups, 91% of deeptech funding. Open magazine: $1.57B across 265 deals. Overall Indian tech startups raised $9.1B in 2025 (+23%, IANS/Tracxn-type tally) | https://www.deccanherald.com/business/ai-accounts-for-84-of-deeptech-startups-and-91-of-funding-report-3912220 (page 403; figures via search summary) ; https://ianslive.in/indias-tech-startups-raise-funds-worth-91-billion-in-2025-up-23-pc--20260225161844 | 2026-02-25 | press |
+
+## The one detail that makes each person real
+- Berdichevsky: a student who left to build the Roadster battery; the pack is thousands of laptop-style 18650 cells (6,831 in 11 sheets). Glue anecdote: one profile only.
+- Hartwig: turbomachinery that began as rocket engine tech, now a 25 MW unit sold 200 at a time.
+- Clippership: started in a Los Angeles garage; the ship has foldable rigid wings and carries 75 pallets.
+- Kunjurs: the pitch ties their start to "their grandfather's factory floor in India".
+- Skyroot: a 2022 launch that peaked at 89.5 km and carried no payload to orbit; four years later orbit.
+- Jain: his role is the one concrete fact: CTO, previously Tesla AI manager, Bot Company had no public product at $2B.
+
+## Surprises / stronger honest versions
+- Arbor is real money: GridMarket order of up to 200 units (5 GW), but price undisclosed. Stronger: "200 turbines ordered, no price disclosed."
+- The Bot Company had a $2B valuation without showing a product (The Robot Report, March 2025). Strong, but a $4B round is only "reported talks".
+- K2's valuation went from $3B (Dec 2025) to $6.8B (Jul 2026): roughly doubled in 7 months.
+- India's best parallel is hard tech: Skyroot flew in 2022 and reached orbit in July 2026; unicorn in May 2026.
+- Contrast the app mafia (Flipkart, 150+ startups) with an AI-dominated deeptech funding split (91%).
+- The film's 20,000-homes figure matches 25 MW; the film's 300 kW does not. Likely two different machines or a mislabel. Do not put 300 kW on screen.
+- Sila's "$1B+" is not Sila's own number: the company does not disclose valuation.
+
+## Conflicts
+- Berdichevsky left Stanford: "dropped out" (podcast) vs "end of junior year, then Tesla" (Forbes 2019). Age 20: not found.
+- Sila valuation: $2.0B (SP-Edge, 2024 round) vs $2.33B (Sacra, 2026) vs $3.3B (Caplight est.). Sila itself: undisclosed (2026-07-21).
+- Skyroot valuation: $1.1B (most outlets, May 2026) vs $1.2B (Multiples.vc); pre vs post-money unclear.
+- Flipkart alumni startups: 44 (Tice) vs 156 (TheOrg, 2023) vs 207+ (Inc42, older). Pick "over 150" with attribution.
+- Bot Company: $2B (confirmed March 2025) vs $4B (Bloomberg talks, Oct 2025; a Feb 2026 secondary says $250M round "set"). No confirmed close found.
+- K2 total raised: "over $1B" (company) vs $926M (Multiples.vc).
+- Deep-tech funding 2025: $2.3B (Nasscom-Zinnov) vs $1.55-1.57B (other trackers): definitions differ.
+- Flapping Airplanes later round $1B at $6B (aiweekly) vs $5B talks (another outlet): both weak, unconfirmed.

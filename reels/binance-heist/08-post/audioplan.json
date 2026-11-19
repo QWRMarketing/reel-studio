@@ -1,0 +1,244 @@
+{
+ "mode": "investigation",
+ "style": "drop",
+ "end": 2922,
+ "music": {
+  "name": "darkdimensions",
+  "file": "C:/Users/Asus/Videos/Kino/feifei-amd/music/darkdimensions.wav",
+  "kinoId": "c1be0154-03a9-45c4-8b93-bf010403b0b1",
+  "segs": [
+   {
+    "name": "Music \u2013 darkdimensions",
+    "from": 0,
+    "to": 1606,
+    "trim": 0,
+    "fadeOut": 1
+   },
+   {
+    "name": "Music \u2013 darkdimensions (slam back)",
+    "from": 1654,
+    "to": 2922,
+    "trim": 2010,
+    "fadeOut": 6
+   }
+  ],
+  "gap": [
+   [
+    0,
+    4.0
+   ],
+   [
+    347,
+    4.0
+   ],
+   [
+    367,
+    6.0
+   ],
+   [
+    1561,
+    6.0
+   ],
+   [
+    1606,
+    7.5
+   ],
+   [
+    1654,
+    2.5
+   ],
+   [
+    1666,
+    2.5
+   ],
+   [
+    1694,
+    6.0
+   ],
+   [
+    2705,
+    5.5
+   ],
+   [
+    2922,
+    1.5
+   ],
+   [
+    2922,
+    1.5
+   ],
+   [
+    2922,
+    5.5
+   ]
+  ],
+  "credit": "darkdimensions (Artlist)"
+ },
+ "hits": [
+  {
+   "at": 1,
+   "role": "drop",
+   "db": -14,
+   "label": "hook",
+   "kind": "hook",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Epic Stock Media - Epic Movie Trailer - Thud Bass Drop.wav",
+   "kinoId": "75f107c5-8ce9-48db-9d84-2885712b170f",
+   "peak": 1,
+   "dur": 68
+  },
+  {
+   "at": 139,
+   "role": "whoosh_reverse",
+   "db": -20,
+   "label": "lift-out page falls (S003)",
+   "kind": "liftout",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav",
+   "kinoId": null,
+   "peak": 23,
+   "dur": 27
+  },
+  {
+   "at": 215,
+   "role": "whoosh_reverse",
+   "db": -20,
+   "label": "lift-out page falls (S005)",
+   "kind": "liftout",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav",
+   "kinoId": null,
+   "peak": 23,
+   "dur": 27
+  },
+  {
+   "at": 443,
+   "role": "whoosh_reverse",
+   "db": -20,
+   "label": "lift-out page falls (S010)",
+   "kind": "liftout",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav",
+   "kinoId": null,
+   "peak": 23,
+   "dur": 27
+  },
+  {
+   "at": 635,
+   "role": "whoosh_reverse",
+   "db": -20,
+   "label": "lift-out page falls (S015)",
+   "kind": "liftout",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav",
+   "kinoId": null,
+   "peak": 23,
+   "dur": 27
+  },
+  {
+   "at": 826,
+   "role": "whoosh_reverse",
+   "db": -20,
+   "label": "lift-out page falls (S019)",
+   "kind": "liftout",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav",
+   "kinoId": null,
+   "peak": 23,
+   "dur": 27
+  },
+  {
+   "at": 1206,
+   "role": "whoosh_reverse",
+   "db": -20,
+   "label": "lift-out page falls (S026)",
+   "kind": "liftout",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav",
+   "kinoId": null,
+   "peak": 23,
+   "dur": 27
+  },
+  {
+   "at": 1362,
+   "role": "whoosh_reverse",
+   "db": -20,
+   "label": "lift-out page falls (S029)",
+   "kind": "liftout",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav",
+   "kinoId": null,
+   "peak": 23,
+   "dur": 27
+  },
+  {
+   "at": 1569,
+   "role": "whoosh_reverse",
+   "db": -20,
+   "label": "lift-out page falls (S035)",
+   "kind": "liftout",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav",
+   "kinoId": null,
+   "peak": 23,
+   "dur": 27
+  },
+  {
+   "at": 1654,
+   "role": "depth_hit",
+   "db": -9,
+   "label": "slam back after the pivot",
+   "kind": "slam",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Sound Response - Trailer Impacts - From the Depth Hit.wav",
+   "kinoId": null,
+   "peak": 1,
+   "dur": 245
+  },
+  {
+   "at": 2048,
+   "role": "whoosh_reverse",
+   "db": -20,
+   "label": "lift-out page falls (S045)",
+   "kind": "liftout",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav",
+   "kinoId": null,
+   "peak": 23,
+   "dur": 27
+  },
+  {
+   "at": 2112,
+   "role": "whoosh_reverse",
+   "db": -20,
+   "label": "lift-out page falls (S046)",
+   "kind": "liftout",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav",
+   "kinoId": null,
+   "peak": 23,
+   "dur": 27
+  },
+  {
+   "at": 2259,
+   "role": "whoosh_reverse",
+   "db": -20,
+   "label": "lift-out page falls (S049)",
+   "kind": "liftout",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav",
+   "kinoId": null,
+   "peak": 23,
+   "dur": 27
+  },
+  {
+   "at": 2347,
+   "role": "whoosh_reverse",
+   "db": -20,
+   "label": "lift-out page falls (S050)",
+   "kind": "liftout",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav",
+   "kinoId": null,
+   "peak": 23,
+   "dur": 27
+  },
+  {
+   "at": 2670,
+   "role": "whoosh_reverse",
+   "db": -20,
+   "label": "lift-out page falls (S058)",
+   "kind": "liftout",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav",
+   "kinoId": null,
+   "peak": 23,
+   "dur": 27
+  }
+ ]
+}

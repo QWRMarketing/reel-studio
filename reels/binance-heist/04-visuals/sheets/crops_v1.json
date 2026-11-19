@@ -1,0 +1,651 @@
+[
+ {
+  "file": "04-visuals/sheets/crops\\S001.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 3329,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.74,
+  "clutter": 0.29,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (0.74)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S004.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 1731,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.99,
+  "clutter": 0.14,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (0.99)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S007.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 560,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 1.0,
+  "clutter": 0.14,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (1.00)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S008.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 73,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.52,
+  "clutter": 0.08,
+  "fit": null,
+  "verdict": "PASS",
+  "why": []
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S009.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 1858,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.99,
+  "clutter": 0.16,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (0.99)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S011.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 29,
+  "faces": 1,
+  "face_h": 0.81,
+  "textish": 0.1,
+  "clutter": 0.01,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "soft (29)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S012.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 12,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.33,
+  "clutter": 0.01,
+  "fit": null,
+  "verdict": "FAIL",
+  "why": [
+   "blurry (12)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S013.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 508,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.99,
+  "clutter": 0.19,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (0.99)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S014.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 2718,
+  "faces": 1,
+  "face_h": 0.1,
+  "textish": 0.97,
+  "clutter": 0.26,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (0.97)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S016.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 3583,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 1.0,
+  "clutter": 0.21,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (1.00)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S017.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 3175,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 1.0,
+  "clutter": 0.12,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (1.00)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S018.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 1363,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 1.0,
+  "clutter": 0.3,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (1.00)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S020.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 1010,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.96,
+  "clutter": 0.19,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (0.96)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S021.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 3622,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 1.0,
+  "clutter": 0.41,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (1.00)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S022.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 728,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.97,
+  "clutter": 0.11,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (0.97)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S023.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 6,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.11,
+  "clutter": 0.0,
+  "fit": null,
+  "verdict": "FAIL",
+  "why": [
+   "blurry (6)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S024.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 528,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.99,
+  "clutter": 0.14,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (0.99)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S025.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 4758,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.91,
+  "clutter": 0.15,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (0.91)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S027.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 1712,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 1.0,
+  "clutter": 0.35,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (1.00)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S028.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 584,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.38,
+  "clutter": 0.06,
+  "fit": null,
+  "verdict": "PASS",
+  "why": []
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S031.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 27,
+  "faces": 1,
+  "face_h": 0.64,
+  "textish": 0.12,
+  "clutter": 0.04,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "soft (27)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S032.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 2947,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.01,
+  "clutter": 0.58,
+  "fit": null,
+  "verdict": "PASS",
+  "why": []
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S033.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 48,
+  "faces": 1,
+  "face_h": 0.25,
+  "textish": 0.31,
+  "clutter": 0.05,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "soft (48)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S034.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 30,
+  "faces": 1,
+  "face_h": 1.09,
+  "textish": 0.09,
+  "clutter": 0.02,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "soft (30)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S037.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 68,
+  "faces": 4,
+  "face_h": 0.32,
+  "textish": 0.61,
+  "clutter": 0.24,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "crowded (4 faces): punch in to one person, TileShot, or drop",
+   "mostly text/UI (0.61)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S038.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 3059,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.99,
+  "clutter": 0.15,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (0.99)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S039.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 4087,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 1.0,
+  "clutter": 0.25,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (1.00)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S040.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 1234,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 1.0,
+  "clutter": 0.05,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (1.00)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S041.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 5645,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 1.0,
+  "clutter": 0.44,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (1.00)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S042.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 1101,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.93,
+  "clutter": 0.2,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (0.93)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S043.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 1293,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.98,
+  "clutter": 0.17,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (0.98)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S044.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 318,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.33,
+  "clutter": 0.31,
+  "fit": null,
+  "verdict": "PASS",
+  "why": []
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S047.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 1057,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.04,
+  "clutter": 0.72,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "crowded (0.72): punch in to one subject, TileShot, or drop"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S048.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 1653,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.61,
+  "clutter": 0.27,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (0.61)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S051.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 50,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.03,
+  "clutter": 0.12,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "soft (50)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S052.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 370,
+  "faces": 2,
+  "face_h": 0.12,
+  "textish": 0.09,
+  "clutter": 0.19,
+  "fit": null,
+  "verdict": "PASS",
+  "why": []
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S053.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 1606,
+  "faces": 2,
+  "face_h": 0.19,
+  "textish": 0.98,
+  "clutter": 0.34,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (0.98)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S054.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 2072,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.73,
+  "clutter": 0.42,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (0.73)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S055.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 491,
+  "faces": 1,
+  "face_h": 0.51,
+  "textish": 0.08,
+  "clutter": 0.24,
+  "fit": null,
+  "verdict": "PASS",
+  "why": []
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S056.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 3583,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 1.0,
+  "clutter": 0.21,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (1.00)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S057.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 3173,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 1.0,
+  "clutter": 0.15,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (1.00)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S059.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 2719,
+  "faces": 1,
+  "face_h": 0.1,
+  "textish": 0.97,
+  "clutter": 0.25,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (0.97)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S060.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 2369,
+  "faces": 1,
+  "face_h": 0.18,
+  "textish": 0.98,
+  "clutter": 0.2,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (0.98)"
+  ]
+ },
+ {
+  "file": "04-visuals/sheets/crops\\S061.png",
+  "res": "1440x1080",
+  "dur": null,
+  "blur": 706,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.8,
+  "clutter": 0.2,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (0.80)"
+  ]
+ }
+]

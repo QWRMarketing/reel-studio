@@ -1,0 +1,95 @@
+[    0.00-    2.94] Why are we working on AI in the first place?
+[    3.42-    5.36] I'm just going to arbitrarily pick Jared.
+[    5.54-    7.22] Why are you doing AI at all?
+[    7.46-   10.12] I mean, I was working on physics for a long time and I got bored
+[   10.12-   13.82] and I wanted to hang out with more of my friends, so...
+[   13.82-   15.18] I thought Dario pitched you on it.
+[   15.22-   17.80] I don't think I explicitly pitched you at any point.
+[   17.88-   21.24] I just kind of like showed you results of like AI models
+[   21.24-   25.28] and was trying to make the point that like they're very general
+[   25.28-   27.10] and like they don't only apply to one thing
+[   27.10-   29.94] and then like just at some point after I showed you enough of them
+[   29.94-   32.04] you were like, oh yeah, that seems like it's right.
+[   32.46-   34.58] How long have you been a professor before, like when you started?
+[   34.70-   36.22] I think like six years or so.
+[   36.54-   37.64] I think I helped recruit Sam.
+[   37.82-   40.62] I talked to you and you were like, I think I've created a good bubble here
+[   40.62-   43.46] and like my goal is to get Tom to come back and then it worked.
+[   44.02-   45.64] And did you meet everyone through Google
+[   45.64-   48.02] when you were doing the interpretability stuff, Chris?
+[   48.38-   52.44] No, so I guess I actually met a bunch of you when I was 19
+[   52.44-   54.38] and I was visiting the Bay Area for the first time.
+[   54.84-   57.68] So I guess I met Dario and Jared then
+[   57.68-   60.68] and I guess they were postdocs, which I thought was very cool at the time.
+[   60.94-   63.80] And then I was working at Google Brain and Dario joined
+[   63.80-   65.64] and we sat side by side actually for a while.
+[   65.72-   68.66] We had desks beside each other and I worked with Tom there as well.
+[   69.00-   71.86] And then of course I got to work with all of you at OpenAI
+[   71.86-   73.28] when I went there.
+[   74.00-   76.24] So I guess I've known a lot of you for like more than a decade,
+[   76.24-   77.20] which is kind of wild.
+[   77.44-   80.70] If I remember correctly, I met Dario in 2015
+[   80.70-   83.82] when I went to a conference you were at and I tried to interview you
+[   83.82-   86.80] and Google PR said I would have read all of your research papers.
+[   87.32-   91.20] Yeah, I think I was writing Concrete Problems in AI Safety
+[   91.20-   92.26] when I was at Google.
+[   92.42-   94.44] I think you wrote a story about that paper.
+[   94.58-   94.74] I did.
+[   95.18-   98.06] I remember right before I started working with you,
+[   98.34-  101.66] I think you invited me to the office to come chat
+[  101.66-  106.70] and just tell me everything about AI and you explained...
+[  106.70-  108.30] I remember afterwards being like,
+[  108.38-  111.84] oh, I guess this stuff is much more serious than I realized
+[  111.84-  114.76] and you were probably explaining the big blob of compute
+[  114.76-  116.20] and like parameter counting
+[  116.20-  118.26] and how many neurons are in the brain and everything.
+[  118.60-  120.52] I feel like Dario often has that effect on people.
+[  120.58-  121.98] This is much more serious than I realized.
+[  122.00-  123.86] Yeah, I'm the bringer of happy tidings.
+[  126.20-  129.04] But I remember when we were at OpenAI,
+[  129.22-  132.34] there was the scaling law stuff and just making things bigger
+[  132.34-  134.32] and it started to feel like it was working
+[  134.32-  136.72] and then it kind of kept on eerily working
+[  136.72-  138.30] on a bunch of different projects,
+[  138.44-  142.08] which I think is how we all ended up working closely together
+[  142.08-  143.82] because it was first GPT-2
+[  143.82-  146.94] and then scaling laws and GPT-3 and we ended up...
+[  146.94-  149.62] Yeah, we're the blob of people that were making things work.
+[  149.98-  150.52] Yeah, that's right.
+[  150.66-  152.08] I think we're all so excited about safety
+[  152.08-  154.32] because in that era, there was sort of this idea
+[  154.32-  157.02] that AI would become very powerful,
+[  157.02-  161.00] but like potentially not understand human values
+[  161.00-  162.62] or not even be able to communicate with us.
+[  162.64-  164.40] And so I think we were all like pretty excited
+[  164.40-  168.10] about language models as a way to kind of guarantee
+[  168.10-  170.20] that AI systems would have to understand
+[  170.20-  173.20] kind of implicit knowledge that...
+[  173.20-  176.30] And RL for human feedback on top of language models,
+[  176.60-  179.98] which was the whole reason for scaling these models up
+[  179.98-  183.92] was that the models weren't smart enough
+[  183.92-  185.98] to do RLHSF on top of.
+[  186.06-  188.70] So that's the kind of intertwinement of safety
+[  188.70-  191.54] and scaling of the models that we still believe in today.
+[  191.90-  194.72] Yeah, I think there was also an element of like
+[  194.72-  197.76] the scaling work was done as part of the safety team
+[  197.76-  199.56] that Dario started at OpenAI
+[  199.56-  202.84] because we thought that forecasting AI trends
+[  202.84-  205.78] was important to be able to have us take them seriously
+[  205.78-  207.56] and take safety seriously as a problem.
+[  208.68-  209.66] Yeah, I mean, we took...
+[  209.66-  211.52] I remember being in some airport in England
+[  211.52-  213.26] sampling from GPT-2
+[  213.26-  215.42] and using it to write fake news articles
+[  215.42-  217.32] and slacking Dario and being like,
+[  217.58-  218.90] oh, this stuff actually works
+[  218.90-  221.02] and might have like huge policy implications.
+[  221.40-  223.38] I think Dario said something like, yes.
+[  226.74-  228.00] It's the typical way.
+[  228.28-  229.58] But then we worked on that a bunch
+[  229.58-  231.62] as well as the release stuff, which was kind of wild.
+[  231.62-  233.14] Yeah, I remember the release stuff.
+[  233.24-  234.90] I think that was when we first started working together.
+[  235.10-  236.18] That was a fun time.
+[  236.46-  237.30] The GPT-2 launch.
+[  237.76-  239.92] But I think it was good for us because we did...

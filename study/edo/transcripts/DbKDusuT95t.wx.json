@@ -1,0 +1,957 @@
+[
+ {
+  "text": "Marlboro",
+  "start": 0.171,
+  "end": 0.791
+ },
+ {
+  "text": "sold",
+  "start": 0.992,
+  "end": 1.232
+ },
+ {
+  "text": "cigarettes",
+  "start": 1.312,
+  "end": 1.752
+ },
+ {
+  "text": "to",
+  "start": 1.832,
+  "end": 1.992
+ },
+ {
+  "text": "women",
+  "start": 2.112,
+  "end": 2.452
+ },
+ {
+  "text": "and",
+  "start": 2.732,
+  "end": 2.832
+ },
+ {
+  "text": "flopped.",
+  "start": 3.033,
+  "end": 3.393
+ },
+ {
+  "text": "Then",
+  "start": 3.693,
+  "end": 3.833
+ },
+ {
+  "text": "it",
+  "start": 3.873,
+  "end": 3.933
+ },
+ {
+  "text": "became",
+  "start": 3.973,
+  "end": 4.293
+ },
+ {
+  "text": "the",
+  "start": 4.333,
+  "end": 4.393
+ },
+ {
+  "text": "most",
+  "start": 4.433,
+  "end": 4.633
+ },
+ {
+  "text": "masculine",
+  "start": 4.854,
+  "end": 5.474
+ },
+ {
+  "text": "brand",
+  "start": 5.494,
+  "end": 5.814
+ },
+ {
+  "text": "on",
+  "start": 5.894,
+  "end": 5.974
+ },
+ {
+  "text": "earth.",
+  "start": 6.014,
+  "end": 6.554
+ },
+ {
+  "text": "In",
+  "start": 6.715,
+  "end": 7.275
+ },
+ {
+  "text": "1924",
+  "start": 7.335,
+  "end": 7.615
+ },
+ {
+  "text": "it",
+  "start": 7.755,
+  "end": 7.835
+ },
+ {
+  "text": "launched",
+  "start": 7.895,
+  "end": 8.195
+ },
+ {
+  "text": "as",
+  "start": 8.295,
+  "end": 8.395
+ },
+ {
+  "text": "a",
+  "start": 8.455,
+  "end": 8.475
+ },
+ {
+  "text": "lady's",
+  "start": 8.596,
+  "end": 8.956
+ },
+ {
+  "text": "cigarette.",
+  "start": 9.056,
+  "end": 9.516
+ },
+ {
+  "text": "Red",
+  "start": 9.716,
+  "end": 9.896
+ },
+ {
+  "text": "filter",
+  "start": 9.956,
+  "end": 10.377
+ },
+ {
+  "text": "to",
+  "start": 10.457,
+  "end": 10.557
+ },
+ {
+  "text": "hide",
+  "start": 10.657,
+  "end": 10.917
+ },
+ {
+  "text": "lipstick.",
+  "start": 10.957,
+  "end": 11.437
+ },
+ {
+  "text": "The",
+  "start": 11.597,
+  "end": 11.717
+ },
+ {
+  "text": "slogan",
+  "start": 11.757,
+  "end": 12.177
+ },
+ {
+  "text": "was",
+  "start": 12.238,
+  "end": 12.478
+ },
+ {
+  "text": "mild",
+  "start": 12.738,
+  "end": 13.158
+ },
+ {
+  "text": "as",
+  "start": 13.238,
+  "end": 13.338
+ },
+ {
+  "text": "may.",
+  "start": 13.418,
+  "end": 13.678
+ },
+ {
+  "text": "For",
+  "start": 13.918,
+  "end": 14.058
+ },
+ {
+  "text": "30",
+  "start": 14.339,
+  "end": 14.579
+ },
+ {
+  "text": "years",
+  "start": 14.619,
+  "end": 14.919
+ },
+ {
+  "text": "it",
+  "start": 15.119,
+  "end": 15.179
+ },
+ {
+  "text": "went",
+  "start": 15.259,
+  "end": 15.459
+ },
+ {
+  "text": "nowhere.",
+  "start": 15.599,
+  "end": 16.04
+ },
+ {
+  "text": "Soft,",
+  "start": 16.38,
+  "end": 16.82
+ },
+ {
+  "text": "pretty,",
+  "start": 17.1,
+  "end": 17.44
+ },
+ {
+  "text": "forgettable.",
+  "start": 17.64,
+  "end": 18.161
+ },
+ {
+  "text": "Then",
+  "start": 18.441,
+  "end": 18.621
+ },
+ {
+  "text": "the",
+  "start": 18.661,
+  "end": 18.761
+ },
+ {
+  "text": "50s",
+  "start": 18.941,
+  "end": 19.261
+ },
+ {
+  "text": "hit",
+  "start": 19.321,
+  "end": 19.521
+ },
+ {
+  "text": "and",
+  "start": 19.762,
+  "end": 19.842
+ },
+ {
+  "text": "men",
+  "start": 19.922,
+  "end": 20.102
+ },
+ {
+  "text": "got",
+  "start": 20.162,
+  "end": 20.362
+ },
+ {
+  "text": "scared",
+  "start": 20.502,
+  "end": 20.922
+ },
+ {
+  "text": "of",
+  "start": 20.962,
+  "end": 21.002
+ },
+ {
+  "text": "cancer.",
+  "start": 21.062,
+  "end": 21.602
+ },
+ {
+  "text": "They",
+  "start": 21.783,
+  "end": 21.923
+ },
+ {
+  "text": "wanted",
+  "start": 21.983,
+  "end": 22.263
+ },
+ {
+  "text": "a",
+  "start": 22.303,
+  "end": 22.323
+ },
+ {
+  "text": "filter",
+  "start": 22.383,
+  "end": 22.803
+ },
+ {
+  "text": "but",
+  "start": 22.983,
+  "end": 23.123
+ },
+ {
+  "text": "no",
+  "start": 23.303,
+  "end": 23.483
+ },
+ {
+  "text": "man",
+  "start": 23.564,
+  "end": 23.764
+ },
+ {
+  "text": "would",
+  "start": 23.824,
+  "end": 23.964
+ },
+ {
+  "text": "be",
+  "start": 24.004,
+  "end": 24.084
+ },
+ {
+  "text": "caught",
+  "start": 24.144,
+  "end": 24.384
+ },
+ {
+  "text": "holding",
+  "start": 24.444,
+  "end": 24.784
+ },
+ {
+  "text": "a",
+  "start": 24.884,
+  "end": 24.944
+ },
+ {
+  "text": "woman's",
+  "start": 25.064,
+  "end": 25.505
+ },
+ {
+  "text": "cigarette.",
+  "start": 25.685,
+  "end": 26.145
+ },
+ {
+  "text": "Philip",
+  "start": 26.365,
+  "end": 26.625
+ },
+ {
+  "text": "Morris",
+  "start": 26.665,
+  "end": 26.985
+ },
+ {
+  "text": "had",
+  "start": 27.045,
+  "end": 27.206
+ },
+ {
+  "text": "a",
+  "start": 27.246,
+  "end": 27.266
+ },
+ {
+  "text": "choice.",
+  "start": 27.346,
+  "end": 27.666
+ },
+ {
+  "text": "Change",
+  "start": 28.046,
+  "end": 28.386
+ },
+ {
+  "text": "the",
+  "start": 28.426,
+  "end": 28.506
+ },
+ {
+  "text": "product",
+  "start": 28.546,
+  "end": 28.967
+ },
+ {
+  "text": "or",
+  "start": 29.187,
+  "end": 29.287
+ },
+ {
+  "text": "change",
+  "start": 29.387,
+  "end": 29.707
+ },
+ {
+  "text": "the",
+  "start": 29.767,
+  "end": 29.867
+ },
+ {
+  "text": "meaning.",
+  "start": 29.907,
+  "end": 30.167
+ },
+ {
+  "text": "They",
+  "start": 30.448,
+  "end": 30.588
+ },
+ {
+  "text": "called",
+  "start": 30.648,
+  "end": 30.948
+ },
+ {
+  "text": "Leo",
+  "start": 31.028,
+  "end": 31.268
+ },
+ {
+  "text": "Burnett.",
+  "start": 31.288,
+  "end": 31.728
+ },
+ {
+  "text": "He",
+  "start": 31.828,
+  "end": 31.908
+ },
+ {
+  "text": "didn't",
+  "start": 31.948,
+  "end": 32.149
+ },
+ {
+  "text": "touch",
+  "start": 32.209,
+  "end": 32.449
+ },
+ {
+  "text": "the",
+  "start": 32.489,
+  "end": 32.569
+ },
+ {
+  "text": "tobacco.",
+  "start": 32.609,
+  "end": 33.109
+ },
+ {
+  "text": "He",
+  "start": 33.309,
+  "end": 33.449
+ },
+ {
+  "text": "changed",
+  "start": 33.529,
+  "end": 33.91
+ },
+ {
+  "text": "the",
+  "start": 33.97,
+  "end": 34.07
+ },
+ {
+  "text": "man",
+  "start": 34.17,
+  "end": 34.51
+ },
+ {
+  "text": "holding",
+  "start": 34.61,
+  "end": 34.97
+ },
+ {
+  "text": "it.",
+  "start": 35.03,
+  "end": 35.11
+ },
+ {
+  "text": "No",
+  "start": 35.391,
+  "end": 35.531
+ },
+ {
+  "text": "health",
+  "start": 35.591,
+  "end": 35.811
+ },
+ {
+  "text": "claims,",
+  "start": 35.851,
+  "end": 36.211
+ },
+ {
+  "text": "no",
+  "start": 36.531,
+  "end": 36.691
+ },
+ {
+  "text": "talk",
+  "start": 36.731,
+  "end": 36.952
+ },
+ {
+  "text": "of",
+  "start": 36.992,
+  "end": 37.052
+ },
+ {
+  "text": "filters,",
+  "start": 37.092,
+  "end": 37.552
+ },
+ {
+  "text": "just",
+  "start": 37.892,
+  "end": 38.112
+ },
+ {
+  "text": "a",
+  "start": 38.212,
+  "end": 38.252
+ },
+ {
+  "text": "cowboy.",
+  "start": 38.292,
+  "end": 38.833
+ },
+ {
+  "text": "Alone,",
+  "start": 39.033,
+  "end": 39.473
+ },
+ {
+  "text": "rugged,",
+  "start": 39.813,
+  "end": 40.194
+ },
+ {
+  "text": "free",
+  "start": 40.534,
+  "end": 40.874
+ },
+ {
+  "text": "in",
+  "start": 41.134,
+  "end": 41.214
+ },
+ {
+  "text": "Marlborough",
+  "start": 41.294,
+  "end": 41.835
+ },
+ {
+  "text": "country.",
+  "start": 41.895,
+  "end": 42.315
+ },
+ {
+  "text": "Same",
+  "start": 42.615,
+  "end": 42.875
+ },
+ {
+  "text": "cigarette,",
+  "start": 42.955,
+  "end": 43.416
+ },
+ {
+  "text": "opposite",
+  "start": 43.676,
+  "end": 44.136
+ },
+ {
+  "text": "story.",
+  "start": 44.196,
+  "end": 44.596
+ },
+ {
+  "text": "Within",
+  "start": 44.756,
+  "end": 45.017
+ },
+ {
+  "text": "four",
+  "start": 45.137,
+  "end": 45.377
+ },
+ {
+  "text": "weeks,",
+  "start": 45.437,
+  "end": 45.697
+ },
+ {
+  "text": "it",
+  "start": 45.797,
+  "end": 45.857
+ },
+ {
+  "text": "was",
+  "start": 45.897,
+  "end": 46.017
+ },
+ {
+  "text": "number",
+  "start": 46.177,
+  "end": 46.477
+ },
+ {
+  "text": "one",
+  "start": 46.638,
+  "end": 46.778
+ },
+ {
+  "text": "in",
+  "start": 46.878,
+  "end": 46.958
+ },
+ {
+  "text": "New",
+  "start": 46.998,
+  "end": 47.098
+ },
+ {
+  "text": "York.",
+  "start": 47.118,
+  "end": 47.338
+ },
+ {
+  "text": "Within",
+  "start": 47.578,
+  "end": 47.838
+ },
+ {
+  "text": "a",
+  "start": 47.858,
+  "end": 47.898
+ },
+ {
+  "text": "year,",
+  "start": 47.958,
+  "end": 48.258
+ },
+ {
+  "text": "the",
+  "start": 48.439,
+  "end": 48.539
+ },
+ {
+  "text": "fourth",
+  "start": 48.639,
+  "end": 48.939
+ },
+ {
+  "text": "biggest",
+  "start": 48.999,
+  "end": 49.279
+ },
+ {
+  "text": "brand",
+  "start": 49.319,
+  "end": 49.659
+ },
+ {
+  "text": "in",
+  "start": 49.699,
+  "end": 49.759
+ },
+ {
+  "text": "America.",
+  "start": 49.819,
+  "end": 50.3
+ },
+ {
+  "text": "Sales",
+  "start": 50.54,
+  "end": 50.86
+ },
+ {
+  "text": "tripled",
+  "start": 51.0,
+  "end": 51.44
+ },
+ {
+  "text": "in",
+  "start": 51.561,
+  "end": 51.641
+ },
+ {
+  "text": "two.",
+  "start": 51.721,
+  "end": 52.001
+ },
+ {
+  "text": "By",
+  "start": 52.241,
+  "end": 52.381
+ },
+ {
+  "text": "the",
+  "start": 52.421,
+  "end": 52.521
+ },
+ {
+  "text": "80s,",
+  "start": 52.601,
+  "end": 52.921
+ },
+ {
+  "text": "it",
+  "start": 53.021,
+  "end": 53.081
+ },
+ {
+  "text": "was",
+  "start": 53.141,
+  "end": 53.242
+ },
+ {
+  "text": "the",
+  "start": 53.302,
+  "end": 53.402
+ },
+ {
+  "text": "best",
+  "start": 53.502,
+  "end": 53.742
+ },
+ {
+  "text": "selling",
+  "start": 53.782,
+  "end": 54.102
+ },
+ {
+  "text": "cigarette",
+  "start": 54.162,
+  "end": 54.602
+ },
+ {
+  "text": "on",
+  "start": 54.702,
+  "end": 54.762
+ },
+ {
+  "text": "the",
+  "start": 54.803,
+  "end": 54.883
+ },
+ {
+  "text": "planet.",
+  "start": 55.003,
+  "end": 55.383
+ },
+ {
+  "text": "They",
+  "start": 55.623,
+  "end": 55.723
+ },
+ {
+  "text": "didn't",
+  "start": 55.763,
+  "end": 55.964
+ },
+ {
+  "text": "build",
+  "start": 55.984,
+  "end": 56.204
+ },
+ {
+  "text": "a",
+  "start": 56.264,
+  "end": 56.284
+ },
+ {
+  "text": "better",
+  "start": 56.324,
+  "end": 56.525
+ },
+ {
+  "text": "product.",
+  "start": 56.565,
+  "end": 57.045
+ },
+ {
+  "text": "They",
+  "start": 57.226,
+  "end": 57.386
+ },
+ {
+  "text": "built",
+  "start": 57.426,
+  "end": 57.686
+ },
+ {
+  "text": "a",
+  "start": 57.787,
+  "end": 57.827
+ },
+ {
+  "text": "better",
+  "start": 57.887,
+  "end": 58.167
+ },
+ {
+  "text": "identity",
+  "start": 58.307,
+  "end": 58.808
+ },
+ {
+  "text": "around",
+  "start": 59.089,
+  "end": 59.389
+ },
+ {
+  "text": "the",
+  "start": 59.429,
+  "end": 59.53
+ },
+ {
+  "text": "same",
+  "start": 59.57,
+  "end": 59.83
+ },
+ {
+  "text": "one.",
+  "start": 60.01,
+  "end": 60.13
+ },
+ {
+  "text": "Stop",
+  "start": 60.431,
+  "end": 60.731
+ },
+ {
+  "text": "upgrading",
+  "start": 60.832,
+  "end": 61.232
+ },
+ {
+  "text": "the",
+  "start": 61.272,
+  "end": 61.393
+ },
+ {
+  "text": "thing.",
+  "start": 61.473,
+  "end": 61.773
+ },
+ {
+  "text": "Change",
+  "start": 62.054,
+  "end": 62.394
+ },
+ {
+  "text": "who",
+  "start": 62.434,
+  "end": 62.575
+ },
+ {
+  "text": "it's",
+  "start": 62.615,
+  "end": 62.735
+ },
+ {
+  "text": "for",
+  "start": 62.855,
+  "end": 63.176
+ },
+ {
+  "text": "and",
+  "start": 63.416,
+  "end": 63.496
+ },
+ {
+  "text": "what",
+  "start": 63.536,
+  "end": 63.676
+ },
+ {
+  "text": "it",
+  "start": 63.716,
+  "end": 63.756
+ },
+ {
+  "text": "says",
+  "start": 63.857,
+  "end": 64.077
+ },
+ {
+  "text": "about",
+  "start": 64.157,
+  "end": 64.357
+ },
+ {
+  "text": "them.",
+  "start": 64.418,
+  "end": 64.618
+ },
+ {
+  "text": "People",
+  "start": 64.818,
+  "end": 65.119
+ },
+ {
+  "text": "don't",
+  "start": 65.179,
+  "end": 65.359
+ },
+ {
+  "text": "buy",
+  "start": 65.439,
+  "end": 65.64
+ },
+ {
+  "text": "what",
+  "start": 65.72,
+  "end": 65.84
+ },
+ {
+  "text": "it",
+  "start": 65.88,
+  "end": 65.94
+ },
+ {
+  "text": "is.",
+  "start": 66.06,
+  "end": 66.201
+ },
+ {
+  "text": "They",
+  "start": 66.501,
+  "end": 66.661
+ },
+ {
+  "text": "buy",
+  "start": 66.721,
+  "end": 66.982
+ },
+ {
+  "text": "who",
+  "start": 67.062,
+  "end": 67.182
+ },
+ {
+  "text": "it",
+  "start": 67.242,
+  "end": 67.302
+ },
+ {
+  "text": "makes",
+  "start": 67.423,
+  "end": 67.683
+ },
+ {
+  "text": "them.",
+  "start": 67.783,
+  "end": 67.983
+ }
+]

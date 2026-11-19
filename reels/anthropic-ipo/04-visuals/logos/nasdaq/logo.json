@@ -1,0 +1,15 @@
+{
+ "brand": "Nasdaq",
+ "domain": "nasdaq.com",
+ "files": [
+  {
+   "file": "logo-icon.ico",
+   "kind": "raster-icon",
+   "source": "site-icon-raster",
+   "url": "https://www.nasdaq.com/sites/acquia.prod/files/favicon.ico",
+   "note": "raster only: do not enlarge past its size; prefer typesetting the name"
+  }
+ ],
+ "note": "Trademark: nominative use only (identify the brand), unmodified official artwork, never recoloured, redrawn or presented as the film's own mark.",
+ "ok": false
+}

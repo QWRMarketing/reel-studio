@@ -1,0 +1,36 @@
+section         from   voice     bed   gap   target gap
+hook             0.1   -27.2   -32.2   5.0    4.0
+reveal           6.5   -27.5   -33.8   6.3    6.0
+framework       15.6   -29.6   -33.3   3.7    6.0  ← off target
+story           17.9   -28.9   -34.6   5.7    6.0
+evidence        23.6   -27.5   -33.6   6.1    6.0
+pivot           35.1   -28.7   -41.8  13.1    5.2  ← off target
+evidence        37.5   -27.3   -33.1   5.7    5.8
+turn            74.6   -27.5   -33.4   5.9    5.6
+cta             90.6   -27.4   -33.8   6.3    5.5
+
+full mix -26.7 LUFS, sample peak -11.8 dBFS, fore 0.251 (-12.0 dB) → master gain +12.7 dB
+  hit   0.0s drop            vol 0.031  mix max  -23.9  voice near  -26.1  (hook)
+  hit   3.8s whoosh_reverse  vol 0.017  mix max  -25.8  voice near  -27.7  (lift-out page falls (S005))
+  hit   6.8s thud            vol 0.020  mix max  -27.6  voice near  -29.5  (wordmark SAMSUNG)
+  hit   8.8s thud            vol 0.024  mix max  -25.7  voice near  -27.6  (wordmark Micron)
+  hit  10.8s thud            vol 0.035  mix max  -26.0  voice near  -27.5  (87 lands)
+  hit  18.0s thud            vol 0.026  mix max  -26.2  voice near  -28.0  (year 1999)
+  hit  21.6s thud            vol 0.019  mix max  -25.3  voice near  -29.6  (wordmark DELL)
+  hit  23.7s whoosh_reverse  vol 0.017  mix max  -24.0  voice near  -27.8  (lift-out page falls (S025))
+  hit  26.6s thud            vol 0.035  mix max  -25.4  voice near  -27.6  ($185 lands)
+  hit  28.8s whoosh_reverse  vol 0.018  mix max  -23.6  voice near  -27.6  (lift-out page falls (S028))
+  hit  32.4s hollow          vol 0.029  mix max  -26.2  voice near  -27.9  (title $0)
+  hit  37.5s depth_hit       vol 0.029  mix max  -22.5  voice near  -28.3  (slam back after the pivot)
+  hit  41.3s thud            vol 0.030  mix max  -26.0  voice near  -28.9  (3 lands)
+  hit  45.0s whoosh_reverse  vol 0.020  mix max  -24.2  voice near  -26.5  (lift-out page falls (S043))
+  hit  51.3s whoosh_reverse  vol 0.019  mix max  -23.2  voice near  -26.7  (lift-out page falls (S047))
+  hit  57.8s thud            vol 0.034  mix max  -26.5  voice near  -27.9  (+98 lands)
+  hit  60.0s whoosh_reverse  vol 0.018  mix max  -24.2  voice near  -27.6  (lift-out page falls (S053))
+  hit  64.2s whoosh_reverse  vol 0.018  mix max  -25.7  voice near  -27.6  (lift-out page falls (S056))
+  hit  66.9s thud            vol 0.033  mix max  -24.1  voice near  -28.0  (80 lands)
+  hit  70.5s whoosh_reverse  vol 0.018  mix max  -24.2  voice near  -27.2  (lift-out page falls (S061))
+  hit  81.1s whoosh_reverse  vol 0.018  mix max  -24.3  voice near  -27.3  (lift-out page falls (S068))
+  hit  87.7s whoosh_reverse  vol 0.018  mix max  -23.6  voice near  -27.6  (lift-out page falls (S071))
+  hit  89.7s thud            vol 0.031  mix max  -26.7  voice near  -28.5  (−17 lands)
+  hit  94.5s whoosh_reverse  vol 0.019  mix max  -24.4  voice near  -27.0  (lift-out page falls (S076))

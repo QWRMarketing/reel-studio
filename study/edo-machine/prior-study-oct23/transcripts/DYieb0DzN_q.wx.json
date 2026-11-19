@@ -1,0 +1,637 @@
+[
+ {
+  "text": "Most",
+  "start": 0.151,
+  "end": 0.391
+ },
+ {
+  "text": "people",
+  "start": 0.451,
+  "end": 0.751
+ },
+ {
+  "text": "are",
+  "start": 0.931,
+  "end": 1.031
+ },
+ {
+  "text": "using",
+  "start": 1.132,
+  "end": 1.392
+ },
+ {
+  "text": "Claude",
+  "start": 1.452,
+  "end": 1.812
+ },
+ {
+  "text": "wrong.",
+  "start": 1.892,
+  "end": 2.172
+ },
+ {
+  "text": "Here",
+  "start": 2.352,
+  "end": 2.632
+ },
+ {
+  "text": "are",
+  "start": 2.652,
+  "end": 2.712
+ },
+ {
+  "text": "three",
+  "start": 2.792,
+  "end": 3.032
+ },
+ {
+  "text": "hacks",
+  "start": 3.072,
+  "end": 3.433
+ },
+ {
+  "text": "that",
+  "start": 3.513,
+  "end": 3.633
+ },
+ {
+  "text": "will",
+  "start": 3.673,
+  "end": 3.833
+ },
+ {
+  "text": "change",
+  "start": 3.873,
+  "end": 4.173
+ },
+ {
+  "text": "how",
+  "start": 4.213,
+  "end": 4.333
+ },
+ {
+  "text": "you",
+  "start": 4.393,
+  "end": 4.533
+ },
+ {
+  "text": "use",
+  "start": 4.673,
+  "end": 4.833
+ },
+ {
+  "text": "it",
+  "start": 4.893,
+  "end": 4.953
+ },
+ {
+  "text": "forever.",
+  "start": 5.213,
+  "end": 5.634
+ },
+ {
+  "text": "Hack",
+  "start": 5.834,
+  "end": 6.074
+ },
+ {
+  "text": "one,",
+  "start": 6.214,
+  "end": 6.354
+ },
+ {
+  "text": "custom",
+  "start": 6.654,
+  "end": 7.094
+ },
+ {
+  "text": "system",
+  "start": 7.154,
+  "end": 7.514
+ },
+ {
+  "text": "prompt.",
+  "start": 7.555,
+  "end": 7.915
+ },
+ {
+  "text": "Tell",
+  "start": 8.055,
+  "end": 8.255
+ },
+ {
+  "text": "Claude",
+  "start": 8.315,
+  "end": 8.615
+ },
+ {
+  "text": "who",
+  "start": 8.715,
+  "end": 8.835
+ },
+ {
+  "text": "it's",
+  "start": 8.915,
+  "end": 9.015
+ },
+ {
+  "text": "talking",
+  "start": 9.075,
+  "end": 9.415
+ },
+ {
+  "text": "to,",
+  "start": 9.455,
+  "end": 9.655
+ },
+ {
+  "text": "what",
+  "start": 9.896,
+  "end": 10.036
+ },
+ {
+  "text": "tone",
+  "start": 10.096,
+  "end": 10.336
+ },
+ {
+  "text": "to",
+  "start": 10.376,
+  "end": 10.456
+ },
+ {
+  "text": "use,",
+  "start": 10.576,
+  "end": 10.776
+ },
+ {
+  "text": "and",
+  "start": 10.956,
+  "end": 11.056
+ },
+ {
+  "text": "what",
+  "start": 11.116,
+  "end": 11.256
+ },
+ {
+  "text": "to",
+  "start": 11.296,
+  "end": 11.416
+ },
+ {
+  "text": "never",
+  "start": 11.536,
+  "end": 11.816
+ },
+ {
+  "text": "do.",
+  "start": 11.897,
+  "end": 12.117
+ },
+ {
+  "text": "Set",
+  "start": 12.357,
+  "end": 12.537
+ },
+ {
+  "text": "it",
+  "start": 12.557,
+  "end": 12.617
+ },
+ {
+  "text": "once,",
+  "start": 12.757,
+  "end": 12.957
+ },
+ {
+  "text": "every",
+  "start": 13.277,
+  "end": 13.477
+ },
+ {
+  "text": "response",
+  "start": 13.537,
+  "end": 13.957
+ },
+ {
+  "text": "gets",
+  "start": 14.018,
+  "end": 14.198
+ },
+ {
+  "text": "better",
+  "start": 14.258,
+  "end": 14.538
+ },
+ {
+  "text": "immediately.",
+  "start": 14.678,
+  "end": 15.218
+ },
+ {
+  "text": "Hack",
+  "start": 15.398,
+  "end": 15.658
+ },
+ {
+  "text": "two,",
+  "start": 15.718,
+  "end": 15.938
+ },
+ {
+  "text": "compress",
+  "start": 16.199,
+  "end": 16.639
+ },
+ {
+  "text": "your",
+  "start": 16.659,
+  "end": 16.819
+ },
+ {
+  "text": "context.",
+  "start": 16.859,
+  "end": 17.459
+ },
+ {
+  "text": "When",
+  "start": 17.659,
+  "end": 17.779
+ },
+ {
+  "text": "your",
+  "start": 17.799,
+  "end": 17.919
+ },
+ {
+  "text": "conversation",
+  "start": 17.959,
+  "end": 18.52
+ },
+ {
+  "text": "gets",
+  "start": 18.56,
+  "end": 18.74
+ },
+ {
+  "text": "long,",
+  "start": 18.82,
+  "end": 19.08
+ },
+ {
+  "text": "ask",
+  "start": 19.34,
+  "end": 19.54
+ },
+ {
+  "text": "Claude",
+  "start": 19.58,
+  "end": 19.86
+ },
+ {
+  "text": "to",
+  "start": 19.88,
+  "end": 19.96
+ },
+ {
+  "text": "summarize",
+  "start": 20.0,
+  "end": 20.441
+ },
+ {
+  "text": "everything",
+  "start": 20.641,
+  "end": 21.061
+ },
+ {
+  "text": "into",
+  "start": 21.201,
+  "end": 21.421
+ },
+ {
+  "text": "a",
+  "start": 21.441,
+  "end": 21.481
+ },
+ {
+  "text": "tight",
+  "start": 21.541,
+  "end": 21.821
+ },
+ {
+  "text": "brief",
+  "start": 21.861,
+  "end": 22.161
+ },
+ {
+  "text": "and",
+  "start": 22.401,
+  "end": 22.481
+ },
+ {
+  "text": "keep",
+  "start": 22.541,
+  "end": 22.742
+ },
+ {
+  "text": "working",
+  "start": 22.782,
+  "end": 23.102
+ },
+ {
+  "text": "from",
+  "start": 23.142,
+  "end": 23.282
+ },
+ {
+  "text": "there.",
+  "start": 23.322,
+  "end": 23.542
+ },
+ {
+  "text": "No",
+  "start": 23.742,
+  "end": 23.882
+ },
+ {
+  "text": "more",
+  "start": 23.922,
+  "end": 24.082
+ },
+ {
+  "text": "losing",
+  "start": 24.142,
+  "end": 24.422
+ },
+ {
+  "text": "context",
+  "start": 24.482,
+  "end": 25.022
+ },
+ {
+  "text": "mid-project.",
+  "start": 25.162,
+  "end": 25.923
+ },
+ {
+  "text": "Hack",
+  "start": 26.143,
+  "end": 26.383
+ },
+ {
+  "text": "3,",
+  "start": 26.463,
+  "end": 26.723
+ },
+ {
+  "text": "reasoning",
+  "start": 27.043,
+  "end": 27.463
+ },
+ {
+  "text": "trigger.",
+  "start": 27.543,
+  "end": 27.863
+ },
+ {
+  "text": "End",
+  "start": 28.083,
+  "end": 28.223
+ },
+ {
+  "text": "any",
+  "start": 28.403,
+  "end": 28.563
+ },
+ {
+  "text": "complex",
+  "start": 28.623,
+  "end": 29.083
+ },
+ {
+  "text": "prompt",
+  "start": 29.163,
+  "end": 29.463
+ },
+ {
+  "text": "with,",
+  "start": 29.503,
+  "end": 29.704
+ },
+ {
+  "text": "think",
+  "start": 29.964,
+  "end": 30.184
+ },
+ {
+  "text": "step",
+  "start": 30.204,
+  "end": 30.444
+ },
+ {
+  "text": "by",
+  "start": 30.464,
+  "end": 30.584
+ },
+ {
+  "text": "step",
+  "start": 30.664,
+  "end": 30.944
+ },
+ {
+  "text": "before",
+  "start": 31.044,
+  "end": 31.324
+ },
+ {
+  "text": "you",
+  "start": 31.364,
+  "end": 31.464
+ },
+ {
+  "text": "respond.",
+  "start": 31.524,
+  "end": 31.944
+ },
+ {
+  "text": "Claude",
+  "start": 32.184,
+  "end": 32.484
+ },
+ {
+  "text": "goes",
+  "start": 32.524,
+  "end": 32.724
+ },
+ {
+  "text": "deeper.",
+  "start": 32.784,
+  "end": 33.124
+ },
+ {
+  "text": "The",
+  "start": 33.304,
+  "end": 33.404
+ },
+ {
+  "text": "output",
+  "start": 33.484,
+  "end": 33.805
+ },
+ {
+  "text": "gets",
+  "start": 33.845,
+  "end": 34.045
+ },
+ {
+  "text": "dramatically",
+  "start": 34.105,
+  "end": 34.745
+ },
+ {
+  "text": "better.",
+  "start": 34.785,
+  "end": 35.045
+ },
+ {
+  "text": "These",
+  "start": 35.225,
+  "end": 35.425
+ },
+ {
+  "text": "three",
+  "start": 35.505,
+  "end": 35.705
+ },
+ {
+  "text": "things",
+  "start": 35.725,
+  "end": 35.965
+ },
+ {
+  "text": "alone",
+  "start": 36.045,
+  "end": 36.345
+ },
+ {
+  "text": "cut",
+  "start": 36.465,
+  "end": 36.645
+ },
+ {
+  "text": "my",
+  "start": 36.685,
+  "end": 36.805
+ },
+ {
+  "text": "content",
+  "start": 36.865,
+  "end": 37.225
+ },
+ {
+  "text": "production",
+  "start": 37.245,
+  "end": 37.666
+ },
+ {
+  "text": "time",
+  "start": 37.706,
+  "end": 37.946
+ },
+ {
+  "text": "in",
+  "start": 38.066,
+  "end": 38.146
+ },
+ {
+  "text": "half.",
+  "start": 38.286,
+  "end": 38.606
+ },
+ {
+  "text": "And",
+  "start": 38.826,
+  "end": 38.906
+ },
+ {
+  "text": "most",
+  "start": 38.966,
+  "end": 39.186
+ },
+ {
+  "text": "people",
+  "start": 39.226,
+  "end": 39.526
+ },
+ {
+  "text": "have",
+  "start": 39.586,
+  "end": 39.746
+ },
+ {
+  "text": "no",
+  "start": 39.886,
+  "end": 40.026
+ },
+ {
+  "text": "idea",
+  "start": 40.126,
+  "end": 40.406
+ },
+ {
+  "text": "they",
+  "start": 40.466,
+  "end": 40.606
+ },
+ {
+  "text": "exist.",
+  "start": 40.666,
+  "end": 41.066
+ },
+ {
+  "text": "Comment",
+  "start": 41.266,
+  "end": 41.607
+ },
+ {
+  "text": "hack",
+  "start": 41.647,
+  "end": 41.927
+ },
+ {
+  "text": "and",
+  "start": 42.087,
+  "end": 42.167
+ },
+ {
+  "text": "I'll",
+  "start": 42.187,
+  "end": 42.327
+ },
+ {
+  "text": "send",
+  "start": 42.347,
+  "end": 42.507
+ },
+ {
+  "text": "you",
+  "start": 42.527,
+  "end": 42.647
+ },
+ {
+  "text": "the",
+  "start": 42.667,
+  "end": 42.747
+ },
+ {
+  "text": "full",
+  "start": 42.807,
+  "end": 42.987
+ },
+ {
+  "text": "list.",
+  "start": 43.047,
+  "end": 43.367
+ }
+]

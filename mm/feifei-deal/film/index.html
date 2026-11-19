@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Forty employees</title>
+<meta name="viewport" content="width=1440, height=1080">
+<!-- Insert for the Fei-Fei Li / AMD reel (Kino, 1440x1080, 30 fps), VO: "8.2 billion in stock. Forty employees. Two years
+     old." Film t=0 = reel 40.25 s (Gloom); ends 44.00 into the black pivot slate. Same desk, paper map and lamp as the hook,
+     the workers map and the blueprint. Fei-Fei (cut out of her real TED 2024 talk by Kino) stands on the map as a card
+     standee with a white sticker edge; the hook's 82 gold bars rain into a stack beside her as $8.2 counts; the hook's
+     40 pawns drop into rows as her team; on "old" the camera pushes in and the lamp goes out (the pivot slate is black). -->
+<style>
+@font-face { font-family: "Heros"; src: url("./fonts/texgyreheros-bold.otf") format("opentype"); font-weight: 700; }
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1440px; height: 1080px; overflow: hidden; background: #000; }
+#main { position: absolute; left: 0; top: 0; width: 1440px; height: 1080px; overflow: hidden; background: #141311; font-family: "Heros", "Helvetica Neue", Helvetica, Arial, sans-serif; font-weight: 700; color: #fff; }
+#gl { position: absolute; inset: 0; }
+.line { position: absolute; left: 0; width: 1440px; text-align: center; white-space: pre; }
+.w2 { display: inline-block; letter-spacing: -0.025em; line-height: .9; filter: blur(var(--b, 0px)); }
+.xl { font-size: 184px; } .l { font-size: 124px; } .m { font-size: 72px; } .s { font-size: 42px; }
+.green { color: #52ff3a; }
+#shade { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 75% 70% at 50% 50%, rgba(0,0,0,0) 52%, rgba(0,0,0,.5) 100%); }
+#grain { position: absolute; inset: -50%; pointer-events: none; opacity: .06; mix-blend-mode: overlay; }
+</style>
+</head>
+<body>
+<div id="main">
+  <canvas id="gl" width="1440" height="1080"></canvas>
+  <div id="shade"></div>
+  <svg id="grain" width="2880" height="2160"><filter id="gf"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="11"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#gf)"/></svg>
+  <!-- every phrase is one centred line on the dark desk; words keep their slots (no reflow) -->
+  <div id="p1" class="line" style="top:40px; left:auto; right:60px; width:auto; text-align:right"><span id="a0" class="w2 xl green">$0</span><span id="a1" class="w2 l green"> billion</span><span id="a2" class="w2 s"> in stock</span></div>
+  <div id="p2" class="line" style="top:40px; left:auto; right:60px; width:auto; text-align:right"><span id="b0" class="w2 xl">0</span><span id="b1" class="w2 l"> employees</span></div>
+  <div id="p3" class="line" style="top:52px"><span id="c0" class="w2 l">Two</span><span id="c1" class="w2 m"> years</span><span id="c2" class="w2 m"> old.</span></div>
+</div>
+
+<script src="./media/map-data.js"></script>
+<script src="./runtime/vendor/gsap.min.js"></script>
+<script src="./runtime/motion.js"></script>
+<script>
+const FPS = 30, DUR = 112;                     // 3.73 s: reel 40.25 -> 43.98 ("Here is the part..." at 44.02)
+const M = Motion.film({ fps: FPS, duration: DUR / FPS, width: 1440, height: 1080, clock: 'smooth' });
+const clamp01 = (x) => Math.max(0, Math.min(1, x));
+const BARS0 = 2, BARS1 = 24, NBARS = 82;       // "8.2" .. "billion": the bars rain in
+const PAWN0 = 60, PAWN1 = 76, NPAWN = 40;      // "Forty" .. "employees"
+const OUT0 = 103;                              // "old": the lamp goes out into the black pivot slate
+
+const ENTER = (sel, at, o = {}) => M.enter(sel, Object.assign({ at, frames: 3, ease: 'softLand', from: { y: 8, blur: 10, opacity: 0 } }, o));
+ENTER('#a0', 1); ENTER('#a1', 24); ENTER('#a2', 42);
+ENTER('#b0', 59); ENTER('#b1', 69);
+ENTER('#c0', 90, { frames: 4, from: { scale: 1.4, blur: 12, opacity: 0 } }); ENTER('#c1', 95); ENTER('#c2', 104);
+M.hide('#p1', 59); M.hide('#p2', 90);
+const barVals = M.count('#a0', { at: BARS0, from: 0, to: NBARS, frames: BARS1 - BARS0, seed: 6, format: (v) => '$' + (v / 10).toFixed(1) });
+const pawnVals = M.count('#b0', { at: PAWN0, from: 0, to: NPAWN, frames: PAWN1 - PAWN0, seed: 7 });
+M.mark(BARS1, 'hit', '$8.2 billion'); M.mark(PAWN1, 'hit', '40 employees'); M.mark(OUT0, 'hit', 'lamp out');
+const valAt = (vals, at, N, f) => (f <= at ? vals[0] : f >= at + N ? vals[N] : vals[f - at]);
+const firstFrame = (vals, at, N, count) => { const out = new Int16Array(count); let i = 0; for (let f = at; f <= at + N && i < count; f++) { const v = valAt(vals, at, N, f); while (i < v && i < count) out[i++] = f; } return out; };
+const barLand = firstFrame(barVals, BARS0, BARS1 - BARS0, NBARS);
+const pawnLand = firstFrame(pawnVals, PAWN0, PAWN1 - PAWN0, NPAWN);
+
+const MW = 14, MH = MW * MAP.TH / MAP.TW;
+const paperImg = new Image(); paperImg.src = './media/paper001.jpg';
+const feifeiImg = new Image(); feifeiImg.src = './media/feifei_crop.png';
+let DRAW = () => {};
+
+M.hero3d('#gl', {
+  envMap: 'room', toneMapping: 'neutral', envIntensity: .5,
+  key: { position: [-3.5, 6.5, 4], intensity: 2.8 }, rim: { position: [5, 3, -5], intensity: 2 },
+  ground: { y: .006, opacity: .42 },
+  camera: { fov: 30, position: [-.2, 1.6, 4.6], target: [-.4, .9, 0] },
+  build: async (THREE, scene) => {
+    await Promise.all([paperImg.decode().catch(() => {}), feifeiImg.decode().catch(() => {})]);
+    // the paper world map, as in the hook
+    const c = document.createElement('canvas'); c.width = MAP.TW; c.height = MAP.TH;
+    const g = c.getContext('2d');
+    g.fillStyle = '#cbc3b1'; g.fillRect(0, 0, MAP.TW, MAP.TH);
+    const paths = MAP.countries.map((k) => new Path2D(k.d));
+    g.fillStyle = '#efe9da'; paths.forEach((p) => g.fill(p));
+    g.strokeStyle = 'rgba(38,36,32,.55)'; g.lineWidth = 2.2; paths.forEach((p) => g.stroke(p));
+    if (paperImg.naturalWidth) { g.globalCompositeOperation = 'multiply'; g.globalAlpha = .55;
+      for (let x = 0; x < MAP.TW; x += 1024) for (let y = 0; y < MAP.TH; y += 600) g.drawImage(paperImg, x, y, 1024, 600);
+      g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1; }
+    const mapTex = new THREE.CanvasTexture(c); mapTex.colorSpace = THREE.SRGBColorSpace; mapTex.anisotropy = 8;
+    const map = new THREE.Mesh(new THREE.PlaneGeometry(MW, MH), new THREE.MeshStandardMaterial({ map: mapTex, roughness: .92 }));
+    map.rotation.x = -Math.PI / 2; map.position.set(-2.4, 0, -.6); map.receiveShadow = true; scene.add(map);   // the Pacific under her
+    const desk = new THREE.Mesh(new THREE.PlaneGeometry(80, 80), new THREE.MeshStandardMaterial({ color: '#1b1a18', roughness: .55 }));
+    desk.rotation.x = -Math.PI / 2; desk.position.y = -.01; desk.receiveShadow = true; scene.add(desk);
+
+    // Fei-Fei: the real cut-out, alpha choked 2 px (kills the red stage fringe), a 9 px white sticker edge, on card
+    const W0 = feifeiImg.naturalWidth, H0 = feifeiImg.naturalHeight, PAD = 14;
+    const sil = document.createElement('canvas'); sil.width = W0 + 2 * PAD; sil.height = H0 + 2 * PAD;
+    const sg = sil.getContext('2d');
+    sg.drawImage(feifeiImg, PAD, PAD);
+    sg.globalCompositeOperation = 'destination-in';                       // erode: keep a pixel only if its neighbours are inside too
+    for (const [dx, dy] of [[2, 0], [-2, 0], [0, 2], [0, -2]]) sg.drawImage(feifeiImg, PAD + dx, PAD + dy);
+    sg.globalCompositeOperation = 'source-over';
+    { // despill: the TED stage's red carpet bleeds into her shoes and calves; pull clearly-red pixels to the shoe black
+      const id = sg.getImageData(0, 0, sil.width, sil.height), d = id.data;
+      const y0 = Math.floor(sil.height * .62);   // only the legs/shoes (black tights): her skin is warm too and must not be touched
+      for (let i = y0 * sil.width * 4; i < d.length; i += 4) { const r = d[i], gg = d[i + 1], b = d[i + 2];
+        if (d[i + 3] > 0 && r > 80 && r > 1.45 * Math.max(gg, b)) { d[i] = d[i + 1] = d[i + 2] = 28; } }
+      sg.putImageData(id, 0, 0); }
+    const card = document.createElement('canvas'); card.width = sil.width; card.height = sil.height;
+    const cg = card.getContext('2d');
+    for (let a = 0; a < 24; a++) { const r = 9, dx = Math.cos(a / 24 * Math.PI * 2) * r, dy = Math.sin(a / 24 * Math.PI * 2) * r; cg.drawImage(sil, dx, dy); }
+    cg.globalCompositeOperation = 'source-in'; cg.fillStyle = '#f7f5f0'; cg.fillRect(0, 0, card.width, card.height);
+    cg.globalCompositeOperation = 'source-over'; cg.drawImage(sil, 0, 0);
+    const cardTex = new THREE.CanvasTexture(card); cardTex.colorSpace = THREE.SRGBColorSpace; cardTex.anisotropy = 8;
+    const ch = 1.95, cw = ch * card.width / card.height;
+    const front = new THREE.Mesh(new THREE.PlaneGeometry(cw, ch), new THREE.MeshStandardMaterial({ map: cardTex, alphaTest: .5, roughness: .7, side: THREE.FrontSide }));
+    front.castShadow = true; front.customDepthMaterial = new THREE.MeshDepthMaterial({ depthPacking: THREE.RGBADepthPacking, map: cardTex, alphaTest: .5 });
+    const back = new THREE.Mesh(new THREE.PlaneGeometry(cw, ch), new THREE.MeshStandardMaterial({ color: '#9b8f7d', alphaMap: cardTex, alphaTest: .5, roughness: .9, side: THREE.BackSide }));
+    const standee = new THREE.Group(); front.position.y = ch / 2; back.position.y = ch / 2; standee.add(front, back);
+    const foot = new THREE.Mesh(new THREE.BoxGeometry(.5, .04, .22), new THREE.MeshStandardMaterial({ color: '#2a2826', roughness: .6 }));
+    foot.position.y = .02; foot.castShadow = true; standee.add(foot);
+    standee.position.set(-1.25, 0, .1); standee.rotation.y = .18; scene.add(standee);
+
+    // the hook's gold bars, a smaller stepped stack behind-right of her (rows 13..2 = 82)
+    const bars = new THREE.InstancedMesh(new THREE.BoxGeometry(.3, .085, .13), new THREE.MeshStandardMaterial({ color: '#d9ad4f', roughness: .28, metalness: 1 }), NBARS);
+    bars.castShadow = true; bars.receiveShadow = true; bars.frustumCulled = false; scene.add(bars);
+    const rows = [13, 12, 11, 10, 9, 8, 7, 6, 4, 2], barPos = [];
+    rows.forEach((n, r) => { for (let k = 0; k < n; k++) barPos.push([.95 + (k - (n - 1) / 2) * .325, .043 + r * .088, -1.05]); });
+    // the hook's 40 pawns: rows of 8 in front of the bars = her team
+    const prof = [[0, 0], [.085, 0], [.085, .025], [.05, .045], [.036, .12], [.05, .15], [.03, .165], [.052, .205], [.04, .24], [0, .255]].map(([x, y]) => new THREE.Vector2(x, y));
+    const pawns = new THREE.InstancedMesh(new THREE.LatheGeometry(prof, 18), new THREE.MeshStandardMaterial({ color: '#232324', roughness: .42, metalness: .1 }), NPAWN);
+    pawns.castShadow = true; pawns.frustumCulled = false; scene.add(pawns);
+    const pawnPos = []; for (let r = 0; r < 5; r++) for (let k = 0; k < 8; k++) pawnPos.push([.05 + k * .27 + (r % 2) * .06, -.25 + r * .26]);
+
+    const m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), v = new THREE.Vector3(), s = new THREE.Vector3();
+    const softLand = Motion.ease.softLand, snapSettle = Motion.ease.snapSettle;
+    DRAW = (f) => {
+      // she is already standing on frame 0, mid-settle (the card just landed: a 2-degree rock that dies out)
+      standee.rotation.set(0, .18, -.035 * Math.exp(-f / 6) * Math.cos(f * .9));
+      for (let i = 0; i < NBARS; i++) {
+        const p = (f - (barLand[i] - 5)) / 5;
+        if (p <= 0) { s.set(0, 0, 0); v.set(0, 0, 0); } else { const k = softLand(clamp01(p)); const [x, y, z] = barPos[i]; v.set(x, y + 1.3 * (1 - k), z); s.set(1, 1, 1); }
+        m4.compose(v, q, s); bars.setMatrixAt(i, m4);
+      }
+      bars.instanceMatrix.needsUpdate = true;
+      for (let i = 0; i < NPAWN; i++) {
+        const p = (f - (pawnLand[i] - 5)) / 5;
+        if (p <= 0) { s.set(0, 0, 0); v.set(0, 0, 0); } else { const k = softLand(clamp01(p)); const [x, z] = pawnPos[i]; v.set(x, .8 * (1 - k), z); s.set(1, 1, 1); }
+        m4.compose(v, q, s); pawns.setMatrixAt(i, m4);
+      }
+      pawns.instanceMatrix.needsUpdate = true;
+    };
+    return { standee, bars, pawns };
+  },
+  state: (t, o, { key, f }) => {
+    DRAW(f);
+    const out = clamp01((f - OUT0) / 8);
+    return {
+      camera: {
+        position: key(t, [[0, [-.1, 1.5, 4.3]], [1.4, [.6, 2.3, 5.1], 'glide'], [2.9, [.5, 2.9, 5.5], 'softInOut'], [DUR / FPS, [-.95, 1.55, 2.7], 'gentleIn']]),
+        target: key(t, [[0, [-.35, .95, 0]], [1.4, [.1, .7, -.2], 'glide'], [2.9, [.15, .55, 0], 'softInOut'], [DUR / FPS, [-1.2, 1.15, 0], 'gentleIn']]),
+        fov: 30 },
+      keyIntensity: 2.8 * (1 - .97 * out), rimIntensity: 2 * (1 - out), envIntensity: .5 * (1 - .95 * out),
+    };
+  },
+});
+window.__ready = Motion.loaded();
+</script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+[
+ {
+  "shot": "S001",
+  "start": 0,
+  "dur": 0.3,
+  "media": "1d2537e2-0d70-4c27-998d-b9c1488a1b0f",
+  "sourceStart": 0,
+  "kind": "literal",
+  "look": "color"
+ },
+ {
+  "shot": "S002",
+  "start": 0.3,
+  "dur": 0.233,
+  "media": "620eac0d-61bd-46f9-bab2-9ef76cabe889",
+  "sourceStart": 0,
+  "kind": "literal",
+  "look": "color"
+ },
+ {
+  "shot": "S003",
+  "start": 0.533,
+  "dur": 0.533,
+  "media": "e652a49d-0820-4c58-9c4e-74b1f950d08a",
+  "sourceStart": 0,
+  "kind": "literal",
+  "look": "color"
+ },
+ {
+  "shot": "S004",
+  "start": 1.067,
+  "dur": 0.867,
+  "media": "a3a85d4b-9778-46a1-a383-97b043dbfa69",
+  "sourceStart": 0,
+  "kind": "receipt",
+  "look": "plain"
+ },
+ {
+  "shot": "S005",
+  "start": 1.933,
+  "dur": 0.467,
+  "media": "1d2537e2-0d70-4c27-998d-b9c1488a1b0f",
+  "sourceStart": 0,
+  "kind": "slate",
+  "look": "pivot"
+ },
+ {
+  "shot": "S007",
+  "start": 2.4,
+  "dur": 0.6,
+  "media": "e652a49d-0820-4c58-9c4e-74b1f950d08a",
+  "sourceStart": 0,
+  "kind": "literal",
+  "look": "color"
+ },
+ {
+  "shot": "S008",
+  "start": 3,
+  "dur": 0.433,
+  "media": "a3a85d4b-9778-46a1-a383-97b043dbfa69",
+  "sourceStart": 0,
+  "kind": "receipt",
+  "look": "plain"
+ },
+ {
+  "shot": "S009",
+  "start": 3.433,
+  "dur": 0.7,
+  "media": "1d2537e2-0d70-4c27-998d-b9c1488a1b0f",
+  "sourceStart": 0,
+  "kind": "gfx",
+  "look": "gfx:LogoRow"
+ },
+ {
+  "shot": "S012",
+  "start": 4.133,
+  "dur": 0.533,
+  "media": "a3a85d4b-9778-46a1-a383-97b043dbfa69",
+  "sourceStart": 0,
+  "kind": "receipt",
+  "look": "plain"
+ },
+ {
+  "shot": "S013",
+  "start": 4.667,
+  "dur": 4.467,
+  "media": "2b175f9d-515a-46fc-be3c-dbeaf14b975b",
+  "sourceStart": 0,
+  "kind": "receipt",
+  "look": "liftout",
+  "merged": 7
+ },
+ {
+  "shot": "S020",
+  "start": 9.133,
+  "dur": 0.967,
+  "media": "a3a85d4b-9778-46a1-a383-97b043dbfa69",
+  "sourceStart": 0,
+  "kind": "receipt",
+  "look": "plain"
+ },
+ {
+  "shot": "S021",
+  "start": 10.1,
+  "dur": 1.467,
+  "media": "1d2537e2-0d70-4c27-998d-b9c1488a1b0f",
+  "sourceStart": 0,
+  "kind": "literal",
+  "look": "color"
+ },
+ {
+  "shot": "S022",
+  "start": 11.567,
+  "dur": 0.433,
+  "media": "620eac0d-61bd-46f9-bab2-9ef76cabe889",
+  "sourceStart": 0,
+  "kind": "literal",
+  "look": "color"
+ }
+]

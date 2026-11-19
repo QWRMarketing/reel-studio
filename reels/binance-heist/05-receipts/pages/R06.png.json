@@ -1,0 +1,263 @@
+{
+ "url": "https://www.trmlabs.com/resources/blog/north-korea-steals-usd-6-36-billion-from-binance-in-the-largest-hack-in-history",
+ "final_url": "https://www.trmlabs.com/resources/blog/north-korea-steals-usd-6-36-billion-from-binance-in-the-largest-hack-in-history",
+ "boxes": [
+  {
+   "phrase": "ten blockchains",
+   "x": 576,
+   "y": 503,
+   "w": 128,
+   "h": 22
+  }
+ ],
+ "quotes": [
+  {
+   "phrase": "ten blockchains",
+   "exact": "ten blockchains",
+   "sentence": "On October 29, 2026, an attacker moved approximately USD 6.36 billion out of Binance wallets on ten blockchains, most of it in about 20 minutes starting at 20:05 UTC."
+  }
+ ],
+ "taken": "2026-11-06 15:05",
+ "source": {
+  "site": "trmlabs.com",
+  "title": "North Korea Steals USD 6.36 Billion From Binance in the Largest Hack in History | TRM Labs",
+  "published": "2026-10-29",
+  "author": "TRM Team"
+ },
+ "lines": [
+  {
+   "x": 615,
+   "y": 32,
+   "w": 64,
+   "h": 14,
+   "size": 12,
+   "weight": "700"
+  },
+  {
+   "x": 696,
+   "y": 32,
+   "w": 129,
+   "h": 14,
+   "size": 12,
+   "weight": "700"
+  },
+  {
+   "x": 279,
+   "y": 73,
+   "w": 882,
+   "h": 56,
+   "size": 46,
+   "weight": "700"
+  },
+  {
+   "x": 312,
+   "y": 128,
+   "w": 817,
+   "h": 56,
+   "size": 46,
+   "weight": "700"
+  },
+  {
+   "x": 701,
+   "y": 217,
+   "w": 79,
+   "h": 19,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 415,
+   "w": 261,
+   "h": 46,
+   "size": 38,
+   "weight": "600"
+  },
+  {
+   "x": 420,
+   "y": 476,
+   "w": 639,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 420,
+   "y": 503,
+   "w": 626,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 420,
+   "y": 529,
+   "w": 594,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 420,
+   "y": 555,
+   "w": 628,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 420,
+   "y": 581,
+   "w": 551,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 420,
+   "y": 616,
+   "w": 343,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 763,
+   "y": 616,
+   "w": 264,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 420,
+   "y": 642,
+   "w": 607,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 420,
+   "y": 668,
+   "w": 624,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 420,
+   "y": 694,
+   "w": 140,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 420,
+   "y": 729,
+   "w": 628,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 420,
+   "y": 755,
+   "w": 634,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 420,
+   "y": 781,
+   "w": 633,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 420,
+   "y": 808,
+   "w": 631,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 420,
+   "y": 834,
+   "w": 596,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 420,
+   "y": 869,
+   "w": 624,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 420,
+   "y": 895,
+   "w": 589,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 420,
+   "y": 921,
+   "w": 620,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 420,
+   "y": 947,
+   "w": 581,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 420,
+   "y": 973,
+   "w": 629,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 420,
+   "y": 999,
+   "w": 463,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 1072,
+   "w": 205,
+   "h": 34,
+   "size": 28,
+   "weight": "600"
+  }
+ ],
+ "receipt": {
+  "id": "R06",
+  "script_lines": [
+   16
+  ],
+  "fact": "F1",
+  "mode": "light",
+  "look": "liftout"
+ },
+ "note": "same frame as R02, different box; sentence spacing cleaned; TRM nav header hidden"
+}

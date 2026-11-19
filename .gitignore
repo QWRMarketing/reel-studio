@@ -1,0 +1,58 @@
+# --- media never goes in Git (Kino team workspace / shared drive instead) ---
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.m4v
+*.avi
+*.mxf
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.aif
+*.aiff
+*.psd
+*.zip
+*.7z
+
+# folders that hold media or generated output
+**/footage/
+**/music/
+**/vo/
+**/sfx/
+**/out/
+**/renders/
+**/look/
+**/look-final/
+**/stills/
+**/frames/
+engine/public/projects/
+engine/kino-founded/*/
+!engine/kino-founded/mg/
+stock-library/
+
+# Kino media maps hold signed download links and local paths: regenerate per person
+**/media_files*.json
+**/proxies.txt
+
+# environments and installs
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.cache/
+
+# secrets and personal settings
+.env
+.env.*
+*.pem
+*.key
+.claude/settings.local.json
+
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store

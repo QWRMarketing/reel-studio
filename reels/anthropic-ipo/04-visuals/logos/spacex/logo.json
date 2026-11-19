@@ -1,0 +1,16 @@
+{
+ "brand": "SpaceX",
+ "domain": "spacex.com",
+ "files": [
+  {
+   "file": "logo.svg",
+   "kind": "mark",
+   "source": "simple-icons",
+   "url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/spacex.svg",
+   "note": "single-colour mark, official hex #000000"
+  }
+ ],
+ "note": "Trademark: nominative use only (identify the brand), unmodified official artwork, never recoloured, redrawn or presented as the film's own mark.",
+ "color": "#000000",
+ "ok": true
+}

@@ -1,0 +1,9 @@
+words 197 · speech 85.4 s · 2.31 words/s (edo 2.7–3.1; the two biggest 3.02 / 3.12)
+longest gaps: 9.34s after 'battery.' @11.1, 4.91s after 'squeeze.' @25.1, 2.50s after 'companies.' @76.8, 0.60s after 'satellites.' @5.3, 0.56s after 'PayPal.' @55.4
+gaps over 0.5 s: 5 (edo: a few, at the pivot slate or before the CTA)
+hook gaps over 0.35 s: [(0.38, 'apps.')] (edo hook is gap-free)
+script words re-timed by interpolation: 3 ['dollars', 'dollars.', 'dollars']
+said differently: [("kid's", "kids'"), ('An', 'and'), ("engineer's", "engineers'"), ("engineer's", "engineers'"), ('cheque', 'check'), ('medium-hard?', 'medium hard?')]
+in script but not heard: ['dollars', 'dollars.', 'dollars']
+heard but not in script: []
+→ CHECK

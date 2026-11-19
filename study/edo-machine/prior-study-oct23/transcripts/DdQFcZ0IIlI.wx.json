@@ -1,0 +1,1657 @@
+[
+ {
+  "text": "Two",
+  "start": 0.151,
+  "end": 0.351
+ },
+ {
+  "text": "brothers",
+  "start": 0.431,
+  "end": 0.831
+ },
+ {
+  "text": "shut",
+  "start": 0.931,
+  "end": 1.132
+ },
+ {
+  "text": "down",
+  "start": 1.172,
+  "end": 1.352
+ },
+ {
+  "text": "a",
+  "start": 1.412,
+  "end": 1.452
+ },
+ {
+  "text": "restaurant",
+  "start": 1.512,
+  "end": 1.952
+ },
+ {
+  "text": "that",
+  "start": 2.092,
+  "end": 2.212
+ },
+ {
+  "text": "was",
+  "start": 2.252,
+  "end": 2.352
+ },
+ {
+  "text": "already",
+  "start": 2.492,
+  "end": 2.812
+ },
+ {
+  "text": "making",
+  "start": 2.952,
+  "end": 3.313
+ },
+ {
+  "text": "money.",
+  "start": 3.373,
+  "end": 3.633
+ },
+ {
+  "text": "Then",
+  "start": 3.813,
+  "end": 3.973
+ },
+ {
+  "text": "they",
+  "start": 4.013,
+  "end": 4.133
+ },
+ {
+  "text": "fired",
+  "start": 4.193,
+  "end": 4.513
+ },
+ {
+  "text": "all",
+  "start": 4.673,
+  "end": 4.833
+ },
+ {
+  "text": "20",
+  "start": 5.033,
+  "end": 5.194
+ },
+ {
+  "text": "people",
+  "start": 5.254,
+  "end": 5.594
+ },
+ {
+  "text": "who",
+  "start": 5.694,
+  "end": 5.834
+ },
+ {
+  "text": "served",
+  "start": 5.894,
+  "end": 6.174
+ },
+ {
+  "text": "the",
+  "start": 6.234,
+  "end": 6.294
+ },
+ {
+  "text": "food.",
+  "start": 6.354,
+  "end": 6.894
+ },
+ {
+  "text": "In",
+  "start": 7.014,
+  "end": 7.315
+ },
+ {
+  "text": "1948,",
+  "start": 7.355,
+  "end": 7.895
+ },
+ {
+  "text": "San",
+  "start": 8.075,
+  "end": 8.295
+ },
+ {
+  "text": "Bernardino,",
+  "start": 8.335,
+  "end": 8.955
+ },
+ {
+  "text": "California,",
+  "start": 8.995,
+  "end": 9.696
+ },
+ {
+  "text": "McDonald's",
+  "start": 9.876,
+  "end": 10.396
+ },
+ {
+  "text": "was",
+  "start": 10.436,
+  "end": 10.576
+ },
+ {
+  "text": "a",
+  "start": 10.636,
+  "end": 10.676
+ },
+ {
+  "text": "barbecue",
+  "start": 10.716,
+  "end": 11.177
+ },
+ {
+  "text": "drive-in",
+  "start": 11.197,
+  "end": 11.617
+ },
+ {
+  "text": "that",
+  "start": 11.657,
+  "end": 11.777
+ },
+ {
+  "text": "was",
+  "start": 11.817,
+  "end": 11.917
+ },
+ {
+  "text": "doing",
+  "start": 11.957,
+  "end": 12.217
+ },
+ {
+  "text": "just",
+  "start": 12.317,
+  "end": 12.637
+ },
+ {
+  "text": "fine.",
+  "start": 12.777,
+  "end": 13.578
+ },
+ {
+  "text": "25",
+  "start": 13.738,
+  "end": 13.858
+ },
+ {
+  "text": "items",
+  "start": 13.998,
+  "end": 14.258
+ },
+ {
+  "text": "on",
+  "start": 14.338,
+  "end": 14.398
+ },
+ {
+  "text": "the",
+  "start": 14.418,
+  "end": 14.498
+ },
+ {
+  "text": "menu.",
+  "start": 14.538,
+  "end": 14.898
+ },
+ {
+  "text": "20",
+  "start": 15.179,
+  "end": 15.359
+ },
+ {
+  "text": "carhops",
+  "start": 15.419,
+  "end": 15.939
+ },
+ {
+  "text": "working",
+  "start": 16.039,
+  "end": 16.359
+ },
+ {
+  "text": "the",
+  "start": 16.379,
+  "end": 16.439
+ },
+ {
+  "text": "cars.",
+  "start": 16.479,
+  "end": 16.859
+ },
+ {
+  "text": "It",
+  "start": 17.16,
+  "end": 17.24
+ },
+ {
+  "text": "worked.",
+  "start": 17.32,
+  "end": 17.7
+ },
+ {
+  "text": "That",
+  "start": 17.98,
+  "end": 18.16
+ },
+ {
+  "text": "was",
+  "start": 18.22,
+  "end": 18.36
+ },
+ {
+  "text": "the",
+  "start": 18.4,
+  "end": 18.48
+ },
+ {
+  "text": "problem.",
+  "start": 18.52,
+  "end": 18.92
+ },
+ {
+  "text": "The",
+  "start": 19.1,
+  "end": 19.221
+ },
+ {
+  "text": "kitchen",
+  "start": 19.261,
+  "end": 19.621
+ },
+ {
+  "text": "was",
+  "start": 19.681,
+  "end": 19.841
+ },
+ {
+  "text": "chaos.",
+  "start": 19.961,
+  "end": 20.521
+ },
+ {
+  "text": "Dishes",
+  "start": 20.821,
+  "end": 21.162
+ },
+ {
+  "text": "broke.",
+  "start": 21.262,
+  "end": 21.622
+ },
+ {
+  "text": "Every",
+  "start": 21.902,
+  "end": 22.142
+ },
+ {
+  "text": "extra",
+  "start": 22.262,
+  "end": 22.542
+ },
+ {
+  "text": "item",
+  "start": 22.642,
+  "end": 22.842
+ },
+ {
+  "text": "on",
+  "start": 22.882,
+  "end": 22.942
+ },
+ {
+  "text": "the",
+  "start": 22.962,
+  "end": 23.042
+ },
+ {
+  "text": "menu",
+  "start": 23.082,
+  "end": 23.423
+ },
+ {
+  "text": "was",
+  "start": 23.503,
+  "end": 23.643
+ },
+ {
+  "text": "one",
+  "start": 23.843,
+  "end": 23.963
+ },
+ {
+  "text": "more",
+  "start": 24.003,
+  "end": 24.183
+ },
+ {
+  "text": "place",
+  "start": 24.243,
+  "end": 24.563
+ },
+ {
+  "text": "for",
+  "start": 24.643,
+  "end": 24.763
+ },
+ {
+  "text": "the",
+  "start": 24.783,
+  "end": 24.863
+ },
+ {
+  "text": "line",
+  "start": 24.923,
+  "end": 25.144
+ },
+ {
+  "text": "to",
+  "start": 25.164,
+  "end": 25.224
+ },
+ {
+  "text": "jam.",
+  "start": 25.304,
+  "end": 25.684
+ },
+ {
+  "text": "So",
+  "start": 25.904,
+  "end": 26.044
+ },
+ {
+  "text": "in",
+  "start": 26.104,
+  "end": 26.164
+ },
+ {
+  "text": "October,",
+  "start": 26.244,
+  "end": 26.744
+ },
+ {
+  "text": "they",
+  "start": 26.924,
+  "end": 27.064
+ },
+ {
+  "text": "locked",
+  "start": 27.145,
+  "end": 27.405
+ },
+ {
+  "text": "the",
+  "start": 27.485,
+  "end": 27.565
+ },
+ {
+  "text": "doors.",
+  "start": 27.605,
+  "end": 27.965
+ },
+ {
+  "text": "Not",
+  "start": 28.305,
+  "end": 28.485
+ },
+ {
+  "text": "because",
+  "start": 28.525,
+  "end": 28.846
+ },
+ {
+  "text": "business",
+  "start": 28.886,
+  "end": 29.246
+ },
+ {
+  "text": "was",
+  "start": 29.306,
+  "end": 29.426
+ },
+ {
+  "text": "bad.",
+  "start": 29.486,
+  "end": 29.847
+ },
+ {
+  "text": "For",
+  "start": 30.047,
+  "end": 30.207
+ },
+ {
+  "text": "three",
+  "start": 30.367,
+  "end": 30.648
+ },
+ {
+  "text": "months,",
+  "start": 30.708,
+  "end": 31.068
+ },
+ {
+  "text": "on",
+  "start": 31.428,
+  "end": 31.529
+ },
+ {
+  "text": "purpose,",
+  "start": 31.589,
+  "end": 32.049
+ },
+ {
+  "text": "they",
+  "start": 32.309,
+  "end": 32.43
+ },
+ {
+  "text": "cut",
+  "start": 32.47,
+  "end": 32.65
+ },
+ {
+  "text": "25",
+  "start": 32.87,
+  "end": 33.351
+ },
+ {
+  "text": "items",
+  "start": 33.471,
+  "end": 33.731
+ },
+ {
+  "text": "down",
+  "start": 33.791,
+  "end": 34.011
+ },
+ {
+  "text": "to",
+  "start": 34.051,
+  "end": 34.131
+ },
+ {
+  "text": "nine.",
+  "start": 34.211,
+  "end": 34.532
+ },
+ {
+  "text": "They",
+  "start": 34.712,
+  "end": 34.852
+ },
+ {
+  "text": "killed",
+  "start": 34.932,
+  "end": 35.253
+ },
+ {
+  "text": "car",
+  "start": 35.333,
+  "end": 35.573
+ },
+ {
+  "text": "service.",
+  "start": 35.613,
+  "end": 36.033
+ },
+ {
+  "text": "No",
+  "start": 36.334,
+  "end": 36.494
+ },
+ {
+  "text": "plates,",
+  "start": 36.574,
+  "end": 36.934
+ },
+ {
+  "text": "no",
+  "start": 37.295,
+  "end": 37.455
+ },
+ {
+  "text": "glass,",
+  "start": 37.495,
+  "end": 37.955
+ },
+ {
+  "text": "no",
+  "start": 38.236,
+  "end": 38.396
+ },
+ {
+  "text": "silverware.",
+  "start": 38.496,
+  "end": 39.057
+ },
+ {
+  "text": "Paper",
+  "start": 39.217,
+  "end": 39.557
+ },
+ {
+  "text": "only.",
+  "start": 39.697,
+  "end": 39.978
+ },
+ {
+  "text": "Then",
+  "start": 40.198,
+  "end": 40.378
+ },
+ {
+  "text": "they",
+  "start": 40.418,
+  "end": 40.538
+ },
+ {
+  "text": "did",
+  "start": 40.578,
+  "end": 40.738
+ },
+ {
+  "text": "the",
+  "start": 40.778,
+  "end": 40.878
+ },
+ {
+  "text": "strange",
+  "start": 40.939,
+  "end": 41.359
+ },
+ {
+  "text": "part.",
+  "start": 41.439,
+  "end": 41.739
+ },
+ {
+  "text": "Behind",
+  "start": 41.9,
+  "end": 42.22
+ },
+ {
+  "text": "their",
+  "start": 42.26,
+  "end": 42.4
+ },
+ {
+  "text": "house",
+  "start": 42.42,
+  "end": 42.7
+ },
+ {
+  "text": "was",
+  "start": 42.78,
+  "end": 42.921
+ },
+ {
+  "text": "a",
+  "start": 42.981,
+  "end": 43.021
+ },
+ {
+  "text": "tennis",
+  "start": 43.081,
+  "end": 43.401
+ },
+ {
+  "text": "court.",
+  "start": 43.461,
+  "end": 43.762
+ },
+ {
+  "text": "They",
+  "start": 43.922,
+  "end": 44.042
+ },
+ {
+  "text": "took",
+  "start": 44.062,
+  "end": 44.262
+ },
+ {
+  "text": "chalk",
+  "start": 44.362,
+  "end": 44.783
+ },
+ {
+  "text": "and",
+  "start": 44.963,
+  "end": 45.063
+ },
+ {
+  "text": "drew",
+  "start": 45.103,
+  "end": 45.343
+ },
+ {
+  "text": "the",
+  "start": 45.383,
+  "end": 45.463
+ },
+ {
+  "text": "entire",
+  "start": 45.523,
+  "end": 46.084
+ },
+ {
+  "text": "kitchen",
+  "start": 46.164,
+  "end": 46.504
+ },
+ {
+  "text": "on",
+  "start": 46.585,
+  "end": 46.665
+ },
+ {
+  "text": "it.",
+  "start": 46.725,
+  "end": 46.805
+ },
+ {
+  "text": "full-size,",
+  "start": 47.065,
+  "end": 47.806
+ },
+ {
+  "text": "every",
+  "start": 48.146,
+  "end": 48.386
+ },
+ {
+  "text": "grille,",
+  "start": 48.446,
+  "end": 48.847
+ },
+ {
+  "text": "every",
+  "start": 49.107,
+  "end": 49.307
+ },
+ {
+  "text": "counter,",
+  "start": 49.367,
+  "end": 49.787
+ },
+ {
+  "text": "every",
+  "start": 50.028,
+  "end": 50.228
+ },
+ {
+  "text": "step.",
+  "start": 50.288,
+  "end": 50.608
+ },
+ {
+  "text": "They",
+  "start": 50.788,
+  "end": 50.928
+ },
+ {
+  "text": "walk",
+  "start": 50.968,
+  "end": 51.249
+ },
+ {
+  "text": "their",
+  "start": 51.269,
+  "end": 51.449
+ },
+ {
+  "text": "crew",
+  "start": 51.509,
+  "end": 51.749
+ },
+ {
+  "text": "through",
+  "start": 51.809,
+  "end": 52.029
+ },
+ {
+  "text": "a",
+  "start": 52.049,
+  "end": 52.089
+ },
+ {
+  "text": "full",
+  "start": 52.189,
+  "end": 52.45
+ },
+ {
+  "text": "shift",
+  "start": 52.51,
+  "end": 52.81
+ },
+ {
+  "text": "on",
+  "start": 52.87,
+  "end": 52.93
+ },
+ {
+  "text": "that",
+  "start": 52.97,
+  "end": 53.11
+ },
+ {
+  "text": "chalk",
+  "start": 53.15,
+  "end": 53.43
+ },
+ {
+  "text": "floor,",
+  "start": 53.491,
+  "end": 53.811
+ },
+ {
+  "text": "where",
+  "start": 53.951,
+  "end": 54.111
+ },
+ {
+  "text": "the",
+  "start": 54.131,
+  "end": 54.211
+ },
+ {
+  "text": "grill",
+  "start": 54.251,
+  "end": 54.511
+ },
+ {
+  "text": "man",
+  "start": 54.531,
+  "end": 54.772
+ },
+ {
+  "text": "stands,",
+  "start": 54.892,
+  "end": 55.432
+ },
+ {
+  "text": "how",
+  "start": 55.712,
+  "end": 55.873
+ },
+ {
+  "text": "far",
+  "start": 55.933,
+  "end": 56.133
+ },
+ {
+  "text": "the",
+  "start": 56.193,
+  "end": 56.273
+ },
+ {
+  "text": "fry",
+  "start": 56.333,
+  "end": 56.573
+ },
+ {
+  "text": "man",
+  "start": 56.613,
+  "end": 56.833
+ },
+ {
+  "text": "reaches,",
+  "start": 56.933,
+  "end": 57.394
+ },
+ {
+  "text": "who",
+  "start": 57.694,
+  "end": 57.834
+ },
+ {
+  "text": "crosses",
+  "start": 57.874,
+  "end": 58.315
+ },
+ {
+  "text": "whose",
+  "start": 58.395,
+  "end": 58.635
+ },
+ {
+  "text": "path.",
+  "start": 58.715,
+  "end": 59.095
+ },
+ {
+  "text": "Rain",
+  "start": 59.356,
+  "end": 59.636
+ },
+ {
+  "text": "washed",
+  "start": 59.696,
+  "end": 60.016
+ },
+ {
+  "text": "the",
+  "start": 60.056,
+  "end": 60.136
+ },
+ {
+  "text": "lines",
+  "start": 60.176,
+  "end": 60.457
+ },
+ {
+  "text": "away.",
+  "start": 60.517,
+  "end": 60.797
+ },
+ {
+  "text": "They",
+  "start": 60.957,
+  "end": 61.097
+ },
+ {
+  "text": "drew",
+  "start": 61.117,
+  "end": 61.297
+ },
+ {
+  "text": "it",
+  "start": 61.337,
+  "end": 61.397
+ },
+ {
+  "text": "again",
+  "start": 61.437,
+  "end": 61.698
+ },
+ {
+  "text": "and",
+  "start": 61.718,
+  "end": 61.778
+ },
+ {
+  "text": "again.",
+  "start": 61.898,
+  "end": 62.078
+ },
+ {
+  "text": "until",
+  "start": 62.718,
+  "end": 62.979
+ },
+ {
+  "text": "nobody",
+  "start": 63.079,
+  "end": 63.439
+ },
+ {
+  "text": "bumped",
+  "start": 63.519,
+  "end": 63.819
+ },
+ {
+  "text": "into",
+  "start": 63.919,
+  "end": 64.1
+ },
+ {
+  "text": "anybody.",
+  "start": 64.26,
+  "end": 64.7
+ },
+ {
+  "text": "In",
+  "start": 64.9,
+  "end": 64.96
+ },
+ {
+  "text": "December,",
+  "start": 65.0,
+  "end": 65.541
+ },
+ {
+  "text": "they",
+  "start": 65.601,
+  "end": 65.761
+ },
+ {
+  "text": "reopened.",
+  "start": 65.801,
+  "end": 66.382
+ },
+ {
+  "text": "A",
+  "start": 66.602,
+  "end": 66.642
+ },
+ {
+  "text": "hamburger",
+  "start": 66.682,
+  "end": 67.122
+ },
+ {
+  "text": "cost",
+  "start": 67.182,
+  "end": 67.463
+ },
+ {
+  "text": "15",
+  "start": 67.823,
+  "end": 68.023
+ },
+ {
+  "text": "cents.",
+  "start": 68.083,
+  "end": 68.423
+ },
+ {
+  "text": "You",
+  "start": 68.704,
+  "end": 68.844
+ },
+ {
+  "text": "got",
+  "start": 68.864,
+  "end": 69.024
+ },
+ {
+  "text": "out",
+  "start": 69.044,
+  "end": 69.144
+ },
+ {
+  "text": "of",
+  "start": 69.164,
+  "end": 69.224
+ },
+ {
+  "text": "your",
+  "start": 69.244,
+  "end": 69.364
+ },
+ {
+  "text": "car",
+  "start": 69.404,
+  "end": 69.725
+ },
+ {
+  "text": "and",
+  "start": 69.945,
+  "end": 70.045
+ },
+ {
+  "text": "walked",
+  "start": 70.085,
+  "end": 70.345
+ },
+ {
+  "text": "to",
+  "start": 70.365,
+  "end": 70.465
+ },
+ {
+  "text": "a",
+  "start": 70.485,
+  "end": 70.545
+ },
+ {
+  "text": "window.",
+  "start": 70.585,
+  "end": 70.926
+ },
+ {
+  "text": "It",
+  "start": 71.186,
+  "end": 71.286
+ },
+ {
+  "text": "struggled",
+  "start": 71.366,
+  "end": 71.826
+ },
+ {
+  "text": "at",
+  "start": 71.866,
+  "end": 71.926
+ },
+ {
+  "text": "first.",
+  "start": 72.006,
+  "end": 72.327
+ },
+ {
+  "text": "The",
+  "start": 72.607,
+  "end": 72.687
+ },
+ {
+  "text": "teenagers",
+  "start": 72.727,
+  "end": 73.268
+ },
+ {
+  "text": "left.",
+  "start": 73.368,
+  "end": 73.688
+ },
+ {
+  "text": "The",
+  "start": 73.908,
+  "end": 74.008
+ },
+ {
+  "text": "carhops",
+  "start": 74.068,
+  "end": 74.589
+ },
+ {
+  "text": "were",
+  "start": 74.629,
+  "end": 74.789
+ },
+ {
+  "text": "the",
+  "start": 74.809,
+  "end": 74.889
+ },
+ {
+  "text": "reason",
+  "start": 74.949,
+  "end": 75.229
+ },
+ {
+  "text": "they",
+  "start": 75.269,
+  "end": 75.389
+ },
+ {
+  "text": "came.",
+  "start": 75.429,
+  "end": 75.73
+ },
+ {
+  "text": "Then",
+  "start": 75.97,
+  "end": 76.13
+ },
+ {
+  "text": "the",
+  "start": 76.17,
+  "end": 76.25
+ },
+ {
+  "text": "family",
+  "start": 76.31,
+  "end": 76.67
+ },
+ {
+  "text": "showed",
+  "start": 76.711,
+  "end": 76.951
+ },
+ {
+  "text": "up.",
+  "start": 77.011,
+  "end": 77.111
+ },
+ {
+  "text": "Then",
+  "start": 77.351,
+  "end": 77.511
+ },
+ {
+  "text": "the",
+  "start": 77.551,
+  "end": 77.631
+ },
+ {
+  "text": "line",
+  "start": 77.691,
+  "end": 78.012
+ },
+ {
+  "text": "never",
+  "start": 78.352,
+  "end": 78.612
+ },
+ {
+  "text": "stopped.",
+  "start": 78.713,
+  "end": 79.513
+ },
+ {
+  "text": "In",
+  "start": 79.634,
+  "end": 79.954
+ },
+ {
+  "text": "1954,",
+  "start": 80.054,
+  "end": 80.615
+ },
+ {
+  "text": "a",
+  "start": 80.875,
+  "end": 80.915
+ },
+ {
+  "text": "milkshake",
+  "start": 80.955,
+  "end": 81.435
+ },
+ {
+  "text": "machine",
+  "start": 81.455,
+  "end": 81.796
+ },
+ {
+  "text": "salesman",
+  "start": 81.836,
+  "end": 82.296
+ },
+ {
+  "text": "named",
+  "start": 82.336,
+  "end": 82.537
+ },
+ {
+  "text": "Ray",
+  "start": 82.657,
+  "end": 82.857
+ },
+ {
+  "text": "Kroc",
+  "start": 82.917,
+  "end": 83.237
+ },
+ {
+  "text": "drove",
+  "start": 83.458,
+  "end": 83.718
+ },
+ {
+  "text": "out",
+  "start": 83.778,
+  "end": 83.898
+ },
+ {
+  "text": "to",
+  "start": 83.918,
+  "end": 83.998
+ },
+ {
+  "text": "find",
+  "start": 84.058,
+  "end": 84.258
+ },
+ {
+  "text": "out",
+  "start": 84.319,
+  "end": 84.419
+ },
+ {
+  "text": "why",
+  "start": 84.479,
+  "end": 84.659
+ },
+ {
+  "text": "one",
+  "start": 84.899,
+  "end": 85.039
+ },
+ {
+  "text": "small",
+  "start": 85.139,
+  "end": 85.44
+ },
+ {
+  "text": "drive-in",
+  "start": 85.5,
+  "end": 85.94
+ },
+ {
+  "text": "needed",
+  "start": 86.04,
+  "end": 86.301
+ },
+ {
+  "text": "eight",
+  "start": 86.541,
+  "end": 86.721
+ },
+ {
+  "text": "of",
+  "start": 86.841,
+  "end": 86.901
+ },
+ {
+  "text": "his",
+  "start": 86.941,
+  "end": 87.041
+ },
+ {
+  "text": "mixers.",
+  "start": 87.101,
+  "end": 87.502
+ },
+ {
+  "text": "Forty",
+  "start": 87.842,
+  "end": 88.163
+ },
+ {
+  "text": "shakes",
+  "start": 88.223,
+  "end": 88.523
+ },
+ {
+  "text": "at",
+  "start": 88.583,
+  "end": 88.643
+ },
+ {
+  "text": "once.",
+  "start": 88.783,
+  "end": 88.963
+ },
+ {
+  "text": "He",
+  "start": 89.304,
+  "end": 89.404
+ },
+ {
+  "text": "watched",
+  "start": 89.464,
+  "end": 89.744
+ },
+ {
+  "text": "that",
+  "start": 89.784,
+  "end": 89.924
+ },
+ {
+  "text": "chalk",
+  "start": 90.005,
+  "end": 90.285
+ },
+ {
+  "text": "kitchen",
+  "start": 90.325,
+  "end": 90.645
+ },
+ {
+  "text": "running",
+  "start": 90.745,
+  "end": 91.026
+ },
+ {
+  "text": "in",
+  "start": 91.066,
+  "end": 91.126
+ },
+ {
+  "text": "real",
+  "start": 91.166,
+  "end": 91.346
+ },
+ {
+  "text": "life",
+  "start": 91.366,
+  "end": 91.666
+ },
+ {
+  "text": "and",
+  "start": 91.867,
+  "end": 91.967
+ },
+ {
+  "text": "asked",
+  "start": 92.067,
+  "end": 92.267
+ },
+ {
+  "text": "for",
+  "start": 92.307,
+  "end": 92.447
+ },
+ {
+  "text": "a",
+  "start": 92.467,
+  "end": 92.487
+ },
+ {
+  "text": "franchise.",
+  "start": 92.567,
+  "end": 93.128
+ },
+ {
+  "text": "His",
+  "start": 93.368,
+  "end": 93.488
+ },
+ {
+  "text": "first",
+  "start": 93.549,
+  "end": 93.769
+ },
+ {
+  "text": "store",
+  "start": 93.789,
+  "end": 94.07
+ },
+ {
+  "text": "opened",
+  "start": 94.21,
+  "end": 94.43
+ },
+ {
+  "text": "April",
+  "start": 94.571,
+  "end": 94.851
+ },
+ {
+  "text": "15,",
+  "start": 95.112,
+  "end": 95.412
+ },
+ {
+  "text": "1955",
+  "start": 95.613,
+  "end": 96.053
+ },
+ {
+  "text": "and",
+  "start": 96.935,
+  "end": 97.035
+ },
+ {
+  "text": "took",
+  "start": 97.075,
+  "end": 97.236
+ },
+ {
+  "text": "$366.12",
+  "start": 97.256,
+  "end": 97.817
+ },
+ {
+  "text": "on",
+  "start": 97.837,
+  "end": 98.218
+ },
+ {
+  "text": "day",
+  "start": 98.518,
+  "end": 98.939
+ },
+ {
+  "text": "one.",
+  "start": 98.979,
+  "end": 99.781
+ },
+ {
+  "text": "Here",
+  "start": 100.843,
+  "end": 101.023
+ },
+ {
+  "text": "is",
+  "start": 101.083,
+  "end": 101.163
+ },
+ {
+  "text": "the",
+  "start": 101.184,
+  "end": 101.264
+ },
+ {
+  "text": "part",
+  "start": 101.304,
+  "end": 101.564
+ },
+ {
+  "text": "everyone",
+  "start": 101.705,
+  "end": 102.105
+ },
+ {
+  "text": "skips.",
+  "start": 102.185,
+  "end": 102.546
+ },
+ {
+  "text": "They",
+  "start": 102.847,
+  "end": 102.967
+ },
+ {
+  "text": "didn't",
+  "start": 102.987,
+  "end": 103.187
+ },
+ {
+  "text": "hire",
+  "start": 103.228,
+  "end": 103.508
+ },
+ {
+  "text": "faster",
+  "start": 103.608,
+  "end": 104.009
+ },
+ {
+  "text": "people.",
+  "start": 104.049,
+  "end": 104.37
+ },
+ {
+  "text": "They",
+  "start": 104.55,
+  "end": 104.65
+ },
+ {
+  "text": "didn't",
+  "start": 104.67,
+  "end": 104.871
+ },
+ {
+  "text": "work",
+  "start": 104.911,
+  "end": 105.131
+ },
+ {
+  "text": "longer",
+  "start": 105.191,
+  "end": 105.512
+ },
+ {
+  "text": "hours.",
+  "start": 105.572,
+  "end": 105.973
+ },
+ {
+  "text": "They",
+  "start": 106.233,
+  "end": 106.334
+ },
+ {
+  "text": "didn't",
+  "start": 106.354,
+  "end": 106.534
+ },
+ {
+  "text": "buy",
+  "start": 106.574,
+  "end": 106.754
+ },
+ {
+  "text": "a",
+  "start": 106.794,
+  "end": 106.835
+ },
+ {
+  "text": "bigger",
+  "start": 106.875,
+  "end": 107.115
+ },
+ {
+  "text": "grill.",
+  "start": 107.175,
+  "end": 107.476
+ },
+ {
+  "text": "They",
+  "start": 107.676,
+  "end": 107.816
+ },
+ {
+  "text": "rebuilt",
+  "start": 107.897,
+  "end": 108.317
+ },
+ {
+  "text": "the",
+  "start": 108.337,
+  "end": 108.438
+ },
+ {
+  "text": "floor",
+  "start": 108.498,
+  "end": 108.818
+ },
+ {
+  "text": "the",
+  "start": 108.838,
+  "end": 108.979
+ },
+ {
+  "text": "work",
+  "start": 109.019,
+  "end": 109.239
+ },
+ {
+  "text": "runs",
+  "start": 109.299,
+  "end": 109.52
+ },
+ {
+  "text": "on.",
+  "start": 109.64,
+  "end": 109.72
+ },
+ {
+  "text": "Most",
+  "start": 110.021,
+  "end": 110.241
+ },
+ {
+  "text": "founders",
+  "start": 110.321,
+  "end": 110.702
+ },
+ {
+  "text": "answer",
+  "start": 110.802,
+  "end": 111.083
+ },
+ {
+  "text": "a",
+  "start": 111.123,
+  "end": 111.143
+ },
+ {
+  "text": "slow",
+  "start": 111.203,
+  "end": 111.484
+ },
+ {
+  "text": "month",
+  "start": 111.544,
+  "end": 111.764
+ },
+ {
+  "text": "by",
+  "start": 111.904,
+  "end": 112.045
+ },
+ {
+  "text": "adding",
+  "start": 112.205,
+  "end": 112.446
+ },
+ {
+  "text": "people.",
+  "start": 112.486,
+  "end": 113.027
+ },
+ {
+  "text": "These",
+  "start": 113.047,
+  "end": 113.247
+ },
+ {
+  "text": "two",
+  "start": 113.327,
+  "end": 113.528
+ },
+ {
+  "text": "remove",
+  "start": 113.608,
+  "end": 113.948
+ },
+ {
+  "text": "20.",
+  "start": 113.968,
+  "end": 114.349
+ },
+ {
+  "text": "Draw",
+  "start": 114.59,
+  "end": 114.81
+ },
+ {
+  "text": "the",
+  "start": 114.85,
+  "end": 114.95
+ },
+ {
+  "text": "kitchen",
+  "start": 114.97,
+  "end": 115.291
+ },
+ {
+  "text": "first,",
+  "start": 115.351,
+  "end": 115.652
+ },
+ {
+  "text": "then",
+  "start": 115.972,
+  "end": 116.173
+ },
+ {
+  "text": "hire",
+  "start": 116.233,
+  "end": 116.513
+ },
+ {
+  "text": "the",
+  "start": 116.574,
+  "end": 116.654
+ },
+ {
+  "text": "cook.",
+  "start": 116.694,
+  "end": 116.974
+ }
+]

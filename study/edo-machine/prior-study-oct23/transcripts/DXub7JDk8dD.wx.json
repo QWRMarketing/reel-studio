@@ -1,0 +1,497 @@
+[
+ {
+  "text": "You",
+  "start": 0.231,
+  "end": 0.331
+ },
+ {
+  "text": "don't",
+  "start": 0.371,
+  "end": 0.572
+ },
+ {
+  "text": "need",
+  "start": 0.712,
+  "end": 0.932
+ },
+ {
+  "text": "a",
+  "start": 0.992,
+  "end": 1.032
+ },
+ {
+  "text": "marketing",
+  "start": 1.072,
+  "end": 1.412
+ },
+ {
+  "text": "team",
+  "start": 1.432,
+  "end": 1.653
+ },
+ {
+  "text": "anymore.",
+  "start": 1.733,
+  "end": 2.113
+ },
+ {
+  "text": "I",
+  "start": 2.333,
+  "end": 2.393
+ },
+ {
+  "text": "know",
+  "start": 2.434,
+  "end": 2.554
+ },
+ {
+  "text": "that",
+  "start": 2.594,
+  "end": 2.714
+ },
+ {
+  "text": "the",
+  "start": 2.734,
+  "end": 2.834
+ },
+ {
+  "text": "bold",
+  "start": 2.874,
+  "end": 3.054
+ },
+ {
+  "text": "thing",
+  "start": 3.074,
+  "end": 3.234
+ },
+ {
+  "text": "to",
+  "start": 3.274,
+  "end": 3.334
+ },
+ {
+  "text": "say,",
+  "start": 3.395,
+  "end": 3.575
+ },
+ {
+  "text": "but",
+  "start": 3.755,
+  "end": 3.875
+ },
+ {
+  "text": "Claude",
+  "start": 3.955,
+  "end": 4.255
+ },
+ {
+  "text": "just",
+  "start": 4.295,
+  "end": 4.456
+ },
+ {
+  "text": "made",
+  "start": 4.496,
+  "end": 4.656
+ },
+ {
+  "text": "it",
+  "start": 4.676,
+  "end": 4.736
+ },
+ {
+  "text": "true.",
+  "start": 4.756,
+  "end": 4.976
+ },
+ {
+  "text": "Claude",
+  "start": 5.317,
+  "end": 5.637
+ },
+ {
+  "text": "has",
+  "start": 5.677,
+  "end": 5.857
+ },
+ {
+  "text": "29",
+  "start": 5.877,
+  "end": 6.998
+ },
+ {
+  "text": "ready-to-use",
+  "start": 7.299,
+  "end": 8.019
+ },
+ {
+  "text": "marketing",
+  "start": 8.099,
+  "end": 8.48
+ },
+ {
+  "text": "skills",
+  "start": 8.52,
+  "end": 8.86
+ },
+ {
+  "text": "built",
+  "start": 9.261,
+  "end": 9.521
+ },
+ {
+  "text": "directly",
+  "start": 9.661,
+  "end": 10.142
+ },
+ {
+  "text": "into",
+  "start": 10.262,
+  "end": 10.502
+ },
+ {
+  "text": "it.",
+  "start": 10.582,
+  "end": 10.642
+ },
+ {
+  "text": "Not",
+  "start": 11.183,
+  "end": 11.363
+ },
+ {
+  "text": "plugins,",
+  "start": 11.403,
+  "end": 11.943
+ },
+ {
+  "text": "not",
+  "start": 12.404,
+  "end": 12.604
+ },
+ {
+  "text": "add-ons,",
+  "start": 12.724,
+  "end": 13.205
+ },
+ {
+  "text": "built",
+  "start": 13.685,
+  "end": 14.006
+ },
+ {
+  "text": "in.",
+  "start": 14.566,
+  "end": 14.726
+ },
+ {
+  "text": "Content",
+  "start": 15.007,
+  "end": 15.347
+ },
+ {
+  "text": "strategy,",
+  "start": 15.367,
+  "end": 15.767
+ },
+ {
+  "text": "copywriting,",
+  "start": 15.807,
+  "end": 16.368
+ },
+ {
+  "text": "cold",
+  "start": 16.448,
+  "end": 16.668
+ },
+ {
+  "text": "email",
+  "start": 16.708,
+  "end": 16.949
+ },
+ {
+  "text": "sequences,",
+  "start": 16.969,
+  "end": 17.369
+ },
+ {
+  "text": "launch",
+  "start": 17.389,
+  "end": 17.589
+ },
+ {
+  "text": "strategy,",
+  "start": 17.609,
+  "end": 18.09
+ },
+ {
+  "text": "lead",
+  "start": 18.21,
+  "end": 18.39
+ },
+ {
+  "text": "magnets,",
+  "start": 18.45,
+  "end": 18.811
+ },
+ {
+  "text": "churn",
+  "start": 18.951,
+  "end": 19.191
+ },
+ {
+  "text": "prevention,",
+  "start": 19.231,
+  "end": 19.712
+ },
+ {
+  "text": "marketing",
+  "start": 19.892,
+  "end": 20.252
+ },
+ {
+  "text": "ideas,",
+  "start": 20.312,
+  "end": 20.633
+ },
+ {
+  "text": "29",
+  "start": 20.653,
+  "end": 20.693
+ },
+ {
+  "text": "skills.",
+  "start": 20.833,
+  "end": 21.173
+ },
+ {
+  "text": "All",
+  "start": 23.375,
+  "end": 23.535
+ },
+ {
+  "text": "pre-built,",
+  "start": 23.595,
+  "end": 24.136
+ },
+ {
+  "text": "all",
+  "start": 24.276,
+  "end": 24.396
+ },
+ {
+  "text": "ready",
+  "start": 24.436,
+  "end": 24.616
+ },
+ {
+  "text": "to",
+  "start": 24.656,
+  "end": 24.756
+ },
+ {
+  "text": "run",
+  "start": 24.796,
+  "end": 24.997
+ },
+ {
+  "text": "the",
+  "start": 25.017,
+  "end": 25.077
+ },
+ {
+  "text": "moment",
+  "start": 25.417,
+  "end": 25.677
+ },
+ {
+  "text": "you",
+  "start": 25.717,
+  "end": 25.817
+ },
+ {
+  "text": "open",
+  "start": 25.897,
+  "end": 26.098
+ },
+ {
+  "text": "Cloud.",
+  "start": 26.118,
+  "end": 26.458
+ },
+ {
+  "text": "This",
+  "start": 26.518,
+  "end": 26.638
+ },
+ {
+  "text": "is",
+  "start": 26.698,
+  "end": 26.798
+ },
+ {
+  "text": "free.",
+  "start": 26.918,
+  "end": 27.238
+ },
+ {
+  "text": "It's",
+  "start": 27.539,
+  "end": 27.639
+ },
+ {
+  "text": "sitting",
+  "start": 27.699,
+  "end": 27.959
+ },
+ {
+  "text": "on",
+  "start": 28.019,
+  "end": 28.099
+ },
+ {
+  "text": "GitHub",
+  "start": 28.159,
+  "end": 28.499
+ },
+ {
+  "text": "right",
+  "start": 28.54,
+  "end": 28.74
+ },
+ {
+  "text": "now.",
+  "start": 28.78,
+  "end": 29.0
+ },
+ {
+  "text": "And",
+  "start": 29.3,
+  "end": 29.4
+ },
+ {
+  "text": "most",
+  "start": 29.48,
+  "end": 29.741
+ },
+ {
+  "text": "founders",
+  "start": 29.801,
+  "end": 30.241
+ },
+ {
+  "text": "are",
+  "start": 30.361,
+  "end": 30.461
+ },
+ {
+  "text": "still",
+  "start": 30.581,
+  "end": 30.841
+ },
+ {
+  "text": "paying",
+  "start": 30.901,
+  "end": 31.182
+ },
+ {
+  "text": "$5,000",
+  "start": 31.202,
+  "end": 32.122
+ },
+ {
+  "text": "a",
+  "start": 32.323,
+  "end": 32.423
+ },
+ {
+  "text": "month",
+  "start": 32.563,
+  "end": 32.783
+ },
+ {
+  "text": "for",
+  "start": 33.223,
+  "end": 33.343
+ },
+ {
+  "text": "a",
+  "start": 33.383,
+  "end": 33.424
+ },
+ {
+  "text": "team",
+  "start": 33.484,
+  "end": 33.784
+ },
+ {
+  "text": "to",
+  "start": 33.944,
+  "end": 34.044
+ },
+ {
+  "text": "do",
+  "start": 34.084,
+  "end": 34.224
+ },
+ {
+  "text": "exactly",
+  "start": 34.364,
+  "end": 35.085
+ },
+ {
+  "text": "this.",
+  "start": 35.325,
+  "end": 35.605
+ },
+ {
+  "text": "The",
+  "start": 36.086,
+  "end": 36.186
+ },
+ {
+  "text": "game",
+  "start": 36.246,
+  "end": 36.586
+ },
+ {
+  "text": "has",
+  "start": 36.706,
+  "end": 36.846
+ },
+ {
+  "text": "changed.",
+  "start": 36.926,
+  "end": 37.367
+ },
+ {
+  "text": "Most",
+  "start": 37.727,
+  "end": 37.947
+ },
+ {
+  "text": "people",
+  "start": 37.987,
+  "end": 38.348
+ },
+ {
+  "text": "just",
+  "start": 38.748,
+  "end": 38.948
+ },
+ {
+  "text": "haven't",
+  "start": 38.968,
+  "end": 39.208
+ },
+ {
+  "text": "noticed",
+  "start": 39.248,
+  "end": 39.509
+ },
+ {
+  "text": "yet.",
+  "start": 39.529,
+  "end": 39.689
+ }
+]

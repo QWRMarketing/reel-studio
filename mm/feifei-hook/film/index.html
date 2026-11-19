@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Forty people</title>
+<meta name="viewport" content="width=1440, height=1080">
+<!-- Hook insert for the Fei-Fei Li / AMD reel (Kino, 1440x1080, 30 fps), VO: "A chip company just paid 8.2 billion
+     dollars for forty people who never built a chip." Film t=0 = reel 0.00 (Gloom); cuts into "Meet" at 5.55 s.
+     The same desk and paper world map as the other inserts. AMD's real chip (lid from AMD's own Advancing AI 2026
+     film) crashes onto the map; 82 gold bars ($100M each) stack behind it while the counter counts them to $8.2;
+     40 pawns (the same "pin = a person" language as the 48,940 workers) drop in a ring; on "never" the camera dives
+     into the lid. Metromedia type (Heros Bold): money green, the punch word red. -->
+<style>
+@font-face { font-family: "Heros"; src: url("./fonts/texgyreheros-bold.otf") format("opentype"); font-weight: 700; }
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1440px; height: 1080px; overflow: hidden; background: #000; }
+#main { position: absolute; left: 0; top: 0; width: 1440px; height: 1080px; overflow: hidden; background: #141311; font-family: "Heros", "Helvetica Neue", Helvetica, Arial, sans-serif; font-weight: 700; color: #fff; }
+#gl { position: absolute; inset: 0; }
+.w { position: absolute; white-space: pre; letter-spacing: -0.025em; line-height: .9; filter: blur(var(--b, 0px)); }
+.xl { font-size: 184px; } .l { font-size: 124px; } .m { font-size: 72px; } .s { font-size: 42px; }
+.green { color: #52ff3a; } .red { color: #d8141c; } .ink { color: #2f2f2f; }
+.barblack { background: #0c0c0d; color: #fff; padding: 2px 16px 12px; } .barred { background: #d8141c; color: #fff; padding: 4px 20px 18px; }
+/* a centred line whose words share one baseline; it re-centres as the number grows (Metromedia) */
+.line { position: absolute; left: 0; width: 1440px; text-align: center; white-space: pre; }
+.w2 { display: inline-block; letter-spacing: -0.025em; line-height: .9; filter: blur(var(--b, 0px)); }
+#shade { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 75% 70% at 50% 45%, rgba(0,0,0,0) 52%, rgba(0,0,0,.5) 100%); }
+#grain { position: absolute; inset: -50%; pointer-events: none; opacity: .06; mix-blend-mode: overlay; }
+</style>
+</head>
+<body>
+<div id="main">
+  <canvas id="gl" width="1440" height="1080"></canvas>
+  <div id="shade"></div>
+  <svg id="grain" width="2880" height="2160"><filter id="gf"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="8"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#gf)"/></svg>
+
+  <!-- A: "A chip company just paid" -->
+  <div id="a0" class="w s ink"  style="left:94px; top:792px">A</div>
+  <div id="a1" class="w l ink"  style="left:86px; top:834px">chip company</div>
+  <div id="a2" class="w s ink"  style="left:94px; top:958px">just paid</div>
+  <!-- B: "$8.2 billion dollars" (the number counts the bars) -->
+  <div id="bline" class="line" style="top:36px"><span id="b0" class="w2 xl green">$0</span><span id="b1" class="w2 l green"> billion</span><span id="b2" class="w2 s"> dollars</span></div>
+  <!-- C: "for 40 people" (the number counts the pawns) -->
+  <div id="c0" class="w s ink"  style="left:94px; top:760px">for</div>
+  <div id="c1" class="w xl ink" style="left:80px; top:800px">0</div>
+  <div id="c2" class="w m ink"  style="left:94px; top:966px">people</div>
+  <!-- D: "who never built a chip." -->
+  <div id="d0" class="w s barblack" style="left:84px; top:738px">who</div>
+  <div id="d1" class="w xl barred" style="left:76px; top:786px">never</div>
+  <div id="d2" class="w m barblack" style="left:84px; top:962px">built a chip.</div>
+</div>
+
+<script src="./media/map-data.js"></script>
+<script src="./runtime/vendor/gsap.min.js"></script>
+<script src="./runtime/motion.js"></script>
+<script>
+const FPS = 30, DUR = 166;                     // 5.53 s: reel 0.00 -> 5.53 ("Meet" at 5.61)
+const M = Motion.film({ fps: FPS, duration: DUR / FPS, width: 1440, height: 1080, clock: 'smooth' });
+const clamp01 = (x) => Math.max(0, Math.min(1, x));
+
+/* ---- timings in frames (Gloom onsets) ---- */
+const LAND = 7;                                // the chip hits the map
+const BARS0 = 36, BARS1 = 62, NBARS = 82;      // "8.2" -> "billion": 82 bars of $100M land
+const PAWN0 = 99, PAWN1 = 116, NPAWN = 40;     // "forty" -> "people"
+const NEVER = 135, DIVE0 = 140;                // "never", then the dive into the lid
+
+/* ---- type ---- */
+const ENTER = (sel, at, o = {}) => M.enter(sel, Object.assign({ at, frames: 3, ease: 'softLand', from: { y: 8, blur: 10, opacity: 0 } }, o));
+ENTER('#a0', 0); ENTER('#a1', 3); ENTER('#a2', 22);
+ENTER('#b0', BARS0); ENTER('#b1', 62); ENTER('#b2', 75);
+ENTER('#c0', 92); ENTER('#c1', PAWN0); ENTER('#c2', 110);
+ENTER('#d0', 128); M.enter('#d1', { at: NEVER, frames: 4, ease: 'snapSettle', from: { scale: 1.9, blur: 14, opacity: 0 } }); ENTER('#d2', 145);
+['#a0', '#a1', '#a2'].forEach((s) => M.hide(s, BARS0));
+['#b0', '#b1', '#b2'].forEach((s) => M.hide(s, 92));
+['#c0', '#c1', '#c2'].forEach((s) => M.hide(s, 128));
+// counters = their cause: dollars count landed bars ($0.1B each), "40" counts landed pawns
+const barVals = M.count('#b0', { at: BARS0, from: 0, to: NBARS, frames: BARS1 - BARS0, seed: 3, format: (v) => '$' + (v / 10).toFixed(1).replace(/\.0$/, v ? '.0' : '') });
+const pawnVals = M.count('#c1', { at: PAWN0, from: 0, to: NPAWN, frames: PAWN1 - PAWN0, seed: 4 });
+M.mark(LAND, 'hit', 'chip lands'); M.mark(BARS1, 'hit', '$8.2 billion'); M.mark(PAWN1, 'hit', '40 people'); M.mark(NEVER, 'hit', 'never');
+const valAt = (vals, at, N, f) => (f <= at ? vals[0] : f >= at + N ? vals[N] : vals[f - at]);
+const firstFrame = (vals, at, N, count) => { const out = new Int16Array(count); let i = 0; for (let f = at; f <= at + N && i < count; f++) { const v = valAt(vals, at, N, f); while (i < v && i < count) out[i++] = f; } return out; };
+const barLand = firstFrame(barVals, BARS0, BARS1 - BARS0, NBARS);
+const pawnLand = firstFrame(pawnVals, PAWN0, PAWN1 - PAWN0, NPAWN);
+
+/* ---- world ---- */
+const MW = 14, MH = MW * MAP.TH / MAP.TW;
+const paperImg = new Image(); paperImg.src = './media/paper001.jpg';
+const lidImg = new Image(); lidImg.src = './media/amd_lid.png';
+let DRAW = () => {};
+
+M.hero3d('#gl', {
+  envMap: 'room', toneMapping: 'neutral', envIntensity: .5,
+  key: { position: [-4, 7, 3.5], intensity: 2.8 }, rim: { position: [5, 3, -5], intensity: 2.2 },
+  ground: { y: .006, opacity: .4 },
+  camera: { fov: 30, position: [2.2, 1.6, 3.4], target: [0, .2, 0] },
+  build: async (THREE, scene) => {
+    await Promise.all([paperImg.decode().catch(() => {}), lidImg.decode().catch(() => {})]);
+    // the paper world map (un-inked: nothing has happened yet), centred on the Atlantic under the chip
+    const c = document.createElement('canvas'); c.width = MAP.TW; c.height = MAP.TH;
+    const g = c.getContext('2d');
+    g.fillStyle = '#cbc3b1'; g.fillRect(0, 0, MAP.TW, MAP.TH);
+    g.strokeStyle = 'rgba(40,36,30,.10)'; g.lineWidth = 2;
+    for (let lon = -180; lon <= 180; lon += 15) { const x = (lon + 180) / 360 * MAP.TW; g.beginPath(); g.moveTo(x, 0); g.lineTo(x, MAP.TH); g.stroke(); }
+    for (let lat = -45; lat <= 75; lat += 15) { const y = (MAP.LAT0 - lat) / (MAP.LAT0 - MAP.LAT1) * MAP.TH; g.beginPath(); g.moveTo(0, y); g.lineTo(MAP.TW, y); g.stroke(); }
+    const paths = MAP.countries.map((k) => new Path2D(k.d));
+    g.fillStyle = '#efe9da'; paths.forEach((p) => g.fill(p));
+    g.strokeStyle = 'rgba(38,36,32,.55)'; g.lineWidth = 2.2; g.lineJoin = 'round'; paths.forEach((p) => g.stroke(p));
+    if (paperImg.naturalWidth) { g.globalCompositeOperation = 'multiply'; g.globalAlpha = .55;
+      for (let x = 0; x < MAP.TW; x += 1024) for (let y = 0; y < MAP.TH; y += 600) g.drawImage(paperImg, x, y, 1024, 600);
+      g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1; }
+    const mapTex = new THREE.CanvasTexture(c); mapTex.colorSpace = THREE.SRGBColorSpace; mapTex.anisotropy = 8;
+    const map = new THREE.Mesh(new THREE.PlaneGeometry(MW, MH), new THREE.MeshStandardMaterial({ map: mapTex, roughness: .92 }));
+    map.rotation.x = -Math.PI / 2; map.position.set(1.2, 0, .55); map.receiveShadow = true; scene.add(map);   // Atlantic under the origin
+    const desk = new THREE.Mesh(new THREE.PlaneGeometry(80, 80), new THREE.MeshStandardMaterial({ color: '#1b1a18', roughness: .55 }));
+    desk.rotation.x = -Math.PI / 2; desk.position.y = -.01; desk.receiveShadow = true; scene.add(desk);
+
+    // AMD's chip: their real lid photo on the top face, a dark substrate with gold pads
+    const lidTex = new THREE.Texture(lidImg); lidTex.colorSpace = THREE.SRGBColorSpace; lidTex.needsUpdate = true; lidTex.anisotropy = 8;
+    const metal = new THREE.MeshStandardMaterial({ color: '#c9c6c0', roughness: .32, metalness: .85 });
+    const top = new THREE.MeshStandardMaterial({ map: lidTex, roughness: .38, metalness: .55 });
+    const chip = new THREE.Group();
+    const lid = new THREE.Mesh(new THREE.BoxGeometry(1.5, .11, 1.37), [metal, metal, top, metal, metal, metal]);
+    lid.position.y = .055 + .05; lid.castShadow = true; lid.receiveShadow = true; chip.add(lid);
+    const subMat = new THREE.MeshStandardMaterial({ color: '#163a5c', roughness: .5, metalness: .2 });
+    const sub = new THREE.Mesh(new THREE.BoxGeometry(1.76, .05, 1.62), subMat); sub.position.y = .025; sub.castShadow = true; sub.receiveShadow = true; chip.add(sub);
+    const padMat = new THREE.MeshStandardMaterial({ color: '#d6a84c', roughness: .3, metalness: 1 });
+    const pad = new THREE.BoxGeometry(.05, .012, .03);
+    for (let i = 0; i < 26; i++) { const x = -.82 + i * (1.64 / 25); [[x, .81], [x, -.81]].forEach(([px, pz]) => { const m = new THREE.Mesh(pad, padMat); m.position.set(px, .051, pz); chip.add(m); }); }
+    scene.add(chip);
+
+    // 82 gold bars, a stepped wall behind the chip: rows 13,12,...,7,6,4,2 = 82
+    const bars = new THREE.InstancedMesh(new THREE.BoxGeometry(.46, .13, .2), new THREE.MeshStandardMaterial({ color: '#d9ad4f', roughness: .28, metalness: 1 }), NBARS);
+    bars.castShadow = true; bars.receiveShadow = true; bars.frustumCulled = false; scene.add(bars);
+    const rows = [13, 12, 11, 10, 9, 8, 7, 6, 4, 2], barPos = [];
+    rows.forEach((n, r) => { for (let k = 0; k < n; k++) barPos.push([(k - (n - 1) / 2) * .5, .065 + r * .135, -1.55 - (r % 2) * .02]); });
+
+    // 40 pawns: a lathe profile (base, waist, head), the same "a pin is a person" language as the workers map
+    const prof = [[0, 0], [.085, 0], [.085, .025], [.05, .045], [.036, .12], [.05, .15], [.03, .165], [.052, .205], [.04, .24], [0, .255]].map(([x, y]) => new THREE.Vector2(x, y));
+    const pawns = new THREE.InstancedMesh(new THREE.LatheGeometry(prof, 18), new THREE.MeshStandardMaterial({ color: '#232324', roughness: .42, metalness: .1 }), NPAWN);
+    pawns.castShadow = true; pawns.frustumCulled = false; scene.add(pawns);
+    const ringR = 1.45;
+
+    const m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), v = new THREE.Vector3(), s = new THREE.Vector3(), e = new THREE.Euler();
+    const softLand = Motion.ease.softLand, crashIn = Motion.ease.crashIn;
+    DRAW = (f) => {
+      // chip: crashes in from 3.4x and 2.2 units up, lands on frame LAND
+      const k = clamp01(f / LAND), ck = crashIn(k);
+      const sc = 3.4 - 2.4 * ck; chip.scale.setScalar(Math.max(.2, sc)); chip.position.set(0, 2.2 * (1 - softLand(k)), 0);
+      chip.rotation.set(0, -.35 + .35 * softLand(k), 0);
+      // bars
+      for (let i = 0; i < NBARS; i++) {
+        const lf = barLand[i], p = (f - (lf - 6)) / 6;
+        if (p <= 0) { s.set(0, 0, 0); v.set(0, 0, 0); }
+        else { const kk = softLand(clamp01(p)); const [x, y, z] = barPos[i]; v.set(x, y + 1.6 * (1 - kk), z); s.set(1, 1, 1); }
+        e.set(0, (i % 3 - 1) * .02, 0); q.setFromEuler(e); m4.compose(v, q, s); bars.setMatrixAt(i, m4);
+      }
+      bars.instanceMatrix.needsUpdate = true;
+      // pawns
+      for (let i = 0; i < NPAWN; i++) {
+        const lf = pawnLand[i], p = (f - (lf - 5)) / 5;
+        const a = (i / NPAWN) * Math.PI * 2 + Math.PI / 2;
+        if (p <= 0) { s.set(0, 0, 0); v.set(0, 0, 0); }
+        else { const kk = softLand(clamp01(p)); v.set(Math.cos(a) * ringR, .9 * (1 - kk), Math.sin(a) * ringR * .82 + .15); s.set(1, 1, 1); }
+        e.set(0, 0, 0); q.setFromEuler(e); m4.compose(v, q, s); pawns.setMatrixAt(i, m4);
+      }
+      pawns.instanceMatrix.needsUpdate = true;
+    };
+    return { chip, bars, pawns };
+  },
+  state: (t, o, { key, f, pulse }) => {
+    DRAW(f);
+    const shake = .05 * Math.exp(-Math.max(0, f - LAND) / 3) * (f >= LAND ? Math.sin((f - LAND) * 2.4) : 0);
+    const pos = key(t, [[0, [2.3, 1.5, 3.3]], [1.15, [2.0, 1.7, 3.1], 'cruise'], [2.1, [3.0, 4.7, 6.3], 'glide'], [3.25, [.2, 5.4, 5.9], 'softInOut'], [4.65, [.0, 4.9, 4.9], 'cruise'], [DUR / FPS, [0, 1.15, .55], 'gentleIn']]);
+    const tgt = key(t, [[0, [-.5, .1, .4]], [1.15, [-.45, .1, .38], 'cruise'], [2.1, [0, .25, -.75], 'glide'], [3.25, [0, 0, -.1], 'softInOut'], [4.65, [0, 0, 0], 'cruise'], [DUR / FPS, [0, .1, 0], 'gentleIn']]);
+    return { camera: { position: [pos[0] + shake, pos[1] + shake * .6, pos[2]], target: tgt, fov: 30 },
+             keyIntensity: 2.8 + 1.4 * pulse(t, LAND / FPS, .08) - (f >= NEVER ? .9 * clamp01((f - NEVER) / 6) : 0) };
+  },
+});
+window.__ready = Motion.loaded();
+</script>
+</body>
+</html>

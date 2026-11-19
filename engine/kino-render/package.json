@@ -1,0 +1,8 @@
+{
+ "name": "kino-render",
+ "private": true,
+ "description": "Local render bridge for Kino projects (see public/projects/gta-full/kino/render-local.mjs)",
+ "dependencies": {
+  "d3-geo": "^3.1.1"
+ }
+}

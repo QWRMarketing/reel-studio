@@ -1,0 +1,18 @@
+lint.mjs .\mm\chip-race\film\index.html  1920x1080  duration 9.44s  14 samples (0.34, 1.01, 1.69, 2.36, 3.03, 3.71, 4.38, 5.06, ...)
+C1 corner/edge micro-label....................... PASS
+C2 tracked uppercase label....................... PASS
+C3 chapter / counter index....................... PASS
+C4 production metadata (BPM/FPS/timecode/version) PASS
+C5 mono micro-label.............................. PASS
+C6 header/footer bar or row...................... PASS
+C7 kicker above headline......................... FAIL  (1 distinct)
+    t=7.75,8.43,9.1s  "Loss estimate · SCL, 8 Feb 1989  over  ₹ 60,00,00,000"  <div.cap> "Loss estimate · SCL, 8 Feb 1989" over <div#fig.figure> "₹ 60,00,00,000"  bbox=[0.263,0.551,0.719,0.812]  fs=12.2%H
+D1 deck layout (left-anchored headline block).... PASS
+P1 progress bar.................................. PASS
+T1 letter-typed headline......................... PASS
+V1 greeting header............................... PASS
+V2 label . value line............................ PASS
+V3 status dot beside text........................ PASS
+V4 zinc-grey text................................ PASS
+V5 vibe-coded UI card (cluster).................. PASS
+GATE G5: FAIL  (C7)   (a lead, not a verdict: text inside images/canvas is not seen)

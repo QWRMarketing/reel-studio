@@ -1,0 +1,1079 @@
+{
+ "fore": 0.2512,
+ "end": 2912,
+ "music": [
+  {
+   "name": "Music \u2013 darkdimensions",
+   "from": 0,
+   "to": 1049,
+   "trim": 0,
+   "fadeOut": 1,
+   "file": "C:/Users/Asus/Videos/Kino/feifei-amd/music/darkdimensions.wav",
+   "kinoId": "c1be0154-03a9-45c4-8b93-bf010403b0b1",
+   "keys": [
+    [
+     0,
+     1.0
+    ],
+    [
+     15,
+     1.0
+    ],
+    [
+     30,
+     1.0
+    ],
+    [
+     45,
+     1.0
+    ],
+    [
+     60,
+     1.0
+    ],
+    [
+     75,
+     0.9284
+    ],
+    [
+     90,
+     0.7795
+    ],
+    [
+     105,
+     0.6837
+    ],
+    [
+     120,
+     0.6045
+    ],
+    [
+     135,
+     0.6067
+    ],
+    [
+     150,
+     0.5896
+    ],
+    [
+     165,
+     0.3517
+    ],
+    [
+     180,
+     0.3356
+    ],
+    [
+     195,
+     0.3094
+    ],
+    [
+     196,
+     0.3113
+    ],
+    [
+     210,
+     0.2696
+    ],
+    [
+     216,
+     0.2975
+    ],
+    [
+     225,
+     0.3217
+    ],
+    [
+     240,
+     0.3678
+    ],
+    [
+     255,
+     0.2869
+    ],
+    [
+     270,
+     0.2839
+    ],
+    [
+     285,
+     0.2946
+    ],
+    [
+     300,
+     0.2982
+    ],
+    [
+     315,
+     0.391
+    ],
+    [
+     330,
+     0.4256
+    ],
+    [
+     345,
+     0.3014
+    ],
+    [
+     360,
+     0.2255
+    ],
+    [
+     375,
+     0.1646
+    ],
+    [
+     390,
+     0.1344
+    ],
+    [
+     405,
+     0.1344
+    ],
+    [
+     420,
+     0.143
+    ],
+    [
+     435,
+     0.1462
+    ],
+    [
+     450,
+     0.1523
+    ],
+    [
+     465,
+     0.1236
+    ],
+    [
+     480,
+     0.1199
+    ],
+    [
+     495,
+     0.0947
+    ],
+    [
+     510,
+     0.0792
+    ],
+    [
+     525,
+     0.0911
+    ],
+    [
+     540,
+     0.087
+    ],
+    [
+     555,
+     0.0986
+    ],
+    [
+     570,
+     0.1316
+    ],
+    [
+     585,
+     0.1364
+    ],
+    [
+     600,
+     0.1286
+    ],
+    [
+     615,
+     0.131
+    ],
+    [
+     630,
+     0.1313
+    ],
+    [
+     645,
+     0.1065
+    ],
+    [
+     660,
+     0.1038
+    ],
+    [
+     675,
+     0.1109
+    ],
+    [
+     690,
+     0.1207
+    ],
+    [
+     705,
+     0.1361
+    ],
+    [
+     720,
+     0.1344
+    ],
+    [
+     735,
+     0.1159
+    ],
+    [
+     750,
+     0.1054
+    ],
+    [
+     765,
+     0.0999
+    ],
+    [
+     780,
+     0.0929
+    ],
+    [
+     795,
+     0.0925
+    ],
+    [
+     810,
+     0.0952
+    ],
+    [
+     825,
+     0.0944
+    ],
+    [
+     840,
+     0.0903
+    ],
+    [
+     855,
+     0.0917
+    ],
+    [
+     870,
+     0.0959
+    ],
+    [
+     885,
+     0.0934
+    ],
+    [
+     900,
+     0.1057
+    ],
+    [
+     915,
+     0.1044
+    ],
+    [
+     930,
+     0.0967
+    ],
+    [
+     945,
+     0.0929
+    ],
+    [
+     960,
+     0.0959
+    ],
+    [
+     975,
+     0.0927
+    ],
+    [
+     990,
+     0.09
+    ],
+    [
+     1004,
+     0.0893
+    ],
+    [
+     1005,
+     0.0884
+    ],
+    [
+     1020,
+     0.0795
+    ],
+    [
+     1035,
+     0.0654
+    ],
+    [
+     1048,
+     0.0568
+    ],
+    [
+     1049,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "Music \u2013 darkdimensions (slam back)",
+   "from": 1124,
+   "to": 2912,
+   "trim": 1557,
+   "fadeOut": 6,
+   "file": "C:/Users/Asus/Videos/Kino/feifei-amd/music/darkdimensions.wav",
+   "kinoId": "c1be0154-03a9-45c4-8b93-bf010403b0b1",
+   "keys": [
+    [
+     1124,
+     0.1495
+    ],
+    [
+     1136,
+     0.1325
+    ],
+    [
+     1139,
+     0.1208
+    ],
+    [
+     1154,
+     0.0871
+    ],
+    [
+     1164,
+     0.0785
+    ],
+    [
+     1169,
+     0.0823
+    ],
+    [
+     1184,
+     0.078
+    ],
+    [
+     1199,
+     0.0814
+    ],
+    [
+     1214,
+     0.0839
+    ],
+    [
+     1229,
+     0.0723
+    ],
+    [
+     1244,
+     0.0721
+    ],
+    [
+     1259,
+     0.0718
+    ],
+    [
+     1274,
+     0.0791
+    ],
+    [
+     1289,
+     0.0784
+    ],
+    [
+     1304,
+     0.0807
+    ],
+    [
+     1319,
+     0.0787
+    ],
+    [
+     1334,
+     0.0777
+    ],
+    [
+     1349,
+     0.0866
+    ],
+    [
+     1364,
+     0.0933
+    ],
+    [
+     1379,
+     0.1088
+    ],
+    [
+     1394,
+     0.1245
+    ],
+    [
+     1409,
+     0.126
+    ],
+    [
+     1424,
+     0.1235
+    ],
+    [
+     1439,
+     0.1316
+    ],
+    [
+     1454,
+     0.1376
+    ],
+    [
+     1469,
+     0.12
+    ],
+    [
+     1484,
+     0.1166
+    ],
+    [
+     1499,
+     0.1046
+    ],
+    [
+     1514,
+     0.0918
+    ],
+    [
+     1529,
+     0.095
+    ],
+    [
+     1544,
+     0.0958
+    ],
+    [
+     1559,
+     0.0953
+    ],
+    [
+     1574,
+     0.0974
+    ],
+    [
+     1589,
+     0.0883
+    ],
+    [
+     1604,
+     0.0809
+    ],
+    [
+     1619,
+     0.0792
+    ],
+    [
+     1634,
+     0.0809
+    ],
+    [
+     1649,
+     0.0756
+    ],
+    [
+     1664,
+     0.0778
+    ],
+    [
+     1679,
+     0.0766
+    ],
+    [
+     1694,
+     0.0726
+    ],
+    [
+     1709,
+     0.0758
+    ],
+    [
+     1724,
+     0.0782
+    ],
+    [
+     1739,
+     0.0832
+    ],
+    [
+     1754,
+     0.0927
+    ],
+    [
+     1769,
+     0.0898
+    ],
+    [
+     1784,
+     0.0856
+    ],
+    [
+     1799,
+     0.0878
+    ],
+    [
+     1814,
+     0.0897
+    ],
+    [
+     1829,
+     0.0979
+    ],
+    [
+     1844,
+     0.1021
+    ],
+    [
+     1859,
+     0.0994
+    ],
+    [
+     1874,
+     0.101
+    ],
+    [
+     1889,
+     0.1015
+    ],
+    [
+     1904,
+     0.1
+    ],
+    [
+     1919,
+     0.0947
+    ],
+    [
+     1934,
+     0.0869
+    ],
+    [
+     1949,
+     0.0858
+    ],
+    [
+     1964,
+     0.0877
+    ],
+    [
+     1979,
+     0.0892
+    ],
+    [
+     1994,
+     0.09
+    ],
+    [
+     2009,
+     0.0947
+    ],
+    [
+     2024,
+     0.0941
+    ],
+    [
+     2039,
+     0.0866
+    ],
+    [
+     2054,
+     0.0828
+    ],
+    [
+     2069,
+     0.0829
+    ],
+    [
+     2084,
+     0.0831
+    ],
+    [
+     2099,
+     0.0933
+    ],
+    [
+     2114,
+     0.0969
+    ],
+    [
+     2129,
+     0.0889
+    ],
+    [
+     2144,
+     0.085
+    ],
+    [
+     2159,
+     0.0895
+    ],
+    [
+     2174,
+     0.0876
+    ],
+    [
+     2189,
+     0.0957
+    ],
+    [
+     2204,
+     0.1007
+    ],
+    [
+     2219,
+     0.0981
+    ],
+    [
+     2234,
+     0.1023
+    ],
+    [
+     2249,
+     0.1002
+    ],
+    [
+     2264,
+     0.0998
+    ],
+    [
+     2279,
+     0.0982
+    ],
+    [
+     2294,
+     0.0906
+    ],
+    [
+     2309,
+     0.0784
+    ],
+    [
+     2324,
+     0.0773
+    ],
+    [
+     2339,
+     0.0877
+    ],
+    [
+     2354,
+     0.0947
+    ],
+    [
+     2369,
+     0.0945
+    ],
+    [
+     2384,
+     0.0979
+    ],
+    [
+     2399,
+     0.0863
+    ],
+    [
+     2414,
+     0.0843
+    ],
+    [
+     2429,
+     0.0915
+    ],
+    [
+     2444,
+     0.0981
+    ],
+    [
+     2459,
+     0.1145
+    ],
+    [
+     2474,
+     0.1815
+    ],
+    [
+     2489,
+     0.3126
+    ],
+    [
+     2504,
+     0.471
+    ],
+    [
+     2519,
+     0.3333
+    ],
+    [
+     2534,
+     0.3181
+    ],
+    [
+     2549,
+     0.2963
+    ],
+    [
+     2564,
+     0.2845
+    ],
+    [
+     2579,
+     0.4135
+    ],
+    [
+     2594,
+     0.521
+    ],
+    [
+     2609,
+     0.3901
+    ],
+    [
+     2624,
+     0.332
+    ],
+    [
+     2639,
+     0.3083
+    ],
+    [
+     2654,
+     0.2622
+    ],
+    [
+     2669,
+     0.3004
+    ],
+    [
+     2684,
+     0.2919
+    ],
+    [
+     2699,
+     0.2623
+    ],
+    [
+     2714,
+     0.252
+    ],
+    [
+     2718,
+     0.2547
+    ],
+    [
+     2729,
+     0.2645
+    ],
+    [
+     2744,
+     0.2861
+    ],
+    [
+     2759,
+     0.3133
+    ],
+    [
+     2774,
+     0.348
+    ],
+    [
+     2789,
+     0.4038
+    ],
+    [
+     2804,
+     0.4537
+    ],
+    [
+     2819,
+     0.5304
+    ],
+    [
+     2834,
+     0.6771
+    ],
+    [
+     2849,
+     0.8486
+    ],
+    [
+     2864,
+     1.0
+    ],
+    [
+     2879,
+     1.0
+    ],
+    [
+     2886,
+     1.0
+    ],
+    [
+     2894,
+     1.0
+    ],
+    [
+     2898,
+     1.0
+    ],
+    [
+     2906,
+     1.0
+    ],
+    [
+     2912,
+     0.0
+    ]
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": 1,
+   "from": 0,
+   "dur": 68,
+   "vol": 0.0312,
+   "role": "drop",
+   "label": "hook",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Epic Stock Media - Epic Movie Trailer - Thud Bass Drop.wav",
+   "kinoId": "75f107c5-8ce9-48db-9d84-2885712b170f"
+  },
+  {
+   "at": 114,
+   "from": 91,
+   "dur": 27,
+   "vol": 0.0173,
+   "role": "whoosh_reverse",
+   "label": "lift-out page falls (S005)",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav",
+   "kinoId": null
+  },
+  {
+   "at": 204,
+   "from": 200,
+   "dur": 86,
+   "vol": 0.0197,
+   "role": "thud",
+   "label": "wordmark SAMSUNG",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Alberto Sueri - Sonic Transitions - Punchy Thud.wav",
+   "kinoId": "061c9a0c-515e-429c-ba75-f0adbdc4072f"
+  },
+  {
+   "at": 265,
+   "from": 261,
+   "dur": 86,
+   "vol": 0.0244,
+   "role": "thud",
+   "label": "wordmark Micron",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Alberto Sueri - Sonic Transitions - Punchy Thud.wav",
+   "kinoId": "061c9a0c-515e-429c-ba75-f0adbdc4072f"
+  },
+  {
+   "at": 323,
+   "from": 319,
+   "dur": 86,
+   "vol": 0.0353,
+   "role": "thud",
+   "label": "87 lands",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Alberto Sueri - Sonic Transitions - Punchy Thud.wav",
+   "kinoId": "061c9a0c-515e-429c-ba75-f0adbdc4072f"
+  },
+  {
+   "at": 541,
+   "from": 537,
+   "dur": 86,
+   "vol": 0.0264,
+   "role": "thud",
+   "label": "year 1999",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Alberto Sueri - Sonic Transitions - Punchy Thud.wav",
+   "kinoId": "061c9a0c-515e-429c-ba75-f0adbdc4072f"
+  },
+  {
+   "at": 649,
+   "from": 645,
+   "dur": 86,
+   "vol": 0.0195,
+   "role": "thud",
+   "label": "wordmark DELL",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Alberto Sueri - Sonic Transitions - Punchy Thud.wav",
+   "kinoId": "061c9a0c-515e-429c-ba75-f0adbdc4072f"
+  },
+  {
+   "at": 711,
+   "from": 688,
+   "dur": 27,
+   "vol": 0.0171,
+   "role": "whoosh_reverse",
+   "label": "lift-out page falls (S025)",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav",
+   "kinoId": null
+  },
+  {
+   "at": 797,
+   "from": 793,
+   "dur": 86,
+   "vol": 0.0347,
+   "role": "thud",
+   "label": "$185 lands",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Alberto Sueri - Sonic Transitions - Punchy Thud.wav",
+   "kinoId": "061c9a0c-515e-429c-ba75-f0adbdc4072f"
+  },
+  {
+   "at": 864,
+   "from": 841,
+   "dur": 27,
+   "vol": 0.0176,
+   "role": "whoosh_reverse",
+   "label": "lift-out page falls (S028)",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav",
+   "kinoId": null
+  },
+  {
+   "at": 973,
+   "from": 968,
+   "dur": 123,
+   "vol": 0.0287,
+   "role": "hollow",
+   "label": "title $0",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Enzalla - Kinetic Action - Hollow Impact.wav",
+   "kinoId": "6531eb66-cdcd-4128-a175-697d05811ff5"
+  },
+  {
+   "at": 1124,
+   "from": 1123,
+   "dur": 245,
+   "vol": 0.0294,
+   "role": "depth_hit",
+   "label": "slam back after the pivot",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Sound Response - Trailer Impacts - From the Depth Hit.wav",
+   "kinoId": null
+  },
+  {
+   "at": 1238,
+   "from": 1234,
+   "dur": 86,
+   "vol": 0.0299,
+   "role": "thud",
+   "label": "3 lands",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Alberto Sueri - Sonic Transitions - Punchy Thud.wav",
+   "kinoId": "061c9a0c-515e-429c-ba75-f0adbdc4072f"
+  },
+  {
+   "at": 1350,
+   "from": 1327,
+   "dur": 27,
+   "vol": 0.0199,
+   "role": "whoosh_reverse",
+   "label": "lift-out page falls (S043)",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav",
+   "kinoId": null
+  },
+  {
+   "at": 1540,
+   "from": 1517,
+   "dur": 27,
+   "vol": 0.0195,
+   "role": "whoosh_reverse",
+   "label": "lift-out page falls (S047)",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav",
+   "kinoId": null
+  },
+  {
+   "at": 1733,
+   "from": 1729,
+   "dur": 86,
+   "vol": 0.0335,
+   "role": "thud",
+   "label": "+98 lands",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Alberto Sueri - Sonic Transitions - Punchy Thud.wav",
+   "kinoId": "061c9a0c-515e-429c-ba75-f0adbdc4072f"
+  },
+  {
+   "at": 1799,
+   "from": 1776,
+   "dur": 27,
+   "vol": 0.0176,
+   "role": "whoosh_reverse",
+   "label": "lift-out page falls (S053)",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav",
+   "kinoId": null
+  },
+  {
+   "at": 1926,
+   "from": 1903,
+   "dur": 27,
+   "vol": 0.0176,
+   "role": "whoosh_reverse",
+   "label": "lift-out page falls (S056)",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav",
+   "kinoId": null
+  },
+  {
+   "at": 2006,
+   "from": 2002,
+   "dur": 86,
+   "vol": 0.0334,
+   "role": "thud",
+   "label": "80 lands",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Alberto Sueri - Sonic Transitions - Punchy Thud.wav",
+   "kinoId": "061c9a0c-515e-429c-ba75-f0adbdc4072f"
+  },
+  {
+   "at": 2114,
+   "from": 2091,
+   "dur": 27,
+   "vol": 0.0184,
+   "role": "whoosh_reverse",
+   "label": "lift-out page falls (S061)",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav",
+   "kinoId": null
+  },
+  {
+   "at": 2434,
+   "from": 2411,
+   "dur": 27,
+   "vol": 0.0183,
+   "role": "whoosh_reverse",
+   "label": "lift-out page falls (S068)",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav",
+   "kinoId": null
+  },
+  {
+   "at": 2630,
+   "from": 2607,
+   "dur": 27,
+   "vol": 0.0177,
+   "role": "whoosh_reverse",
+   "label": "lift-out page falls (S071)",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav",
+   "kinoId": null
+  },
+  {
+   "at": 2690,
+   "from": 2686,
+   "dur": 86,
+   "vol": 0.0313,
+   "role": "thud",
+   "label": "\u221217 lands",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Alberto Sueri - Sonic Transitions - Punchy Thud.wav",
+   "kinoId": "061c9a0c-515e-429c-ba75-f0adbdc4072f"
+  },
+  {
+   "at": 2834,
+   "from": 2811,
+   "dur": 27,
+   "vol": 0.0188,
+   "role": "whoosh_reverse",
+   "label": "lift-out page falls (S076)",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav",
+   "kinoId": null
+  }
+ ],
+ "measured": {
+  "integrated": -26.7,
+  "peak": -11.8,
+  "master_gain": 12.7
+ }
+}

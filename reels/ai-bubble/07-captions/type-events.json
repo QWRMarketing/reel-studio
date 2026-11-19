@@ -1,0 +1,127 @@
+[
+ {
+  "kind": "logo",
+  "beat": "B03",
+  "start": 6.7,
+  "end": 7.6,
+  "value": "SAMSUNG"
+ },
+ {
+  "kind": "logo",
+  "beat": "B03",
+  "start": 7.6,
+  "end": 8.74,
+  "value": "SK hynix"
+ },
+ {
+  "kind": "logo",
+  "beat": "B03",
+  "start": 8.74,
+  "end": 9.9,
+  "value": "Micron"
+ },
+ {
+  "kind": "count",
+  "beat": "B03",
+  "start": 10.4,
+  "end": 12.44,
+  "value": 87,
+  "prefix": "",
+  "unit": "% of the world's memory",
+  "from": 74
+ },
+ {
+  "kind": "year",
+  "beat": "B06",
+  "start": 17.95,
+  "end": 20.47,
+  "value": 1999
+ },
+ {
+  "kind": "logo",
+  "beat": "B06",
+  "start": 21.55,
+  "end": 22.17,
+  "value": "DELL"
+ },
+ {
+  "kind": "logo",
+  "beat": "B06",
+  "start": 22.17,
+  "end": 22.75,
+  "value": "APPLE"
+ },
+ {
+  "kind": "logo",
+  "beat": "B06",
+  "start": 22.75,
+  "end": 23.49,
+  "value": "HP"
+ },
+ {
+  "kind": "money",
+  "beat": "B07",
+  "start": 26.2,
+  "end": 28.61,
+  "value": 185,
+  "prefix": "$",
+  "unit": "million",
+  "from": 157
+ },
+ {
+  "kind": "title",
+  "beat": "B08",
+  "start": 32.35,
+  "end": 32.99,
+  "lines": [
+   "$0"
+  ]
+ },
+ {
+  "kind": "count",
+  "beat": "B10",
+  "start": 40.9,
+  "end": 43.24,
+  "value": 3,
+  "prefix": "",
+  "unit": "× the factory space",
+  "from": 1
+ },
+ {
+  "kind": "strike",
+  "beat": "B12",
+  "start": 48.92,
+  "end": 49.6,
+  "value": "CRUCIAL"
+ },
+ {
+  "kind": "count",
+  "beat": "B14",
+  "start": 57.4,
+  "end": 59.75,
+  "value": 98,
+  "prefix": "+",
+  "unit": "% in 3 months",
+  "from": 80
+ },
+ {
+  "kind": "count",
+  "beat": "B16",
+  "start": 66.5,
+  "end": 68.54,
+  "value": 80,
+  "prefix": "",
+  "unit": "cents of every $1",
+  "from": 60
+ },
+ {
+  "kind": "count",
+  "beat": "B20",
+  "start": 89.3,
+  "end": 90.51,
+  "value": 17,
+  "prefix": "−",
+  "unit": "% in a day",
+  "from": 12
+ }
+]

@@ -1,0 +1,293 @@
+{
+ "url": "https://news.skhynix.com/en/q3-2026-business-results/",
+ "final_url": "https://news.skhynix.com/en/q3-2026-business-results/",
+ "boxes": [
+  {
+   "phrase": "operating margin of 80%",
+   "x": 609,
+   "y": 544,
+   "w": 206,
+   "h": 23
+  }
+ ],
+ "quotes": [
+  {
+   "phrase": "operating margin of 80%",
+   "exact": "operating margin of 80%",
+   "sentence": "(or “the company”, www.skhynix.com ) announced today that it has recorded 104.6155 trillion won in revenues, 83.3338 trillion won in operating profit (with an operating margin of 80%), and 39."
+  }
+ ],
+ "taken": "2026-11-06 13:02",
+ "source": {
+  "site": "SK hynix Newsroom",
+  "title": "SK hynix Announces 3Q26 Financial Results | SK hynix Newsroom",
+  "published": "2026-10-28",
+  "author": ""
+ },
+ "lines": [
+  {
+   "x": 84,
+   "y": 161,
+   "w": 36,
+   "h": 14,
+   "size": 12,
+   "weight": "500"
+  },
+  {
+   "x": 144,
+   "y": 155,
+   "w": 447,
+   "h": 26,
+   "size": 22,
+   "weight": "600"
+  },
+  {
+   "x": 386,
+   "y": 45,
+   "w": 651,
+   "h": 20,
+   "size": 17,
+   "weight": "700"
+  },
+  {
+   "x": 406,
+   "y": 73,
+   "w": 625,
+   "h": 20,
+   "size": 17,
+   "weight": "700"
+  },
+  {
+   "x": 406,
+   "y": 101,
+   "w": 70,
+   "h": 20,
+   "size": 17,
+   "weight": "700"
+  },
+  {
+   "x": 386,
+   "y": 138,
+   "w": 635,
+   "h": 20,
+   "size": 17,
+   "weight": "700"
+  },
+  {
+   "x": 406,
+   "y": 166,
+   "w": 578,
+   "h": 20,
+   "size": 17,
+   "weight": "700"
+  },
+  {
+   "x": 386,
+   "y": 202,
+   "w": 667,
+   "h": 20,
+   "size": 17,
+   "weight": "700"
+  },
+  {
+   "x": 406,
+   "y": 230,
+   "w": 397,
+   "h": 20,
+   "size": 17,
+   "weight": "700"
+  },
+  {
+   "x": 386,
+   "y": 267,
+   "w": 617,
+   "h": 20,
+   "size": 17,
+   "weight": "700"
+  },
+  {
+   "x": 406,
+   "y": 295,
+   "w": 562,
+   "h": 20,
+   "size": 17,
+   "weight": "700"
+  },
+  {
+   "x": 406,
+   "y": 323,
+   "w": 90,
+   "h": 20,
+   "size": 17,
+   "weight": "700"
+  },
+  {
+   "x": 386,
+   "y": 359,
+   "w": 648,
+   "h": 20,
+   "size": 17,
+   "weight": "700"
+  },
+  {
+   "x": 406,
+   "y": 387,
+   "w": 604,
+   "h": 20,
+   "size": 17,
+   "weight": "700"
+  },
+  {
+   "x": 346,
+   "y": 480,
+   "w": 217,
+   "h": 23,
+   "size": 19,
+   "weight": "700"
+  },
+  {
+   "x": 563,
+   "y": 480,
+   "w": 284,
+   "h": 23,
+   "size": 19,
+   "weight": "400"
+  },
+  {
+   "x": 847,
+   "y": 480,
+   "w": 151,
+   "h": 23,
+   "size": 19,
+   "weight": "400"
+  },
+  {
+   "x": 998,
+   "y": 480,
+   "w": 6,
+   "h": 23,
+   "size": 19,
+   "weight": "400"
+  },
+  {
+   "x": 346,
+   "y": 512,
+   "w": 722,
+   "h": 23,
+   "size": 19,
+   "weight": "400"
+  },
+  {
+   "x": 346,
+   "y": 544,
+   "w": 734,
+   "h": 23,
+   "size": 19,
+   "weight": "400"
+  },
+  {
+   "x": 346,
+   "y": 576,
+   "w": 432,
+   "h": 23,
+   "size": 19,
+   "weight": "400"
+  },
+  {
+   "x": 346,
+   "y": 640,
+   "w": 730,
+   "h": 23,
+   "size": 19,
+   "weight": "400"
+  },
+  {
+   "x": 346,
+   "y": 672,
+   "w": 745,
+   "h": 23,
+   "size": 19,
+   "weight": "400"
+  },
+  {
+   "x": 346,
+   "y": 704,
+   "w": 327,
+   "h": 23,
+   "size": 19,
+   "weight": "400"
+  },
+  {
+   "x": 346,
+   "y": 768,
+   "w": 741,
+   "h": 23,
+   "size": 19,
+   "weight": "400"
+  },
+  {
+   "x": 346,
+   "y": 800,
+   "w": 735,
+   "h": 23,
+   "size": 19,
+   "weight": "400"
+  },
+  {
+   "x": 346,
+   "y": 832,
+   "w": 677,
+   "h": 23,
+   "size": 19,
+   "weight": "400"
+  },
+  {
+   "x": 346,
+   "y": 864,
+   "w": 728,
+   "h": 23,
+   "size": 19,
+   "weight": "400"
+  },
+  {
+   "x": 346,
+   "y": 896,
+   "w": 676,
+   "h": 23,
+   "size": 19,
+   "weight": "400"
+  },
+  {
+   "x": 346,
+   "y": 928,
+   "w": 290,
+   "h": 23,
+   "size": 19,
+   "weight": "400"
+  },
+  {
+   "x": 346,
+   "y": 992,
+   "w": 686,
+   "h": 23,
+   "size": 19,
+   "weight": "400"
+  },
+  {
+   "x": 346,
+   "y": 1024,
+   "w": 651,
+   "h": 23,
+   "size": 19,
+   "weight": "400"
+  },
+  {
+   "x": 346,
+   "y": 1056,
+   "w": 737,
+   "h": 23,
+   "size": 19,
+   "weight": "400"
+  }
+ ]
+}

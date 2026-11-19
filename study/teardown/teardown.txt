@@ -1,0 +1,379 @@
+
+===== PAGE 1 =====
+E D I T T E A R D O W N   ·   O C TO B E R 2 2 , 2 0 2 6
+@metromedia.house
+Top 10 reels, taken apart frame
+by frame
+148K followers  ·  "The Distribution Partners for industry leaders in VC & Tech"  ·  300 posts on the account
+#
+Reel
+Likes
+Com.
+Posted
+Len
+Frame
+Cuts
+Avg shot
+Flashes
+1
+Kimi Antonelli
+instagram.com/reel/DZaSDottv8a/
+393,494
+503 Jun 10, 2026
+99s 4:3
+127
+0.78s
+46
+2
+The PayPal Mafia photo
+instagram.com/reel/DaIoeJuhUOE/
+139,651
+191 Jun 28, 2026
+94s 16:9
+51
+1.81s
+4
+3
+Positioning: do not be better, be first / be the only
+instagram.com/reel/DM5EqooNNOP/
+90,908
+229 Aug 03, 2025
+49s 9:16
+29
+1.63s
+3
+4
+Great founders think like poker players
+instagram.com/reel/DaDhP4JNAq9/
+53,536
+80 Jun 26, 2026
+70s 4:3
+96
+0.72s
+38
+5
+Drake
+instagram.com/reel/DXo87Pvj3Q6/
+51,196
+550 Apr 27, 2026
+103s 9:16
+81
+1.25s
+31
+6
+What Thiel built after PayPal
+instagram.com/reel/DclpjyxhKF6/
+46,717
+165 Aug 28, 2026
+78s 16:9
+63
+1.23s
+10
+7
+Bill Ackman
+instagram.com/reel/DdHKc5GBqT-/
+39,319
+99 Sep 10, 2026
+95s 16:9
+145
+0.65s
+76
+8
+First-principles thinking
+instagram.com/reel/Dc803cWhYln/
+38,070
+107 Sep 06, 2026
+104s 16:9
+93
+1.10s
+40
+9
+Perception vs performance
+instagram.com/reel/DSSabF0CL1W/
+37,352
+64 Dec 15, 2025
+54s 9:16
+96
+0.56s
+57
+10
+Zverev finally wins a Grand Slam
+instagram.com/reel/DZX6oZmtadq/
+33,523
+101 Jun 09, 2026
+116s 16:9
+69
+1.65s
+8
+How the top 10 was picked. Instagram does not show view/play counts to logged-out viewers, so ranking is by public like count.
+The full archive was enumerated through a public mirror (215 of the 300 posts - the rest are carousels/photos the mirror caps); exact
+like counts were pulled per post and spot-verified against Instagram's own public embed pages (matched within ±1). 117/215 posts
+had retrievable counts at analysis time; the uncounted posts are older, low-engagement items (observed range 1.5K-9K likes, far
+below the #10 cutoff of 33.5K), so the top 5 are certain and ranks 6-10 are very likely stable. All analysis ran on the actual downloaded
+mp4s with ffmpeg tooling: scene-cut detection, shot-length stats, loudness curves, colour stats, plus frame-by-frame visual review.
+Everything logged-out and read-only; no account used, nothing purchased.
+Prepared for Yash · Metro Media House top-10 teardown · page 1
+
+===== PAGE 2 =====
+T H E S Y S T E M
+What all ten have in common
+1. Real footage of real subjects, never generic stock
+Every reel is built from archive that belongs to the story: race footage for Antonelli, the actual PayPal Mafia photo, Cybertruck's
+failed glass demo, Drake/Kendrick/Rihanna performance clips, tennis broadcast footage. Movie stills (Godfather, American Psycho)
+appear as reaction shots. There is no filler stock anywhere in the top 10.
+2. VO drives the cut; captions are karaoke, not subtitles
+Word-by-word or two-word captions, white bold sans, centre of frame, synced to the narration - every cut lands on a clause.
+Average shot length 0.56-1.81s across the set; the two biggest reels run 0.78s (Antonelli, 127 cuts) and 1.81s (PayPal Mafia,
+51 cuts). Fast, but the biggest reel is not the fastest - story clarity wins.
+Flash shots (<0.45s) are used as percussion: up to 76 of them in the Ackman reel.
+3. Type is the motion graphics
+Giant punch words slam full-frame on the beat: BORING, NOBODY, GREATEST. Mixed families: condensed sans + italic serif,
+sometimes outline type.
+Full-colour interstitial cards (red, casino green, mint) act as act-breaks - a whole frame of colour for 0.5-1.5s.
+Editorial layouts: magazine mastheads (DRAKE), print-scan collages (Bateman), white cards with small centred media.
+4. Receipts and UI mocks as proof beats
+Payment-diagram animations, tweet screenshots, IG-story mocks, printed-document props, a mocked "Russian Mobster" contact
+card. When the script makes a claim, they show an artefact.
+5. Cinematic frame inside the vertical player
+7 of the top 10 are landscape (4:3 or 16:9) letterboxed in the reel player; only 3 are full 9:16. The cinematic bar look is part of the
+brand - they do not crop to fill.
+6. Structure: hook → receipts → payoff → branded outro
+Hook in under 3s (contrarian statement, famous image, repeated-word supercut, or failure footage) → story beats with escalating
+cuts → a lesson/payoff card → black or branded end card with the white Metro mark, often a CTA ("link's in bio").
+7. Grade and sound
+Dark, low-saturation base grade (mean saturation 2-12 on a 255 scale) with loud saturated accent beats. Audio is a continuous
+loud bed (RMS -16 to -19 dB) - music + VO + SFX with no dead air; cuts get whoosh/hit accents.
+Prepared for Yash · Metro Media House top-10 teardown · page 2
+
+===== PAGE 3 =====
+C R O S S - R E E L D ATA
+Pacing, rhythm and sound
+Prepared for Yash · Metro Media House top-10 teardown · page 3
+
+===== PAGE 4 =====
+#1
+393,494 likes  ·  503 comments  ·  Jun 10, 2026
+Kimi Antonelli (F1) - the rookie who stopped being compared
+instagram.com/reel/DZaSDottv8a/  ·  99s  ·  4:3 landscape  ·  25.0fps
+127
+cuts
+77
+cuts/min
+0.78s
+avg shot
+0.64s
+median shot
+46
+shots <0.45s
+96.7
+brightness
+11.3
+saturation
+Hook (0-3s). Antonelli interview close-up: word-by-word captions build "Going at 30 KPH..." while the frame slowly punches in; at
+~2.8s the giant white word BORING slams full-frame. A negative, contrarian statement as the hook.
+Craft notes. Real F1 + karting archive from age 12 to podium; single-word karaoke captions; huge punch-word interstitials (BORING);
+dark low-key interview grade; ends on black + white Metro mark.
+
+===== PAGE 5 =====
+#2
+139,651 likes  ·  191 comments  ·  Jun 28, 2026
+The PayPal Mafia photo - what the famous picture really shows
+instagram.com/reel/DaIoeJuhUOE/  ·  94s  ·  16:9 landscape  ·  24.0fps
+51
+cuts
+33
+cuts/min
+1.81s
+avg shot
+1.44s
+median shot
+4
+shots <0.45s
+100.3
+brightness
+10.3
+saturation
+Hook (0-3s). The iconic PayPal Mafia group photo itself, captions walking over it ("is", "iconic", "Silicon Valley"), then a hard cut to a
+Godfather still ("Thiel"). The famous image IS the hook - instant recognition.
+Craft notes. Archive photo + movie reaction shots (Godfather) + interview clips + a mocked "Russian Mobster" UI card + a printed
+"Digital Cash Payoff" PayPal doc receipt; big two-line kinetic type ("completely unhinged"); grey Metro logo outro.
+
+===== PAGE 6 =====
+#3
+90,908 likes  ·  229 comments  ·  Aug 03, 2025
+Positioning: do not be better, be first / be the only
+instagram.com/reel/DM5EqooNNOP/  ·  49s  ·  9:16 vertical  ·  30.0fps
+29
+cuts
+35
+cuts/min
+1.63s
+avg shot
+1.12s
+median shot
+3
+shots <0.45s
+59.2
+brightness
+2.3
+saturation
+
+===== PAGE 7 =====
+#4
+53,536 likes  ·  80 comments  ·  Jun 26, 2026
+Great founders think like poker players (sunk cost)
+instagram.com/reel/DaDhP4JNAq9/  ·  70s  ·  4:3 landscape  ·  25.0fps
+96
+cuts
+83
+cuts/min
+0.72s
+avg shot
+0.52s
+median shot
+38
+shots <0.45s
+105.8
+brightness
+11.9
+saturation
+Hook (0-3s). Steve Jobs on stage with the original iPhone, caption "The most important" - an authority figure mid-sentence;
+immediately cuts to young Elon interviews. Curiosity gap: the most important... what?
+Craft notes. Interview archive (Jobs, Musk, Koum); poker-table macro shots as visual metaphor; animated "payments" logo diagram
+on grid paper; IG-post mock card; custom green-felt CTA outro "if that's you, link's in bio" with playing cards.
+
+===== PAGE 8 =====
+#5
+51,196 likes  ·  550 comments  ·  Apr 27, 2026
+Drake - the greatest marketing mind in music
+instagram.com/reel/DXo87Pvj3Q6/  ·  103s  ·  9:16 vertical  ·  30.0fps
+81
+cuts
+47
+cuts/min
+1.25s
+avg shot
+0.90s
+median shot
+31
+shots <0.45s
+-
+brightness
+-
+saturation
+
+===== PAGE 9 =====
+#6
+46,717 likes  ·  165 comments  ·  Aug 28, 2026
+What Thiel built after PayPal (Palantir et al.)
+instagram.com/reel/DclpjyxhKF6/  ·  78s  ·  16:9 landscape  ·  24.0fps
+63
+cuts
+48
+cuts/min
+1.23s
+avg shot
+0.81s
+median shot
+10
+shots <0.45s
+106.3
+brightness
+8.7
+saturation
+Hook (0-3s). A cutout photo of the "most powerful man in Silicon Valley" composited over a Golden Gate backdrop, word-by-word
+caption build. Cutout-on-photo collage hook.
+Craft notes. Photo cutouts on scenic backdrops; multi-frame split collages (Bolt UI, Palantir podcast stills, 4-up grids); interview
+archive (Thiel, Altman); fast collage swaps carry the pace.
+
+===== PAGE 10 =====
+#7
+39,319 likes  ·  99 comments  ·  Sep 10, 2026
+Bill Ackman - conviction as superpower and fault
+instagram.com/reel/DdHKc5GBqT-/  ·  95s  ·  16:9 landscape  ·  25.0fps
+145
+cuts
+92
+cuts/min
+0.65s
+avg shot
+0.44s
+median shot
+76
+shots <0.45s
+84.7
+brightness
+11.4
+saturation
+Hook (0-3s). Casino-green filtered interview close-up, captions "This is the investor every CEO in America"; ~1s later a FULL-RED
+interstitial: "one of the most feared investors alive". Color slam as punctuation.
+Craft notes. Fastest cut of the set (145 cuts/95s); green/red color-blocked beats; Wall St sign + $100-bill macros; Pac-Man gameplay
+insert as a joke beat; interview payoff; black logo card.
+
+===== PAGE 11 =====
+#8
+38,070 likes  ·  107 comments  ·  Sep 06, 2026
+First-principles thinking (Musk, Huang, Chesky)
+instagram.com/reel/Dc803cWhYln/  ·  104s  ·  16:9 landscape  ·  24.0fps
+93
+cuts
+54
+cuts/min
+1.10s
+avg shot
+0.60s
+median shot
+40
+shots <0.45s
+75.0
+brightness
+6.9
+saturation
+Hook (0-3s). Supercut motif: four founders (Jensen Huang, Chesky, Musk + one more) each saying "first principles" in the first
+seconds. The repeated phrase IS the hook.
+Craft notes. Repeated-word supercut opener; da Vinci notebook collages and Socrates painting for the "old ideas" beat; Tesla Semi +
+Falcon 9 as "Type 1" payoff; "Move Fast" over rocket fire; logo outro.
+
+===== PAGE 12 =====
+#9
+37,352 likes  ·  64 comments  ·  Dec 15, 2025
+Perception vs performance (American Psycho)
+instagram.com/reel/DSSabF0CL1W/  ·  54s  ·  9:16 vertical  ·  24.0fps
+96
+cuts
+107
+cuts/min
+0.56s
+avg shot
+0.17s
+median shot
+57
+shots <0.45s
+142.0
+brightness
+5.5
+saturation
+
+===== PAGE 13 =====
+#10
+33,523 likes  ·  101 comments  ·  Jun 09, 2026
+Zverev finally wins a Grand Slam (Sinner & Alcaraz era)
+instagram.com/reel/DZX6oZmtadq/  ·  116s  ·  16:9 landscape  ·  25.0fps
+69
+cuts
+36
+cuts/min
+1.65s
+avg shot
+1.18s
+median shot
+8
+shots <0.45s
+72.1
+brightness
+17.3
+saturation
+Hook (0-3s). Trophy-lift archive (Sinner & Alcaraz) with captions; the familiar champions set up the "always the guy who..." narrative
+tension for Zverev.
+Craft notes. Sports archive + press-conference footage; multi-panel "three First" split screens; slow-motion rally beats; word karaoke;
+black logo outro.

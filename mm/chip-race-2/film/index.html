@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>EP3 Part 2 beats: mm4, mm12, mm13_close (motionmaxxing)</title>
+<meta name="viewport" content="width=1920, height=1080">
+<style>
+/* Part 1 system, unchanged: one face (Heros), one accent with ONE meaning: RED = India's turning point. */
+@font-face { font-family: "Heros"; font-weight: 400; src: url(./fonts/texgyreheros-regular.otf) format("opentype"); }
+@font-face { font-family: "Heros"; font-weight: 700; src: url(./fonts/texgyreheros-bold.otf) format("opentype"); }
+:root { --ink: #151515; --soft: #5f5b55; --red: #d8141c; }
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+#main { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; background: #000; font-family: "Heros", sans-serif; color: var(--ink); }
+.scene { position: absolute; inset: 0; overflow: hidden; }
+.shake { position: absolute; inset: 0; }
+.cam { position: absolute; inset: 0; transform-origin: 960px 540px; }
+.paper { background: #efece4 url(./media/paper001.jpg) center / 1100px; }
+.concrete { background: #b9b7b2 url(./media/concrete034.jpg) center / 820px; }
+.light { position: absolute; inset: 0; pointer-events: none; --kx: 36%; --ky: 30%;
+  background: radial-gradient(ellipse 55% 50% at var(--kx) var(--ky), rgba(255,243,226,.28), rgba(255,243,226,0) 70%), radial-gradient(ellipse 85% 80% at 50% 48%, rgba(0,0,0,0) 45%, rgba(10,10,12,.5) 100%); }
+.line { position: absolute; left: 0; width: 1920px; text-align: center; white-space: pre; }
+.big { font-weight: 700; font-size: 104px; line-height: 118px; letter-spacing: -0.035em; }
+.mid { font-weight: 700; font-size: 72px; line-height: 84px; letter-spacing: -0.03em; }
+
+/* mm4: brushed-steel ruler on concrete, years engraved */
+.ruler { position: absolute; left: -300px; top: 720px; width: 2520px; height: 140px; border-radius: 6px;
+  background: linear-gradient(180deg, #d9dadc 0%, #a9abaf 18%, #8e9095 50%, #b5b7bb 80%, #6f7176 100%);
+  box-shadow: 0 22px 24px rgba(0,0,0,.42), inset 0 2px 0 rgba(255,255,255,.55), inset 0 -2px 0 rgba(0,0,0,.35); }
+.tick { position: absolute; top: 720px; width: 4px; height: 40px; background: #2d2e31; box-shadow: 0 1px 0 rgba(255,255,255,.45); }
+.year { position: absolute; top: 768px; width: 240px; text-align: center; font-weight: 700; font-size: 60px; letter-spacing: -0.03em; color: #2b2c2f;
+  text-shadow: 0 2px 0 rgba(255,255,255,.4), 0 -1px 0 rgba(0,0,0,.35); }
+/* India's wafer: the real photo, greyed and scorched at the rim (1989) */
+.wafer { position: absolute; border-radius: 50%; overflow: hidden; background: #777 url(./media/wafer.jpg) 46% 38% / 175%;
+  filter: grayscale(1) brightness(.72) contrast(.92);
+  box-shadow: 12px 20px 20px rgba(0,0,0,.45), inset 0 0 26px 10px rgba(28,14,6,.9), inset 0 0 0 3px rgba(20,10,4,.8); }
+/* the world's wafers: procedural, the die grid gets finer each generation (illustrative) */
+.gwafer { position: absolute; border-radius: 50%; overflow: hidden;
+  background: radial-gradient(circle at 34% 28%, rgba(255,255,255,.55), rgba(255,255,255,0) 42%),
+              conic-gradient(from 200deg, #c9ccd2, #9aa0aa, #d5c6df, #a5b7c8, #e2e4e8, #9fa6ae, #c2b4cd, #c9ccd2);
+  box-shadow: 12px 20px 20px rgba(0,0,0,.45), inset 0 0 0 3px rgba(255,255,255,.4), inset 0 0 0 7px rgba(70,72,80,.25); }
+.gwafer .grid { position: absolute; inset: 7%; border-radius: 50%; mix-blend-mode: multiply;
+  background: repeating-linear-gradient(0deg, rgba(48,50,60,.55) 0 1.5px, rgba(0,0,0,0) 1.5px var(--cell)),
+              repeating-linear-gradient(90deg, rgba(48,50,60,.55) 0 1.5px, rgba(0,0,0,0) 1.5px var(--cell)); }
+.glint { position: absolute; inset: 0; background: linear-gradient(115deg, rgba(255,255,255,0) 30%, rgba(255,255,255,.85) 48%, rgba(255,255,255,0) 66%); --gx: -120%; transform: translateX(var(--gx)); mix-blend-mode: screen; }
+.gwafer .glint { border-radius: 50%; }
+
+/* prints on the desk (bible 12: padding 18/18/64, #f6f3ea, sepia .25) */
+.print { position: absolute; background: #f6f3ea; padding: 18px 18px 64px; box-shadow: 0 26px 30px rgba(0,0,0,.38), 0 2px 3px rgba(0,0,0,.3); overflow: hidden; }
+.print img { display: block; width: 100%; height: 100%; object-fit: cover; filter: sepia(.25) contrast(1.05); }
+.print .glint { opacity: .55; }
+.margin { position: absolute; left: 0; right: 0; bottom: 4px; height: 56px; text-align: center; white-space: pre; font-weight: 400; font-size: 46px; line-height: 56px; letter-spacing: -0.015em; color: #3b3833; }
+
+/* mm12: steel map pins and ink threads */
+.pin { position: absolute; width: 26px; height: 26px; transform-origin: 13px 26px; }
+.pin i { position: absolute; left: 0; top: 0; width: 26px; height: 26px; border-radius: 50%;
+  background: radial-gradient(circle at 36% 32%, #f4f5f7 0 12%, #9a9ea6 34%, #3a3c42 72%, #1b1c20 100%);
+  box-shadow: 9px 14px 7px rgba(0,0,0,.34), 0 1px 1px rgba(0,0,0,.5); }
+.pin::after { content: ''; position: absolute; left: 12px; top: 22px; width: 2px; height: 7px; background: #55575d; }
+#thr12 path { fill: none; stroke: #222; stroke-opacity: .6; stroke-width: 2; stroke-linecap: round; }
+.num { display: inline-block; width: 1.62em; text-align: right; }
+
+/* mm13: chip packages (QFP) */
+.pkg { position: absolute; width: 76px; height: 76px; }
+.pkg i { position: absolute; inset: 9px; border-radius: 3px; background: radial-gradient(circle at 30% 26%, #4a4b50, #1a1b1e 70%);
+  box-shadow: 9px 14px 10px rgba(0,0,0,.4), inset 0 0 0 1px rgba(255,255,255,.12); }
+.pkg i::after { content: ''; position: absolute; left: 8px; top: 8px; width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,.18); }
+.pkg::before { content: ''; position: absolute; inset: 0;
+  background: repeating-linear-gradient(90deg, #c9cbcf 0 3px, rgba(0,0,0,0) 3px 7px) 15px 0 / 46px 9px no-repeat,
+              repeating-linear-gradient(90deg, #c9cbcf 0 3px, rgba(0,0,0,0) 3px 7px) 15px 67px / 46px 9px no-repeat,
+              repeating-linear-gradient(0deg, #c9cbcf 0 3px, rgba(0,0,0,0) 3px 7px) 0 15px / 9px 46px no-repeat,
+              repeating-linear-gradient(0deg, #c9cbcf 0 3px, rgba(0,0,0,0) 3px 7px) 67px 15px / 9px 46px no-repeat; }
+</style>
+</head>
+<body>
+<div id="main">
+
+  <!-- mm4  "eight years is four generations."  (frames 0-83) -->
+  <section id="s1" class="scene concrete"><div id="sh1" class="shake"><div id="cam1" class="cam">
+    <div id="ruler1"></div>
+    <svg id="bracket1" width="1920" height="1080" style="position:absolute;left:0;top:0;overflow:visible">
+      <path id="br1" d="M 230 716 L 230 698 L 1690 698 L 1690 716" fill="none" stroke="#d8141c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1" pathLength="1" style="stroke-dashoffset:1"/>
+    </svg>
+    <div id="wafers1"></div>
+  </div></div><div id="l1" class="light"></div>
+    <div id="t4a" class="line mid" style="top:96px">Eight years is</div>
+    <div id="t4b" class="line big" style="top:186px">four generations.</div>
+  </section>
+
+  <!-- mm12  "...137 suppliers."  (frames 83-173) -->
+  <section id="s2" class="scene paper"><div id="sh2" class="shake"><div id="cam2" class="cam">
+    <svg id="thr12" width="1920" height="1080" style="position:absolute;left:0;top:0;overflow:visible"></svg>
+    <div id="p12" class="print" style="left:690px;top:425px;width:540px;height:440px;transform:rotate(-2deg)"><img src="./media/qwr_print.jpg"><div id="g12" class="glint"></div></div>
+    <div id="pins12"></div>
+  </div></div><div id="l2" class="light"></div>
+    <div id="t12" class="line big" style="top:58px"><span id="n12" class="num">0</span> <span id="sup12">suppliers.</span></div>
+  </section>
+
+  <!-- mm13_close  "Devices built in India, so chips made in India have somewhere to go."  (frames 173-248) -->
+  <section id="s3" class="scene paper"><div id="sh3" class="shake"><div id="cam3" class="cam">
+    <div id="chips13"></div>
+    <div id="pF" class="print" style="left:130px;top:330px;width:470px;height:410px"><img src="./media/scl_print.jpg">
+      <div id="mF" class="margin">Made in India</div></div>
+    <div id="pH" class="print" style="left:1120px;top:245px;width:670px;height:580px"><img src="./media/qwr_print.jpg"><div id="g13" class="glint"></div>
+      <div id="mH" class="margin">Built in India</div></div>
+    <svg id="bracket13" width="1920" height="1080" style="position:absolute;left:0;top:0;overflow:visible">
+      <path id="br13" d="M 130 880 L 130 906 L 1790 906 L 1790 880" fill="none" stroke="#151515" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1" pathLength="1" style="stroke-dashoffset:1"/>
+    </svg>
+  </div></div><div id="l3" class="light"></div>
+  </section>
+
+</div>
+
+<script src="./runtime/vendor/gsap.min.js"></script>
+<script src="./runtime/motion.js"></script>
+<script src="./chip.js"></script>
+<script>
+/* SEEK CONTRACT: every visible thing is a pure function of t, authored through Motion calls; layout is built once from fixed
+   numbers (hash(), never Math.random or Date). 25 fps to match the cut. Three beats back to back, each cut out by frame range:
+   mm4 0-83, mm12 83-173, mm13_close 173-248.
+   RETIME HERE: on-screen word onsets, in frames from each beat's first frame (words land 1 f before they are heard). */
+const T4 = { eight: 1, years: 7, is: 14, four: 19, gens: 26, drops: [21, 27, 33, 39] };   // VO "eight years is four generations."
+const LAND12 = 17;                                     // mm12: frame the counter lands on 137 (= Suraj's "137"); count runs 1..LAND12
+const T13 = { built: 8, fab: 26, chips0: 33, made: 39 };        // mm13: "built in India", "made in India", first chip leaves the fab print
+
+const F1 = 0, F2 = 83, F3 = 173, END = 248;
+const M = Motion.film({ fps: 25, duration: END / 25, width: 1920, height: 1080, clock: 'smooth' });
+const { $, hash, add, gapsOf, tint, wafer, pin, chip, toRect } = Chip;
+const RED = '#d8141c';
+const shake = (sel, f, px) => M.kf(sel, 'y', [[0, 0], [f, 0], [f + 1, px], [f + 4, 0, 'softLand']]);
+
+/* ================= mm4: eight years is four generations ================= */
+const X = (y) => 230 + (y - 1989) * 182.5;                       // 1989 -> 230, 1997 -> 1690
+const R1 = $('#ruler1');
+add(R1, '', '', 'ruler');
+for (let y = 1989; y <= 1997; y++) {
+  add(R1, '', `left:${X(y) - 2}px`, 'tick');
+  add(R1, String(y), `left:${X(y) - 120}px`, 'year');
+  add(R1, '', `left:${X(y) + 182.5 / 2 - 1}px;height:20px;width:3px`, 'tick');
+}
+const WY = 556, WD = 232;
+add('#wafers1', '', `left:${X(1989) - WD / 2}px;top:${WY - WD / 2}px;width:${WD}px;height:${WD}px`, 'wafer');   // India, 1989: the line goes dark
+const gens = [[1991, 24], [1993, 16], [1995, 11], [1997, 7]].map(([y, cell]) => wafer('#wafers1', X(y), WY, WD, cell));
+gens.forEach((w, i) => {
+  const at = F1 + T4.drops[i];
+  M.enter(w, { at, frames: 12, ease: 'snapSettle', from: { scale: 3.0, rotation: -14 + 9 * i, y: -40 } });
+  M.mark(at + 3, 'hit', 'wafer ' + (1991 + 2 * i) + ' lands');
+});
+M.kf('#sh1', 'y', [[0, 0], ...T4.drops.flatMap((d) => [[F1 + d + 3, 0], [F1 + d + 4, 4], [F1 + d + 6, 0, 'softLand']])]);
+M.kf('#br1', 'strokeDashoffset', [[0, 1], [F1 + 2, 1], [F1 + 18, 0, 'softInOut']]); M.mark(F1 + 2, 'riser', 'bracket 1989-1997 draws');
+M.kf('#cam1', 'scale', [[0, 1.2], [F1 + 24, 1.0, 'glide'], [F2, 1.05, 'cruise']]);
+M.kf('#cam1', 'x', [[0, 520], [F1 + 24, 0, 'glide'], [F2, -20, 'cruise']]);
+M.kf('#cam1', 'y', [[0, 60], [F1 + 24, 30, 'glide']]);
+M.kf('#cam1', 'rotation', [[0, -0.5], [F2, 0.4, 'cruise']]);
+M.kf(gens[3].querySelector('.glint'), '--gx', [[0, -120], [F1 + 62, -120], [F1 + 78, 140, 'softInOut']], { fmt: (v) => v + '%' });
+M.kf('#l1', '--kx', [[0, 28], [F2, 44, 'cruise']], { fmt: (v) => v + '%' });
+M.words('#t4a', { at: F1 + T4.eight, mech: 'rise', dist: 52, gaps: gapsOf([T4.eight, T4.years, T4.is]), frames: 11 }); tint('#t4a', [0, 1], RED);
+M.words('#t4b', { at: F1 + T4.four, mech: 'rise', dist: 56, gaps: gapsOf([T4.four, T4.gens]), frames: 11 });
+
+/* ================= mm12: 137 suppliers (the counter drops the pins) ================= */
+M.cut(F2, { hide: ['#s1'], show: ['#s2'], label: 'mm12' });
+const C12 = [960, 645], RECT12 = { x: 690, y: 425, w: 540, h: 440 };
+const RINGS = [{ n: 31, a: 420, b: 286 }, { n: 46, a: 610, b: 340 }, { n: 60, a: 810, b: 386 }];
+const P = [];
+RINGS.forEach((rg, ri) => {
+  const off = hash(ri + 40) * Math.PI * 2;
+  for (let j = 0; j < rg.n; j++) {
+    const k = ri * 100 + j, th = off + (Math.PI * 2 * (j + 0.4 * (hash(k + 1) - 0.5))) / rg.n, rr = 0.94 + 0.12 * hash(k + 2);
+    let x = C12[0] + rg.a * rr * Math.cos(th), y = C12[1] + rg.b * rr * Math.sin(th);
+    for (let g = 0; g < 6 && x > RECT12.x - 40 && x < RECT12.x + RECT12.w + 40 && y > RECT12.y - 50 && y < RECT12.y + RECT12.h + 40; g++) {
+      x = C12[0] + (x - C12[0]) * 1.12; y = C12[1] + (y - C12[1]) * 1.12;          // never on the print
+    }
+    P.push({ x, y, k });
+  }
+});
+const vals12 = M.count('#n12', { at: F2 + 1, from: 0, to: 137, frames: LAND12 - 1, seed: 4 });
+const valAt = (f) => { const i = f - (F2 + 1); return i <= 0 ? 0 : i >= vals12.length - 1 ? 137 : vals12[i]; };
+const landF = []; for (let f = F2 + 1, i = 0; f <= F2 + LAND12 && i < P.length; f++) { const v = valAt(f); while (i < v && i < P.length) landF[i++] = f; }
+const svg12 = $('#thr12'), NS = 'http://www.w3.org/2000/svg';
+P.forEach((p, i) => {
+  const el = pin('#pins12', p.x, p.y, p.k);
+  M.enter(el, { at: landF[i], frames: 7, ease: 'snapSettle', from: { scale: 2.4, y: -22 } });
+  const [tx, ty] = toRect(p.x, p.y, RECT12, 26);
+  const path = document.createElementNS(NS, 'path');
+  path.setAttribute('d', `M ${p.x.toFixed(1)} ${(p.y - 2).toFixed(1)} L ${tx.toFixed(1)} ${ty.toFixed(1)}`);
+  path.setAttribute('pathLength', '1'); path.setAttribute('stroke-dasharray', '1'); path.style.strokeDashoffset = '1';
+  svg12.appendChild(path);
+  const s = F2 + LAND12 + 5 + Math.round(i * 0.24);
+  M.kf(path, 'strokeDashoffset', [[0, 1], [s, 1], [s + 12, 0, 'softInOut']]);
+});
+M.mark(F2 + 1, 'taps', 'pins ring in (taps)'); M.mark(F2 + LAND12, 'hit', 'impact: 137 lands');
+shake('#sh2', F2 + LAND12, 4);
+M.enter('#sup12', { at: F2 + LAND12 + 1, frames: 11, ease: 'softLand', from: { y: 56 } });
+M.kf('#cam2', 'scale', [[0, 1.24], [F2, 1.24], [F2 + LAND12 + 4, 1.0, 'glide'], [F3, 1.09, 'softInOut']]);   // pull back to show the ring, then lean in with the threads
+M.kf('#cam2', 'y', [[0, -40], [F2, -40], [F2 + LAND12 + 4, 0, 'glide'], [F3, 14, 'softInOut']]);
+M.kf('#cam2', 'rotation', [[0, -0.6], [F2, -0.6], [F3, 0.3, 'cruise']]);
+M.kf('#g12', '--gx', [[0, -120], [F2 + 68, -120], [F2 + 84, 140, 'softInOut']], { fmt: (v) => v + '%' });
+M.kf('#l2', '--kx', [[0, 34], [F2, 34], [F3, 52, 'cruise']], { fmt: (v) => v + '%' });
+
+/* ================= mm13_close: chips made in India have somewhere to go ================= */
+M.cut(F3, { hide: ['#s2'], show: ['#s3'], label: 'mm13_close' });
+M.enter('#pH', { at: F3 - 3, frames: 13, ease: 'snapSettle', from: { scale: 2.4, rotation: 9.5 }, to: { rotation: 2.5 } }); M.mark(F3, 'paper', 'headset print slides in');
+M.enter('#pF', { at: F3 + T13.fab, frames: 13, ease: 'snapSettle', from: { scale: 2.6, rotation: -13, x: -140 }, to: { rotation: -3 } }); M.mark(F3 + T13.fab, 'paper', 'fab print slides in');
+M.words('#mH', { at: F3 + T13.built, mech: 'rise', dist: 22, gaps: 4, frames: 10 });
+M.words('#mF', { at: F3 + T13.made, mech: 'rise', dist: 22, gaps: 4, frames: 10 });
+const NC = 20; let lastIn = 0;
+for (let k = 0; k < NC; k++) {                                    // a stream, two loose lanes; each chip leaves under the fab print and tucks under the headset print
+  const s = F3 + T13.chips0 + Math.round(k * 1.3), lane = k % 2 ? 1 : -1;
+  const y0 = 545 + lane * 70 + (hash(k + 70) - 0.5) * 70, y1 = 540 + lane * 60 + (hash(k + 80) - 0.5) * 70, ym = Math.min(y0, y1) - 36 - hash(k + 90) * 36;
+  const x0 = 500 + hash(k + 30) * 60, x1 = 1190 + hash(k + 31) * 60, r0 = -8 + 16 * hash(k + 60), r1 = -5 + 10 * hash(k + 50);
+  const c = chip('#chips13', 0, 0);
+  M.show(c, s, s + 14);
+  M.kf(c, 'x', [[0, x0], [s, x0], [s + 13, x1, 'softInOut']]);
+  M.kf(c, 'y', [[0, y0], [s, y0], [s + 6, ym, 'glide'], [s + 13, y1, 'gentleIn']]);
+  M.kf(c, 'rotation', [[0, r0], [s, r0], [s + 13, r1, 'softInOut']]);
+  lastIn = s + 13;
+}
+M.mark(F3 + T13.chips0, 'flow', 'chips leave the fab print');
+M.kf('#br13', 'strokeDashoffset', [[0, 1], [F3 + 44, 1], [F3 + 60, 0, 'softInOut']]);
+shake('#sh3', lastIn, 3); M.mark(lastIn, 'hit', 'last chip arrives');
+M.kf('#cam3', 'scale', [[0, 1.16], [F3, 1.16], [F3 + 22, 1.13, 'cruise'], [F3 + 40, 1.0, 'glide'], [END, 1.03, 'cruise']]);
+M.kf('#cam3', 'x', [[0, -574], [F3, -574], [F3 + 22, -559, 'cruise'], [F3 + 40, 0, 'glide']]);
+M.kf('#cam3', 'rotation', [[0, 0.5], [F3, 0.5], [END, -0.2, 'cruise']]);
+M.kf('#g13', '--gx', [[0, -120], [F3 + 58, -120], [F3 + 72, 140, 'softInOut']], { fmt: (v) => v + '%' });
+M.kf('#l3', '--kx', [[0, 66], [F3, 66], [END, 52, 'cruise']], { fmt: (v) => v + '%' });
+
+window.__ready = Motion.loaded().then(() => { if (/selftest/.test(location.search)) Motion.selfTest(M, { samples: 30 }); });
+</script>
+</body>
+</html>

@@ -1,0 +1,244 @@
+{
+ "url": "https://www.cnn.com/2026/06/25/tech/apple-hikes-the-prices-of-macbooks-and-ipads-because-of-memory-chip-shortage",
+ "final_url": "http://web.archive.org/web/20260705204251if_/https://www.cnn.com/2026/06/25/tech/apple-hikes-the-prices-of-macbooks-and-ipads-because-of-memory-chip-shortage",
+ "boxes": [
+  {
+   "phrase": "Apple is hiking the prices of MacBooks and iPads due to the memory chip shortage",
+   "x": 48,
+   "y": 201,
+   "w": 1192,
+   "h": 78
+  },
+  {
+   "phrase": "Apple is hiking the prices of MacBooks and iPads due to the memory chip shortage",
+   "x": 48,
+   "y": 268,
+   "w": 1089,
+   "h": 78
+  }
+ ],
+ "quotes": [
+  {
+   "phrase": "Apple is hiking the prices of MacBooks and iPads due to the memory chip shortage",
+   "exact": "Apple is hiking the prices of MacBooks and iPads due to the memory chip shortage",
+   "sentence": "Here\u2019s what you need to know Business Tech 2 min read Apple is hiking the prices of MacBooks and iPads due to the memory chip shortage By Jordan Valinsky A number of Apple products, including the MacBook Neo, got price increases Thursday."
+  }
+ ],
+ "taken": "2026-11-06 13:03",
+ "source": {
+  "site": "CNN",
+  "title": "Apple hikes the prices of MacBooks and iPads because of memory chip shortage | CNN Business",
+  "published": "2026-06-25T13:44:46.167Z",
+  "author": "Jordan Valinsky"
+ },
+ "lines": [
+  {
+   "x": 48,
+   "y": 12,
+   "w": 59,
+   "h": 18,
+   "size": 13,
+   "weight": "700"
+  },
+  {
+   "x": 48,
+   "y": 40,
+   "w": 34,
+   "h": 19,
+   "size": 14,
+   "weight": "500"
+  },
+  {
+   "x": 48,
+   "y": 68,
+   "w": 57,
+   "h": 19,
+   "size": 14,
+   "weight": "500"
+  },
+  {
+   "x": 48,
+   "y": 96,
+   "w": 57,
+   "h": 19,
+   "size": 14,
+   "weight": "500"
+  },
+  {
+   "x": 505,
+   "y": 12,
+   "w": 134,
+   "h": 18,
+   "size": 13,
+   "weight": "700"
+  },
+  {
+   "x": 633,
+   "y": 66,
+   "w": 25,
+   "h": 18,
+   "size": 13,
+   "weight": "700"
+  },
+  {
+   "x": 657,
+   "y": 66,
+   "w": 147,
+   "h": 18,
+   "size": 13,
+   "weight": "400"
+  },
+  {
+   "x": 841,
+   "y": 12,
+   "w": 140,
+   "h": 18,
+   "size": 13,
+   "weight": "700"
+  },
+  {
+   "x": 841,
+   "y": 38,
+   "w": 355,
+   "h": 19,
+   "size": 14,
+   "weight": "400"
+  },
+  {
+   "x": 841,
+   "y": 68,
+   "w": 791,
+   "h": 19,
+   "size": 14,
+   "weight": "400"
+  },
+  {
+   "x": 841,
+   "y": 68,
+   "w": 526,
+   "h": 19,
+   "size": 14,
+   "weight": "400"
+  },
+  {
+   "x": 841,
+   "y": 98,
+   "w": 392,
+   "h": 19,
+   "size": 14,
+   "weight": "400"
+  },
+  {
+   "x": 48,
+   "y": 173,
+   "w": 66,
+   "h": 16,
+   "size": 12,
+   "weight": "500"
+  },
+  {
+   "x": 138,
+   "y": 173,
+   "w": 35,
+   "h": 16,
+   "size": 12,
+   "weight": "500"
+  },
+  {
+   "x": 187,
+   "y": 173,
+   "w": 79,
+   "h": 16,
+   "size": 12,
+   "weight": "500"
+  },
+  {
+   "x": 48,
+   "y": 201,
+   "w": 1192,
+   "h": 78,
+   "size": 55.8,
+   "weight": "700"
+  },
+  {
+   "x": 48,
+   "y": 269,
+   "w": 1089,
+   "h": 78,
+   "size": 55.8,
+   "weight": "700"
+  },
+  {
+   "x": 48,
+   "y": 411,
+   "w": 16,
+   "h": 19,
+   "size": 14,
+   "weight": "400"
+  },
+  {
+   "x": 110,
+   "y": 411,
+   "w": 105,
+   "h": 19,
+   "size": 14,
+   "weight": "500"
+  },
+  {
+   "x": 390,
+   "y": 931,
+   "w": 580,
+   "h": 19,
+   "size": 14,
+   "weight": "400"
+  },
+  {
+   "x": 979,
+   "y": 931,
+   "w": 39,
+   "h": 19,
+   "size": 14,
+   "weight": "400"
+  },
+  {
+   "x": 390,
+   "y": 951,
+   "w": 199,
+   "h": 19,
+   "size": 14,
+   "weight": "400"
+  },
+  {
+   "x": 417,
+   "y": 1001,
+   "w": 43,
+   "h": 19,
+   "size": 14,
+   "weight": "500"
+  },
+  {
+   "x": 390,
+   "y": 1055,
+   "w": 84,
+   "h": 26,
+   "size": 18,
+   "weight": "700"
+  },
+  {
+   "x": 474,
+   "y": 1055,
+   "w": 28,
+   "h": 26,
+   "size": 18,
+   "weight": "700"
+  },
+  {
+   "x": 502,
+   "y": 1055,
+   "w": 521,
+   "h": 24,
+   "size": 18,
+   "weight": "400"
+  }
+ ]
+}

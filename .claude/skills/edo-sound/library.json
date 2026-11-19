@@ -1,0 +1,156 @@
+{
+ "sfx": {
+  "drop": {
+   "file": "<shared media drive>/stock-library/artlist/sfx/Epic Stock Media - Epic Movie Trailer - Thud Bass Drop.wav",
+   "kinoId": "75f107c5-8ce9-48db-9d84-2885712b170f",
+   "peak": 1,
+   "dur": 68,
+   "credit": "Epic Stock Media - Epic Movie Trailer - Thud Bass Drop (Artlist)"
+  },
+  "thud": {
+   "file": "<shared media drive>/stock-library/artlist/sfx/Alberto Sueri - Sonic Transitions - Punchy Thud.wav",
+   "kinoId": "061c9a0c-515e-429c-ba75-f0adbdc4072f",
+   "peak": 4,
+   "dur": 86,
+   "credit": "Alberto Sueri - Sonic Transitions - Punchy Thud (Artlist)"
+  },
+  "hollow": {
+   "file": "<shared media drive>/stock-library/artlist/sfx/Enzalla - Kinetic Action - Hollow Impact.wav",
+   "kinoId": "6531eb66-cdcd-4128-a175-697d05811ff5",
+   "peak": 5,
+   "dur": 123,
+   "credit": "Enzalla - Kinetic Action - Hollow Impact (Artlist)"
+  },
+  "boom": {
+   "file": "<shared media drive>/stock-library/artlist/sfx/344 Audio - Intense Trailer Elements - Deep Cinematic Impact Boom Flutter Reverb.wav",
+   "kinoId": "500495ea-02c6-4375-9d21-41a6235e2b67",
+   "peak": 1,
+   "dur": 145,
+   "credit": "344 Audio - Intense Trailer Elements - Deep Cinematic Impact Boom Flutter Reverb (Artlist)"
+  },
+  "whoosh": {
+   "file": "<shared media drive>/stock-library/artlist/sfx/Artlist Studios - Balanced Transitions - Air Slice Whoosh.wav",
+   "kinoId": "f88c246e-7d39-41bb-80a7-c262f07fe0a7",
+   "peak": 12,
+   "dur": 69,
+   "credit": "Artlist Studios - Balanced Transitions - Air Slice Whoosh (Artlist)"
+  },
+  "whoosh_thin": {
+   "file": "<shared media drive>/stock-library/artlist/sfx/Airborne Sound - Eclectic Transitions - Thin Whoosh Snappy.wav",
+   "kinoId": null,
+   "peak": 2,
+   "dur": 7,
+   "credit": "Airborne Sound - Eclectic Transitions - Thin Whoosh Snappy (Artlist)"
+  },
+  "whoosh_reverse": {
+   "file": "<shared media drive>/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav",
+   "kinoId": null,
+   "peak": 23,
+   "dur": 27,
+   "credit": "Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition (Artlist)"
+  },
+  "whoosh_fast": {
+   "file": "<shared media drive>/stock-library/artlist/sfx/Ni Sound - Momentous Transitions - Fast Motion Whoosh.wav",
+   "kinoId": null,
+   "peak": 18,
+   "dur": 103,
+   "credit": "Ni Sound - Momentous Transitions - Fast Motion Whoosh (Artlist)"
+  },
+  "depth_hit": {
+   "file": "<shared media drive>/stock-library/artlist/sfx/Sound Response - Trailer Impacts - From the Depth Hit.wav",
+   "kinoId": null,
+   "peak": 1,
+   "dur": 245,
+   "credit": "Sound Response - Trailer Impacts - From the Depth Hit (Artlist)"
+  },
+  "metal_title": {
+   "file": "<shared media drive>/stock-library/artlist/sfx/BOOM Library - Transitions - Impact Metallic Thundering Title.wav",
+   "kinoId": null,
+   "peak": 5,
+   "dur": 95,
+   "credit": "BOOM Library - Transitions - Impact Metallic Thundering Title (Artlist)"
+  },
+  "click": {
+   "file": "<shared media drive>/stock-library/artlist/sfx/Artlist Studios - Youtubers Kit Vol 1 - Computer Mouse Single Strong Click.wav",
+   "kinoId": null,
+   "peak": 1,
+   "dur": 12,
+   "credit": "Artlist Studios - Youtubers Kit Vol 1 - Computer Mouse Single Strong Click (Artlist)"
+  },
+  "shutter": {
+   "file": "<shared media drive>/stock-library/artlist/sfx/Rick Allen - Electric Fuss - Camera Shutter Click.wav",
+   "kinoId": null,
+   "peak": 1,
+   "dur": 12,
+   "credit": "Rick Allen - Electric Fuss - Camera Shutter Click (Artlist)"
+  },
+  "printer": {
+   "file": "<shared media drive>/stock-library/artlist/sfx/Barney Oram - Mechanisms - Receipt Printer Printing.wav",
+   "kinoId": null,
+   "peak": 1,
+   "dur": 269,
+   "credit": "Barney Oram - Mechanisms - Receipt Printer Printing (Artlist)"
+  },
+  "coin": {
+   "file": "<shared media drive>/stock-library/artlist/sfx/Martin Scaglia - Coin Falling into Cash Register.wav",
+   "kinoId": null,
+   "peak": 3,
+   "dur": 53,
+   "credit": "Martin Scaglia - Coin Falling into Cash Register (Artlist)"
+  },
+  "glitch": {
+   "file": "<shared media drive>/stock-library/artlist/sfx/Unrealsfx - Sci Tech Transitions - Low End Digital Glitch.wav",
+   "kinoId": null,
+   "peak": 3,
+   "dur": 71,
+   "credit": "Unrealsfx - Sci Tech Transitions - Low End Digital Glitch (Artlist)"
+  }
+ },
+ "music": {
+  "Gal Lev - Left Behind": {
+   "file": "<shared media drive>/stock-library/artlist/music/Gal Lev - Left Behind.mp3",
+   "kinoId": null,
+   "seconds": 161.0,
+   "lufs": -15.5,
+   "build": 107.0,
+   "build_lufs": -10.1,
+   "credit": "Gal Lev - Left Behind (Artlist)"
+  },
+  "Rick Abbott - Fog Choke": {
+   "file": "<shared media drive>/stock-library/artlist/music/Rick Abbott - Fog Choke.wav",
+   "kinoId": null,
+   "seconds": 168.7,
+   "lufs": -14.6,
+   "build": 127.0,
+   "build_lufs": -8.2,
+   "credit": "Rick Abbott - Fog Choke (Artlist)"
+  },
+  "Semo - Countdown": {
+   "file": "<shared media drive>/stock-library/artlist/music/Semo - Countdown.wav",
+   "kinoId": null,
+   "seconds": 156.6,
+   "lufs": -13.6,
+   "build": 122.0,
+   "build_lufs": -8.2,
+   "credit": "Semo - Countdown (Artlist)"
+  },
+  "Theatre of Delays - Pulse": {
+   "file": "<shared media drive>/stock-library/artlist/music/Theatre of Delays - Pulse.wav",
+   "kinoId": null,
+   "seconds": 297.3,
+   "lufs": -11.6,
+   "build": 153.0,
+   "build_lufs": -8.6,
+   "credit": "Theatre of Delays - Pulse (Artlist)"
+  },
+  "darkdimensions": {
+   "file": "%USERPROFILE%/Videos/Kino/feifei-amd/music/darkdimensions.wav",
+   "kinoId": "c1be0154-03a9-45c4-8b93-bf010403b0b1",
+   "seconds": 112.5,
+   "lufs": -13.9,
+   "build": 67.0,
+   "build_lufs": -11.8,
+   "credit": "darkdimensions (Artlist)"
+  }
+ }
+}

@@ -1,0 +1,60 @@
+[    0.56-    5.64] It's been another week where the debate over artificial intelligence and its potential
+[    6.26-    8.28] excesses has been front and center.
+[    8.96-   14.20] Jolyne Kent yesterday sat down with Dario Amadei, co-founder of Anthropic.
+[   14.96-   16.52] Here's some of their conversation.
+[   16.88-   22.84] I won't lie to you. There are real dangers and and I think for too long the industry
+[   22.84-   25.28] lied to people about
+[   25.28-   31.50] The fact that this technology had risks and the biggest risk could be the end of humanity
+[   31.72-   37.54] Former anthropic researcher Jacob Cox and warned on social media this past Tuesday
+[   37.54-   42.26] Saying anthropic and open AI are gambling with our lives
+[   42.26-   49.38] It doesn't look that different from say Terminator or from science fiction films. It will be smart enough to to kill us
+[   49.38-   55.68] In response CEO Dario Amadei spoke with us at anthropic headquarters in San Francisco
+[   55.68-   62.48] I don't think I fully just appreciated what it would actually be like when the progress was as fast as it was
+[   62.48-   66.40] So we're we're an exponential curve looks a little like this. Where are we on the curve?
+[   66.56-   69.54] We're kind of we're kind of on the bend where it's starting to get steeper
+[   69.54-   74.56] So is that a five alarm fire to you? What it's what it what it means
+[   74.56-   77.82] It doesn't mean we need to panic today
+[   77.82-   84.40] It doesn't mean we need to shut it all down what I would say. It's a warning sign
+[   84.40-   87.28] It's a warning sign that we need to slow down
+[   87.28-   94.28] In an essay Saturday Amadei wrote that the entire tech industry must work together to slow the pace of AI
+[   94.28-   95.06] capabilities
+[   95.58-   99.88] Does that then mean that anthropic is going to stop releasing more advanced models?
+[  100.42-  105.20] It doesn't mean that what it means is that we need to make sure
+[  105.20-  109.64] That every generation of models that we release is
+[  110.60-  117.30] Properly tested to attempt that Amadei says anthropic will now give independent evaluators
+[  117.30-  123.82] Permanent employee like access to their models whenever anyone builds an AI model
+[  123.82-  129.50] There's a third-party evaluator who can verify whether that company is
+[  129.50-  133.88] Following the safety practices that they're committed to it's like a food inspector
+[  133.88-  141.08] But AI experts say this is hardly enough and Amadei agrees claiming he supports federal regulation
+[  141.08-  146.54] So far proposed legislation ranges from an outright ban on super intelligence
+[  146.78-  151.28] To a mandatory kill switch that could shut down risky AI
+[  151.68-  157.54] The AI kill switch could be a good idea, but I don't I don't think banning it
+[  157.54-  159.84] Completely banning it is the right approach
+[  159.84-  166.42] One the idea that we would never get the incredible benefits would never get the medical cures
+[  166.42-  168.54] That doesn't sit right with me
+[  168.54-  173.22] Second this technology will be built in other countries including
+[  173.22-  176.74] Authoritarian countries we are in this race with China
+[  176.74-  183.44] Do you actually think slowing down is a good idea when China will not this is the toughest dilemma. This is the toughest
+[  184.00-  185.40] Aspect of our situation
+[  185.40-  191.56] Amadei looks to the nuclear arms agreements with the former Soviet Union as a potential model
+[  191.56-  193.32] precautions even his
+[  193.32-  200.64] Expectations are low the more long-term thing would be working together to put a speed limit on
+[  201.16-  203.78] the rate of AI progress
+[  203.78-  207.98] I think that's going to be very difficult because the
+[  207.98-  212.32] Incentives to pull ahead and the military advantage that you get from that are
+[  212.32-  215.96] So large and honestly, I don't know if it's possible
+[  215.96-  222.16] But we should we should try it seems like the fate of humanity is at risk
+[  222.16-  226.42] How much personal responsibility do you feel about where we are going?
+[  226.76-  232.52] So, you know my look my view here is it has always been very strange
+[  232.52-  238.76] That this technology is being built by by a private company people ask me that question all the time
+[  238.76-  244.28] Why isn't this being built by government and the strangest thing about it is I agree with them. I'm uncomfortable
+[  244.28-  250.32] Would you be willing to give up the technology to the government to the right combination of governments?
+[  250.84-  256.48] So the worry I am willing to hand over this company. I am concerned that one single
+[  257.30-  264.86] Government could abuse this technology just as easily as a single company could but I think a combination of
+[  265.82-  267.72] democratically elected governments
+[  267.72-  273.56] I don't know about handing over but some kind of oversight some kind of joint
+[  274.12-  274.62] governance
+[  275.16-  281.14] The question is no longer whether AI will become powerful enough to require constraint
+[  281.14-  286.30] But who in power will take action if we build in the right way?
+[  286.72-  291.12] I think the probability of something bad happening is very low if we build in the wrong way
+[  291.12-  293.64] The probability of something bad happening is very high

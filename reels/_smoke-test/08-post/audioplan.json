@@ -1,0 +1,85 @@
+{
+ "mode": "investigation",
+ "style": "drop",
+ "end": 360,
+ "music": {
+  "name": "darkdimensions",
+  "file": "C:/Users/Asus/Videos/Kino/feifei-amd/music/darkdimensions.wav",
+  "kinoId": "c1be0154-03a9-45c4-8b93-bf010403b0b1",
+  "segs": [
+   {
+    "name": "Music \u2013 darkdimensions",
+    "from": 0,
+    "to": 360,
+    "trim": 0,
+    "fadeOut": 8
+   }
+  ],
+  "gap": [
+   [
+    0,
+    4.0
+   ],
+   [
+    214,
+    4.0
+   ],
+   [
+    234,
+    6.0
+   ],
+   [
+    268,
+    5.5
+   ],
+   [
+    358,
+    5.5
+   ],
+   [
+    360,
+    1.5
+   ],
+   [
+    360,
+    1.5
+   ]
+  ],
+  "credit": "darkdimensions (Artlist)"
+ },
+ "hits": [
+  {
+   "at": 1,
+   "role": "drop",
+   "db": -14,
+   "label": "hook",
+   "kind": "hook",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Epic Stock Media - Epic Movie Trailer - Thud Bass Drop.wav",
+   "kinoId": "75f107c5-8ce9-48db-9d84-2885712b170f",
+   "peak": 1,
+   "dur": 68
+  },
+  {
+   "at": 146,
+   "role": "whoosh_reverse",
+   "db": -20,
+   "label": "lift-out page falls (S013)",
+   "kind": "liftout",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav",
+   "kinoId": null,
+   "peak": 23,
+   "dur": 27
+  },
+  {
+   "at": 331,
+   "role": "thud",
+   "db": -13,
+   "label": "$14810 lands",
+   "kind": "money",
+   "file": "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Alberto Sueri - Sonic Transitions - Punchy Thud.wav",
+   "kinoId": "061c9a0c-515e-429c-ba75-f0adbdc4072f",
+   "peak": 4,
+   "dur": 86
+  }
+ ]
+}

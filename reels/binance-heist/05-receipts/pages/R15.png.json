@@ -1,0 +1,131 @@
+{
+ "url": "https://www.fbi.gov/wanted/cyber/park-jin-hyok/download.pdf",
+ "final_url": "https://www.fbi.gov/wanted/cyber/park-jin-hyok/download.pdf",
+ "page": 1,
+ "boxes": [
+  {
+   "phrase": "PARK JIN HYOK",
+   "x": 374,
+   "y": 265,
+   "w": 691,
+   "h": 98
+  }
+ ],
+ "quotes": [
+  {
+   "phrase": "PARK JIN HYOK",
+   "exact": "PARK JIN HYOK",
+   "sentence": null
+  }
+ ],
+ "taken": "2026-11-06 15:09",
+ "source": {
+  "site": "FBI Most Wanted (Cyber)",
+  "title": "WANTED BY THE FBI: PARK JIN HYOK",
+  "published": "",
+  "author": "Federal Bureau of Investigation",
+  "page_url": "https://www.fbi.gov/wanted/cyber/park-jin-hyok"
+ },
+ "lines": [
+  {
+   "x": 374,
+   "y": 265,
+   "w": 716,
+   "h": 98,
+   "size": 88.24,
+   "weight": "700"
+  },
+  {
+   "x": 52,
+   "y": 381,
+   "w": 1343,
+   "h": 32,
+   "size": 28.24,
+   "weight": "700"
+  },
+  {
+   "x": 580,
+   "y": 413,
+   "w": 288,
+   "h": 32,
+   "size": 28.24,
+   "weight": "700"
+  },
+  {
+   "x": 624,
+   "y": 899,
+   "w": 201,
+   "h": 32,
+   "size": 28.24,
+   "weight": "700"
+  },
+  {
+   "x": 23,
+   "y": 944,
+   "w": 462,
+   "h": 22,
+   "size": 19.41,
+   "weight": "700"
+  },
+  {
+   "x": 23,
+   "y": 979,
+   "w": 606,
+   "h": 22,
+   "size": 19.41,
+   "weight": "700"
+  },
+  {
+   "x": 739,
+   "y": 979,
+   "w": 106,
+   "h": 22,
+   "size": 19.41,
+   "weight": "700"
+  },
+  {
+   "x": 23,
+   "y": 1013,
+   "w": 121,
+   "h": 22,
+   "size": 19.41,
+   "weight": "700"
+  },
+  {
+   "x": 739,
+   "y": 1013,
+   "w": 97,
+   "h": 22,
+   "size": 19.41,
+   "weight": "700"
+  },
+  {
+   "x": 23,
+   "y": 1048,
+   "w": 116,
+   "h": 22,
+   "size": 19.41,
+   "weight": "700"
+  },
+  {
+   "x": 739,
+   "y": 1048,
+   "w": 428,
+   "h": 22,
+   "size": 19.41,
+   "weight": "700"
+  }
+ ],
+ "how": "PDF page 1 rendered with PyMuPDF at 2.353x, centred on viewer grey; boxes from the PDF text layer",
+ "receipt": {
+  "id": "R15",
+  "script_lines": [
+   18,
+   20
+  ],
+  "fact": "F5 (illustrative)",
+  "mode": "light",
+  "look": "still"
+ },
+ "note": "FBI wanted poster (public domain, US government). Park Jin Hyok is charged for Lazarus cases (Sony 2014, WannaCry, Bangladesh Bank), NOT the Binance heist: never caption him as the Binance thief."
+}

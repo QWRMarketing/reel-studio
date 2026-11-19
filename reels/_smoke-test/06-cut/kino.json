@@ -1,0 +1,43 @@
+{
+ "projectId": "Z5TGonhMIs",
+ "mountDir": "C:/Users/Asus/Documents/KinoProjects/Z5TGonhMIs",
+ "media": {
+  "approved/hearing.jpg": {
+   "id": "1d2537e2-0d70-4c27-998d-b9c1488a1b0f",
+   "w": 1440,
+   "h": 1080
+  },
+  "approved/solo.jpg": {
+   "id": "620eac0d-61bd-46f9-bab2-9ef76cabe889",
+   "w": 1440,
+   "h": 1080
+  },
+  "approved/clip.mp4": {
+   "id": "e652a49d-0820-4c58-9c4e-74b1f950d08a",
+   "w": 1280,
+   "h": 720
+  },
+  "approved/R1.png": {
+   "id": "a3a85d4b-9778-46a1-a383-97b043dbfa69",
+   "w": 1440,
+   "h": 1080
+  },
+  "approved/atl.png": {
+   "id": "0574d00c-24c2-4381-90d2-5867631df979",
+   "w": 1440,
+   "h": 1080
+  },
+  "approved/atl2.png": {
+   "id": "2b175f9d-515a-46fc-be3c-dbeaf14b975b",
+   "w": 1440,
+   "h": 1080
+  },
+  "C:/Users/Asus/docu-reel/stock-library/artlist/sfx/Mechanical Wave - Cinematic Feel - Short Reverse Whoosh Transition.wav": {
+   "id": "d9caabb2-c102-4e95-b014-c650beb3319a",
+   "w": null,
+   "h": null
+  }
+ },
+ "voMediaId": "d0881d19-bd93-4001-a854-661306b28224",
+ "voFrames": 360
+}

@@ -1,0 +1,450 @@
+[
+ {
+  "shot": "S001",
+  "start": 0,
+  "dur": 0.867,
+  "media": "9a817d6d-024b-45b4-ba29-5502cd4aac60",
+  "sourceStart": 0.5,
+  "kind": "literal"
+ },
+ {
+  "shot": "S002",
+  "start": 0.867,
+  "dur": 3.567,
+  "media": null,
+  "sourceStart": 0,
+  "kind": "gfx",
+  "look": "gfx:BinanceDrain"
+ },
+ {
+  "shot": "S003",
+  "start": 4.433,
+  "dur": 1.767,
+  "media": "65568fe2-1d4e-440b-9533-427e569f5a28",
+  "sourceStart": 0,
+  "kind": "receipt",
+  "look": "liftout"
+ },
+ {
+  "shot": "S004",
+  "start": 6.2,
+  "dur": 0.6,
+  "media": "b6176e87-e096-461e-8e6b-c0e1b1e121c6",
+  "sourceStart": 0,
+  "kind": "literal"
+ },
+ {
+  "shot": "S005",
+  "start": 6.8,
+  "dur": 0.267,
+  "media": "d854fd2e-5eb2-4066-8fe7-48e481a75c7a",
+  "sourceStart": 5,
+  "kind": "literal"
+ },
+ {
+  "shot": "S006",
+  "start": 7.067,
+  "dur": 1.2,
+  "media": "029de86f-61e7-4e9e-9b80-7acef5c69cff",
+  "sourceStart": 0,
+  "kind": "receipt",
+  "look": "liftout"
+ },
+ {
+  "shot": "S007",
+  "start": 8.267,
+  "dur": 1.767,
+  "media": "d2e9d470-2c88-478a-9b93-6b7115d5a8e7",
+  "sourceStart": 0,
+  "kind": "ui"
+ },
+ {
+  "shot": "S008",
+  "start": 10.033,
+  "dur": 0.5,
+  "media": "fd2233fb-d7d3-426f-96c7-236830313262",
+  "sourceStart": 13,
+  "kind": "literal"
+ },
+ {
+  "shot": "S009",
+  "start": 10.533,
+  "dur": 0.933,
+  "media": "4eb20fba-5c9a-4327-b4d2-d001411124da",
+  "sourceStart": 6,
+  "kind": "literal"
+ },
+ {
+  "shot": "S010",
+  "start": 11.467,
+  "dur": 4.9,
+  "media": null,
+  "sourceStart": 0.2,
+  "kind": "gfx"
+ },
+ {
+  "shot": "S011",
+  "start": 16.367,
+  "dur": 2.367,
+  "media": "d2e9d470-2c88-478a-9b93-6b7115d5a8e7",
+  "sourceStart": 0,
+  "kind": "receipt",
+  "look": "liftout"
+ },
+ {
+  "shot": "S012",
+  "start": 18.733,
+  "dur": 1.433,
+  "media": null,
+  "sourceStart": 2.56,
+  "kind": "gfx"
+ },
+ {
+  "shot": "S013",
+  "start": 20.167,
+  "dur": 0.8,
+  "media": "b84f30ca-9325-4b97-9ee6-705656f6e416",
+  "sourceStart": 0,
+  "kind": "receipt",
+  "look": "liftout"
+ },
+ {
+  "shot": "S014",
+  "start": 20.967,
+  "dur": 4.2,
+  "media": null,
+  "sourceStart": 0.98,
+  "kind": "gfx"
+ },
+ {
+  "shot": "S015",
+  "start": 25.167,
+  "dur": 1.5,
+  "media": "f4173931-392e-48bd-b305-8f49f4177e1e",
+  "sourceStart": 0,
+  "kind": "ui"
+ },
+ {
+  "shot": "S016",
+  "start": 26.667,
+  "dur": 2.6,
+  "media": "ff60b15a-5544-4f51-be23-242424731f40",
+  "sourceStart": 0,
+  "kind": "receipt",
+  "look": "liftout"
+ },
+ {
+  "shot": "S017",
+  "start": 29.267,
+  "dur": 1.7,
+  "media": null,
+  "sourceStart": 2.8,
+  "kind": "gfx"
+ },
+ {
+  "shot": "S018",
+  "start": 30.967,
+  "dur": 3.7,
+  "media": null,
+  "sourceStart": 0.2,
+  "kind": "gfx"
+ },
+ {
+  "shot": "S019",
+  "start": 34.667,
+  "dur": 3.933,
+  "media": null,
+  "sourceStart": 0.2,
+  "kind": "gfx"
+ },
+ {
+  "shot": "S020",
+  "start": 38.6,
+  "dur": 1.4,
+  "media": "d4df2fb7-2b9a-4ec9-a03b-ac8aa9a33a08",
+  "sourceStart": 98.5,
+  "kind": "ui"
+ },
+ {
+  "shot": "S021",
+  "start": 40,
+  "dur": 1.667,
+  "media": "65568fe2-1d4e-440b-9533-427e569f5a28",
+  "sourceStart": 0,
+  "kind": "receipt",
+  "look": "liftout"
+ },
+ {
+  "shot": "S022",
+  "start": 41.667,
+  "dur": 1.767,
+  "media": "fd2233fb-d7d3-426f-96c7-236830313262",
+  "sourceStart": 13.8,
+  "kind": "ui"
+ },
+ {
+  "shot": "S023",
+  "start": 43.433,
+  "dur": 1.067,
+  "media": null,
+  "sourceStart": 1.99,
+  "kind": "gfx"
+ },
+ {
+  "shot": "S024",
+  "start": 44.5,
+  "dur": 0.7,
+  "media": "3859d4ea-22b9-4a50-b3ea-489d1528b2b3",
+  "sourceStart": 0.5,
+  "kind": "literal"
+ },
+ {
+  "shot": "S025",
+  "start": 45.2,
+  "dur": 1.6,
+  "media": "39e549a6-f90b-4a39-9adb-02cc200ba2c9",
+  "sourceStart": 0,
+  "kind": "receipt",
+  "look": "liftout"
+ },
+ {
+  "shot": "S026",
+  "start": 46.8,
+  "dur": 0.933,
+  "media": null,
+  "sourceStart": 0,
+  "kind": "gfx",
+  "look": "gfx:NightMap"
+ },
+ {
+  "shot": "S027",
+  "start": 47.733,
+  "dur": 1.6,
+  "media": "fd19e383-74fe-4d91-8b4e-ce5a2ac9bb57",
+  "sourceStart": 0,
+  "kind": "receipt",
+  "look": "liftout"
+ },
+ {
+  "shot": "S028",
+  "start": 49.333,
+  "dur": 0.6,
+  "media": "c6820980-8236-4811-a94b-97e90b26ec5e",
+  "sourceStart": 8,
+  "kind": "archival"
+ },
+ {
+  "shot": "S029",
+  "start": 49.933,
+  "dur": 0.4,
+  "media": "d9be1df6-bec1-44a2-9008-a93b741eb94f",
+  "sourceStart": 2.5,
+  "kind": "archival"
+ },
+ {
+  "shot": "S030",
+  "start": 50.333,
+  "dur": 0.6,
+  "media": "add64940-8d47-48b2-8774-e3ad71fe915f",
+  "sourceStart": 181,
+  "kind": "archival"
+ },
+ {
+  "shot": "S031",
+  "start": 50.933,
+  "dur": 1.167,
+  "media": "fc5409a8-e83e-4af1-9e2a-298dd82c73ae",
+  "sourceStart": 0,
+  "kind": "receipt",
+  "look": "liftout"
+ },
+ {
+  "shot": "S032",
+  "start": 52.1,
+  "dur": 0.867,
+  "media": "add64940-8d47-48b2-8774-e3ad71fe915f",
+  "sourceStart": 141.8,
+  "kind": "archival"
+ },
+ {
+  "shot": "S033",
+  "start": 52.967,
+  "dur": 0.567,
+  "media": "add64940-8d47-48b2-8774-e3ad71fe915f",
+  "sourceStart": 30.5,
+  "kind": "archival"
+ },
+ {
+  "shot": "S034",
+  "start": 53.533,
+  "dur": 1.533,
+  "media": null,
+  "sourceStart": 0,
+  "kind": "slate"
+ },
+ {
+  "shot": "S035",
+  "start": 55.067,
+  "dur": 0.867,
+  "media": "1d412c7a-d62f-410b-af52-1f3c1b75e6c5",
+  "sourceStart": 0,
+  "kind": "ui"
+ },
+ {
+  "shot": "S036",
+  "start": 55.933,
+  "dur": 1.367,
+  "media": "ce93362c-d0be-4a7e-be38-6a7307c33bc1",
+  "sourceStart": 0,
+  "kind": "ui"
+ },
+ {
+  "shot": "S037",
+  "start": 57.3,
+  "dur": 4.3,
+  "media": null,
+  "sourceStart": 0.2,
+  "kind": "gfx"
+ },
+ {
+  "shot": "S038",
+  "start": 61.6,
+  "dur": 0.833,
+  "media": "f020a6ae-05fa-4b87-87a5-15a54d80da38",
+  "sourceStart": 2,
+  "kind": "literal"
+ },
+ {
+  "shot": "S039",
+  "start": 62.433,
+  "dur": 3.5,
+  "media": null,
+  "sourceStart": 5.34,
+  "kind": "gfx"
+ },
+ {
+  "shot": "S040",
+  "start": 65.933,
+  "dur": 1.8,
+  "media": "4ba4b12e-8428-454c-b864-6ed0290b1928",
+  "sourceStart": 3.6,
+  "kind": "literal"
+ },
+ {
+  "shot": "S041",
+  "start": 67.733,
+  "dur": 2.467,
+  "media": "27df703f-200e-49ea-a46c-7f981c1a589c",
+  "sourceStart": 0,
+  "kind": "receipt",
+  "look": "liftout"
+ },
+ {
+  "shot": "S042",
+  "start": 70.2,
+  "dur": 1.7,
+  "media": null,
+  "sourceStart": 4.48,
+  "kind": "gfx"
+ },
+ {
+  "shot": "S043",
+  "start": 71.9,
+  "dur": 2.367,
+  "media": "ca1af031-9b02-4f36-a807-a8979ad84c20",
+  "sourceStart": 0,
+  "kind": "literal"
+ },
+ {
+  "shot": "S044",
+  "start": 74.267,
+  "dur": 3.767,
+  "media": "1373322c-a1f2-41ff-b896-8a838c4fa59e",
+  "sourceStart": 0,
+  "kind": "receipt",
+  "look": "liftout"
+ },
+ {
+  "shot": "S045",
+  "start": 78.033,
+  "dur": 2.133,
+  "media": "3d9c0234-72a1-4e3d-b450-772bbd933747",
+  "sourceStart": 0,
+  "kind": "receipt",
+  "look": "liftout"
+ },
+ {
+  "shot": "S046",
+  "start": 80.167,
+  "dur": 1.733,
+  "media": "ff446367-61e4-427a-8226-455a127364ce",
+  "sourceStart": 0,
+  "kind": "literal"
+ },
+ {
+  "shot": "S047",
+  "start": 81.9,
+  "dur": 3.333,
+  "media": null,
+  "sourceStart": 0.2,
+  "kind": "gfx"
+ },
+ {
+  "shot": "S048",
+  "start": 85.233,
+  "dur": 1.2,
+  "media": "c10661b2-9e25-4483-ab0d-78ed5ebb34af",
+  "sourceStart": 0,
+  "kind": "archival"
+ },
+ {
+  "shot": "S049",
+  "start": 86.433,
+  "dur": 0.8,
+  "media": "5be3dff0-86e5-4b4a-b8c1-a8f4e3a75360",
+  "sourceStart": 0,
+  "kind": "ui"
+ },
+ {
+  "shot": "S050",
+  "start": 87.233,
+  "dur": 2.1,
+  "media": null,
+  "sourceStart": 2.22,
+  "kind": "gfx"
+ },
+ {
+  "shot": "S051",
+  "start": 89.333,
+  "dur": 0.767,
+  "media": "8df2bdcb-5078-41ee-a95d-f82b85551964",
+  "sourceStart": 0,
+  "kind": "receipt",
+  "look": "liftout"
+ },
+ {
+  "shot": "S052",
+  "start": 90.1,
+  "dur": 4.067,
+  "media": null,
+  "sourceStart": 0.2,
+  "kind": "gfx"
+ },
+ {
+  "shot": "S053",
+  "start": 94.167,
+  "dur": 2.067,
+  "media": "9a817d6d-024b-45b4-ba29-5502cd4aac60",
+  "sourceStart": 0.72,
+  "kind": "literal"
+ },
+ {
+  "shot": "S054",
+  "start": 96.233,
+  "dur": 1.167,
+  "media": null,
+  "sourceStart": 0,
+  "kind": "gfx",
+  "look": "gfx:BinanceDrain"
+ }
+]

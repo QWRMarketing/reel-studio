@@ -1,0 +1,2021 @@
+{
+ "version": 1,
+ "mediaId": "VO_MEDIA_ID",
+ "ownerId": "/captions/VO_MEDIA_ID.json",
+ "segments": [
+  {
+   "id": "s00-your-next-phone-costs-more-because-of-th",
+   "from": 2,
+   "durationInFrames": 17,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "Your",
+     "from": 1,
+     "durationInFrames": 3
+    },
+    {
+     "text": "next",
+     "from": 4,
+     "durationInFrames": 6
+    },
+    {
+     "text": "phone",
+     "from": 11,
+     "durationInFrames": 7
+    },
+    {
+     "text": "costs",
+     "from": 19,
+     "durationInFrames": 9
+    },
+    {
+     "text": "more",
+     "from": 30,
+     "durationInFrames": 9
+    },
+    {
+     "text": "because",
+     "from": 41,
+     "durationInFrames": 7
+    },
+    {
+     "text": "of",
+     "from": 49,
+     "durationInFrames": 2
+    },
+    {
+     "text": "three",
+     "from": 55,
+     "durationInFrames": 8
+    },
+    {
+     "text": "companies.",
+     "from": 65,
+     "durationInFrames": 14
+    }
+   ],
+   "style": {
+    "top": "50%"
+   },
+   "key": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "s01-and-two-of-them-already-pleaded-guilty",
+   "from": 90,
+   "durationInFrames": 18,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "And",
+     "from": 1,
+     "durationInFrames": 3
+    },
+    {
+     "text": "two",
+     "from": 6,
+     "durationInFrames": 3
+    },
+    {
+     "text": "of",
+     "from": 11,
+     "durationInFrames": 1
+    },
+    {
+     "text": "them",
+     "from": 14,
+     "durationInFrames": 4
+    },
+    {
+     "text": "already",
+     "from": 20,
+     "durationInFrames": 8
+    },
+    {
+     "text": "pleaded",
+     "from": 30,
+     "durationInFrames": 8
+    },
+    {
+     "text": "guilty",
+     "from": 39,
+     "durationInFrames": 11
+    }
+   ],
+   "style": {
+    "top": "50%"
+   },
+   "key": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "s02-to-fixing-this-exact-price",
+   "from": 194,
+   "durationInFrames": 1,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "to",
+     "from": 0,
+     "durationInFrames": 3
+    },
+    {
+     "text": "fixing",
+     "from": 0,
+     "durationInFrames": 9
+    },
+    {
+     "text": "this",
+     "from": 0,
+     "durationInFrames": 4
+    },
+    {
+     "text": "exact",
+     "from": 0,
+     "durationInFrames": 11
+    },
+    {
+     "text": "price.",
+     "from": 0,
+     "durationInFrames": 9
+    }
+   ],
+   "style": {
+    "display": "none"
+   }
+  },
+  {
+   "id": "s03-thats-samsung-sk-hynix-and-micron",
+   "from": 195,
+   "durationInFrames": 90,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "That's",
+     "from": 1,
+     "durationInFrames": 5
+    },
+    {
+     "text": "Samsung,",
+     "from": 8,
+     "durationInFrames": 16
+    },
+    {
+     "text": "SK",
+     "from": 35,
+     "durationInFrames": 8
+    },
+    {
+     "text": "Hynix",
+     "from": 44,
+     "durationInFrames": 11
+    },
+    {
+     "text": "and",
+     "from": 66,
+     "durationInFrames": 2
+    },
+    {
+     "text": "Micron,",
+     "from": 70,
+     "durationInFrames": 15
+    }
+   ],
+   "style": {
+    "top": "82%"
+   },
+   "key": [
+    5,
+    5
+   ]
+  },
+  {
+   "id": "s04-and-together-they-make-87-of-the-worlds-",
+   "from": 285,
+   "durationInFrames": 90,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "and",
+     "from": 1,
+     "durationInFrames": 3
+    },
+    {
+     "text": "together",
+     "from": 5,
+     "durationInFrames": 8
+    },
+    {
+     "text": "they",
+     "from": 14,
+     "durationInFrames": 4
+    },
+    {
+     "text": "make",
+     "from": 19,
+     "durationInFrames": 4
+    },
+    {
+     "text": "87%",
+     "from": 35,
+     "durationInFrames": 20
+    },
+    {
+     "text": "of",
+     "from": 56,
+     "durationInFrames": 2
+    },
+    {
+     "text": "the",
+     "from": 58,
+     "durationInFrames": 3
+    },
+    {
+     "text": "world's",
+     "from": 62,
+     "durationInFrames": 9
+    },
+    {
+     "text": "memory.",
+     "from": 73,
+     "durationInFrames": 10
+    }
+   ],
+   "style": {
+    "top": "82%"
+   },
+   "key": [
+    4,
+    4
+   ]
+  },
+  {
+   "id": "s05-and-honestly-this-shortage-might-be-the-",
+   "from": 375,
+   "durationInFrames": 58,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "And",
+     "from": 1,
+     "durationInFrames": 2
+    },
+    {
+     "text": "honestly,",
+     "from": 5,
+     "durationInFrames": 13
+    },
+    {
+     "text": "this",
+     "from": 19,
+     "durationInFrames": 4
+    },
+    {
+     "text": "shortage",
+     "from": 25,
+     "durationInFrames": 9
+    },
+    {
+     "text": "might",
+     "from": 35,
+     "durationInFrames": 4
+    },
+    {
+     "text": "be",
+     "from": 40,
+     "durationInFrames": 1
+    },
+    {
+     "text": "the",
+     "from": 42,
+     "durationInFrames": 3
+    },
+    {
+     "text": "best",
+     "from": 47,
+     "durationInFrames": 6
+    },
+    {
+     "text": "thing",
+     "from": 54,
+     "durationInFrames": 4
+    }
+   ],
+   "style": {
+    "top": "50%"
+   },
+   "key": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "s06-that-ever-happened-to-them",
+   "from": 433,
+   "durationInFrames": 33,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "that",
+     "from": 1,
+     "durationInFrames": 3
+    },
+    {
+     "text": "ever",
+     "from": 5,
+     "durationInFrames": 4
+    },
+    {
+     "text": "happened",
+     "from": 10,
+     "durationInFrames": 9
+    },
+    {
+     "text": "to",
+     "from": 19,
+     "durationInFrames": 2
+    },
+    {
+     "text": "them.",
+     "from": 22,
+     "durationInFrames": 4
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s07-i-went-through-the-old-justice-departmen",
+   "from": 466,
+   "durationInFrames": 70,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "I",
+     "from": 1,
+     "durationInFrames": 1
+    },
+    {
+     "text": "went",
+     "from": 3,
+     "durationInFrames": 3
+    },
+    {
+     "text": "through",
+     "from": 8,
+     "durationInFrames": 4
+    },
+    {
+     "text": "the",
+     "from": 13,
+     "durationInFrames": 3
+    },
+    {
+     "text": "old",
+     "from": 17,
+     "durationInFrames": 3
+    },
+    {
+     "text": "Justice",
+     "from": 22,
+     "durationInFrames": 11
+    },
+    {
+     "text": "Department",
+     "from": 33,
+     "durationInFrames": 12
+    },
+    {
+     "text": "files.",
+     "from": 46,
+     "durationInFrames": 10
+    }
+   ],
+   "style": {
+    "top": "50%"
+   },
+   "key": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "s08-in-1999-they-quietly-agreed-on-prices",
+   "from": 536,
+   "durationInFrames": 79,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "In",
+     "from": 1,
+     "durationInFrames": 7
+    },
+    {
+     "text": "1999,",
+     "from": 11,
+     "durationInFrames": 12
+    },
+    {
+     "text": "they",
+     "from": 32,
+     "durationInFrames": 5
+    },
+    {
+     "text": "quietly",
+     "from": 40,
+     "durationInFrames": 12
+    },
+    {
+     "text": "agreed",
+     "from": 53,
+     "durationInFrames": 8
+    },
+    {
+     "text": "on",
+     "from": 63,
+     "durationInFrames": 2
+    },
+    {
+     "text": "prices",
+     "from": 67,
+     "durationInFrames": 12
+    }
+   ],
+   "style": {
+    "top": "82%"
+   },
+   "key": [
+    1,
+    1
+   ]
+  },
+  {
+   "id": "s09-for-the-memory-going-into-dells-apples-a",
+   "from": 615,
+   "durationInFrames": 90,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "for",
+     "from": 1,
+     "durationInFrames": 3
+    },
+    {
+     "text": "the",
+     "from": 5,
+     "durationInFrames": 3
+    },
+    {
+     "text": "memory",
+     "from": 10,
+     "durationInFrames": 8
+    },
+    {
+     "text": "going",
+     "from": 19,
+     "durationInFrames": 6
+    },
+    {
+     "text": "into",
+     "from": 27,
+     "durationInFrames": 4
+    },
+    {
+     "text": "Dells,",
+     "from": 34,
+     "durationInFrames": 13
+    },
+    {
+     "text": "Apples",
+     "from": 52,
+     "durationInFrames": 11
+    },
+    {
+     "text": "and",
+     "from": 64,
+     "durationInFrames": 2
+    },
+    {
+     "text": "HPs.",
+     "from": 70,
+     "durationInFrames": 11
+    }
+   ],
+   "style": {
+    "top": "82%"
+   },
+   "key": [
+    8,
+    8
+   ]
+  },
+  {
+   "id": "s10-samsung-paid-300-million-hynix-paid-185-",
+   "from": 780,
+   "durationInFrames": 78,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "Samsung",
+     "from": 0,
+     "durationInFrames": 14
+    },
+    {
+     "text": "paid",
+     "from": 0,
+     "durationInFrames": 6
+    },
+    {
+     "text": "$300",
+     "from": 0,
+     "durationInFrames": 8
+    },
+    {
+     "text": "million,",
+     "from": 0,
+     "durationInFrames": 22
+    },
+    {
+     "text": "Hynix",
+     "from": 3,
+     "durationInFrames": 10
+    },
+    {
+     "text": "paid",
+     "from": 15,
+     "durationInFrames": 18
+    },
+    {
+     "text": "$185",
+     "from": 37,
+     "durationInFrames": 15
+    },
+    {
+     "text": "million,",
+     "from": 54,
+     "durationInFrames": 17
+    }
+   ],
+   "style": {
+    "top": "82%"
+   },
+   "key": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "s11-and-a-samsung-executive-got-14-months-in",
+   "from": 931,
+   "durationInFrames": 19,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "and",
+     "from": 0,
+     "durationInFrames": 3
+    },
+    {
+     "text": "a",
+     "from": 0,
+     "durationInFrames": 1
+    },
+    {
+     "text": "Samsung",
+     "from": 0,
+     "durationInFrames": 13
+    },
+    {
+     "text": "executive",
+     "from": 0,
+     "durationInFrames": 15
+    },
+    {
+     "text": "got",
+     "from": 0,
+     "durationInFrames": 4
+    },
+    {
+     "text": "14",
+     "from": 0,
+     "durationInFrames": 15
+    },
+    {
+     "text": "months",
+     "from": 0,
+     "durationInFrames": 7
+    },
+    {
+     "text": "in",
+     "from": 0,
+     "durationInFrames": 2
+    },
+    {
+     "text": "prison.",
+     "from": 2,
+     "durationInFrames": 11
+    }
+   ],
+   "style": {
+    "top": "50%"
+   },
+   "key": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "s12-micron-didnt-pay-a-cent",
+   "from": 950,
+   "durationInFrames": 41,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "Micron",
+     "from": 1,
+     "durationInFrames": 11
+    },
+    {
+     "text": "didn't",
+     "from": 13,
+     "durationInFrames": 6
+    },
+    {
+     "text": "pay",
+     "from": 19,
+     "durationInFrames": 5
+    },
+    {
+     "text": "a",
+     "from": 24,
+     "durationInFrames": 1
+    },
+    {
+     "text": "cent,",
+     "from": 27,
+     "durationInFrames": 7
+    }
+   ],
+   "style": {
+    "top": "82%"
+   }
+  },
+  {
+   "id": "s13-because-it-went-to-the-government-first",
+   "from": 991,
+   "durationInFrames": 60,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "because",
+     "from": 1,
+     "durationInFrames": 7
+    },
+    {
+     "text": "it",
+     "from": 9,
+     "durationInFrames": 2
+    },
+    {
+     "text": "went",
+     "from": 12,
+     "durationInFrames": 4
+    },
+    {
+     "text": "to",
+     "from": 17,
+     "durationInFrames": 2
+    },
+    {
+     "text": "the",
+     "from": 20,
+     "durationInFrames": 2
+    },
+    {
+     "text": "government",
+     "from": 23,
+     "durationInFrames": 11
+    },
+    {
+     "text": "first.",
+     "from": 35,
+     "durationInFrames": 9
+    }
+   ],
+   "style": {
+    "top": "82%"
+   },
+   "key": [
+    6,
+    6
+   ]
+  },
+  {
+   "id": "s14-this-time-nobody-had-to-pick-up-the-phon",
+   "from": 1051,
+   "durationInFrames": 72,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "This",
+     "from": 1,
+     "durationInFrames": 4
+    },
+    {
+     "text": "time,",
+     "from": 7,
+     "durationInFrames": 7
+    },
+    {
+     "text": "nobody",
+     "from": 26,
+     "durationInFrames": 9
+    },
+    {
+     "text": "had",
+     "from": 37,
+     "durationInFrames": 3
+    },
+    {
+     "text": "to",
+     "from": 41,
+     "durationInFrames": 2
+    },
+    {
+     "text": "pick",
+     "from": 44,
+     "durationInFrames": 3
+    },
+    {
+     "text": "up",
+     "from": 49,
+     "durationInFrames": 2
+    },
+    {
+     "text": "the",
+     "from": 52,
+     "durationInFrames": 2
+    },
+    {
+     "text": "phone.",
+     "from": 55,
+     "durationInFrames": 9
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s15-ai-runs-on-a-special-memory-called-hbm",
+   "from": 1123,
+   "durationInFrames": 95,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "AI",
+     "from": 1,
+     "durationInFrames": 7
+    },
+    {
+     "text": "runs",
+     "from": 9,
+     "durationInFrames": 5
+    },
+    {
+     "text": "on",
+     "from": 16,
+     "durationInFrames": 1
+    },
+    {
+     "text": "a",
+     "from": 18,
+     "durationInFrames": 1
+    },
+    {
+     "text": "special",
+     "from": 20,
+     "durationInFrames": 9
+    },
+    {
+     "text": "memory",
+     "from": 31,
+     "durationInFrames": 7
+    },
+    {
+     "text": "called",
+     "from": 40,
+     "durationInFrames": 6
+    },
+    {
+     "text": "HBM,",
+     "from": 56,
+     "durationInFrames": 31
+    }
+   ],
+   "style": {
+    "top": "50%"
+   },
+   "key": [
+    7,
+    7
+   ]
+  },
+  {
+   "id": "s16-which-eats-three-times-the-factory-space",
+   "from": 1218,
+   "durationInFrames": 81,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "which",
+     "from": 1,
+     "durationInFrames": 5
+    },
+    {
+     "text": "eats",
+     "from": 9,
+     "durationInFrames": 5
+    },
+    {
+     "text": "three",
+     "from": 20,
+     "durationInFrames": 7
+    },
+    {
+     "text": "times",
+     "from": 30,
+     "durationInFrames": 13
+    },
+    {
+     "text": "the",
+     "from": 45,
+     "durationInFrames": 2
+    },
+    {
+     "text": "factory",
+     "from": 49,
+     "durationInFrames": 12
+    },
+    {
+     "text": "space.",
+     "from": 62,
+     "durationInFrames": 9
+    }
+   ],
+   "style": {
+    "top": "82%"
+   },
+   "key": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "s17-so-the-factories-went-to-ai",
+   "from": 1299,
+   "durationInFrames": 45,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "So",
+     "from": 1,
+     "durationInFrames": 3
+    },
+    {
+     "text": "the",
+     "from": 5,
+     "durationInFrames": 2
+    },
+    {
+     "text": "factories",
+     "from": 9,
+     "durationInFrames": 11
+    },
+    {
+     "text": "went",
+     "from": 21,
+     "durationInFrames": 4
+    },
+    {
+     "text": "to",
+     "from": 25,
+     "durationInFrames": 2
+    },
+    {
+     "text": "AI,",
+     "from": 29,
+     "durationInFrames": 11
+    }
+   ],
+   "style": {
+    "top": "50%"
+   },
+   "key": [
+    5,
+    5
+   ]
+  },
+  {
+   "id": "s18-and-samsung-called-that-managing-its-pro",
+   "from": 1437,
+   "durationInFrames": 1,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "and",
+     "from": 0,
+     "durationInFrames": 3
+    },
+    {
+     "text": "Samsung",
+     "from": 0,
+     "durationInFrames": 13
+    },
+    {
+     "text": "called",
+     "from": 0,
+     "durationInFrames": 7
+    },
+    {
+     "text": "that",
+     "from": 0,
+     "durationInFrames": 4
+    },
+    {
+     "text": "\"managing",
+     "from": 0,
+     "durationInFrames": 14
+    },
+    {
+     "text": "its",
+     "from": 0,
+     "durationInFrames": 3
+    },
+    {
+     "text": "product",
+     "from": 0,
+     "durationInFrames": 11
+    },
+    {
+     "text": "mix.\"",
+     "from": 0,
+     "durationInFrames": 7
+    }
+   ],
+   "style": {
+    "display": "none"
+   },
+   "key": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "s19-micron-even-shut-down-crucial-its-brand-",
+   "from": 1438,
+   "durationInFrames": 96,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "Micron",
+     "from": 1,
+     "durationInFrames": 10
+    },
+    {
+     "text": "even",
+     "from": 12,
+     "durationInFrames": 5
+    },
+    {
+     "text": "shut",
+     "from": 19,
+     "durationInFrames": 5
+    },
+    {
+     "text": "down",
+     "from": 25,
+     "durationInFrames": 5
+    },
+    {
+     "text": "Crucial,",
+     "from": 32,
+     "durationInFrames": 13
+    },
+    {
+     "text": "its",
+     "from": 52,
+     "durationInFrames": 3
+    },
+    {
+     "text": "brand",
+     "from": 57,
+     "durationInFrames": 7
+    },
+    {
+     "text": "for",
+     "from": 66,
+     "durationInFrames": 3
+    },
+    {
+     "text": "regular",
+     "from": 70,
+     "durationInFrames": 9
+    },
+    {
+     "text": "people,",
+     "from": 81,
+     "durationInFrames": 9
+    }
+   ],
+   "style": {
+    "top": "82%"
+   },
+   "key": [
+    4,
+    4
+   ]
+  },
+  {
+   "id": "s20-to-free-up-memory-for-larger-strategic-c",
+   "from": 1636,
+   "durationInFrames": 2,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "to",
+     "from": 0,
+     "durationInFrames": 3
+    },
+    {
+     "text": "free",
+     "from": 0,
+     "durationInFrames": 5
+    },
+    {
+     "text": "up",
+     "from": 0,
+     "durationInFrames": 3
+    },
+    {
+     "text": "memory",
+     "from": 0,
+     "durationInFrames": 10
+    },
+    {
+     "text": "for",
+     "from": 0,
+     "durationInFrames": 5
+    },
+    {
+     "text": "\"larger,",
+     "from": 0,
+     "durationInFrames": 13
+    },
+    {
+     "text": "strategic",
+     "from": 0,
+     "durationInFrames": 19
+    },
+    {
+     "text": "customers.\"",
+     "from": 0,
+     "durationInFrames": 16
+    }
+   ],
+   "style": {
+    "display": "none"
+   }
+  },
+  {
+   "id": "s21-thats-not-you",
+   "from": 1638,
+   "durationInFrames": 26,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "That's",
+     "from": 1,
+     "durationInFrames": 6
+    },
+    {
+     "text": "not",
+     "from": 8,
+     "durationInFrames": 4
+    },
+    {
+     "text": "you.",
+     "from": 13,
+     "durationInFrames": 5
+    }
+   ],
+   "style": {
+    "top": "50%"
+   },
+   "key": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "s22-regular-memory-ran-short",
+   "from": 1664,
+   "durationInFrames": 42,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "Regular",
+     "from": 1,
+     "durationInFrames": 10
+    },
+    {
+     "text": "memory",
+     "from": 12,
+     "durationInFrames": 7
+    },
+    {
+     "text": "ran",
+     "from": 20,
+     "durationInFrames": 6
+    },
+    {
+     "text": "short,",
+     "from": 28,
+     "durationInFrames": 8
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s23-and-its-wholesale-price-almost-doubled-i",
+   "from": 1706,
+   "durationInFrames": 86,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "and",
+     "from": 1,
+     "durationInFrames": 3
+    },
+    {
+     "text": "its",
+     "from": 4,
+     "durationInFrames": 4
+    },
+    {
+     "text": "wholesale",
+     "from": 9,
+     "durationInFrames": 11
+    },
+    {
+     "text": "price",
+     "from": 22,
+     "durationInFrames": 7
+    },
+    {
+     "text": "almost",
+     "from": 33,
+     "durationInFrames": 9
+    },
+    {
+     "text": "doubled",
+     "from": 47,
+     "durationInFrames": 11
+    },
+    {
+     "text": "in",
+     "from": 60,
+     "durationInFrames": 3
+    },
+    {
+     "text": "three",
+     "from": 64,
+     "durationInFrames": 6
+    },
+    {
+     "text": "months.",
+     "from": 71,
+     "durationInFrames": 8
+    }
+   ],
+   "style": {
+    "top": "82%"
+   },
+   "key": [
+    5,
+    5
+   ]
+  },
+  {
+   "id": "s24-thats-why-your-mac-your-switch",
+   "from": 1794,
+   "durationInFrames": 62,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "That's",
+     "from": 1,
+     "durationInFrames": 5
+    },
+    {
+     "text": "why",
+     "from": 6,
+     "durationInFrames": 4
+    },
+    {
+     "text": "your",
+     "from": 11,
+     "durationInFrames": 5
+    },
+    {
+     "text": "Mac,",
+     "from": 18,
+     "durationInFrames": 9
+    },
+    {
+     "text": "your",
+     "from": 35,
+     "durationInFrames": 6
+    },
+    {
+     "text": "Switch",
+     "from": 43,
+     "durationInFrames": 10
+    }
+   ],
+   "style": {
+    "display": "none"
+   },
+   "key": [
+    5,
+    5
+   ]
+  },
+  {
+   "id": "s25-and-your-next-phone-all-got-more-expensi",
+   "from": 1858,
+   "durationInFrames": 62,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "and",
+     "from": 0,
+     "durationInFrames": 3
+    },
+    {
+     "text": "your",
+     "from": 3,
+     "durationInFrames": 4
+    },
+    {
+     "text": "next",
+     "from": 7,
+     "durationInFrames": 6
+    },
+    {
+     "text": "phone",
+     "from": 14,
+     "durationInFrames": 8
+    },
+    {
+     "text": "all",
+     "from": 27,
+     "durationInFrames": 4
+    },
+    {
+     "text": "got",
+     "from": 32,
+     "durationInFrames": 4
+    },
+    {
+     "text": "more",
+     "from": 37,
+     "durationInFrames": 4
+    },
+    {
+     "text": "expensive.",
+     "from": 43,
+     "durationInFrames": 15
+    }
+   ],
+   "style": {
+    "top": "50%"
+   },
+   "key": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "s26-meanwhile-sk-hynix-kept-80-cents",
+   "from": 1993,
+   "durationInFrames": 2,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "Meanwhile,",
+     "from": 0,
+     "durationInFrames": 11
+    },
+    {
+     "text": "SK",
+     "from": 0,
+     "durationInFrames": 7
+    },
+    {
+     "text": "Hynix",
+     "from": 0,
+     "durationInFrames": 9
+    },
+    {
+     "text": "kept",
+     "from": 0,
+     "durationInFrames": 5
+    },
+    {
+     "text": "80",
+     "from": 0,
+     "durationInFrames": 7
+    },
+    {
+     "text": "cents",
+     "from": 0,
+     "durationInFrames": 7
+    }
+   ],
+   "style": {
+    "display": "none"
+   },
+   "key": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "s27-of-every-dollar-it-sold-as-profit",
+   "from": 1995,
+   "durationInFrames": 63,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "of",
+     "from": 1,
+     "durationInFrames": 1
+    },
+    {
+     "text": "every",
+     "from": 8,
+     "durationInFrames": 7
+    },
+    {
+     "text": "dollar",
+     "from": 17,
+     "durationInFrames": 9
+    },
+    {
+     "text": "it",
+     "from": 28,
+     "durationInFrames": 2
+    },
+    {
+     "text": "sold",
+     "from": 31,
+     "durationInFrames": 7
+    },
+    {
+     "text": "as",
+     "from": 40,
+     "durationInFrames": 2
+    },
+    {
+     "text": "profit.",
+     "from": 44,
+     "durationInFrames": 12
+    }
+   ],
+   "style": {
+    "top": "82%"
+   }
+  },
+  {
+   "id": "s28-in-june-17-people-sued-all-three",
+   "from": 2058,
+   "durationInFrames": 50,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "In",
+     "from": 1,
+     "durationInFrames": 1
+    },
+    {
+     "text": "June,",
+     "from": 4,
+     "durationInFrames": 9
+    },
+    {
+     "text": "17",
+     "from": 26,
+     "durationInFrames": 14
+    },
+    {
+     "text": "people",
+     "from": 41,
+     "durationInFrames": 9
+    },
+    {
+     "text": "sued",
+     "from": 52,
+     "durationInFrames": 7
+    },
+    {
+     "text": "all",
+     "from": 60,
+     "durationInFrames": 4
+    },
+    {
+     "text": "three,",
+     "from": 65,
+     "durationInFrames": 8
+    }
+   ],
+   "style": {
+    "top": "50%"
+   },
+   "key": [
+    4,
+    4
+   ]
+  },
+  {
+   "id": "s29-saying-the-ai-switch-was-cover-to-squeez",
+   "from": 2235,
+   "durationInFrames": 2,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "saying",
+     "from": 0,
+     "durationInFrames": 7
+    },
+    {
+     "text": "the",
+     "from": 0,
+     "durationInFrames": 3
+    },
+    {
+     "text": "AI",
+     "from": 0,
+     "durationInFrames": 9
+    },
+    {
+     "text": "switch",
+     "from": 0,
+     "durationInFrames": 7
+    },
+    {
+     "text": "was",
+     "from": 0,
+     "durationInFrames": 4
+    },
+    {
+     "text": "cover",
+     "from": 0,
+     "durationInFrames": 6
+    },
+    {
+     "text": "to",
+     "from": 0,
+     "durationInFrames": 6
+    },
+    {
+     "text": "squeeze",
+     "from": 0,
+     "durationInFrames": 13
+    },
+    {
+     "text": "regular",
+     "from": 0,
+     "durationInFrames": 10
+    },
+    {
+     "text": "memory.",
+     "from": 0,
+     "durationInFrames": 9
+    }
+   ],
+   "style": {
+    "display": "none"
+   },
+   "key": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "s30-to-be-fair-no-government-has-accused-the",
+   "from": 2237,
+   "durationInFrames": 87,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "To",
+     "from": 1,
+     "durationInFrames": 2
+    },
+    {
+     "text": "be",
+     "from": 4,
+     "durationInFrames": 3
+    },
+    {
+     "text": "fair,",
+     "from": 8,
+     "durationInFrames": 8
+    },
+    {
+     "text": "no",
+     "from": 27,
+     "durationInFrames": 4
+    },
+    {
+     "text": "government",
+     "from": 32,
+     "durationInFrames": 10
+    },
+    {
+     "text": "has",
+     "from": 43,
+     "durationInFrames": 3
+    },
+    {
+     "text": "accused",
+     "from": 48,
+     "durationInFrames": 10
+    },
+    {
+     "text": "them",
+     "from": 58,
+     "durationInFrames": 4
+    },
+    {
+     "text": "of",
+     "from": 63,
+     "durationInFrames": 2
+    },
+    {
+     "text": "anything,",
+     "from": 67,
+     "durationInFrames": 11
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s31-and-the-ai-demand-is-very-real",
+   "from": 2324,
+   "durationInFrames": 63,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "and",
+     "from": 1,
+     "durationInFrames": 3
+    },
+    {
+     "text": "the",
+     "from": 5,
+     "durationInFrames": 2
+    },
+    {
+     "text": "AI",
+     "from": 11,
+     "durationInFrames": 7
+    },
+    {
+     "text": "demand",
+     "from": 19,
+     "durationInFrames": 10
+    },
+    {
+     "text": "is",
+     "from": 31,
+     "durationInFrames": 2
+    },
+    {
+     "text": "very",
+     "from": 39,
+     "durationInFrames": 9
+    },
+    {
+     "text": "real.",
+     "from": 49,
+     "durationInFrames": 8
+    }
+   ],
+   "style": {
+    "top": "50%"
+   },
+   "key": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "s32-the-last-time-someone-sued",
+   "from": 2387,
+   "durationInFrames": 41,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "The",
+     "from": 1,
+     "durationInFrames": 2
+    },
+    {
+     "text": "last",
+     "from": 4,
+     "durationInFrames": 5
+    },
+    {
+     "text": "time",
+     "from": 10,
+     "durationInFrames": 5
+    },
+    {
+     "text": "someone",
+     "from": 16,
+     "durationInFrames": 8
+    },
+    {
+     "text": "sued,",
+     "from": 25,
+     "durationInFrames": 8
+    }
+   ],
+   "style": {
+    "top": "50%"
+   },
+   "key": [
+    4,
+    4
+   ]
+  },
+  {
+   "id": "s33-a-court-called-it-lawful-unchoreographed",
+   "from": 2558,
+   "durationInFrames": 1,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "a",
+     "from": 0,
+     "durationInFrames": 1
+    },
+    {
+     "text": "court",
+     "from": 0,
+     "durationInFrames": 7
+    },
+    {
+     "text": "called",
+     "from": 0,
+     "durationInFrames": 6
+    },
+    {
+     "text": "it",
+     "from": 0,
+     "durationInFrames": 2
+    },
+    {
+     "text": "\"lawful,",
+     "from": 0,
+     "durationInFrames": 14
+    },
+    {
+     "text": "unchoreographed",
+     "from": 0,
+     "durationInFrames": 30
+    },
+    {
+     "text": "free-market",
+     "from": 0,
+     "durationInFrames": 19
+    },
+    {
+     "text": "behavior.\"",
+     "from": 0,
+     "durationInFrames": 15
+    }
+   ],
+   "style": {
+    "display": "none"
+   },
+   "key": [
+    5,
+    5
+   ]
+  },
+  {
+   "id": "s34-then-this-week-the-ai-trade-cracked",
+   "from": 2559,
+   "durationInFrames": 65,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "Then",
+     "from": 1,
+     "durationInFrames": 5
+    },
+    {
+     "text": "this",
+     "from": 6,
+     "durationInFrames": 4
+    },
+    {
+     "text": "week,",
+     "from": 12,
+     "durationInFrames": 6
+    },
+    {
+     "text": "the",
+     "from": 25,
+     "durationInFrames": 3
+    },
+    {
+     "text": "AI",
+     "from": 30,
+     "durationInFrames": 8
+    },
+    {
+     "text": "trade",
+     "from": 39,
+     "durationInFrames": 7
+    },
+    {
+     "text": "cracked,",
+     "from": 48,
+     "durationInFrames": 11
+    }
+   ],
+   "style": {
+    "top": "50%"
+   },
+   "key": [
+    4,
+    4
+   ]
+  },
+  {
+   "id": "s35-and-micron-lost-17-in-a-single-day",
+   "from": 2676,
+   "durationInFrames": 41,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "and",
+     "from": 0,
+     "durationInFrames": 2
+    },
+    {
+     "text": "Micron",
+     "from": 0,
+     "durationInFrames": 12
+    },
+    {
+     "text": "lost",
+     "from": 0,
+     "durationInFrames": 24
+    },
+    {
+     "text": "17%",
+     "from": 0,
+     "durationInFrames": 10
+    },
+    {
+     "text": "in",
+     "from": 3,
+     "durationInFrames": 2
+    },
+    {
+     "text": "a",
+     "from": 6,
+     "durationInFrames": 1
+    },
+    {
+     "text": "single",
+     "from": 11,
+     "durationInFrames": 9
+    },
+    {
+     "text": "day.",
+     "from": 21,
+     "durationInFrames": 6
+    }
+   ],
+   "style": {
+    "top": "82%"
+   },
+   "key": [
+    3,
+    3
+   ]
+  },
+  {
+   "id": "s36-so-is-this-just-supply-and-demand",
+   "from": 2717,
+   "durationInFrames": 58,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "So",
+     "from": 1,
+     "durationInFrames": 4
+    },
+    {
+     "text": "is",
+     "from": 7,
+     "durationInFrames": 2
+    },
+    {
+     "text": "this",
+     "from": 10,
+     "durationInFrames": 5
+    },
+    {
+     "text": "just",
+     "from": 16,
+     "durationInFrames": 6
+    },
+    {
+     "text": "supply",
+     "from": 24,
+     "durationInFrames": 9
+    },
+    {
+     "text": "and",
+     "from": 35,
+     "durationInFrames": 2
+    },
+    {
+     "text": "demand,",
+     "from": 38,
+     "durationInFrames": 12
+    }
+   ],
+   "style": {
+    "top": "50%"
+   }
+  },
+  {
+   "id": "s37-or-have-we-seen-this-movie-before",
+   "from": 2775,
+   "durationInFrames": 53,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "or",
+     "from": 1,
+     "durationInFrames": 2
+    },
+    {
+     "text": "have",
+     "from": 4,
+     "durationInFrames": 3
+    },
+    {
+     "text": "we",
+     "from": 8,
+     "durationInFrames": 3
+    },
+    {
+     "text": "seen",
+     "from": 13,
+     "durationInFrames": 6
+    },
+    {
+     "text": "this",
+     "from": 20,
+     "durationInFrames": 5
+    },
+    {
+     "text": "movie",
+     "from": 26,
+     "durationInFrames": 8
+    },
+    {
+     "text": "before?",
+     "from": 35,
+     "durationInFrames": 11
+    }
+   ],
+   "style": {
+    "top": "82%"
+   },
+   "key": [
+    5,
+    5
+   ]
+  },
+  {
+   "id": "s38-send-this-to-whoever-just-paid-450",
+   "from": 2829,
+   "durationInFrames": 39,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "Send",
+     "from": 1,
+     "durationInFrames": 5
+    },
+    {
+     "text": "this",
+     "from": 7,
+     "durationInFrames": 3
+    },
+    {
+     "text": "to",
+     "from": 11,
+     "durationInFrames": 2
+    },
+    {
+     "text": "whoever",
+     "from": 14,
+     "durationInFrames": 9
+    },
+    {
+     "text": "just",
+     "from": 24,
+     "durationInFrames": 4
+    },
+    {
+     "text": "paid",
+     "from": 29,
+     "durationInFrames": 5
+    },
+    {
+     "text": "$450",
+     "from": 35,
+     "durationInFrames": 4
+    }
+   ],
+   "style": {
+    "display": "none"
+   },
+   "key": [
+    6,
+    6
+   ]
+  },
+  {
+   "id": "s39-for-32-gigs-of-ram",
+   "from": 2912,
+   "durationInFrames": 1,
+   "zIndex": 10,
+   "words": [
+    {
+     "text": "for",
+     "from": 0,
+     "durationInFrames": 5
+    },
+    {
+     "text": "32",
+     "from": 0,
+     "durationInFrames": 2
+    },
+    {
+     "text": "gigs",
+     "from": 0,
+     "durationInFrames": 3
+    },
+    {
+     "text": "of",
+     "from": 0,
+     "durationInFrames": 1
+    },
+    {
+     "text": "RAM.",
+     "from": 0,
+     "durationInFrames": 3
+    }
+   ],
+   "style": {
+    "display": "none"
+   },
+   "key": [
+    1,
+    1
+   ]
+  }
+ ]
+}

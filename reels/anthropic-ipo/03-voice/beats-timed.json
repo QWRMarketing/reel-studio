@@ -1,0 +1,340 @@
+[
+ {
+  "id": "B01",
+  "beat": "hook",
+  "text": "",
+  "facts": [
+   "F1"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  },
+  "words": [
+   0,
+   13
+  ],
+  "start": 0.071,
+  "end": 4.614
+ },
+ {
+  "id": "B02",
+  "beat": "hook",
+  "text": "That was 2017. This week, Wall Street priced the blob at a trillion dollars.",
+  "facts": [
+   "F1",
+   "F2"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  },
+  "words": [
+   14,
+   27
+  ],
+  "start": 4.974,
+  "end": 9.797
+ },
+ {
+  "id": "B03",
+  "beat": "reveal",
+  "text": "That's Dario Amodei, and Anthropic just had one of the two biggest IPOs ever.",
+  "facts": [
+   "F3"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  },
+  "words": [
+   28,
+   33
+  ],
+  "start": 10.117,
+  "end": 12.419
+ },
+ {
+  "id": "B04",
+  "beat": "how",
+  "text": "More chips in, smarter AI out.",
+  "facts": [],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  },
+  "words": [
+   34,
+   39
+  ],
+  "start": 12.719,
+  "end": 14.02
+ },
+ {
+  "id": "B05",
+  "beat": "how",
+  "text": "So he kept feeding the blob.",
+  "facts": [],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  },
+  "words": [
+   40,
+   47
+  ],
+  "start": 14.4,
+  "end": 15.831
+ },
+ {
+  "id": "B06",
+  "beat": "how",
+  "text": "In 2023 it brought in 41 million dollars.",
+  "facts": [
+   "F4"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  },
+  "words": [
+   48,
+   51
+  ],
+  "start": 15.801,
+  "end": 17.242
+ },
+ {
+  "id": "B07",
+  "beat": "how",
+  "text": "Last quarter, 17 billion.",
+  "facts": [
+   "F4"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  },
+  "words": [
+   52,
+   62
+  ],
+  "start": 20.884,
+  "end": 24.469
+ },
+ {
+  "id": "B08",
+  "beat": "how",
+  "text": "Now it's promised 900 billion dollars for chips and data centers.",
+  "facts": [
+   "F5"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  },
+  "words": [
+   63,
+   69
+  ],
+  "start": 24.81,
+  "end": 26.131
+ },
+ {
+  "id": "B09",
+  "beat": "twist",
+  "text": "And this is where it gets crazy.",
+  "facts": [],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  },
+  "words": [
+   70,
+   80
+  ],
+  "start": 26.412,
+  "end": 30.077
+ },
+ {
+  "id": "B10",
+  "beat": "twist",
+  "text": "Its own chip suppliers are buying 26 billion of its stock.",
+  "facts": [
+   "F6"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  },
+  "words": [
+   81,
+   88
+  ],
+  "start": 30.377,
+  "end": 32.54
+ },
+ {
+  "id": "B11",
+  "beat": "twist",
+  "text": "It buys their chips. They buy its shares.",
+  "facts": [
+   "F6"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  },
+  "words": [
+   89,
+   92
+  ],
+  "start": 33.001,
+  "end": 34.483
+ },
+ {
+  "id": "B12",
+  "beat": "twist",
+  "text": "Shares that can't vote.",
+  "facts": [
+   "F7"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  },
+  "words": [
+   93,
+   104
+  ],
+  "start": 35.064,
+  "end": 39.089
+ },
+ {
+  "id": "B13",
+  "beat": "paradox",
+  "text": "One share, held by the founders, carries 50.1 percent of the vote.",
+  "facts": [
+   "F8"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  },
+  "words": [
+   105,
+   114
+  ],
+  "start": 39.37,
+  "end": 42.153
+ },
+ {
+  "id": "B14",
+  "beat": "paradox",
+  "text": "I'll say it. The wildest line is in the filing.",
+  "facts": [],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  },
+  "words": [
+   115,
+   124
+  ],
+  "start": 42.454,
+  "end": 45.959
+ },
+ {
+  "id": "B15",
+  "beat": "paradox",
+  "text": "Fears that AI could pose an existential risk to humanity.",
+  "facts": [
+   "F9"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  },
+  "words": [
+   125,
+   138
+  ],
+  "start": 46.419,
+  "end": 50.525
+ },
+ {
+  "id": "B16",
+  "beat": "turn",
+  "text": "",
+  "facts": [
+   "F10"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B17",
+  "beat": "cta",
+  "text": "So is Anthropic the company keeping the blob safe, or the one feeding it?",
+  "facts": [
+   "F1"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ }
+]

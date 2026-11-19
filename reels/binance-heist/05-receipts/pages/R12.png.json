@@ -1,0 +1,78 @@
+{
+ "url": "https://www.isc2.org/Insights/2026/09/research-india-cybersecurity-workforce-reaches-a-turning-point-skills-ai",
+ "final_url": "https://www.isc2.org/Insights/2026/09/research-india-cybersecurity-workforce-reaches-a-turning-point-skills-ai",
+ "boxes": [
+  {
+   "phrase": "74% described those needs as critical or significant",
+   "x": 913,
+   "y": 505,
+   "w": 369,
+   "h": 22
+  }
+ ],
+ "quotes": [
+  {
+   "phrase": "74% described those needs as critical or significant",
+   "exact": "74% described those needs as critical or significant",
+   "sentence": "An overwhelming 97% of respondents reported at least one cybersecurity skills need within their organization, while 74% described those needs as critical or significant."
+  }
+ ],
+ "taken": "2026-11-06 15:04",
+ "source": {
+  "site": "isc2.org",
+  "title": "India’s Cybersecurity Workforce Reaches a Turning Point: Skills, AI and Retention Define the Next Challenge",
+  "published": "2026-09-24",
+  "author": "ISC2"
+ },
+ "lines": [
+  {
+   "x": 64,
+   "y": -16,
+   "w": 652,
+   "h": 22,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 64,
+   "y": 505,
+   "w": 1286,
+   "h": 22,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 64,
+   "y": 528,
+   "w": 260,
+   "h": 22,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 64,
+   "y": 575,
+   "w": 1293,
+   "h": 22,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 64,
+   "y": 598,
+   "w": 808,
+   "h": 22,
+   "size": 16,
+   "weight": "400"
+  }
+ ],
+ "receipt": {
+  "id": "R12",
+  "script_lines": [
+   31
+  ],
+  "fact": "F19",
+  "mode": "light",
+  "look": "liftout"
+ }
+}

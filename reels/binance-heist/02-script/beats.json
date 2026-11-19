@@ -1,0 +1,480 @@
+[
+ {
+  "id": "B01",
+  "beat": "hook",
+  "text": "Last week, hackers stole 6.3 billion dollars from Binance.",
+  "facts": [
+   "F1"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B02",
+  "beat": "hook",
+  "text": "Most of it was gone in twenty minutes.",
+  "facts": [
+   "F1"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B03",
+  "beat": "hook",
+  "text": "And the way in was a fake job interview.",
+  "facts": [
+   "F3"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B04",
+  "beat": "hook",
+  "text": "I read their report, and honestly, it plays like a heist movie.",
+  "facts": [
+   "F3"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B05",
+  "beat": "how",
+  "text": "June. An engineer searches for an AI coding tool and installs a fake download.",
+  "facts": [
+   "F3"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B06",
+  "beat": "how",
+  "text": "Binance catches it, but the hackers now know who runs the wallets.",
+  "facts": [
+   "F3"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B07",
+  "beat": "how",
+  "text": "September. Another engineer gets two rounds of interviews, then a take-home coding test.",
+  "facts": [
+   "F3"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B08",
+  "beat": "how",
+  "text": "The test is the hack.",
+  "facts": [
+   "F3"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B09",
+  "beat": "how",
+  "text": "October. They use Binance's own AI tool to take over two more laptops.",
+  "facts": [
+   "F3"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B10",
+  "beat": "how",
+  "text": "Then they slip a script into the system that approves withdrawals.",
+  "facts": [
+   "F3"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B11",
+  "beat": "how",
+  "text": "Nobody steals a key. Binance's own system signs every transfer.",
+  "facts": [
+   "F4"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B12",
+  "beat": "how",
+  "text": "Billions start leaving, across ten blockchains.",
+  "facts": [
+   "F1"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B13",
+  "beat": "how",
+  "text": "Binance switches withdrawals off. The wallet keeps draining for hours.",
+  "facts": [
+   "F4"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B14",
+  "beat": "how",
+  "text": "The FBI names the thief: North Korea.",
+  "facts": [
+   "F5"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B15",
+  "beat": "how",
+  "text": "North Korea calls that absurd.",
+  "facts": [
+   "F5"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B16",
+  "beat": "how",
+  "text": "For North Korea, this is a job.",
+  "facts": [],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B17",
+  "beat": "how",
+  "text": "The state picks its best maths kids at eleven.",
+  "facts": [
+   "F8"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B18",
+  "beat": "twist",
+  "text": "And this is where it gets crazy.",
+  "facts": [],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B19",
+  "beat": "twist",
+  "text": "They barely need prodigies anymore.",
+  "facts": [],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B20",
+  "beat": "twist",
+  "text": "One AI agent maps the network.",
+  "facts": [
+   "F12"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B21",
+  "beat": "twist",
+  "text": "One finds the weak spot.",
+  "facts": [],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B22",
+  "beat": "twist",
+  "text": "One writes the break-in.",
+  "facts": [],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B23",
+  "beat": "twist",
+  "text": "One takes the data.",
+  "facts": [],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B24",
+  "beat": "twist",
+  "text": "A boss agent hands out the jobs.",
+  "facts": [
+   "F12"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B25",
+  "beat": "twist",
+  "text": "Last month, one hacker's swarm broke into over 100 company websites, for about fifty dollars each.",
+  "facts": [
+   "F14"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B26",
+  "beat": "paradox",
+  "text": "And here's what I can't get over.",
+  "facts": [],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B27",
+  "beat": "paradox",
+  "text": "In India, three out of four security teams say they're missing critical skills.",
+  "facts": [
+   "F19"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B28",
+  "beat": "paradox",
+  "text": "Almost half froze hiring anyway.",
+  "facts": [
+   "F19"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B29",
+  "beat": "paradox",
+  "text": "So young engineers are job hunting.",
+  "facts": [],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B30",
+  "beat": "paradox",
+  "text": "And the recruiter who calls back first is North Korea.",
+  "facts": [
+   "F16"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B31",
+  "beat": "paradox",
+  "text": "A fake interview, a fake coding test, a hacked laptop: 30,000 of them so far.",
+  "facts": [
+   "F16"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B32",
+  "beat": "cta",
+  "text": "So if a stranger sends you a coding test, open it like it came from North Korea.",
+  "facts": [],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ },
+ {
+  "id": "B33",
+  "beat": "cta",
+  "text": "That's how 6.3 billion dollars walked out of Binance.",
+  "facts": [
+   "F1",
+   "F3"
+  ],
+  "visual": {
+   "mode": "",
+   "want": ""
+  },
+  "type": {
+   "kind": "none"
+  }
+ }
+]

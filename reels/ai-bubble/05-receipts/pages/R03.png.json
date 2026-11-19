@@ -1,0 +1,213 @@
+{
+ "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
+ "final_url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
+ "boxes": [
+  {
+   "phrase": "managing its product mix, with a focus on AI products",
+   "x": 756,
+   "y": 582,
+   "w": 424,
+   "h": 22
+  }
+ ],
+ "quotes": [
+  {
+   "phrase": "managing its product mix, with a focus on AI products",
+   "exact": "managing its product mix, with a focus on AI products",
+   "sentence": "The Memory Business achieved another record-breaking quarter by managing its product mix, with a focus on AI products, amid capacity constraints."
+  }
+ ],
+ "taken": "2026-11-06 13:05",
+ "source": {
+  "site": "Samsung Global Newsroom",
+  "title": "Samsung Electronics Announces Third Quarter 2026 Results - Samsung Global Newsroom",
+  "published": "2026-10-29T10:10:00+09:00",
+  "author": "Samsung Newsroom"
+ },
+ "lines": [
+  {
+   "x": 220,
+   "y": 57,
+   "w": 754,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 220,
+   "y": 119,
+   "w": 978,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 220,
+   "y": 149,
+   "w": 986,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 220,
+   "y": 179,
+   "w": 515,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 220,
+   "y": 241,
+   "w": 985,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 220,
+   "y": 271,
+   "w": 706,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 220,
+   "y": 333,
+   "w": 983,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 220,
+   "y": 425,
+   "w": 795,
+   "h": 26,
+   "size": 22,
+   "weight": "900"
+  },
+  {
+   "x": 220,
+   "y": 490,
+   "w": 939,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 220,
+   "y": 520,
+   "w": 63,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 220,
+   "y": 582,
+   "w": 964,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 220,
+   "y": 612,
+   "w": 919,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 220,
+   "y": 674,
+   "w": 980,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 220,
+   "y": 704,
+   "w": 997,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 220,
+   "y": 766,
+   "w": 960,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 220,
+   "y": 796,
+   "w": 941,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 220,
+   "y": 826,
+   "w": 682,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 220,
+   "y": 888,
+   "w": 958,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 220,
+   "y": 918,
+   "w": 978,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 220,
+   "y": 948,
+   "w": 891,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 220,
+   "y": 1010,
+   "w": 943,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 220,
+   "y": 1040,
+   "w": 995,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 220,
+   "y": 1070,
+   "w": 971,
+   "h": 22,
+   "size": 18,
+   "weight": "400"
+  }
+ ]
+}

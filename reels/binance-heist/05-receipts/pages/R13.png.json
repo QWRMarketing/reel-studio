@@ -1,0 +1,94 @@
+{
+ "url": "https://www.isc2.org/Insights/2026/09/research-india-cybersecurity-workforce-reaches-a-turning-point-skills-ai",
+ "final_url": "https://www.isc2.org/Insights/2026/09/research-india-cybersecurity-workforce-reaches-a-turning-point-skills-ai",
+ "boxes": [
+  {
+   "phrase": "hiring freezes declined from 54% to 44%",
+   "x": 239,
+   "y": 528,
+   "w": 293,
+   "h": 22
+  }
+ ],
+ "quotes": [
+  {
+   "phrase": "hiring freezes declined from 54% to 44%",
+   "exact": "hiring freezes declined from 54% to 44%",
+   "sentence": "Budget cuts fell from 51% to 39%, while hiring freezes declined from 54% to 44%."
+  }
+ ],
+ "taken": "2026-11-06 15:04",
+ "source": {
+  "site": "isc2.org",
+  "title": "India’s Cybersecurity Workforce Reaches a Turning Point: Skills, AI and Retention Define the Next Challenge",
+  "published": "2026-09-24",
+  "author": "ISC2"
+ },
+ "lines": [
+  {
+   "x": 64,
+   "y": -16,
+   "w": 1150,
+   "h": 22,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 64,
+   "y": 505,
+   "w": 1289,
+   "h": 22,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 64,
+   "y": 528,
+   "w": 473,
+   "h": 22,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 64,
+   "y": 575,
+   "w": 1311,
+   "h": 22,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 64,
+   "y": 598,
+   "w": 1075,
+   "h": 22,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 64,
+   "y": 645,
+   "w": 1294,
+   "h": 22,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 64,
+   "y": 668,
+   "w": 973,
+   "h": 22,
+   "size": 16,
+   "weight": "400"
+  }
+ ],
+ "receipt": {
+  "id": "R13",
+  "script_lines": [
+   32
+  ],
+  "fact": "F19",
+  "mode": "light",
+  "look": "liftout"
+ }
+}

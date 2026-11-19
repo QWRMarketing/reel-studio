@@ -1,0 +1,82 @@
+[
+ {
+  "file": "raw/C_cbs-interviewers-call.mp4",
+  "res": "1920x1080",
+  "dur": 1.47,
+  "blur": 880,
+  "faces": 1,
+  "face_h": 0.31,
+  "textish": 0.09,
+  "fit": null,
+  "verdict": "PASS",
+  "why": []
+ },
+ {
+  "file": "raw/C_cbs-suspect-on-call.mp4",
+  "res": "1920x1080",
+  "dur": 2.0,
+  "blur": 1007,
+  "faces": 1,
+  "face_h": 0.56,
+  "textish": 0.05,
+  "fit": null,
+  "verdict": "PASS",
+  "why": []
+ },
+ {
+  "file": "raw/C_hutchins-assessment-repo.mp4",
+  "res": "1920x1080",
+  "dur": 3.3,
+  "blur": 6448,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 1.0,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (1.00)"
+  ]
+ },
+ {
+  "file": "raw/C_hutchins-payload-running.mp4",
+  "res": "1920x1080",
+  "dur": 3.6,
+  "blur": 10594,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 1.0,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (1.00)"
+  ]
+ },
+ {
+  "file": "raw/C_hutchins-recruiter-message.mp4",
+  "res": "1920x1080",
+  "dur": 3.0,
+  "blur": 24022,
+  "faces": 2,
+  "face_h": 0.37,
+  "textish": 0.97,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (0.97)"
+  ]
+ },
+ {
+  "file": "raw/C_silentpush-fake-job-ad.mp4",
+  "res": "1920x1080",
+  "dur": 2.5,
+  "blur": 9243,
+  "faces": 3,
+  "face_h": 0.11,
+  "textish": 0.97,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (0.97)"
+  ]
+ }
+]

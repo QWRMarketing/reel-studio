@@ -1,0 +1,55 @@
+{
+	"category": "maps",
+	"summary": "A dive from the globe onto one country.",
+	"keywords": [
+		"map",
+		"country",
+		"globe",
+		"borders",
+		"flag",
+		"capital",
+		"facts",
+		"nation",
+		"geography",
+		"documentary",
+		"earth",
+		"atlas",
+		"reveal",
+		"location",
+		"islands"
+	],
+	"use": "insert",
+	"formats": [
+		"16:9",
+		"9:16",
+		"1:1"
+	],
+	"variants": {
+		"prop": "look",
+		"options": [
+			{
+				"value": "night",
+				"label": "Night",
+				"keywords": [
+					"dark",
+					"navy",
+					"space",
+					"documentary",
+					"globe"
+				]
+			},
+			{
+				"value": "atlas",
+				"label": "Atlas",
+				"keywords": [
+					"light",
+					"paper",
+					"cream",
+					"print",
+					"classic",
+					"school"
+				]
+			}
+		]
+	}
+}

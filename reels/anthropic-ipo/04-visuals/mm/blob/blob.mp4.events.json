@@ -1,0 +1,164 @@
+[
+ {
+  "t": 0,
+  "frame": 0,
+  "type": "hide",
+  "label": "#black"
+ },
+ {
+  "t": 0,
+  "frame": 0,
+  "type": "show",
+  "label": "#memo"
+ },
+ {
+  "t": 0,
+  "frame": 0,
+  "type": "enter",
+  "label": "#w0"
+ },
+ {
+  "t": 0.0417,
+  "frame": 1,
+  "type": "enter",
+  "label": "#w1"
+ },
+ {
+  "t": 0.25,
+  "frame": 6,
+  "type": "enter",
+  "label": "#w2"
+ },
+ {
+  "t": 0.5833,
+  "frame": 14,
+  "type": "enter",
+  "label": "#w3"
+ },
+ {
+  "t": 0.7917,
+  "frame": 19,
+  "type": "enter",
+  "label": "#w4"
+ },
+ {
+  "t": 1.1667,
+  "frame": 28,
+  "type": "enter",
+  "label": "#w5"
+ },
+ {
+  "t": 2.0417,
+  "frame": 49,
+  "type": "cut",
+  "label": "feeding"
+ },
+ {
+  "t": 2.0833,
+  "frame": 50,
+  "type": "show",
+  "label": "#k0"
+ },
+ {
+  "t": 2.25,
+  "frame": 54,
+  "type": "show",
+  "label": "#k1"
+ },
+ {
+  "t": 2.4167,
+  "frame": 58,
+  "type": "show",
+  "label": "#k2"
+ },
+ {
+  "t": 2.5833,
+  "frame": 62,
+  "type": "show",
+  "label": "#k3"
+ },
+ {
+  "t": 2.75,
+  "frame": 66,
+  "type": "show",
+  "label": "#k4"
+ },
+ {
+  "t": 2.9167,
+  "frame": 70,
+  "type": "show",
+  "label": "#k5"
+ },
+ {
+  "t": 3.0833,
+  "frame": 74,
+  "type": "show",
+  "label": "#k6"
+ },
+ {
+  "t": 3.5417,
+  "frame": 85,
+  "type": "cut",
+  "label": "huge"
+ },
+ {
+  "t": 4.125,
+  "frame": 99,
+  "type": "show",
+  "label": "#count"
+ },
+ {
+  "t": 4.125,
+  "frame": 99,
+  "type": "enter",
+  "label": "#count"
+ },
+ {
+  "t": 4.2917,
+  "frame": 103,
+  "type": "count",
+  "label": "start 0"
+ },
+ {
+  "t": 5.2083,
+  "frame": 125,
+  "type": "count",
+  "label": "land 900"
+ },
+ {
+  "t": 5.2917,
+  "frame": 127,
+  "type": "show",
+  "label": "#dario"
+ },
+ {
+  "t": 5.2917,
+  "frame": 127,
+  "type": "cut",
+  "label": "close"
+ },
+ {
+  "t": 5.375,
+  "frame": 129,
+  "type": "enter",
+  "label": "#dario"
+ },
+ {
+  "t": 8.7083,
+  "frame": 209,
+  "type": "show",
+  "label": "#toss"
+ },
+ {
+  "t": 9.3333,
+  "frame": 224,
+  "type": "snap",
+  "label": "last chip"
+ },
+ {
+  "t": 10.3333,
+  "frame": 248,
+  "type": "show",
+  "label": "#black"
+ }
+]

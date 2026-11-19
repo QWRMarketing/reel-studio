@@ -1,0 +1,62 @@
+{
+ "slug": "ai-bubble",
+ "title": "The memory makers",
+ "created": "2026-11-06 12:03",
+ "stages": {
+  "topic": {
+   "status": "done",
+   "updated": "2026-11-06 12:33",
+   "note": "approved: the memory makers"
+  },
+  "script": {
+   "status": "done",
+   "updated": "2026-11-06 12:44",
+   "note": "approved: v3 (290 words, edo personality + 3 fixes)"
+  },
+  "voice": {
+   "status": "done",
+   "updated": "2026-11-06 13:05",
+   "note": "placeholder: fal Eleven v3 'Chris' (stab 0.3), tightened to 98 s / 3.02 w/s; swap for Artlist Explore later"
+  },
+  "visuals": {
+   "status": "done",
+   "updated": "2026-11-06 13:31",
+   "note": "76 shots assigned; 34 on Artlist M clips; M8 -> M2"
+  },
+  "receipts": {
+   "status": "done",
+   "updated": "2026-11-06 13:31",
+   "note": "R01-R11 as Lift-outs (12), C01-C03 placed"
+  },
+  "cut": {
+   "status": "needs-approval",
+   "updated": "2026-11-06 13:31",
+   "note": "first cut in Kino 0XkGPTcroc: 76 shots, 46.4 cuts/min (band 47-70), median 1.1 s (Lift-out holds); 0 placeholders"
+  },
+  "captions": {
+   "status": "done",
+   "updated": "2026-11-06 13:31",
+   "note": "phrases.py on the v1 shotlist; 15 type events (logos, counts, 1999, $185M, $0, CRUCIAL); 9 subtitles moved to 82%"
+  },
+  "sound": {
+   "status": "needs-approval",
+   "updated": "2026-11-06 13:31",
+   "note": "bed darkdimensions (default, not user-picked), drop under the pivot, slam on 'AI runs', 24 hits; SOUND.md"
+  },
+  "mix": {
+   "status": "running",
+   "updated": "2026-11-06 13:31",
+   "note": "offline mix done (mixsim.wav, fore 0.251, master gain +12.7 dB); audio in the timeline; export not started"
+  },
+  "grade": {
+   "status": "todo"
+  },
+  "publish": {
+   "status": "todo"
+  }
+ },
+ "kino": {
+  "projectId": "0XkGPTcroc",
+  "mountDir": "C:/Users/Asus/Documents/KinoProjects/0XkGPTcroc"
+ }
+}

@@ -1,0 +1,509 @@
+[
+ {
+  "beat": "A01",
+  "pick": {
+   "media_id": "b8f9fc72-cf58-4d9d-a36b-ae843664aeb6",
+   "filename": "lvKW5_Au2Ww - timelapse Mumbai 4k.mp4",
+   "start": 9,
+   "end": 12,
+   "w": null,
+   "h": 2160,
+   "aspect": "16:9 (looks)",
+   "crop_x_pct": 72,
+   "crop_y_pct": 50,
+   "score": 3,
+   "why": "Only clean dark-sky shot in the library: time-lapse of sky and sea going from dusk to near-black, no logos.",
+   "dims": "height 2160 confirmed, width not confirmed (probably 3840)"
+  },
+  "alt": null,
+  "note": "NOT a storm: no storm clouds or lightning exist in the library. Frame is a darkening blue sky over a flat sea, thin city skyline on the horizon at x 55-100 %, y ~52 % (low contrast, sits behind the caption but is nearly black). Static time-lapse. Missing: real storm front / lightning clip."
+ },
+ {
+  "beat": "A02",
+  "pick": null,
+  "alt": null,
+  "note": "Nothing usable. No dice, cards, coin, chess or 'four with one different' as raw footage; every hit was another channel's edit with text overlays. Missing: four objects / dice in dark light."
+ },
+ {
+  "beat": "A03",
+  "pick": null,
+  "alt": null,
+  "note": "Nothing usable. No dice roll, roulette or coin flip in the library (search returned particle overlays and cash). Missing: slow-motion dice / roulette."
+ },
+ {
+  "beat": "A04",
+  "pick": {
+   "media_id": "10d1c1a1-a67c-4360-98e2-15eb3221e97f",
+   "filename": "A High-Speed Look at a Flash Bulb Explosion [YFpw2bOBurk].mp4",
+   "start": 1.2,
+   "end": 4,
+   "w": 1920,
+   "h": 1080,
+   "aspect": "16:9",
+   "crop_x_pct": 48,
+   "crop_y_pct": 50,
+   "score": 4,
+   "why": "High-speed ignition: a point of sparks grows into a burning ball on pure black. Reads as a fuse about to go. No text or logo seen in frames.",
+   "dims": "confirmed"
+  },
+  "alt": {
+   "media_id": "f020a6ae-05fa-4b87-87a5-15a54d80da38",
+   "filename": "652331_Glass Breaking Shattered Smashed_By_Josh_Herum_Artlist_HD.mp4",
+   "start": 2.4,
+   "end": 4.4,
+   "w": null,
+   "h": 1080,
+   "aspect": "about 2.67:1 (wider than 16:9)",
+   "crop_x_pct": 80,
+   "crop_y_pct": 50,
+   "score": 4,
+   "why": "Artlist slow-motion glass shattering on black.",
+   "dims": "height 1080 confirmed, width not 1920; a 9:16 window is only ~21 % of the width"
+  },
+  "note": "Pick: sparks centred at x ~48 %, y 35-65 % (subject is in the caption band, but background is pure black so white text needs a stroke/shadow). Static camera. Alt: shards burst at x 70-90 % (clip is ~2.67:1, so the 9:16 window is only ~21 % wide; centre it at 80 %), y 25-50 %, everything else black; impact happens at ~2.6 s."
+ },
+ {
+  "beat": "A05",
+  "pick": {
+   "media_id": "b6a0eefa-452d-473c-b0f7-c23a03990874",
+   "filename": "2026-11-04T10-38-02-588Z-03bb8e3e-2ec2-483c-bbcf-fbcf0a136ea3-Mixkit building burning down.mp4",
+   "start": 5.5,
+   "end": 8.5,
+   "w": null,
+   "h": null,
+   "aspect": "16:9 (looks)",
+   "crop_x_pct": 50,
+   "crop_y_pct": 50,
+   "score": 4,
+   "why": "Night fire, wooden frame collapsing in flames, deep blacks and orange, real texture, clean Mixkit stock.",
+   "dims": "not confirmed: neither 1920 wide nor 1080/2160 high in Kino metadata"
+  },
+  "alt": {
+   "media_id": "f020a6ae-05fa-4b87-87a5-15a54d80da38",
+   "filename": "652331_Glass Breaking Shattered Smashed_By_Josh_Herum_Artlist_HD.mp4",
+   "start": 2.5,
+   "end": 4.5,
+   "w": null,
+   "h": 1080,
+   "aspect": "about 2.67:1 (wider than 16:9)",
+   "crop_x_pct": 80,
+   "crop_y_pct": 50,
+   "score": 4,
+   "why": "Glass shatter on black as a 'catastrophe' hit (only if not used for A04).",
+   "dims": "height 1080 confirmed, width not 1920; a 9:16 window is only ~21 % of the width"
+  },
+  "note": "Pick: burning timber frame at x 38-62 %, flames across the lower half, dark smoke top. Centre band is busy orange fire, captions need a shadow. Static tele shot. It is a fire, not an explosion; the only explosion footage in the library is 4:3 news archive (rejected)."
+ },
+ {
+  "beat": "A06",
+  "pick": null,
+  "alt": null,
+  "note": "Receipt beat, handled separately. No clean backup seen (no man-in-suit dark studio stock in the library)."
+ },
+ {
+  "beat": "A07",
+  "pick": {
+   "media_id": "453f5063-e850-479a-aa9e-34ed19b74723",
+   "filename": "6372075_Dark Computer Typing Hacker_By_Phantom_Gravity_Artlist_HD.mp4",
+   "start": 0.5,
+   "end": 3.5,
+   "w": 1920,
+   "h": 1080,
+   "aspect": "16:9",
+   "crop_x_pct": 45,
+   "crop_y_pct": 50,
+   "score": 5,
+   "why": "Artlist top-down shot, hands typing on a dark laptop lit only by the screen. Low-key, textured, exactly the look.",
+   "dims": "confirmed"
+  },
+  "alt": {
+   "media_id": "9cfb0b47-f5bc-433d-b0e4-eeac3175c31c",
+   "filename": "Laptop, chatgpt, open ai free stock video  Free for use & download [_atEKbJaf3o].mp4",
+   "start": 0.5,
+   "end": 3,
+   "w": 1920,
+   "h": 1080,
+   "aspect": "16:9",
+   "crop_x_pct": 50,
+   "crop_y_pct": 50,
+   "score": 3,
+   "why": "Macro of a dark chat UI with a hand typing in front, shallow focus. Shows a real chat product.",
+   "dims": "confirmed"
+  },
+  "note": "Pick: screen with green code top-left (x 5-50 %, y 0-35 %), hands x 37-68 %, y 40-90 %. Hands cross the caption band, rest is near-black. Screen shows code, not a chat window. Do not use after 4.5 s (lid closes). Alt shows the ChatGPT UI (a competitor's product, wrong for 'his own product' if readable; it is soft-focus)."
+ },
+ {
+  "beat": "A08",
+  "pick": {
+   "media_id": "1c6f54c2-33b2-4b8e-89c8-394530fd282e",
+   "filename": "Manyata Embassy Business Park - One Shot FPV ｜ Bangalore Tech Park [CihNvGJ4m3g].mp4",
+   "start": 2.5,
+   "end": 5.5,
+   "w": 1920,
+   "h": 1080,
+   "aspect": "16:9",
+   "crop_x_pct": 55,
+   "crop_y_pct": 50,
+   "score": 3,
+   "why": "Only clean sunrise-over-city shot: hazy low sun, forward FPV drone move.",
+   "dims": "confirmed"
+  },
+  "alt": null,
+  "note": "WEAK and wrong city: this is Bangalore, not Manhattan/Wall Street. Sun at x 55 %, y 30 %; one tower block at x 50 %, y 45 %; lake at x 65 %. Hazy, slightly fisheye FPV. The only US-city sunrise shots are inside a TaiwanPlus documentary with a logo (rejected). Missing: New York morning skyline."
+ },
+ {
+  "beat": "A09",
+  "pick": null,
+  "alt": null,
+  "note": "Nothing clean. The only trading-floor footage is Reuters news (NYSE floor with CIRCLE branding and Reuters logo) and a 1994 Mumbai news report; both rejected under the no-news rule. Missing: trading floor / ticker boards."
+ },
+ {
+  "beat": "A10",
+  "pick": {
+   "media_id": "4eb20fba-5c9a-4327-b4d2-d001411124da",
+   "filename": "S08_counting_cash.mp4",
+   "start": 0.5,
+   "end": 3.5,
+   "w": 1920,
+   "h": 1080,
+   "aspect": "16:9",
+   "crop_x_pct": 45,
+   "crop_y_pct": 50,
+   "score": 4,
+   "why": "Macro of thumbs flicking through new $100 bills, shallow focus, real paper texture, fills the frame.",
+   "dims": "confirmed"
+  },
+  "alt": {
+   "media_id": "d685fafd-958a-43ca-87f2-26d4ba1c9e96",
+   "filename": "stock_M3.mp4",
+   "start": 3.5,
+   "end": 6.5,
+   "w": 1920,
+   "h": 1080,
+   "aspect": "16:9",
+   "crop_x_pct": 32,
+   "crop_y_pct": 50,
+   "score": 3,
+   "why": "Bill counter running a stack of hundreds on dark wood.",
+   "dims": "confirmed"
+  },
+  "note": "Pick: bills fill the whole frame, thumb at x 55-90 % lower half; bright, not dark, so the caption needs a shadow. Alt: counter machine at x 8-50 %; crop at 32 % keeps the machine and drops the cheap red LED display at x 65-95 %. Flat light, plain wall."
+ },
+ {
+  "beat": "A11",
+  "pick": null,
+  "alt": null,
+  "note": "Receipt beat (Dario), handled separately."
+ },
+ {
+  "beat": "A12",
+  "pick": {
+   "media_id": "b7b6a1ec-4bff-46c3-8e48-0d37afa02f17",
+   "filename": "CNTvKPVM2a4 - Tree in 4 Seasons ｜ spring, summer, autumn, winter ｜ Aerial.mp4",
+   "start": 61.3,
+   "end": 64.3,
+   "w": 1920,
+   "h": 1080,
+   "aspect": "16:9",
+   "crop_x_pct": 48,
+   "crop_y_pct": 50,
+   "score": 3,
+   "why": "Clean aerial orbit of a bare tree in a snow field; the only real winter shot without a watermark.",
+   "dims": "confirmed"
+  },
+  "alt": null,
+  "note": "Bare tree at x 40-65 %, y 15-75 %, snow all around, overcast daylight. Bright and flat, not moody: grade it down. Stop before 66 s (dissolves to spring). Rejected: snowy night city aerial (news clip with a '4K Guy' logo) and 'One year in 40 seconds' (eirikso.com watermark). Missing: snowy city at night."
+ },
+ {
+  "beat": "A13",
+  "pick": {
+   "media_id": "5217c7ad-b7f6-41eb-a1a0-466bb3ab52d0",
+   "filename": "S03_hands_typing.mp4",
+   "start": 0.5,
+   "end": 3.5,
+   "w": null,
+   "h": null,
+   "aspect": "16:9 (looks)",
+   "crop_x_pct": 58,
+   "crop_y_pct": 50,
+   "score": 4,
+   "why": "Low-angle macro of a hand typing on a slim keyboard on wood, warm side light, very shallow focus.",
+   "dims": "not confirmed: neither 1920 wide nor 1080/2160 high in Kino metadata"
+  },
+  "alt": {
+   "media_id": "453f5063-e850-479a-aa9e-34ed19b74723",
+   "filename": "6372075_Dark Computer Typing Hacker_By_Phantom_Gravity_Artlist_HD.mp4",
+   "start": 1.5,
+   "end": 4,
+   "w": 1920,
+   "h": 1080,
+   "aspect": "16:9",
+   "crop_x_pct": 45,
+   "crop_y_pct": 50,
+   "score": 4,
+   "why": "Dark top-down typing (only if not already used for A07).",
+   "dims": "confirmed"
+  },
+  "note": "Pick: keyboard runs x 5-90 %, hand enters from the right at x 50-100 %, y 10-55 %; blurred warm window top. Static. No pen-on-paper stock exists except a 1969 FBI training film (4:3 archive, rejected)."
+ },
+ {
+  "beat": "A14",
+  "pick": null,
+  "alt": null,
+  "note": "No pick. Backup only: 6616147_Warm Glow Classified Archive Office_By_Daniele_Sgura_Artlist_HD.mp4 (3cbbc7ec-74f4-418c-9a41-55057c602829), 1.0-4.0 s, crop x 55 %. It looks right (papers on a wooden desk under warm lantern light, slow drift, shallow focus) but the papers are vintage Japanese military documents with visible Japanese characters and a map, plus a magnifying glass at x 35 % and a red pencil at x 88 %. stock_L8.mp4 (40a4d82a) is the same scene. The only real AI paper footage is inside a YouTube explainer (hands on a wooden table with diagram cards, not a paper). Missing: research paper / printed pages, moody close-up."
+ },
+ {
+  "beat": "A15",
+  "pick": null,
+  "alt": null,
+  "note": "Rejected on the watermark rule. The only chalkboard footage (S20_FgzyLoSkL5k_8.mp4 8e3a3c1b, S20_FgzyLoSkL5k.mp4, forbes_chalk.mp4) is beautiful (hand writing f(x) in chalk on a dark grid board) but carries a small 'Forbes' logo bottom-right at x ~93 %, y ~93 %. A 9:16 crop centred at x 45 % would exclude the logo, if the user allows that. Other hits were bright classroom or interview shots."
+ },
+ {
+  "beat": "A16",
+  "pick": {
+   "media_id": "30ac7f1b-f81c-4258-8d90-f5694b0835fb",
+   "filename": "h_rocket1.mp4",
+   "start": 24.5,
+   "end": 27.5,
+   "w": 1920,
+   "h": 1080,
+   "aspect": "16:9",
+   "crop_x_pct": 48,
+   "crop_y_pct": 50,
+   "score": 4,
+   "why": "Falcon 9 lifting off under a deep blue sky with towering clouds; rocket rises through the frame, strong contrast.",
+   "dims": "confirmed"
+  },
+  "alt": null,
+  "note": "Rocket at x 47-50 %, rising from y 85 % to y 45 % across the window; orange-white exhaust cloud bottom-left; four lightning towers either side. No logo or text visible in 15-29 s. Caveat: this is launch-webcast footage and the file later cuts to mission control and logos, so stay inside 15-29 s."
+ },
+ {
+  "beat": "A17",
+  "pick": {
+   "media_id": "2d55d375-d1cf-449d-ac43-a1b00655b206",
+   "filename": "4K Server Room Red [d-NX6iukeSU].mp4",
+   "start": 0.5,
+   "end": 3.5,
+   "w": 1920,
+   "h": 1080,
+   "aspect": "16:9",
+   "crop_x_pct": 50,
+   "crop_y_pct": 50,
+   "score": 4,
+   "why": "Slow push down a server aisle in deep red light, symmetrical, very dark.",
+   "dims": "confirmed"
+  },
+  "alt": {
+   "media_id": "12da2a77-e5c0-4d28-ac5d-6f72b7cde23f",
+   "filename": "x_conv3.mp4",
+   "start": 0.2,
+   "end": 1.8,
+   "w": 1920,
+   "h": 1080,
+   "aspect": "16:9",
+   "crop_x_pct": 52,
+   "crop_y_pct": 50,
+   "score": 4,
+   "why": "Macro of a CPU and RAM stick on a dark slotted surface, shallow focus.",
+   "dims": "confirmed"
+  },
+  "note": "Pick: one-point perspective, vanishing point at x 50 %, y 45 %; racks both sides, red ceiling panels top, floor grille bottom. Centre band is the dark far end of the aisle. It is a CG render (clean, no VFX overlays). Alt: CPU at x 25-85 %, y 35-95 %; cut before 2.0 s (changes to a wafer shot)."
+ },
+ {
+  "beat": "A18",
+  "pick": {
+   "media_id": "31a1c638-c00d-4b47-b461-03ba5fc49088",
+   "filename": "S10_fiber.mp4",
+   "start": 1,
+   "end": 4,
+   "w": null,
+   "h": null,
+   "aspect": "16:9 (looks)",
+   "crop_x_pct": 30,
+   "crop_y_pct": 50,
+   "score": 4,
+   "why": "Macro of network cables in a switch, blue and magenta light, blinking amber port LEDs, heavy bokeh.",
+   "dims": "not confirmed: neither 1920 wide nor 1080/2160 high in Kino metadata"
+  },
+  "alt": {
+   "media_id": "a5ec4b93-3079-4639-8022-8ba074013b45",
+   "filename": "40267_Computer server with flashing lights_By_The_Stock_Studio_Artlist_HD.mp4",
+   "start": 5,
+   "end": 8,
+   "w": null,
+   "h": 1080,
+   "aspect": "about 1.9:1",
+   "crop_x_pct": 50,
+   "crop_y_pct": 50,
+   "score": 4,
+   "why": "Artlist slow push on drive bays with green activity lights, cool steel tones.",
+   "dims": "height 1080 confirmed, width not 1920 (probably 2048); a 9:16 window is ~30 % of the width"
+  },
+  "note": "Pick: amber LED grid at x 5-30 %, y 50-80 %; plugs top at x 15-45 %; bright blue streak runs diagonally from x 40 % to 100 %. Crop at 30 % keeps LEDs and plugs. Alt: drive bays at x 35-70 %, y 15-70 %, dark rack door either side."
+ },
+ {
+  "beat": "A19",
+  "pick": {
+   "media_id": "2b499ea4-66c5-458a-b90e-02fa72a27783",
+   "filename": "x_conv3.mp4",
+   "start": 0,
+   "end": 0.9,
+   "w": 1920,
+   "h": 1080,
+   "aspect": "16:9",
+   "crop_x_pct": 38,
+   "crop_y_pct": 50,
+   "score": 4,
+   "why": "Real robot gripper holding a CPU, cool blue light, shallow focus. Looks real, not a render.",
+   "dims": "confirmed"
+  },
+  "alt": {
+   "media_id": "0f510619-8695-49a7-adc2-3678a3122ea1",
+   "filename": "clip_20.mp4",
+   "start": 0,
+   "end": 2,
+   "w": 1920,
+   "h": 1080,
+   "aspect": "16:9",
+   "crop_x_pct": 50,
+   "crop_y_pct": 50,
+   "score": 3,
+   "why": "Wafer-handling robot arm under yellow cleanroom light.",
+   "dims": "confirmed"
+  },
+  "note": "Pick: gripper and chip at x 18-55 %, y 20-65 %; dark blurred lab on the right. ONLY 0.9 s usable (0.0-0.9): a dissolve into a chip macro is already visible at 1.1 s. Note this is a different file from 12da2a77 despite the same filename x_conv3.mp4. Alt: arm at x 30-60 %, iridescent wafer at x 55-100 %."
+ },
+ {
+  "beat": "A20",
+  "pick": {
+   "media_id": "d2df0aed-8be4-43f9-bf1b-d4bb37109dc0",
+   "filename": "BJ_INmhoP-QDaA.mp4",
+   "start": 82.5,
+   "end": 85.5,
+   "w": 1920,
+   "h": 1080,
+   "aspect": "16:9",
+   "crop_x_pct": 50,
+   "crop_y_pct": 50,
+   "score": 4,
+   "why": "Night aerial time-lapse: a lit road curves up through the frame beside dark water, city lights behind.",
+   "dims": "confirmed"
+  },
+  "alt": null,
+  "note": "Curving road of orange light trails from x 45 %, y 95 % up to x 50 %, y 55 %; lit stadium (Bird's Nest) at x 55-95 %, y 35-55 %; dark water lower right. No logo seen. Frames checked at 82.3-85.7 are all this one shot; shot changes before ~82 and after ~86. Rejected: Bandra-Worli bridge drone clip (DJI watermark top-right plus a corner logo)."
+ },
+ {
+  "beat": "A21",
+  "pick": {
+   "media_id": "3859d4ea-22b9-4a50-b3ea-489d1528b2b3",
+   "filename": "6236323_Hours Seconds Flip Clock Time_By_Dubassy_Artlist_HD.mp4",
+   "start": 0.5,
+   "end": 3.5,
+   "w": 1920,
+   "h": 1080,
+   "aspect": "16:9",
+   "crop_x_pct": 42,
+   "crop_y_pct": 50,
+   "score": 4,
+   "why": "Artlist macro of a flip clock with the digits racing, shallow focus, real mechanism.",
+   "dims": "confirmed"
+  },
+  "alt": {
+   "media_id": "b7b6a1ec-4bff-46c3-8e48-0d37afa02f17",
+   "filename": "CNTvKPVM2a4 - Tree in 4 Seasons ｜ spring, summer, autumn, winter ｜ Aerial.mp4",
+   "start": 66.5,
+   "end": 69.5,
+   "w": 1920,
+   "h": 1080,
+   "aspect": "16:9",
+   "crop_x_pct": 50,
+   "crop_y_pct": 50,
+   "score": 3,
+   "why": "Same tree dissolving from snow to green: literal passage of months.",
+   "dims": "confirmed"
+  },
+  "note": "Pick: hour digits at x 15-40 %, minute digits at x 45-85 %, y 20-80 %; white flaps, so it is a bright frame (grade down). Digits sit in the caption band. Crop at 42 % shows hour plus first minute digit. Alt: tree at x 45-70 %, bright daylight."
+ },
+ {
+  "beat": "A22",
+  "pick": {
+   "media_id": "03967af9-ea6e-4d65-b754-24f5e74aab31",
+   "filename": "A Night Walk in Taipei - Taiwan 4K HDR Virtual Walking Tour in Xinyi District near 101 (Sony FX3) [A32gfQlOZ-w].mp4",
+   "start": 6336,
+   "end": 6339,
+   "w": 1920,
+   "h": 1080,
+   "aspect": "16:9",
+   "crop_x_pct": 50,
+   "crop_y_pct": 50,
+   "score": 3,
+   "why": "Lone figure in dark clothes walking away down an empty night pavement, camera following, wet reflections.",
+   "dims": "confirmed"
+  },
+  "alt": null,
+  "note": "WEAK: figure is small (x 48-52 %, y 70-90 %) and carries a shopping bag, no door or office. Street lamp at x 70 %, dark building left, light traffic right. Deep shadows, clean, no logo. All 'man in suit walks down corridor' hits are documentary footage with VPRO / TaiwanPlus logos and burned subtitles (rejected). Missing: man leaving an office door at night."
+ },
+ {
+  "beat": "A23",
+  "pick": {
+   "media_id": "03967af9-ea6e-4d65-b754-24f5e74aab31",
+   "filename": "A Night Walk in Taipei - Taiwan 4K HDR Virtual Walking Tour in Xinyi District near 101 (Sony FX3) [A32gfQlOZ-w].mp4",
+   "start": 3545,
+   "end": 3547.5,
+   "w": 1920,
+   "h": 1080,
+   "aspect": "16:9",
+   "crop_x_pct": 60,
+   "crop_y_pct": 50,
+   "score": 4,
+   "why": "Office tower glowing warm orange against a black sky, dark trees in front, slow walking pan.",
+   "dims": "confirmed"
+  },
+  "alt": null,
+  "note": "Tower at x 48-68 %, y 5-55 %; black trees and plaza below. Caption band falls on the lower tower and dark trees. Taipei, not San Francisco; it is a stone-clad tower, not glass. This file is now used twice (A22, A23)."
+ },
+ {
+  "beat": "A24",
+  "pick": null,
+  "alt": null,
+  "note": "No pick. Backup only: Here's a day at Samsung Semiconductor India [yBO3rTrXKvA].mp4 (ba077d3d-56b6-49d8-8f63-9751e6ad0338), 108.4-109.4 s. A woman and a man in silhouette from behind at a big window at dusk, red lanterns above: the right image and very cinematic, but it fails two rules. (1) A burned-in caption (\"Truly gratifying experience\") appears from ~109.5 s, so only ~1.0 s is clean. (2) The clip is ~1.9:1 (1920 wide, under 1080 high), so a 9:16 window is ~30 % of the width, and the pair spans x 26-62 % (woman centre ~30 %, man centre ~56 %): both do not fit; a crop at 44 % cuts the woman in half. Usable only scaled down with a blurred fill, or cropped on one figure. Second backup (would be a third use of the Taipei file): 03967af9 at 4555-4558 s, two small figures walking away at x 53-58 %. Missing: man and woman walking side by side from behind."
+ },
+ {
+  "beat": "A25",
+  "pick": null,
+  "alt": null,
+  "note": "Nothing clean within the two-uses-per-file cap. Best seen: Taipei walk 03967af9 at 6572-6582, four people from behind waiting at a night crossing (x 25 %, 44 %, 70 %, 78 %; crop at 60 % gets three), score 3, but that file already serves A22 and A23. Other hits were bright cleanroom corridors and a Mumbai market lane (not cinematic). Missing: small group walking away at night."
+ },
+ {
+  "beat": "A26",
+  "pick": {
+   "media_id": "d2b0f379-aa01-4551-beb2-b5e87f5e3675",
+   "filename": "C2ui.mp4",
+   "start": 0,
+   "end": 2,
+   "w": 1920,
+   "h": 1080,
+   "aspect": "16:9",
+   "crop_x_pct": 50,
+   "crop_y_pct": 50,
+   "score": 4,
+   "why": "Over-the-head shot of someone typing on a laptop showing the ChatGPT 'What can I help with?' screen, dark gritty surroundings.",
+   "dims": "confirmed"
+  },
+  "alt": {
+   "media_id": "9cfb0b47-f5bc-433d-b0e4-eeac3175c31c",
+   "filename": "Laptop, chatgpt, open ai free stock video  Free for use & download [_atEKbJaf3o].mp4",
+   "start": 4.5,
+   "end": 7.5,
+   "w": 1920,
+   "h": 1080,
+   "aspect": "16:9",
+   "crop_x_pct": 50,
+   "crop_y_pct": 50,
+   "score": 3,
+   "why": "Macro of the ChatGPT screen with a hand typing a message, shallow focus.",
+   "dims": "confirmed"
+  },
+  "note": "Pick: laptop centred, screen at x 32-70 %, y 10-55 %, keyboard and hands y 60-85 %, hair bottom. The UI text 'What can I help with?' sits right in the caption band. Whole clip is 2.0 s. The screen UI looks composited, so it may be an asset the user made earlier. Alt: example-prompt cards top, typed text at y 80 %, blurred hand lower-left."
+ }
+]

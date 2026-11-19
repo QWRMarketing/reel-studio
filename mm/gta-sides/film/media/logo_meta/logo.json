@@ -1,0 +1,26 @@
+{
+ "brand": "Meta",
+ "domain": "meta.com",
+ "files": [
+  {
+   "file": "logo.svg",
+   "kind": "mark",
+   "source": "svgl",
+   "url": "https://svgl.app/library/meta.svg",
+   "title": "Meta"
+  },
+  {
+   "file": "logo-simpleicons.svg",
+   "kind": "mark",
+   "source": "simple-icons",
+   "url": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/meta.svg",
+   "note": "single-colour mark, official hex #0467DF"
+  }
+ ],
+ "note": "Trademark: nominative use only (identify the brand), unmodified official artwork, never recoloured, redrawn or presented as the film's own mark.",
+ "site": "https://about.meta.com/es/",
+ "color": "#0467DF",
+ "guidelines": "https://www.facebook.com/brand/resources/meta/company-brand",
+ "blocked": "https://meta.com",
+ "ok": true
+}

@@ -1,0 +1,112 @@
+[
+ {
+  "file": "raw/B_60min-anthropic-report.mp4",
+  "res": "1920x1080",
+  "dur": 2.4,
+  "blur": 6356,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.99,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (0.99)"
+  ]
+ },
+ {
+  "file": "raw/B_60min-claude-code-terminal.mp4",
+  "res": "1920x1080",
+  "dur": 1.8,
+  "blur": 1495,
+  "faces": 1,
+  "face_h": 0.57,
+  "textish": 1.0,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (1.00)"
+  ]
+ },
+ {
+  "file": "raw/B_60ot-terminal-scroll.mp4",
+  "res": "1920x1080",
+  "dur": 3.0,
+  "blur": 1723,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.94,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (0.94)"
+  ]
+ },
+ {
+  "file": "raw/B_aixcc-orchestrator.mp4",
+  "res": "1920x1080",
+  "dur": 3.0,
+  "blur": 5436,
+  "faces": 1,
+  "face_h": 0.12,
+  "textish": 1.0,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (1.00)"
+  ]
+ },
+ {
+  "file": "raw/B_taiwanplus-server-room.mp4",
+  "res": "1920x1080",
+  "dur": 3.0,
+  "blur": 1147,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 0.14,
+  "fit": null,
+  "verdict": "PASS",
+  "why": []
+ },
+ {
+  "file": "raw/B_xbow-exploit-code.mp4",
+  "res": "1920x1080",
+  "dur": 2.4,
+  "blur": 19436,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 1.0,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (1.00)"
+  ]
+ },
+ {
+  "file": "raw/B_xbow-findings.mp4",
+  "res": "1920x1080",
+  "dur": 2.0,
+  "blur": 2287,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 1.0,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (1.00)"
+  ]
+ },
+ {
+  "file": "raw/B_xbow-traffic-map.mp4",
+  "res": "1920x1080",
+  "dur": 2.8,
+  "blur": 9327,
+  "faces": 0,
+  "face_h": 0.0,
+  "textish": 1.0,
+  "fit": null,
+  "verdict": "LOOK",
+  "why": [
+   "mostly text/UI (1.00)"
+  ]
+ }
+]

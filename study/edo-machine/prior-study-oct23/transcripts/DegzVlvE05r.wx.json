@@ -1,0 +1,947 @@
+[
+ {
+  "text": "This",
+  "start": 0.111,
+  "end": 0.291
+ },
+ {
+  "text": "guy",
+  "start": 0.351,
+  "end": 0.571
+ },
+ {
+  "text": "says",
+  "start": 0.651,
+  "end": 0.911
+ },
+ {
+  "text": "out",
+  "start": 1.111,
+  "end": 1.251
+ },
+ {
+  "text": "loud",
+  "start": 1.311,
+  "end": 1.631
+ },
+ {
+  "text": "his",
+  "start": 1.751,
+  "end": 1.871
+ },
+ {
+  "text": "software",
+  "start": 1.931,
+  "end": 2.352
+ },
+ {
+  "text": "is",
+  "start": 2.412,
+  "end": 2.472
+ },
+ {
+  "text": "sometimes",
+  "start": 2.552,
+  "end": 3.032
+ },
+ {
+  "text": "used",
+  "start": 3.232,
+  "end": 3.372
+ },
+ {
+  "text": "to",
+  "start": 3.452,
+  "end": 3.592
+ },
+ {
+  "text": "kill",
+  "start": 3.772,
+  "end": 4.112
+ },
+ {
+  "text": "people",
+  "start": 4.152,
+  "end": 4.472
+ },
+ {
+  "text": "and",
+  "start": 4.772,
+  "end": 4.872
+ },
+ {
+  "text": "the",
+  "start": 4.892,
+  "end": 4.972
+ },
+ {
+  "text": "CIA",
+  "start": 5.052,
+  "end": 5.632
+ },
+ {
+  "text": "helped",
+  "start": 5.752,
+  "end": 6.013
+ },
+ {
+  "text": "fund",
+  "start": 6.193,
+  "end": 6.473
+ },
+ {
+  "text": "his",
+  "start": 6.533,
+  "end": 6.713
+ },
+ {
+  "text": "company.",
+  "start": 6.813,
+  "end": 7.653
+ },
+ {
+  "text": "His",
+  "start": 9.073,
+  "end": 9.193
+ },
+ {
+  "text": "name",
+  "start": 9.253,
+  "end": 9.413
+ },
+ {
+  "text": "is",
+  "start": 9.473,
+  "end": 9.553
+ },
+ {
+  "text": "Alex",
+  "start": 9.673,
+  "end": 9.914
+ },
+ {
+  "text": "Karp",
+  "start": 9.974,
+  "end": 10.254
+ },
+ {
+  "text": "and",
+  "start": 10.474,
+  "end": 10.574
+ },
+ {
+  "text": "his",
+  "start": 10.594,
+  "end": 10.694
+ },
+ {
+  "text": "company",
+  "start": 10.754,
+  "end": 11.094
+ },
+ {
+  "text": "Palantir",
+  "start": 11.174,
+  "end": 11.754
+ },
+ {
+  "text": "is",
+  "start": 11.894,
+  "end": 11.954
+ },
+ {
+  "text": "named",
+  "start": 12.014,
+  "end": 12.234
+ },
+ {
+  "text": "after",
+  "start": 12.314,
+  "end": 12.514
+ },
+ {
+  "text": "the",
+  "start": 12.554,
+  "end": 12.634
+ },
+ {
+  "text": "crystal",
+  "start": 12.694,
+  "end": 13.074
+ },
+ {
+  "text": "ball",
+  "start": 13.114,
+  "end": 13.414
+ },
+ {
+  "text": "Soran",
+  "start": 13.494,
+  "end": 13.875
+ },
+ {
+  "text": "spies",
+  "start": 13.895,
+  "end": 14.215
+ },
+ {
+  "text": "with",
+  "start": 14.255,
+  "end": 14.455
+ },
+ {
+  "text": "in",
+  "start": 14.595,
+  "end": 14.695
+ },
+ {
+  "text": "Lord",
+  "start": 14.735,
+  "end": 14.915
+ },
+ {
+  "text": "of",
+  "start": 14.935,
+  "end": 14.995
+ },
+ {
+  "text": "the",
+  "start": 15.035,
+  "end": 15.095
+ },
+ {
+  "text": "Rings.",
+  "start": 15.155,
+  "end": 15.415
+ },
+ {
+  "text": "Peter",
+  "start": 15.735,
+  "end": 15.995
+ },
+ {
+  "text": "Thiel",
+  "start": 16.035,
+  "end": 16.295
+ },
+ {
+  "text": "co-founded",
+  "start": 16.375,
+  "end": 16.955
+ },
+ {
+  "text": "it",
+  "start": 16.995,
+  "end": 17.055
+ },
+ {
+  "text": "in",
+  "start": 17.135,
+  "end": 17.215
+ },
+ {
+  "text": "2003",
+  "start": 17.355,
+  "end": 18.156
+ },
+ {
+  "text": "to",
+  "start": 18.316,
+  "end": 18.436
+ },
+ {
+  "text": "use",
+  "start": 18.556,
+  "end": 18.676
+ },
+ {
+  "text": "PayPal's",
+  "start": 18.736,
+  "end": 19.196
+ },
+ {
+  "text": "fraud",
+  "start": 19.296,
+  "end": 19.596
+ },
+ {
+  "text": "software",
+  "start": 19.636,
+  "end": 20.096
+ },
+ {
+  "text": "to",
+  "start": 20.136,
+  "end": 20.236
+ },
+ {
+  "text": "catch",
+  "start": 20.276,
+  "end": 20.516
+ },
+ {
+  "text": "terrorists.",
+  "start": 20.576,
+  "end": 20.976
+ },
+ {
+  "text": "Almost",
+  "start": 21.397,
+  "end": 21.697
+ },
+ {
+  "text": "every",
+  "start": 21.917,
+  "end": 22.177
+ },
+ {
+  "text": "investor",
+  "start": 22.257,
+  "end": 22.797
+ },
+ {
+  "text": "said",
+  "start": 22.877,
+  "end": 23.077
+ },
+ {
+  "text": "no",
+  "start": 23.197,
+  "end": 23.437
+ },
+ {
+  "text": "and",
+  "start": 23.697,
+  "end": 23.777
+ },
+ {
+  "text": "Karp",
+  "start": 23.837,
+  "end": 24.077
+ },
+ {
+  "text": "says",
+  "start": 24.117,
+  "end": 24.297
+ },
+ {
+  "text": "the",
+  "start": 24.357,
+  "end": 24.437
+ },
+ {
+  "text": "guy",
+  "start": 24.477,
+  "end": 24.677
+ },
+ {
+  "text": "from",
+  "start": 24.717,
+  "end": 24.877
+ },
+ {
+  "text": "Sequoia",
+  "start": 24.917,
+  "end": 25.478
+ },
+ {
+  "text": "doodled",
+  "start": 25.578,
+  "end": 25.918
+ },
+ {
+  "text": "through",
+  "start": 25.978,
+  "end": 26.198
+ },
+ {
+  "text": "most",
+  "start": 26.238,
+  "end": 26.458
+ },
+ {
+  "text": "of",
+  "start": 26.498,
+  "end": 26.538
+ },
+ {
+  "text": "the",
+  "start": 26.578,
+  "end": 26.658
+ },
+ {
+  "text": "pitch.",
+  "start": 26.718,
+  "end": 27.038
+ },
+ {
+  "text": "So",
+  "start": 28.025,
+  "end": 28.145
+ },
+ {
+  "text": "Teal",
+  "start": 28.205,
+  "end": 28.505
+ },
+ {
+  "text": "mostly",
+  "start": 28.605,
+  "end": 28.986
+ },
+ {
+  "text": "paid",
+  "start": 29.026,
+  "end": 29.246
+ },
+ {
+  "text": "for",
+  "start": 29.286,
+  "end": 29.426
+ },
+ {
+  "text": "it",
+  "start": 29.446,
+  "end": 29.486
+ },
+ {
+  "text": "himself.",
+  "start": 29.526,
+  "end": 29.946
+ },
+ {
+  "text": "And",
+  "start": 30.286,
+  "end": 30.406
+ },
+ {
+  "text": "this",
+  "start": 30.466,
+  "end": 30.707
+ },
+ {
+  "text": "is",
+  "start": 30.907,
+  "end": 30.987
+ },
+ {
+  "text": "where",
+  "start": 31.027,
+  "end": 31.207
+ },
+ {
+  "text": "it",
+  "start": 31.227,
+  "end": 31.287
+ },
+ {
+  "text": "gets",
+  "start": 31.327,
+  "end": 31.547
+ },
+ {
+  "text": "dark.",
+  "start": 31.767,
+  "end": 32.548
+ },
+ {
+  "text": "In",
+  "start": 32.728,
+  "end": 32.888
+ },
+ {
+  "text": "2011,",
+  "start": 33.028,
+  "end": 33.308
+ },
+ {
+  "text": "hacked",
+  "start": 33.528,
+  "end": 33.828
+ },
+ {
+  "text": "emails",
+  "start": 33.908,
+  "end": 34.229
+ },
+ {
+  "text": "showed",
+  "start": 34.269,
+  "end": 34.489
+ },
+ {
+  "text": "Palantir",
+  "start": 34.529,
+  "end": 35.069
+ },
+ {
+  "text": "helped",
+  "start": 35.129,
+  "end": 35.369
+ },
+ {
+  "text": "pitch",
+  "start": 35.429,
+  "end": 35.629
+ },
+ {
+  "text": "a",
+  "start": 35.669,
+  "end": 35.709
+ },
+ {
+  "text": "plan",
+  "start": 35.769,
+  "end": 36.05
+ },
+ {
+  "text": "to",
+  "start": 36.09,
+  "end": 36.19
+ },
+ {
+  "text": "go",
+  "start": 36.23,
+  "end": 36.35
+ },
+ {
+  "text": "after",
+  "start": 36.41,
+  "end": 36.63
+ },
+ {
+  "text": "WikiLeaks.",
+  "start": 36.69,
+  "end": 37.21
+ },
+ {
+  "text": "Then",
+  "start": 37.49,
+  "end": 37.691
+ },
+ {
+  "text": "New",
+  "start": 37.771,
+  "end": 37.891
+ },
+ {
+  "text": "Orleans",
+  "start": 37.951,
+  "end": 38.311
+ },
+ {
+  "text": "police",
+  "start": 38.391,
+  "end": 38.751
+ },
+ {
+  "text": "secretly",
+  "start": 38.911,
+  "end": 39.412
+ },
+ {
+  "text": "used",
+  "start": 39.592,
+  "end": 39.792
+ },
+ {
+  "text": "it",
+  "start": 39.852,
+  "end": 39.912
+ },
+ {
+  "text": "for",
+  "start": 39.972,
+  "end": 40.132
+ },
+ {
+  "text": "six",
+  "start": 40.232,
+  "end": 40.472
+ },
+ {
+  "text": "years",
+  "start": 40.532,
+  "end": 40.832
+ },
+ {
+  "text": "to",
+  "start": 40.892,
+  "end": 40.952
+ },
+ {
+  "text": "predict",
+  "start": 40.992,
+  "end": 41.293
+ },
+ {
+  "text": "violent",
+  "start": 41.353,
+  "end": 41.693
+ },
+ {
+  "text": "crime.",
+  "start": 41.733,
+  "end": 42.073
+ },
+ {
+  "text": "They",
+  "start": 42.333,
+  "end": 42.513
+ },
+ {
+  "text": "even",
+  "start": 42.633,
+  "end": 42.854
+ },
+ {
+  "text": "sued",
+  "start": 42.954,
+  "end": 43.234
+ },
+ {
+  "text": "the",
+  "start": 43.254,
+  "end": 43.334
+ },
+ {
+  "text": "U.S.",
+  "start": 43.434,
+  "end": 43.734
+ },
+ {
+  "text": "Army",
+  "start": 43.834,
+  "end": 44.094
+ },
+ {
+  "text": "and",
+  "start": 44.274,
+  "end": 44.374
+ },
+ {
+  "text": "won.",
+  "start": 44.514,
+  "end": 44.755
+ },
+ {
+  "text": "And",
+  "start": 45.91,
+  "end": 45.99
+ },
+ {
+  "text": "for",
+  "start": 46.03,
+  "end": 46.15
+ },
+ {
+  "text": "20",
+  "start": 46.25,
+  "end": 46.51
+ },
+ {
+  "text": "years,",
+  "start": 46.55,
+  "end": 46.89
+ },
+ {
+  "text": "Palantir",
+  "start": 47.11,
+  "end": 47.651
+ },
+ {
+  "text": "didn't",
+  "start": 47.731,
+  "end": 47.971
+ },
+ {
+  "text": "make",
+  "start": 48.031,
+  "end": 48.191
+ },
+ {
+  "text": "a",
+  "start": 48.231,
+  "end": 48.251
+ },
+ {
+  "text": "profit.",
+  "start": 48.311,
+  "end": 48.731
+ },
+ {
+  "text": "Last",
+  "start": 48.971,
+  "end": 49.211
+ },
+ {
+  "text": "year,",
+  "start": 49.271,
+  "end": 49.531
+ },
+ {
+  "text": "ICE",
+  "start": 49.831,
+  "end": 49.971
+ },
+ {
+  "text": "paid",
+  "start": 50.031,
+  "end": 50.211
+ },
+ {
+  "text": "them",
+  "start": 50.231,
+  "end": 50.371
+ },
+ {
+  "text": "$30",
+  "start": 50.551,
+  "end": 50.831
+ },
+ {
+  "text": "million",
+  "start": 50.911,
+  "end": 51.272
+ },
+ {
+  "text": "to",
+  "start": 51.312,
+  "end": 51.392
+ },
+ {
+  "text": "track",
+  "start": 51.452,
+  "end": 51.692
+ },
+ {
+  "text": "immigrants.",
+  "start": 51.772,
+  "end": 52.152
+ },
+ {
+  "text": "And",
+  "start": 52.472,
+  "end": 52.572
+ },
+ {
+  "text": "Karp,",
+  "start": 52.632,
+  "end": 52.912
+ },
+ {
+  "text": "who",
+  "start": 53.092,
+  "end": 53.232
+ },
+ {
+  "text": "calls",
+  "start": 53.272,
+  "end": 53.492
+ },
+ {
+  "text": "himself",
+  "start": 53.512,
+  "end": 53.832
+ },
+ {
+  "text": "a",
+  "start": 53.912,
+  "end": 53.932
+ },
+ {
+  "text": "progressive,",
+  "start": 53.992,
+  "end": 54.532
+ },
+ {
+  "text": "says",
+  "start": 54.733,
+  "end": 54.893
+ },
+ {
+  "text": "they're",
+  "start": 54.933,
+  "end": 55.113
+ },
+ {
+  "text": "here",
+  "start": 55.153,
+  "end": 55.333
+ },
+ {
+  "text": "to",
+  "start": 55.353,
+  "end": 55.433
+ },
+ {
+  "text": "scare",
+  "start": 55.473,
+  "end": 55.753
+ },
+ {
+  "text": "enemies",
+  "start": 55.833,
+  "end": 56.213
+ },
+ {
+  "text": "and,",
+  "start": 56.513,
+  "end": 56.613
+ },
+ {
+  "text": "on",
+  "start": 56.713,
+  "end": 56.793
+ },
+ {
+  "text": "occasion,",
+  "start": 56.833,
+  "end": 57.333
+ },
+ {
+  "text": "kill",
+  "start": 57.593,
+  "end": 57.853
+ },
+ {
+  "text": "them.",
+  "start": 57.893,
+  "end": 58.073
+ },
+ {
+  "text": "Today,",
+  "start": 58.374,
+  "end": 58.734
+ },
+ {
+  "text": "the",
+  "start": 58.974,
+  "end": 59.094
+ },
+ {
+  "text": "company",
+  "start": 59.134,
+  "end": 59.494
+ },
+ {
+  "text": "everyone",
+  "start": 59.654,
+  "end": 60.034
+ },
+ {
+  "text": "said",
+  "start": 60.094,
+  "end": 60.274
+ },
+ {
+  "text": "no",
+  "start": 60.354,
+  "end": 60.534
+ },
+ {
+  "text": "to",
+  "start": 60.594,
+  "end": 60.794
+ },
+ {
+  "text": "is",
+  "start": 60.974,
+  "end": 61.034
+ },
+ {
+  "text": "worth",
+  "start": 61.094,
+  "end": 61.334
+ },
+ {
+  "text": "around",
+  "start": 61.394,
+  "end": 61.615
+ },
+ {
+  "text": "$400",
+  "start": 61.875,
+  "end": 62.315
+ },
+ {
+  "text": "billion.",
+  "start": 62.415,
+  "end": 63.295
+ },
+ {
+  "text": "So",
+  "start": 63.615,
+  "end": 63.755
+ },
+ {
+  "text": "tell",
+  "start": 63.775,
+  "end": 63.935
+ },
+ {
+  "text": "me",
+  "start": 63.955,
+  "end": 64.035
+ },
+ {
+  "text": "in",
+  "start": 64.055,
+  "end": 64.115
+ },
+ {
+  "text": "the",
+  "start": 64.135,
+  "end": 64.215
+ },
+ {
+  "text": "comments",
+  "start": 64.255,
+  "end": 64.675
+ },
+ {
+  "text": "if",
+  "start": 64.795,
+  "end": 64.855
+ },
+ {
+  "text": "they're",
+  "start": 64.895,
+  "end": 65.075
+ },
+ {
+  "text": "the",
+  "start": 65.095,
+  "end": 65.176
+ },
+ {
+  "text": "good",
+  "start": 65.216,
+  "end": 65.376
+ },
+ {
+  "text": "guys",
+  "start": 65.416,
+  "end": 65.736
+ },
+ {
+  "text": "or",
+  "start": 65.916,
+  "end": 65.996
+ },
+ {
+  "text": "the",
+  "start": 66.016,
+  "end": 66.096
+ },
+ {
+  "text": "bad",
+  "start": 66.136,
+  "end": 66.336
+ },
+ {
+  "text": "guys.",
+  "start": 66.376,
+  "end": 66.616
+ }
+]

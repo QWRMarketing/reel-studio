@@ -1,0 +1,1312 @@
+[
+ {
+  "text": "You've",
+  "start": 0.091,
+  "end": 0.271
+ },
+ {
+  "text": "heard",
+  "start": 0.311,
+  "end": 0.471
+ },
+ {
+  "text": "of",
+  "start": 0.491,
+  "end": 0.571
+ },
+ {
+  "text": "coordinated",
+  "start": 0.672,
+  "end": 1.212
+ },
+ {
+  "text": "attacks",
+  "start": 1.272,
+  "end": 1.632
+ },
+ {
+  "text": "on",
+  "start": 1.712,
+  "end": 1.792
+ },
+ {
+  "text": "X,",
+  "start": 2.113,
+  "end": 2.273
+ },
+ {
+  "text": "but",
+  "start": 2.613,
+  "end": 2.773
+ },
+ {
+  "text": "have",
+  "start": 2.953,
+  "end": 3.074
+ },
+ {
+  "text": "you",
+  "start": 3.114,
+  "end": 3.214
+ },
+ {
+  "text": "heard",
+  "start": 3.254,
+  "end": 3.414
+ },
+ {
+  "text": "of",
+  "start": 3.434,
+  "end": 3.494
+ },
+ {
+  "text": "coordinated",
+  "start": 3.594,
+  "end": 4.174
+ },
+ {
+  "text": "hype?",
+  "start": 4.255,
+  "end": 4.535
+ },
+ {
+  "text": "Let's",
+  "start": 4.975,
+  "end": 5.135
+ },
+ {
+  "text": "look",
+  "start": 5.175,
+  "end": 5.315
+ },
+ {
+  "text": "at",
+  "start": 5.335,
+  "end": 5.395
+ },
+ {
+  "text": "this",
+  "start": 5.436,
+  "end": 5.576
+ },
+ {
+  "text": "one.",
+  "start": 5.696,
+  "end": 5.796
+ },
+ {
+  "text": "In",
+  "start": 6.096,
+  "end": 6.176
+ },
+ {
+  "text": "May,",
+  "start": 6.256,
+  "end": 6.556
+ },
+ {
+  "text": "an",
+  "start": 6.817,
+  "end": 6.897
+ },
+ {
+  "text": "AI",
+  "start": 7.017,
+  "end": 7.277
+ },
+ {
+  "text": "startup",
+  "start": 7.337,
+  "end": 7.717
+ },
+ {
+  "text": "launched",
+  "start": 7.777,
+  "end": 8.078
+ },
+ {
+  "text": "a",
+  "start": 8.118,
+  "end": 8.138
+ },
+ {
+  "text": "model",
+  "start": 8.198,
+  "end": 8.478
+ },
+ {
+  "text": "called",
+  "start": 8.538,
+  "end": 8.778
+ },
+ {
+  "text": "SubQ,",
+  "start": 8.898,
+  "end": 9.539
+ },
+ {
+  "text": "and",
+  "start": 9.819,
+  "end": 9.899
+ },
+ {
+  "text": "the",
+  "start": 9.939,
+  "end": 10.019
+ },
+ {
+  "text": "launch",
+  "start": 10.059,
+  "end": 10.32
+ },
+ {
+  "text": "video",
+  "start": 10.34,
+  "end": 10.68
+ },
+ {
+  "text": "did",
+  "start": 10.72,
+  "end": 11.761
+ },
+ {
+  "text": "13.5",
+  "start": 11.781,
+  "end": 12.201
+ },
+ {
+  "text": "million",
+  "start": 12.361,
+  "end": 12.782
+ },
+ {
+  "text": "views.",
+  "start": 12.842,
+  "end": 13.202
+ },
+ {
+  "text": "On",
+  "start": 13.642,
+  "end": 13.702
+ },
+ {
+  "text": "the",
+  "start": 13.742,
+  "end": 13.823
+ },
+ {
+  "text": "surface,",
+  "start": 13.883,
+  "end": 14.343
+ },
+ {
+  "text": "it's",
+  "start": 14.483,
+  "end": 14.603
+ },
+ {
+  "text": "a",
+  "start": 14.663,
+  "end": 14.683
+ },
+ {
+  "text": "normal",
+  "start": 14.783,
+  "end": 15.104
+ },
+ {
+  "text": "launch",
+  "start": 15.144,
+  "end": 15.404
+ },
+ {
+  "text": "that",
+  "start": 15.444,
+  "end": 15.544
+ },
+ {
+  "text": "went",
+  "start": 15.584,
+  "end": 15.744
+ },
+ {
+  "text": "viral",
+  "start": 15.824,
+  "end": 16.245
+ },
+ {
+  "text": "because",
+  "start": 16.305,
+  "end": 16.525
+ },
+ {
+  "text": "the",
+  "start": 16.565,
+  "end": 16.645
+ },
+ {
+  "text": "product",
+  "start": 16.685,
+  "end": 17.005
+ },
+ {
+  "text": "is",
+  "start": 17.065,
+  "end": 17.145
+ },
+ {
+  "text": "great,",
+  "start": 17.245,
+  "end": 17.586
+ },
+ {
+  "text": "right?",
+  "start": 17.726,
+  "end": 18.006
+ },
+ {
+  "text": "But",
+  "start": 18.306,
+  "end": 18.426
+ },
+ {
+  "text": "let's",
+  "start": 18.466,
+  "end": 18.667
+ },
+ {
+  "text": "look",
+  "start": 18.707,
+  "end": 18.887
+ },
+ {
+  "text": "closer",
+  "start": 18.987,
+  "end": 19.447
+ },
+ {
+  "text": "and",
+  "start": 19.627,
+  "end": 19.747
+ },
+ {
+  "text": "open",
+  "start": 19.868,
+  "end": 20.088
+ },
+ {
+  "text": "the",
+  "start": 20.108,
+  "end": 20.188
+ },
+ {
+  "text": "quote",
+  "start": 20.228,
+  "end": 20.468
+ },
+ {
+  "text": "posts.",
+  "start": 20.508,
+  "end": 20.888
+ },
+ {
+  "text": "Did",
+  "start": 21.249,
+  "end": 21.369
+ },
+ {
+  "text": "you",
+  "start": 21.389,
+  "end": 21.489
+ },
+ {
+  "text": "notice",
+  "start": 21.549,
+  "end": 21.809
+ },
+ {
+  "text": "the",
+  "start": 21.849,
+  "end": 21.949
+ },
+ {
+  "text": "tiny",
+  "start": 22.069,
+  "end": 22.47
+ },
+ {
+  "text": "text",
+  "start": 22.55,
+  "end": 22.89
+ },
+ {
+  "text": "under",
+  "start": 22.95,
+  "end": 23.15
+ },
+ {
+  "text": "so",
+  "start": 23.31,
+  "end": 23.491
+ },
+ {
+  "text": "many",
+  "start": 23.551,
+  "end": 23.771
+ },
+ {
+  "text": "of",
+  "start": 23.811,
+  "end": 23.871
+ },
+ {
+  "text": "them?",
+  "start": 23.931,
+  "end": 24.091
+ },
+ {
+  "text": "It",
+  "start": 24.411,
+  "end": 24.471
+ },
+ {
+  "text": "says,",
+  "start": 24.531,
+  "end": 24.812
+ },
+ {
+  "text": "paid",
+  "start": 25.032,
+  "end": 25.332
+ },
+ {
+  "text": "partnership.",
+  "start": 25.432,
+  "end": 26.033
+ },
+ {
+  "text": "Now",
+  "start": 26.473,
+  "end": 26.613
+ },
+ {
+  "text": "look",
+  "start": 26.653,
+  "end": 26.813
+ },
+ {
+  "text": "at",
+  "start": 26.833,
+  "end": 26.893
+ },
+ {
+  "text": "the",
+  "start": 26.933,
+  "end": 27.013
+ },
+ {
+  "text": "times.",
+  "start": 27.073,
+  "end": 27.513
+ },
+ {
+  "text": "The",
+  "start": 27.894,
+  "end": 27.994
+ },
+ {
+  "text": "first",
+  "start": 28.034,
+  "end": 28.274
+ },
+ {
+  "text": "one",
+  "start": 28.374,
+  "end": 28.494
+ },
+ {
+  "text": "went",
+  "start": 28.534,
+  "end": 28.694
+ },
+ {
+  "text": "up",
+  "start": 28.734,
+  "end": 28.814
+ },
+ {
+  "text": "five",
+  "start": 28.994,
+  "end": 29.294
+ },
+ {
+  "text": "minutes",
+  "start": 29.374,
+  "end": 29.654
+ },
+ {
+  "text": "after",
+  "start": 29.714,
+  "end": 29.954
+ },
+ {
+  "text": "launch",
+  "start": 29.994,
+  "end": 30.315
+ },
+ {
+  "text": "and",
+  "start": 30.615,
+  "end": 30.715
+ },
+ {
+  "text": "in",
+  "start": 30.735,
+  "end": 30.775
+ },
+ {
+  "text": "the",
+  "start": 30.815,
+  "end": 30.895
+ },
+ {
+  "text": "first",
+  "start": 30.955,
+  "end": 31.215
+ },
+ {
+  "text": "hour,",
+  "start": 31.255,
+  "end": 31.535
+ },
+ {
+  "text": "28",
+  "start": 31.555,
+  "end": 32.456
+ },
+ {
+  "text": "of",
+  "start": 32.496,
+  "end": 32.556
+ },
+ {
+  "text": "the",
+  "start": 32.796,
+  "end": 33.076
+ },
+ {
+  "text": "33",
+  "start": 33.136,
+  "end": 33.356
+ },
+ {
+  "text": "I",
+  "start": 33.396,
+  "end": 33.436
+ },
+ {
+  "text": "could",
+  "start": 33.496,
+  "end": 33.636
+ },
+ {
+  "text": "see",
+  "start": 33.716,
+  "end": 33.916
+ },
+ {
+  "text": "were",
+  "start": 33.976,
+  "end": 34.156
+ },
+ {
+  "text": "paid.",
+  "start": 34.196,
+  "end": 34.516
+ },
+ {
+  "text": "Then",
+  "start": 34.836,
+  "end": 34.997
+ },
+ {
+  "text": "scroll",
+  "start": 35.077,
+  "end": 35.377
+ },
+ {
+  "text": "to",
+  "start": 35.417,
+  "end": 35.537
+ },
+ {
+  "text": "six",
+  "start": 35.617,
+  "end": 35.837
+ },
+ {
+  "text": "hours",
+  "start": 35.877,
+  "end": 36.157
+ },
+ {
+  "text": "later",
+  "start": 36.217,
+  "end": 36.477
+ },
+ {
+  "text": "and",
+  "start": 36.817,
+  "end": 36.897
+ },
+ {
+  "text": "the",
+  "start": 36.937,
+  "end": 36.997
+ },
+ {
+  "text": "labels",
+  "start": 37.057,
+  "end": 37.358
+ },
+ {
+  "text": "are",
+  "start": 37.418,
+  "end": 37.538
+ },
+ {
+  "text": "gone.",
+  "start": 37.618,
+  "end": 37.958
+ },
+ {
+  "text": "A",
+  "start": 38.438,
+  "end": 38.478
+ },
+ {
+  "text": "real",
+  "start": 38.538,
+  "end": 38.778
+ },
+ {
+  "text": "fan",
+  "start": 38.858,
+  "end": 39.098
+ },
+ {
+  "text": "base",
+  "start": 39.118,
+  "end": 39.358
+ },
+ {
+  "text": "doesn't",
+  "start": 39.458,
+  "end": 39.759
+ },
+ {
+  "text": "arrive",
+  "start": 39.799,
+  "end": 40.099
+ },
+ {
+  "text": "in",
+  "start": 40.139,
+  "end": 40.199
+ },
+ {
+  "text": "the",
+  "start": 40.239,
+  "end": 40.319
+ },
+ {
+  "text": "first",
+  "start": 40.379,
+  "end": 40.639
+ },
+ {
+  "text": "five",
+  "start": 40.699,
+  "end": 40.939
+ },
+ {
+  "text": "minutes",
+  "start": 40.999,
+  "end": 41.279
+ },
+ {
+  "text": "and",
+  "start": 41.419,
+  "end": 41.539
+ },
+ {
+  "text": "vanish",
+  "start": 41.659,
+  "end": 42.079
+ },
+ {
+  "text": "after",
+  "start": 42.179,
+  "end": 42.36
+ },
+ {
+  "text": "six",
+  "start": 42.46,
+  "end": 42.68
+ },
+ {
+  "text": "hours.",
+  "start": 42.72,
+  "end": 43.04
+ },
+ {
+  "text": "When",
+  "start": 43.46,
+  "end": 43.56
+ },
+ {
+  "text": "they",
+  "start": 43.58,
+  "end": 43.7
+ },
+ {
+  "text": "launched",
+  "start": 43.72,
+  "end": 44.02
+ },
+ {
+  "text": "again",
+  "start": 44.06,
+  "end": 44.26
+ },
+ {
+  "text": "in",
+  "start": 44.3,
+  "end": 44.36
+ },
+ {
+  "text": "October,",
+  "start": 44.44,
+  "end": 44.941
+ },
+ {
+  "text": "13",
+  "start": 45.361,
+  "end": 45.741
+ },
+ {
+  "text": "of",
+  "start": 45.781,
+  "end": 45.841
+ },
+ {
+  "text": "the",
+  "start": 45.881,
+  "end": 45.981
+ },
+ {
+  "text": "same",
+  "start": 46.101,
+  "end": 46.361
+ },
+ {
+  "text": "accounts",
+  "start": 46.421,
+  "end": 46.821
+ },
+ {
+  "text": "came",
+  "start": 46.901,
+  "end": 47.101
+ },
+ {
+  "text": "back",
+  "start": 47.142,
+  "end": 47.362
+ },
+ {
+  "text": "for",
+  "start": 47.422,
+  "end": 47.562
+ },
+ {
+  "text": "another",
+  "start": 47.622,
+  "end": 47.962
+ },
+ {
+  "text": "paid",
+  "start": 48.002,
+  "end": 48.242
+ },
+ {
+  "text": "round.",
+  "start": 48.302,
+  "end": 48.542
+ },
+ {
+  "text": "One",
+  "start": 48.942,
+  "end": 49.042
+ },
+ {
+  "text": "of",
+  "start": 49.062,
+  "end": 49.122
+ },
+ {
+  "text": "them",
+  "start": 49.162,
+  "end": 49.302
+ },
+ {
+  "text": "had",
+  "start": 49.342,
+  "end": 49.462
+ },
+ {
+  "text": "posted",
+  "start": 49.502,
+  "end": 49.863
+ },
+ {
+  "text": "16",
+  "start": 50.043,
+  "end": 50.663
+ },
+ {
+  "text": "paid",
+  "start": 50.743,
+  "end": 50.963
+ },
+ {
+  "text": "partnerships",
+  "start": 51.023,
+  "end": 51.623
+ },
+ {
+  "text": "in",
+  "start": 51.683,
+  "end": 51.723
+ },
+ {
+  "text": "the",
+  "start": 51.763,
+  "end": 51.843
+ },
+ {
+  "text": "week",
+  "start": 51.863,
+  "end": 52.043
+ },
+ {
+  "text": "before.",
+  "start": 52.084,
+  "end": 52.464
+ },
+ {
+  "text": "There",
+  "start": 52.744,
+  "end": 52.884
+ },
+ {
+  "text": "was",
+  "start": 52.904,
+  "end": 53.004
+ },
+ {
+  "text": "even",
+  "start": 53.124,
+  "end": 53.304
+ },
+ {
+  "text": "a",
+  "start": 53.344,
+  "end": 53.384
+ },
+ {
+  "text": "meme",
+  "start": 53.484,
+  "end": 53.764
+ },
+ {
+  "text": "page",
+  "start": 53.804,
+  "end": 54.124
+ },
+ {
+  "text": "with",
+  "start": 54.164,
+  "end": 54.304
+ },
+ {
+  "text": "4",
+  "start": 54.444,
+  "end": 54.705
+ },
+ {
+  "text": "million",
+  "start": 54.785,
+  "end": 55.145
+ },
+ {
+  "text": "followers,",
+  "start": 55.225,
+  "end": 55.725
+ },
+ {
+  "text": "paid",
+  "start": 55.985,
+  "end": 56.205
+ },
+ {
+  "text": "to",
+  "start": 56.245,
+  "end": 56.325
+ },
+ {
+  "text": "post",
+  "start": 56.365,
+  "end": 56.625
+ },
+ {
+  "text": "about",
+  "start": 56.685,
+  "end": 56.885
+ },
+ {
+  "text": "enterprise",
+  "start": 57.025,
+  "end": 57.566
+ },
+ {
+  "text": "AI.",
+  "start": 57.686,
+  "end": 58.066
+ },
+ {
+  "text": "Since",
+  "start": 58.366,
+  "end": 58.566
+ },
+ {
+  "text": "when",
+  "start": 58.626,
+  "end": 58.766
+ },
+ {
+  "text": "do",
+  "start": 58.786,
+  "end": 58.946
+ },
+ {
+  "text": "meme",
+  "start": 59.026,
+  "end": 59.246
+ },
+ {
+  "text": "pages",
+  "start": 59.286,
+  "end": 59.627
+ },
+ {
+  "text": "care",
+  "start": 59.687,
+  "end": 59.867
+ },
+ {
+  "text": "about",
+  "start": 59.907,
+  "end": 60.127
+ },
+ {
+  "text": "that?",
+  "start": 60.247,
+  "end": 60.507
+ },
+ {
+  "text": "And",
+  "start": 62.944,
+  "end": 63.024
+ },
+ {
+  "text": "this",
+  "start": 63.064,
+  "end": 63.224
+ },
+ {
+  "text": "isn't",
+  "start": 63.344,
+  "end": 63.544
+ },
+ {
+  "text": "about",
+  "start": 63.604,
+  "end": 63.804
+ },
+ {
+  "text": "one",
+  "start": 64.025,
+  "end": 64.165
+ },
+ {
+  "text": "startup.",
+  "start": 64.245,
+  "end": 64.685
+ },
+ {
+  "text": "It's",
+  "start": 64.945,
+  "end": 65.085
+ },
+ {
+  "text": "a",
+  "start": 65.125,
+  "end": 65.145
+ },
+ {
+  "text": "whole",
+  "start": 65.265,
+  "end": 65.485
+ },
+ {
+  "text": "model,",
+  "start": 65.605,
+  "end": 65.946
+ },
+ {
+  "text": "and",
+  "start": 66.206,
+  "end": 66.306
+ },
+ {
+  "text": "the",
+  "start": 66.326,
+  "end": 66.406
+ },
+ {
+  "text": "people",
+  "start": 66.446,
+  "end": 66.706
+ },
+ {
+  "text": "who",
+  "start": 66.746,
+  "end": 66.886
+ },
+ {
+  "text": "sell",
+  "start": 66.966,
+  "end": 67.186
+ },
+ {
+  "text": "it",
+  "start": 67.246,
+  "end": 67.326
+ },
+ {
+  "text": "publish",
+  "start": 67.526,
+  "end": 67.967
+ },
+ {
+  "text": "the",
+  "start": 68.007,
+  "end": 68.087
+ },
+ {
+  "text": "playbook.",
+  "start": 68.127,
+  "end": 68.527
+ },
+ {
+  "text": "Everyone",
+  "start": 68.907,
+  "end": 69.267
+ },
+ {
+  "text": "posts",
+  "start": 69.327,
+  "end": 69.707
+ },
+ {
+  "text": "inside",
+  "start": 69.787,
+  "end": 70.148
+ },
+ {
+  "text": "the",
+  "start": 70.188,
+  "end": 70.308
+ },
+ {
+  "text": "same",
+  "start": 70.428,
+  "end": 70.708
+ },
+ {
+  "text": "window",
+  "start": 70.768,
+  "end": 71.108
+ },
+ {
+  "text": "because",
+  "start": 71.328,
+  "end": 71.588
+ },
+ {
+  "text": "that's",
+  "start": 71.648,
+  "end": 71.868
+ },
+ {
+  "text": "what",
+  "start": 71.909,
+  "end": 72.009
+ },
+ {
+  "text": "the",
+  "start": 72.049,
+  "end": 72.129
+ },
+ {
+  "text": "algorithm",
+  "start": 72.229,
+  "end": 72.669
+ },
+ {
+  "text": "reads",
+  "start": 72.729,
+  "end": 73.009
+ },
+ {
+  "text": "as",
+  "start": 73.149,
+  "end": 73.229
+ },
+ {
+  "text": "acceleration.",
+  "start": 73.309,
+  "end": 74.13
+ },
+ {
+  "text": "X's",
+  "start": 74.55,
+  "end": 74.85
+ },
+ {
+  "text": "own",
+  "start": 75.03,
+  "end": 75.19
+ },
+ {
+  "text": "rules",
+  "start": 75.27,
+  "end": 75.65
+ },
+ {
+  "text": "ban",
+  "start": 75.75,
+  "end": 76.031
+ },
+ {
+  "text": "paying",
+  "start": 76.091,
+  "end": 76.451
+ },
+ {
+  "text": "people",
+  "start": 76.511,
+  "end": 76.831
+ },
+ {
+  "text": "to",
+  "start": 76.871,
+  "end": 76.991
+ },
+ {
+  "text": "inflate",
+  "start": 77.051,
+  "end": 77.451
+ },
+ {
+  "text": "reposts",
+  "start": 77.531,
+  "end": 78.092
+ },
+ {
+  "text": "and",
+  "start": 78.152,
+  "end": 78.252
+ },
+ {
+  "text": "likes,",
+  "start": 78.292,
+  "end": 78.592
+ },
+ {
+  "text": "so",
+  "start": 78.892,
+  "end": 79.012
+ },
+ {
+  "text": "the",
+  "start": 79.032,
+  "end": 79.132
+ },
+ {
+  "text": "whole",
+  "start": 79.232,
+  "end": 79.452
+ },
+ {
+  "text": "thing",
+  "start": 79.532,
+  "end": 79.812
+ },
+ {
+  "text": "hangs",
+  "start": 79.873,
+  "end": 80.153
+ },
+ {
+  "text": "on",
+  "start": 80.213,
+  "end": 80.273
+ },
+ {
+  "text": "that",
+  "start": 80.313,
+  "end": 80.453
+ },
+ {
+  "text": "tiny",
+  "start": 80.573,
+  "end": 80.993
+ },
+ {
+  "text": "label.",
+  "start": 81.053,
+  "end": 81.333
+ },
+ {
+  "text": "So",
+  "start": 81.693,
+  "end": 81.813
+ },
+ {
+  "text": "next",
+  "start": 81.894,
+  "end": 82.074
+ },
+ {
+  "text": "time",
+  "start": 82.114,
+  "end": 82.314
+ },
+ {
+  "text": "an",
+  "start": 82.354,
+  "end": 82.414
+ },
+ {
+  "text": "AI",
+  "start": 82.534,
+  "end": 82.774
+ },
+ {
+  "text": "launches",
+  "start": 82.834,
+  "end": 83.194
+ },
+ {
+  "text": "all",
+  "start": 83.354,
+  "end": 83.514
+ },
+ {
+  "text": "over",
+  "start": 83.574,
+  "end": 83.714
+ },
+ {
+  "text": "your",
+  "start": 83.754,
+  "end": 83.895
+ },
+ {
+  "text": "feed,",
+  "start": 83.955,
+  "end": 84.255
+ },
+ {
+  "text": "open",
+  "start": 84.555,
+  "end": 84.755
+ },
+ {
+  "text": "the",
+  "start": 84.775,
+  "end": 84.855
+ },
+ {
+  "text": "quotes",
+  "start": 84.895,
+  "end": 85.235
+ },
+ {
+  "text": "and",
+  "start": 85.275,
+  "end": 85.355
+ },
+ {
+  "text": "ask",
+  "start": 85.435,
+  "end": 85.615
+ },
+ {
+  "text": "yourself,",
+  "start": 85.655,
+  "end": 86.036
+ },
+ {
+  "text": "is",
+  "start": 86.396,
+  "end": 86.476
+ },
+ {
+  "text": "it",
+  "start": 86.516,
+  "end": 86.576
+ },
+ {
+  "text": "going",
+  "start": 86.596,
+  "end": 86.816
+ },
+ {
+  "text": "viral",
+  "start": 86.896,
+  "end": 87.296
+ },
+ {
+  "text": "or",
+  "start": 87.596,
+  "end": 87.656
+ },
+ {
+  "text": "is",
+  "start": 87.736,
+  "end": 87.797
+ },
+ {
+  "text": "it",
+  "start": 87.857,
+  "end": 87.957
+ },
+ {
+  "text": "scheduled?",
+  "start": 88.037,
+  "end": 88.517
+ }
+]

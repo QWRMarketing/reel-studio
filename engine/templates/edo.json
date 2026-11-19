@@ -1,0 +1,222 @@
+[
+ {
+  "id": "E01",
+  "name": "Plain line (literal or film metaphor)",
+  "family": "line",
+  "macro": "line",
+  "position": "any",
+  "triggers": [],
+  "frequency": {
+   "reels": 5
+  },
+  "what": "Footage under small mid-frame subtitles, one key word boxed. A new picture every 1–3 words (median shot 0.57 s). Pictures are literal (the person, the place, the product) or a famous film scene standing in for the line (a honeymoon → a romance film; 'pushed him out' → a boardroom drama; money → a trading-floor film).",
+  "build": "E.line(b, {media: [...], at: [word idx per cut]})"
+ },
+ {
+  "id": "E02",
+  "name": "Name reveal",
+  "family": "name person",
+  "macro": "name",
+  "position": "early",
+  "triggers": [
+   "his name is",
+   "her name is",
+   "his name's",
+   "meet",
+   "that's [X]",
+   "this guy",
+   "this woman"
+  ],
+  "frequency": {
+   "reels": 3
+  },
+  "what": "'His name is Alex Karp' over the person's interview footage; the name is the boxed run. Lands 3–8 s in, after a hook that withholds the name ('This guy says…', 'A woman in…').",
+  "build": "E.name(b, {name: [first, last], media: [...]})"
+ },
+ {
+  "id": "E03",
+  "name": "Money count",
+  "family": "number stat money",
+  "macro": "stat",
+  "position": "any",
+  "triggers": [
+   "$[N]",
+   "[N] billion",
+   "[N] million",
+   "[N] thousand",
+   "worth",
+   "paid",
+   "bought [X] for",
+   "raised",
+   "lost"
+  ],
+  "frequency": {
+   "reels": 5
+  },
+  "what": "Every money figure: the plate dims to ~60 %, the figure counts up in Helvetica Neue Regular (~170 px at 1080; $0.8 → $1.5 in ~0.35 s, ease-out), the italic unit ('billion') fades in under it 0.2 s after it lands; it survives the next cut and jumps to clear space on the new shot.",
+  "build": "E.stat(b, {value: '$1.5', unit: 'billion', word: <first number word>, media: [...]})"
+ },
+ {
+  "id": "E04",
+  "name": "Year stamp",
+  "family": "year timeline",
+  "macro": "year",
+  "position": "any",
+  "triggers": [
+   "in [year]",
+   "by [year]",
+   "[N] years later",
+   "a year later",
+   "two years later",
+   "since [year]"
+  ],
+  "frequency": {
+   "reels": 4
+  },
+  "what": "The year big and centred on period footage (no unit); a jump in time ticks the digits ('2004' → '2008').",
+  "build": "E.year(b, {value: 2007, word: <year idx>, media: [...]})"
+ },
+ {
+  "id": "E05",
+  "name": "Pivot slate",
+  "family": "turn pivot",
+  "macro": "pivot",
+  "position": "any",
+  "triggers": [
+   "and this is where it gets",
+   "this is where it gets",
+   "but here's the thing",
+   "and this isn't about",
+   "but [X] isn't",
+   "here's what",
+   "what both of them",
+   "what they all missed"
+  ],
+  "frequency": {
+   "reels": 4
+  },
+  "what": "'And this is where it gets crazy.' — the small subtitle alone on black, no box, ~1–2 s, at 25–40 % of the reel. The act break.",
+  "build": "E.pivot(b)"
+ },
+ {
+  "id": "E06",
+  "name": "Receipt page",
+  "family": "receipt headline proof",
+  "macro": "receipt",
+  "position": "any",
+  "triggers": [
+   "according to",
+   "reported",
+   "headline",
+   "court",
+   "filed",
+   "Stanford",
+   "the post",
+   "posted",
+   "the tweet",
+   "wrote"
+  ],
+  "frequency": {
+   "reels": 5
+  },
+  "what": "A real headline / post / filing fills the frame (no floating card): slow push, heavy vignette, soft edges, the key phrase in a black box with white text. The VO line rides in a small subtitle on a dark pill.",
+  "build": "E.receipt(b, {card: {type: 'headline', outlet, title, highlight}})  // or {type: 'screenshot', image, highlight: [x,y,w,h]}"
+ },
+ {
+  "id": "E07",
+  "name": "Logo drop",
+  "family": "logo company brand list",
+  "macro": "logo",
+  "position": "any",
+  "triggers": [
+   "started [X]",
+   "bought [X]",
+   "sold it to",
+   "acquired",
+   "a company called",
+   "then came",
+   "launched",
+   "then came"
+  ],
+  "frequency": {
+   "reels": 4
+  },
+  "what": "When a company is named, its white logo sits centred on its dimmed footage (eBay over a trading floor) or on black; a list of companies is a run of logo slates, one per name.",
+  "build": "E.logo(b, {logo: 'img/ebay.png', word: <name idx>, media})"
+ },
+ {
+  "id": "E08",
+  "name": "Coined title",
+  "family": "title callout coined",
+  "macro": "title",
+  "position": "any",
+  "triggers": [
+   "called them the",
+   "known as",
+   "what people call",
+   "the new [X]",
+   "nicknamed"
+  ],
+  "frequency": {
+   "reels": 4
+  },
+  "what": "The coined name in big Helvetica caps over the anchor picture, dimmed ('THE PAYPAL MAFIA', 'COORDINATED HYPE', 'NEW CHAMPION?'), word by word, no punctuation.",
+  "build": "E.title(b, {from: <first title word>, media})"
+ },
+ {
+  "id": "E09",
+  "name": "Struck word",
+  "family": "negation strike",
+  "macro": "strike",
+  "position": "any",
+  "triggers": [
+   "didn't make a",
+   "never made",
+   "no profit",
+   "not a single"
+  ],
+  "frequency": {
+   "reels": 1
+  },
+  "what": "The claimed word big on a dimmed plate, then a line through it ('profit' → twenty years without one).",
+  "build": "E.strike(b, {word: <idx>, media})"
+ },
+ {
+  "id": "E10",
+  "name": "Photo board",
+  "family": "board group",
+  "macro": "board",
+  "position": "any",
+  "triggers": [
+   "three [X] guys",
+   "co-founders",
+   "the founders",
+   "a group of",
+   "they all"
+  ],
+  "frequency": {
+   "reels": 1
+  },
+  "what": "Small photos dropped onto a light-grey page, slightly rotated, one per name; the subtitle sits low on a pill.",
+  "build": "E.board(b, {photos: [...]})"
+ },
+ {
+  "id": "E11",
+  "name": "CTA close",
+  "family": "cta close question",
+  "macro": "cta",
+  "position": "close",
+  "triggers": [
+   "send this to",
+   "tell me in the comments",
+   "ask yourself",
+   "or are we",
+   "follow for"
+  ],
+  "frequency": {
+   "reels": 5
+  },
+  "what": "Every reel ends on a share prompt or a binary comment question over the anchor picture (the PayPal Mafia photo, the founder's face), held 3–6 s to the end. No end card, no logo.",
+  "build": "E.cta(b, {media})"
+ }
+]

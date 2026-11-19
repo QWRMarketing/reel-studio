@@ -1,0 +1,429 @@
+{
+ "url": "https://www.justice.gov/archive/atr/public/press_releases/2007/222770.htm",
+ "final_url": "https://www.justice.gov/archive/atr/public/press_releases/2007/222770.htm",
+ "boxes": [
+  {
+   "phrase": "14 months",
+   "x": 842,
+   "y": 515,
+   "w": 75,
+   "h": 17
+  }
+ ],
+ "quotes": [
+  {
+   "phrase": "14 months",
+   "exact": "14 months",
+   "sentence": "Il Ung Kim, a Korean executive, has agreed to serve 14 months in a United States prison, the longest imprisonment ever by a foreign defendant charged with price fixing in the United States."
+  }
+ ],
+ "taken": "2026-11-06 12:59",
+ "source": {
+  "site": "justice.gov",
+  "title": "Sixth Samsung Executive Agrees to Plead Guilty to Participating in DRAM Price-Fixing Cartel - Executive Agrees to Serve Longest Sentence Ever Imposed Against a Foreign Defendant Charged With Price Fixing",
+  "published": "2007-04-19",
+  "author": ""
+ },
+ "lines": [
+  {
+   "x": 25,
+   "y": 23,
+   "w": 471,
+   "h": 15,
+   "size": 13,
+   "weight": "400"
+  },
+  {
+   "x": 496,
+   "y": 23,
+   "w": 26,
+   "h": 15,
+   "size": 13,
+   "weight": "400"
+  },
+  {
+   "x": 522,
+   "y": 23,
+   "w": 295,
+   "h": 15,
+   "size": 13,
+   "weight": "400"
+  },
+  {
+   "x": 817,
+   "y": 23,
+   "w": 72,
+   "h": 15,
+   "size": 13,
+   "weight": "400"
+  },
+  {
+   "x": 889,
+   "y": 23,
+   "w": 488,
+   "h": 15,
+   "size": 13,
+   "weight": "400"
+  },
+  {
+   "x": 1377,
+   "y": 23,
+   "w": 38,
+   "h": 15,
+   "size": 13,
+   "weight": "400"
+  },
+  {
+   "x": 493,
+   "y": 38,
+   "w": 20,
+   "h": 15,
+   "size": 13,
+   "weight": "400"
+  },
+  {
+   "x": 514,
+   "y": 38,
+   "w": 273,
+   "h": 15,
+   "size": 13,
+   "weight": "400"
+  },
+  {
+   "x": 786,
+   "y": 38,
+   "w": 157,
+   "h": 15,
+   "size": 13,
+   "weight": "400"
+  },
+  {
+   "x": 943,
+   "y": 38,
+   "w": 4,
+   "h": 15,
+   "size": 13,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 251,
+   "w": 199,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 269,
+   "w": 196,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 287,
+   "w": 136,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 1040,
+   "y": 251,
+   "w": 20,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 960,
+   "y": 269,
+   "w": 100,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 923,
+   "y": 287,
+   "w": 137,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 484,
+   "y": 357,
+   "w": 473,
+   "h": 17,
+   "size": 16,
+   "weight": "700"
+  },
+  {
+   "x": 532,
+   "y": 375,
+   "w": 375,
+   "h": 17,
+   "size": 16,
+   "weight": "700"
+  },
+  {
+   "x": 494,
+   "y": 409,
+   "w": 452,
+   "h": 17,
+   "size": 16,
+   "weight": "700"
+  },
+  {
+   "x": 509,
+   "y": 427,
+   "w": 421,
+   "h": 17,
+   "size": 16,
+   "weight": "700"
+  },
+  {
+   "x": 380,
+   "y": 461,
+   "w": 633,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 479,
+   "w": 647,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 497,
+   "w": 654,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 515,
+   "w": 668,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 533,
+   "w": 650,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 551,
+   "w": 101,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 585,
+   "w": 667,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 603,
+   "w": 638,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 621,
+   "w": 621,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 639,
+   "w": 576,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 657,
+   "w": 397,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 691,
+   "w": 673,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 709,
+   "w": 627,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 727,
+   "w": 668,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 745,
+   "w": 606,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 779,
+   "w": 610,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 797,
+   "w": 646,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 815,
+   "w": 657,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 833,
+   "w": 670,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 851,
+   "w": 356,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 885,
+   "w": 673,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 903,
+   "w": 674,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 921,
+   "w": 667,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 939,
+   "w": 673,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 957,
+   "w": 28,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 991,
+   "w": 631,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 1009,
+   "w": 538,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 1027,
+   "w": 660,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 1045,
+   "w": 661,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  },
+  {
+   "x": 380,
+   "y": 1063,
+   "w": 648,
+   "h": 17,
+   "size": 16,
+   "weight": "400"
+  }
+ ]
+}

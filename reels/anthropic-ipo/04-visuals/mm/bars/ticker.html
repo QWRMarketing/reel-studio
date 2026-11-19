@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ANT</title>
+<meta name="viewport" content="width=1920, height=1080">
+<style>
+/* An LED price board in a dark hall: the ticker ANT and its IPO price, then the valuation lands under it. */
+@font-face { font-family: "Heros"; src: url("./texgyreheros-bold.otf"); font-weight: 700; }
+@font-face { font-family: "ISerif"; src: url("./InstrumentSerif-Italic.ttf"); font-style: italic; }
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+#main { position: absolute; inset: 0; overflow: hidden; background: radial-gradient(ellipse 70% 60% at 50% 40%, #1a1412 0%, #070505 80%); font-family: Heros; }
+#cam { position: absolute; inset: 0; transform-origin: 960px 420px; perspective: 1400px; }
+#board { position: absolute; left: 260px; top: 170px; width: 1400px; height: 420px; background: #050505; border-radius: 22px; border: 10px solid #1c1c1c; box-shadow: 0 40px 90px rgba(0,0,0,0.8), 0 0 140px rgba(60,255,120,0.10); transform: rotateX(8deg); overflow: hidden; }
+#board::after { content: ""; position: absolute; inset: 0; background-image: radial-gradient(rgba(0,0,0,0.0) 1.6px, rgba(0,0,0,0.65) 2.4px); background-size: 7px 7px; pointer-events: none; }
+#tape { position: absolute; left: 0; top: 95px; white-space: nowrap; font-size: 196px; letter-spacing: 0.04em; color: #3cff7a; text-shadow: 0 0 26px rgba(60,255,120,0.85), 0 0 80px rgba(60,255,120,0.35); }
+#tape .up { font-size: 120px; margin: 0 34px 0 46px; }
+#lab { position: absolute; left: 0; right: 0; top: 620px; text-align: center; color: rgba(255,255,255,0.75); font-size: 30px; letter-spacing: 0.3em; }
+#val { position: absolute; left: 0; right: 0; top: 700px; text-align: center; color: #fff; white-space: nowrap; }
+#val .n { font-family: ISerif; font-style: italic; font-size: 190px; line-height: 1; }
+#val .u { font-size: 58px; letter-spacing: 0.04em; margin-left: 22px; }
+#vig { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 80% 75% at 50% 45%, rgba(0,0,0,0) 50%, rgba(0,0,0,0.7) 100%); }
+</style>
+</head>
+<body>
+<div id="main"><div id="cam">
+  <div id="board"><div id="tape">ANT<span class="up"> </span>$83.00</div></div>
+  <div id="lab">NASDAQ · IPO PRICE · 18 NOV 2026</div>
+  <div id="val"><span class="n" id="vn">$0</span><span class="u">TRILLION</span></div>
+</div><div id="vig"></div></div>
+<script src="./runtime/vendor/gsap.min.js"></script>
+<script src="./runtime/motion.js"></script>
+<script>
+const FPS = 24, DUR = 55;
+const M = Motion.film({ fps: FPS, duration: DUR / FPS, width: 1920, height: 1080, clock: 'smooth' });
+/* reel 5.45 s = frame 0: "priced"@1 "the blob"@7 "trillion"@26 "dollars"@39 */
+M.kf('#tape', 'x', [[0, 1500], [10, 120, 'whip'], [DUR, 70]]);
+M.kf('#board', 'scale', [[0, 1.08], [6, 1, 'softLand']]);
+M.enter('#lab', { at: 2, frames: 6, ease: 'softLand', from: { y: 16, opacity: 0 } });
+M.enter('#val', { at: 22, frames: 6, ease: 'crashIn', from: { scale: 2.2, opacity: 0 } });
+M.count('#vn', { at: 23, from: 0, to: 1, frames: 10, round: true, format: (v) => '$' + v, seed: 1 });
+M.kf('#cam', 'scale', [[0, 1.1], [DUR, 1.0]]);
+window.__ready = Motion.loaded();
+</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+ "name": "Circle (on dark)",
+ "file": "circle-logo/logo svg/circle-logo-ondark.svg (gradient mark + white wordmark, for dark backgrounds)",
+ "how": "Circle's official brand kit (circle.com/pressroom#brandkit \u2192 'Download Circle logos', circle-logo-2024.zip); Wikidata has no P154 for Circle and a Commons search for 'Circle (company)' returns unrelated logos (ABC, Circle K)",
+ "zip": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/Pressroom/brandkit/logo-downloads/circle-logo-2024.zip",
+ "brand_use_policy": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/CircleBrandUsePolicy.pdf",
+ "mime": "image/svg+xml (rendered to 1440-px transparent PNG with Chromium, trimmed to the artwork)",
+ "Artist": "Circle Internet Group",
+ "LicenseShortName": "Trademark of Circle; editorial use to identify the company (no alteration, no implied endorsement)",
+ "AttributionRequired": "false",
+ "fetched": "2026-11-06"
+}

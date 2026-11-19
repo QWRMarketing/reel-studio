@@ -1,0 +1,286 @@
+{
+ "url": "https://www.scmp.com/news/world/united-states-canada/article/3373050/sister-north-koreas-kim-slams-fbis-binance-hack-allegations-grave-provocation",
+ "final_url": "https://www.scmp.com/news/world/united-states-canada/article/3373050/sister-north-koreas-kim-slams-fbis-binance-hack-allegations-grave-provocation",
+ "boxes": [
+  {
+   "phrase": "absurd rhetoric and nothing new",
+   "x": 297,
+   "y": 542,
+   "w": 284,
+   "h": 23
+  }
+ ],
+ "quotes": [
+  {
+   "phrase": "absurd rhetoric and nothing new",
+   "exact": "absurd rhetoric and nothing new",
+   "sentence": "Kim Yo-jong, in a statement released on Tuesday by the KCNA state news agency, said the Federal Bureau of Investigation’s claim was “absurd rhetoric and nothing new”, given earlier US allegations that North Korea was behind last year’s major hack of Bybit."
+  }
+ ],
+ "taken": "2026-11-06 15:04",
+ "source": {
+  "site": "South China Morning Post",
+  "title": "North Korea slams FBI Binance hack claims as ‘grave’ provocation",
+  "published": "2026-11-03T07:40:37+08:00",
+  "author": "Agence France-Presse"
+ },
+ "lines": [
+  {
+   "x": 1017,
+   "y": 804,
+   "w": 58,
+   "h": 14,
+   "size": 12,
+   "weight": "500"
+  },
+  {
+   "x": 1017,
+   "y": 826,
+   "w": 23,
+   "h": 58,
+   "size": 48,
+   "weight": "300"
+  },
+  {
+   "x": 1052,
+   "y": 831,
+   "w": 262,
+   "h": 21,
+   "size": 15,
+   "weight": "600"
+  },
+  {
+   "x": 1052,
+   "y": 850,
+   "w": 201,
+   "h": 21,
+   "size": 15,
+   "weight": "600"
+  },
+  {
+   "x": 1052,
+   "y": 870,
+   "w": 65,
+   "h": 21,
+   "size": 15,
+   "weight": "600"
+  },
+  {
+   "x": 1017,
+   "y": 907,
+   "w": 23,
+   "h": 58,
+   "size": 48,
+   "weight": "300"
+  },
+  {
+   "x": 1052,
+   "y": 912,
+   "w": 223,
+   "h": 21,
+   "size": 15,
+   "weight": "600"
+  },
+  {
+   "x": 1052,
+   "y": 932,
+   "w": 220,
+   "h": 21,
+   "size": 15,
+   "weight": "600"
+  },
+  {
+   "x": 1052,
+   "y": 951,
+   "w": 56,
+   "h": 21,
+   "size": 15,
+   "weight": "600"
+  },
+  {
+   "x": 1017,
+   "y": 989,
+   "w": 23,
+   "h": 58,
+   "size": 48,
+   "weight": "300"
+  },
+  {
+   "x": 1052,
+   "y": 994,
+   "w": 217,
+   "h": 21,
+   "size": 15,
+   "weight": "600"
+  },
+  {
+   "x": 1052,
+   "y": 1013,
+   "w": 171,
+   "h": 21,
+   "size": 15,
+   "weight": "600"
+  },
+  {
+   "x": 289,
+   "y": 274,
+   "w": 143,
+   "h": 17,
+   "size": 14,
+   "weight": "700"
+  },
+  {
+   "x": 289,
+   "y": 299,
+   "w": 68,
+   "h": 17,
+   "size": 14,
+   "weight": "400"
+  },
+  {
+   "x": 357,
+   "y": 299,
+   "w": 124,
+   "h": 17,
+   "size": 14,
+   "weight": "400"
+  },
+  {
+   "x": 492,
+   "y": 299,
+   "w": 59,
+   "h": 17,
+   "size": 14,
+   "weight": "400"
+  },
+  {
+   "x": 552,
+   "y": 299,
+   "w": 123,
+   "h": 17,
+   "size": 14,
+   "weight": "400"
+  },
+  {
+   "x": 289,
+   "y": 351,
+   "w": 511,
+   "h": 23,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 289,
+   "y": 380,
+   "w": 597,
+   "h": 23,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 289,
+   "y": 409,
+   "w": 571,
+   "h": 23,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 289,
+   "y": 438,
+   "w": 249,
+   "h": 23,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 289,
+   "y": 485,
+   "w": 579,
+   "h": 23,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 289,
+   "y": 513,
+   "w": 562,
+   "h": 23,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 289,
+   "y": 542,
+   "w": 583,
+   "h": 23,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 289,
+   "y": 571,
+   "w": 476,
+   "h": 23,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 289,
+   "y": 618,
+   "w": 544,
+   "h": 23,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 289,
+   "y": 647,
+   "w": 587,
+   "h": 23,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 289,
+   "y": 675,
+   "w": 533,
+   "h": 23,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 289,
+   "y": 704,
+   "w": 350,
+   "h": 23,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 289,
+   "y": 1022,
+   "w": 594,
+   "h": 23,
+   "size": 18,
+   "weight": "400"
+  },
+  {
+   "x": 289,
+   "y": 1051,
+   "w": 406,
+   "h": 23,
+   "size": 18,
+   "weight": "400"
+  }
+ ],
+ "receipt": {
+  "id": "R08",
+  "script_lines": [
+   19
+  ],
+  "fact": "F5",
+  "mode": "light",
+  "look": "liftout"
+ }
+}

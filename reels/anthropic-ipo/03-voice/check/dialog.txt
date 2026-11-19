@@ -1,0 +1,25 @@
+[    0.00-    1.96] So in 2017, I wrote a doc called
+[    1.96-    4.22] The Big Blob of Compute Hypothesis.
+[    4.72-    7.48] This week, Wall Street priced the blob at a trillion dollars.
+[    7.86-    8.90] That's Stereo Amadei.
+[    9.10-   12.26] And Anthropic just had one of the two biggest IPOs ever.
+[   12.60-   14.76] More chips in, smarter AI out.
+[   14.90-   16.20] So he kept feeding the blob.
+[   16.54-   19.28] In 2023, it brought in $41 million.
+[   19.98-   22.20] Last quarter, $17 billion.
+[   22.52-   25.22] Now it's promised $900 billion for chips
+[   25.22-   26.06] and data centers.
+[   26.26-   27.52] And this is where it gets crazy.
+[   27.52-   31.22] Its own suppliers are buying $26 billion of its stock.
+[   31.56-   32.30] It buys their chips.
+[   32.56-   33.54] They buy its shares.
+[   34.04-   35.32] Shares that can't vote.
+[   35.66-   39.64] One share held by the founders carries 50.1% of the vote.
+[   39.86-   40.40] I'll say it.
+[   40.52-   42.48] The wildest line is in the filing.
+[   42.74-   46.02] Fears that AI could pose an existential risk to humanity.
+[   46.24-   48.78] It will probably become the AI company
+[   48.78-   51.60] with the most revenue and the most valuation.
+[   51.90-   53.04] Indeed, it has happened.
+[   53.46-   55.90] So is Anthropic the company keeping the blob safe
+[   55.90-   57.38] or the one feeding it?

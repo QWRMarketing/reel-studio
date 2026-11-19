@@ -1,0 +1,9 @@
+words 290 · speech 96.1 s · 3.02 words/s (edo 2.7–3.1; the two biggest 3.02 / 3.12)
+longest gaps: 0.54s after 'first.' @34.5, 0.48s after 'day.' @90.1, 0.48s after 'files.' @17.4, 0.42s after 'June,' @69.0, 0.42s after 'make' @10.3
+gaps over 0.5 s: 1 (edo: a few, at the pivot slate or before the CTA)
+hook gaps over 0.35 s: none (edo hook is gap-free)
+script words re-timed by interpolation: 0 []
+said differently: [('cover to', 'covered a'), ('free-market', 'free market')]
+in script but not heard: []
+heard but not in script: []
+→ PASS

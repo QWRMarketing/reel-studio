@@ -1,0 +1,86 @@
+[
+ {
+  "t": 0,
+  "frame": 0,
+  "type": "enter",
+  "label": "#cert"
+ },
+ {
+  "t": 0.5,
+  "frame": 12,
+  "type": "enter",
+  "label": "#f3"
+ },
+ {
+  "t": 0.5833,
+  "frame": 14,
+  "type": "enter",
+  "label": "#f2"
+ },
+ {
+  "t": 0.6667,
+  "frame": 16,
+  "type": "enter",
+  "label": "#f4"
+ },
+ {
+  "t": 0.75,
+  "frame": 18,
+  "type": "enter",
+  "label": "#f1"
+ },
+ {
+  "t": 0.8333,
+  "frame": 20,
+  "type": "enter",
+  "label": "#f5"
+ },
+ {
+  "t": 0.9167,
+  "frame": 22,
+  "type": "enter",
+  "label": "#f0"
+ },
+ {
+  "t": 0.9167,
+  "frame": 22,
+  "type": "snap",
+  "label": "founders up"
+ },
+ {
+  "t": 1,
+  "frame": 24,
+  "type": "enter",
+  "label": "#f6"
+ },
+ {
+  "t": 1.5,
+  "frame": 36,
+  "type": "enter",
+  "label": "#meter"
+ },
+ {
+  "t": 1.875,
+  "frame": 45,
+  "type": "count",
+  "label": "start 0"
+ },
+ {
+  "t": 2.9583,
+  "frame": 71,
+  "type": "count",
+  "label": "50.1%"
+ },
+ {
+  "t": 3.125,
+  "frame": 75,
+  "type": "count",
+  "label": "land 501"
+ },
+ {
+  "t": 3.25,
+  "frame": 78,
+  "type": "show",
+  "label": "#mark"
+ }
+]

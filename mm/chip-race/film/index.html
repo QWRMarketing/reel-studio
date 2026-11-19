@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Chip race beats (motionmaxxing)</title>
+<meta name="viewport" content="width=1920, height=1080">
+<style>
+/* One face (Heros, the series' Helvetica). One accent with ONE meaning: RED = "India's loss / the gap". */
+@font-face { font-family: "Heros"; font-weight: 400; src: url(./fonts/texgyreheros-regular.otf) format("opentype"); }
+@font-face { font-family: "Heros"; font-weight: 700; src: url(./fonts/texgyreheros-bold.otf) format("opentype"); }
+:root { --ink: #151515; --soft: #5f5b55; --red: #d8141c; }
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+#main { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; background: #000; font-family: "Heros", sans-serif; color: var(--ink); }
+.scene { position: absolute; inset: 0; overflow: hidden; }
+.cam { position: absolute; inset: 0; transform-origin: 960px 540px; }
+.paper { background: #efece4 url(./media/paper001.jpg) center / 1100px; }
+.concrete { background: #b9b7b2 url(./media/concrete034.jpg) center / 820px; }
+.light { position: absolute; inset: 0; pointer-events: none; --kx: 36%; --ky: 30%;
+  background: radial-gradient(ellipse 55% 50% at var(--kx) var(--ky), rgba(255,243,226,.28), rgba(255,243,226,0) 70%), radial-gradient(ellipse 85% 80% at 50% 48%, rgba(0,0,0,0) 45%, rgba(10,10,12,.5) 100%); }
+.line { position: absolute; left: 0; width: 1920px; text-align: center; white-space: pre; }
+.big { font-weight: 700; font-size: 104px; line-height: 118px; letter-spacing: -0.035em; }
+.mid { font-weight: 700; font-size: 72px; line-height: 84px; letter-spacing: -0.03em; }
+.small { font-weight: 400; font-size: 52px; line-height: 64px; letter-spacing: -0.015em; color: var(--soft); }
+/* the ruler: brushed steel lying on concrete, years engraved */
+#rulerTrack { position: absolute; left: 0; top: 0; width: 4400px; height: 1080px; }
+.ruler { position: absolute; left: -200px; top: 700px; width: 4800px; height: 150px; border-radius: 6px;
+  background: linear-gradient(180deg, #d9dadc 0%, #a9abaf 18%, #8e9095 50%, #b5b7bb 80%, #6f7176 100%);
+  box-shadow: 0 22px 24px rgba(0,0,0,.42), inset 0 2px 0 rgba(255,255,255,.55), inset 0 -2px 0 rgba(0,0,0,.35); }
+.tick { position: absolute; top: 700px; width: 4px; height: 44px; background: #2d2e31; box-shadow: 0 1px 0 rgba(255,255,255,.45); }
+.year { position: absolute; top: 752px; width: 400px; text-align: center; font-weight: 700; font-size: 74px; letter-spacing: -0.03em; color: #2b2c2f;
+  text-shadow: 0 2px 0 rgba(255,255,255,.4), 0 -1px 0 rgba(0,0,0,.35); }
+.wafer { position: absolute; width: 300px; height: 300px; border-radius: 50%; overflow: hidden; background: #777 url(./media/wafer.jpg) 46% 38% / 175%;
+  box-shadow: 14px 22px 22px rgba(0,0,0,.45), inset 0 0 0 3px rgba(255,255,255,.25); }
+.glint { position: absolute; inset: 0; border-radius: 50%; background: linear-gradient(115deg, rgba(255,255,255,0) 30%, rgba(255,255,255,.85) 48%, rgba(255,255,255,0) 66%); --gx: -120%; transform: translateX(var(--gx)); mix-blend-mode: screen; }
+#bracket { position: absolute; left: 0; top: 0; width: 4400px; height: 1080px; overflow: visible; }
+/* prints on the archive desk */
+.print { position: absolute; background: #f6f3ea; padding: 18px 18px 64px; box-shadow: 0 26px 30px rgba(0,0,0,.38), 0 2px 3px rgba(0,0,0,.3); }
+.print img { display: block; width: 100%; height: 100%; object-fit: cover; filter: sepia(.25) contrast(1.05); }
+.stamp { position: absolute; font-weight: 700; color: var(--red); border: 7px double var(--red); padding: 4px 18px; font-size: 64px; letter-spacing: .02em; opacity: .86; mix-blend-mode: multiply; }
+.burn { --r: 0px; -webkit-mask-image: radial-gradient(circle at 100% 100%, transparent var(--r), #000 calc(var(--r) + 3px)); mask-image: radial-gradient(circle at 100% 100%, transparent var(--r), #000 calc(var(--r) + 3px)); }
+.char { position: absolute; inset: 0; pointer-events: none; --r: 0px;
+  background: radial-gradient(circle at 100% 100%, rgba(255,120,20,.0) var(--r), rgba(255,140,30,.95) calc(var(--r) + 4px), rgba(40,18,6,.9) calc(var(--r) + 16px), rgba(40,18,6,0) calc(var(--r) + 70px)); }
+.ember { position: absolute; width: 7px; height: 7px; border-radius: 50%; background: #ffb347; box-shadow: 0 0 10px 3px rgba(255,120,20,.8); }
+/* the fire room + ledger */
+.fireroom { position: absolute; inset: -40px; background: #200 url(./media/fire_int.jpg) center / cover; --br: .45; filter: blur(5px) brightness(var(--br)) saturate(1.1); }
+.ledger { position: absolute; left: 460px; top: 560px; width: 1000px; height: 330px; background: #efe9d8 url(./media/paper001.jpg) center / 900px;
+  box-shadow: 0 30px 40px rgba(0,0,0,.55); padding: 34px 54px; }
+.ledger .rule { position: absolute; left: 54px; right: 54px; height: 2px; background: rgba(120,40,40,.35); }
+.figure { position: absolute; left: 54px; right: 54px; top: 120px; text-align: center; font-weight: 700; font-size: 132px; letter-spacing: -0.03em; color: var(--ink); font-variant-numeric: tabular-nums; }
+.ledger .cap { position: absolute; left: 54px; top: 34px; font-weight: 400; font-size: 34px; color: var(--soft); }
+.white { color: #f4f1ea; }
+</style>
+</head>
+<body>
+<div id="main">
+
+  <!-- MM1  "By 1987, India was two years behind the cutting edge."  (frames 0-92) -->
+  <section id="s1" class="scene concrete"><div id="cam1" class="cam">
+    <div id="rulerTrack"></div>
+    <svg id="bracket"><path id="br" d="" fill="none" stroke="#d8141c" stroke-width="7" stroke-linecap="round" stroke-dasharray="1" style="stroke-dashoffset:1" pathLength="1"/></svg>
+    <div id="gapTxt" class="mid" style="position:absolute;color:#d8141c;top:520px;width:600px;text-align:center">2 years</div>
+  </div><div id="l1" class="light"></div>
+    <div id="t1a" class="line mid" style="top:96px">By 1987, India was</div>
+    <div id="t1b" class="line big" style="top:186px">two years behind the cutting edge.</div>
+  </section>
+
+  <!-- MM2  "Two countries. Same start. Same decade."  (frames 92-173) -->
+  <section id="s2" class="scene paper"><div id="cam2" class="cam">
+    <div id="pIn" class="print burn" style="left:170px;top:250px;width:760px;height:600px;transform:rotate(-3deg)"><img src="./media/indira_print.jpg"><div id="chIn" class="char"></div>
+      <div id="stIn" class="stamp" style="right:30px;bottom:90px;transform:rotate(-8deg)">1976</div></div>
+    <div id="pTw" class="print" style="left:990px;top:270px;width:760px;height:580px;transform:rotate(2.5deg)"><img src="./media/rca_print.jpg">
+      <div id="stTw" class="stamp" style="right:30px;bottom:90px;transform:rotate(6deg)">1976</div></div>
+    <svg id="dec" width="1920" height="1080" style="position:absolute;left:0;top:0;overflow:visible">
+      <path id="decP" d="M 190 950 L 190 980 L 1730 980 L 1730 950" fill="none" stroke="#151515" stroke-width="5" stroke-dasharray="1" pathLength="1" style="stroke-dashoffset:1"/>
+    </svg>
+    <div id="decTxt" class="mid" style="position:absolute;left:0;width:1920px;top:992px;text-align:center">1976 — 1987</div>
+    <div id="emb2"></div>
+  </div><div id="l2" class="light"></div>
+    <div id="t2" class="line big" style="top:70px;font-size:90px">Two countries. Same start. Same decade.</div>
+  </section>
+
+  <!-- MM3  "Sixty crore rupees of imported machines,"  (frames 173-236) -->
+  <section id="s3" class="scene"><div id="room" class="fireroom"></div><div id="cam3" class="cam">
+    <div id="led" class="ledger burn"><div class="rule" style="top:96px"></div><div class="rule" style="top:268px"></div>
+      <div id="fig" class="figure">₹ 0</div><div id="chLed" class="char"></div></div>
+    <div id="emb3"></div>
+  </div>
+    <div id="t3a" class="line big white" style="top:150px">Sixty crore rupees</div>
+    <div id="t3b" class="line small" style="top:290px;color:#e9dccb">of imported machines,</div>
+  </section>
+
+</div>
+
+<script src="./runtime/vendor/gsap.min.js"></script>
+<script src="./runtime/motion.js"></script>
+<script>
+/* SEEK CONTRACT: every visible thing is a pure function of t, authored through Motion calls; layout built once from
+   fixed numbers (no Math.random, no Date). 25 fps to match the Remotion cut. Three beats back to back; each is cut out
+   by frame range: MM1 0-92, MM2 92-173, MM3 173-236. Word onsets come from the voice (words.json), 1 f early. */
+const M = Motion.film({ fps: 25, duration: 236 / 25, width: 1920, height: 1080, clock: 'smooth' });
+const RED = '#d8141c';
+const $ = (s) => document.querySelector(s);
+const hash = (k) => { const a = Math.sin(k * 12.9898 + 78.233) * 43758.5453; return a - Math.floor(a); };
+const add = (parent, html, css, cls) => { const d = document.createElement('div'); if (cls) d.className = cls; d.style.cssText = css; d.innerHTML = html; parent.appendChild(d); return d; };
+const gapsOf = (onsets) => onsets.slice(1).map((o, i) => o - onsets[i]);
+const tint = (host, idx, color) => { const w = $(host).querySelectorAll('.mw'); idx.forEach((i) => { if (w[i]) w[i].style.color = color; }); };
+
+/* ---------- MM1 world: the ruler of years ---------- */
+const PITCH = 520, X0 = 260;                         // 1983 at x=X0 on the track
+const yearX = (y) => X0 + (y - 1983) * PITCH;
+const track = $('#rulerTrack');
+add(track, '', '', 'ruler');
+for (let y = 1983; y <= 1990; y++) {
+  add(track, '', `left:${yearX(y) - 2}px`, 'tick');
+  add(track, String(y), `left:${yearX(y) - 200}px`, 'year');
+  for (let k = 1; k < 4; k++) add(track, '', `left:${yearX(y) + k * PITCH / 4 - 1}px;height:22px;width:3px`, 'tick');
+}
+const wLead = add(track, '<div class="glint"></div>', `left:${yearX(1987) - 150}px;top:300px;box-shadow:14px 22px 22px rgba(0,0,0,.45), 0 0 0 6px #d8141c`, 'wafer');
+const wIndia = add(track, '', `left:${yearX(1985) - 150}px;top:300px;filter:grayscale(1) brightness(.8) contrast(.9)`, 'wafer');
+$('#br').setAttribute('d', `M ${yearX(1985)} 680 L ${yearX(1985)} 640 L ${yearX(1987)} 640 L ${yearX(1987)} 680`);
+$('#gapTxt').style.left = (yearX(1986) - 300) + 'px';
+$('#gapTxt').style.top = '560px';
+
+/* camera on the track: page point (px) at frame centre */
+const TX = (px, sc) => 960 - 960 - sc * (px - 960);
+M.kf('#rulerTrack', 'x', [[0, -yearX(1985) + 760], [9, -yearX(1987) + 960, 'whip'], [30, -yearX(1987) + 940, 'cruise'], [44, -yearX(1986) + 960, 'glide'], [92, -yearX(1986) + 930, 'cruise']]);
+M.kf('#bracket', 'x', [[0, -yearX(1985) + 760], [9, -yearX(1987) + 960, 'whip'], [30, -yearX(1987) + 940, 'cruise'], [44, -yearX(1986) + 960, 'glide'], [92, -yearX(1986) + 930, 'cruise']]);
+M.kf('#gapTxt', 'x', [[0, -yearX(1985) + 760], [9, -yearX(1987) + 960, 'whip'], [30, -yearX(1987) + 940, 'cruise'], [44, -yearX(1986) + 960, 'glide'], [92, -yearX(1986) + 930, 'cruise']]);
+M.kf('#cam1', 'scale', [[0, 1.18], [30, 1.22, 'cruise'], [44, 1.0, 'glide'], [92, 1.04, 'cruise']]);
+M.enter(wLead, { at: 9, frames: 14, ease: 'snapSettle', from: { scale: 3.2 } });
+M.mark(9, 'enter', 'cutting-edge wafer lands on 1987');
+M.enter(wIndia, { at: 33, frames: 14, ease: 'softLand', from: { x: -900 } });
+M.kf('#br', 'strokeDashoffset', [[0, 1], [47, 1], [64, 0, 'softInOut']]);
+M.enter('#gapTxt', { at: 54, frames: 10, ease: 'softLand', from: { y: 30, opacity: 0 } });
+M.kf(wLead.querySelector('.glint'), '--gx', [[0, -120], [76, -120], [90, 140, 'softInOut']], { fmt: (v) => v + '%' });
+M.words('#t1a', { at: 2, mech: 'rise', dist: 40, gaps: gapsOf([2, 8, 32, 40]), frames: 10 });
+M.words('#t1b', { at: 46, mech: 'rise', dist: 56, gaps: gapsOf([46, 53, 61, 72, 76, 86]), frames: 11 });
+tint('#t1b', [0, 1, 2], RED);
+M.kf('#l1', '--kx', [[0, 30], [92, 46, 'cruise']], { fmt: (v) => v + '%' });
+
+/* ---------- MM2 world: two prints on the archive desk ---------- */
+M.cut(92, { hide: ['#s1'], show: ['#s2'], label: 'two countries' });
+const F2 = 92;
+M.enter('#pIn', { at: F2 + 1, frames: 12, ease: 'snapSettle', from: { scale: 2.6, rotation: -9 } });
+M.enter('#pTw', { at: F2 + 6, frames: 12, ease: 'snapSettle', from: { scale: 2.6, rotation: 8 } });
+M.enter('#stIn', { at: F2 + 21, frames: 6, ease: 'crashIn', from: { scale: 2.4, opacity: 0 } });
+M.enter('#stTw', { at: F2 + 24, frames: 6, ease: 'crashIn', from: { scale: 2.4, opacity: 0 } });
+M.kf('#decP', 'strokeDashoffset', [[0, 1], [F2 + 40, 1], [F2 + 54, 0, 'softInOut']]);
+M.enter('#decTxt', { at: F2 + 47, frames: 10, ease: 'softLand', from: { y: 24, opacity: 0 } });
+M.words('#t2', { at: F2 + 1, mech: 'rise', dist: 50, gaps: gapsOf([1, 6, 20, 28, 40, 47]), frames: 11 });
+tint('#t2', [5], RED);
+M.kf('#cam2', 'scale', [[0, 1.06], [F2, 1.06], [F2 + 81, 0.98, 'cruise']]);
+M.kf('#cam2', 'rotation', [[0, -0.6], [F2, -0.6], [F2 + 81, 0.4, 'cruise']]);
+// the breather: India's print starts to char from its corner, embers lift
+M.kf('#pIn', '--r', [[0, 0], [F2 + 58, 0], [F2 + 81, 300, 'gentleIn']], { fmt: (v) => v + 'px' });
+M.kf('#chIn', '--r', [[0, 0], [F2 + 58, 0], [F2 + 81, 300, 'gentleIn']], { fmt: (v) => v + 'px' });
+const emb2 = $('#emb2');
+for (let i = 0; i < 18; i++) {
+  const e = add(emb2, '', `left:${880 - hash(i) * 260}px;top:${820 - hash(i + 9) * 120}px`, 'ember');
+  const s = F2 + 60 + Math.round(hash(i + 3) * 16);
+  M.show(e, s, F2 + 81);
+  M.kf(e, 'y', [[0, 0], [s, 0], [F2 + 81, -120 - hash(i + 5) * 220, 'cruise']]);
+  M.kf(e, 'x', [[0, 0], [s, 0], [F2 + 81, (hash(i + 7) - 0.5) * 80, 'cruise']]);
+}
+M.kf('#l2', '--kx', [[0, 38], [F2 + 58, 40], [F2 + 60, 46], [F2 + 61, 39], [F2 + 64, 44], [F2 + 81, 40]], { fmt: (v) => v + '%' });
+
+/* ---------- MM3 world: the ledger in the burning fab ---------- */
+M.cut(173, { hide: ['#s2'], show: ['#s3'], label: 'sixty crore' });
+const F3 = 173;
+M.kf('#room', 'scale', [[0, 1.04], [F3, 1.04], [F3 + 63, 1.14, 'cruise']]);
+M.kf('#room', '--br', [[0, .45], [F3, .42], [F3 + 9, .52], [F3 + 17, .4], [F3 + 26, .55], [F3 + 38, .44], [F3 + 50, .58], [F3 + 63, .5]]);
+M.enter('#led', { at: F3, frames: 10, ease: 'softLand', from: { y: 120, rotation: -4 } });
+const INR = (v) => '₹ ' + (v < 1e5 ? v.toLocaleString('en-IN') : Math.round(v).toLocaleString('en-IN'));
+M.count('#fig', { at: F3 + 2, from: 0, to: 600000000, frames: 13, format: (v) => INR(Math.round(v)) });
+M.mark(F3 + 15, 'count', 'lands on 60 crore');
+M.words('#t3a', { at: F3 + 2, mech: 'rise', dist: 56, gaps: gapsOf([2, 13, 22]), frames: 11 });
+M.words('#t3b', { at: F3 + 33, mech: 'rise', dist: 36, gaps: gapsOf([33, 36, 48]), frames: 10 });
+M.kf('#cam3', 'scale', [[0, 1.0], [F3, 1.0], [F3 + 63, 1.06, 'cruise']]);
+M.kf('#led', '--r', [[0, 0], [F3 + 28, 0], [F3 + 63, 520, 'gentleIn']], { fmt: (v) => v + 'px' });
+M.kf('#chLed', '--r', [[0, 0], [F3 + 28, 0], [F3 + 63, 520, 'gentleIn']], { fmt: (v) => v + 'px' });
+const emb3 = $('#emb3');
+for (let i = 0; i < 28; i++) {
+  const e = add(emb3, '', `left:${1000 + hash(i + 31) * 520}px;top:${820 - hash(i + 41) * 200}px`, 'ember');
+  const s = F3 + 26 + Math.round(hash(i + 13) * 26);
+  M.show(e, s, F3 + 63);
+  M.kf(e, 'y', [[0, 0], [s, 0], [F3 + 63, -200 - hash(i + 17) * 380, 'cruise']]);
+  M.kf(e, 'x', [[0, 0], [s, 0], [F3 + 63, (hash(i + 19) - 0.5) * 140, 'cruise']]);
+}
+
+window.__ready = Motion.loaded().then(() => { if (/selftest/.test(location.search)) Motion.selfTest(M, { samples: 30 }); });
+</script>
+</body>
+</html>

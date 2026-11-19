@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Suppliers on the wafer</title>
+<meta name="viewport" content="width=1080, height=1920">
+<style>
+/* ACCENT = red (#DF052A): the landing hit. One world: a dark fab, one overhead light, a spinning wafer. */
+:root { --red: #DF052A; }
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+#main { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; background: #050607; }
+#cam { position: absolute; inset: 0; perspective: 1500px; perspective-origin: 50% 40%; }
+.light { position: absolute; inset: 0; background: radial-gradient(ellipse 60% 42% at 50% 34%, rgba(255,226,190,0.22) 0%, rgba(0,0,0,0) 62%),
+  radial-gradient(ellipse 90% 60% at 50% 70%, rgba(60,80,110,0.18) 0%, rgba(0,0,0,0) 70%); }
+#waferTilt { position: absolute; left: -260px; top: 470px; width: 1600px; height: 1600px; transform: rotateX(63deg); transform-style: preserve-3d; }
+#wafer { position: absolute; inset: 0; border-radius: 50%; overflow: hidden;
+  background:
+    repeating-linear-gradient(0deg, rgba(255,255,255,0.07) 0 2px, rgba(0,0,0,0) 2px 64px),
+    repeating-linear-gradient(90deg, rgba(255,255,255,0.07) 0 2px, rgba(0,0,0,0) 2px 64px),
+    conic-gradient(from 20deg, #2b2457, #1d4c66, #24624d, #6a5326, #5a2442, #2b2457, #1d4c66, #24624d, #2b2457);
+  box-shadow: 0 0 0 10px #1a1b1f, 0 0 120px rgba(120,160,255,0.25); filter: saturate(0.85) brightness(0.8); }
+#sheen { position: absolute; inset: 0; border-radius: 50%; background: linear-gradient(115deg, rgba(255,255,255,0) 30%, rgba(255,255,255,0.32) 48%, rgba(255,255,255,0) 66%); mix-blend-mode: screen; }
+#notch { position: absolute; left: 50%; bottom: -12px; width: 70px; height: 34px; margin-left: -35px; background: #050607; border-radius: 30px 30px 0 0; }
+#flash { position: absolute; inset: 0; background: radial-gradient(ellipse 50% 30% at 50% 66%, rgba(255,255,255,0.55), rgba(255,255,255,0) 70%); opacity: 0; }
+.slot { position: absolute; left: 0; top: 0; width: 420px; height: 420px; transform-style: preserve-3d; }
+.die { position: absolute; inset: 0; border-radius: 10px;
+  background: linear-gradient(145deg, #2a2d34 0%, #121318 55%, #0a0b0e 100%);
+  box-shadow: inset 0 0 0 3px #3b3f48, inset 0 0 0 18px #15171b, inset 0 0 0 20px rgba(214,170,90,0.55), 0 40px 70px rgba(0,0,0,0.75); }
+.die::before { content: ""; position: absolute; inset: 32px; border-radius: 4px;
+  background: repeating-linear-gradient(90deg, rgba(255,255,255,0.035) 0 1px, rgba(0,0,0,0) 1px 9px), repeating-linear-gradient(0deg, rgba(255,255,255,0.03) 0 1px, rgba(0,0,0,0) 1px 9px); }
+.die img { position: absolute; left: 50%; top: 50%; width: 300px; height: 150px; object-fit: contain; transform: translate(-50%, -50%);
+  filter: brightness(0) invert(0.93) drop-shadow(0 0 14px rgba(255,255,255,0.25)); }
+.edge { position: absolute; inset: 0; border-radius: 10px; box-shadow: inset 0 0 0 3px var(--red); opacity: 0; }
+#dies { position: absolute; inset: 0; transform-style: preserve-3d; }
+#rig { position: absolute; left: 140px; top: -60px; width: 800px; height: 220px; border-radius: 30px; background: linear-gradient(180deg, rgba(255,236,210,0.55), rgba(255,236,210,0.08)); filter: blur(18px); }
+.dust { position: absolute; left: 0; top: -400px; width: 1080px; height: 2720px; background-image: radial-gradient(rgba(255,240,220,0.5) 1.2px, rgba(0,0,0,0) 2px); background-size: 97px 113px; opacity: 0.28; }
+#dust2 { background-size: 151px 173px; background-position: 40px 60px; opacity: 0.18; filter: blur(1.5px); }
+#vig { position: absolute; inset: 0; background: radial-gradient(ellipse 80% 70% at 50% 48%, rgba(0,0,0,0) 50%, rgba(0,0,0,0.7) 100%); pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="main">
+  <div id="cam">
+    <div class="light"></div><div id="rig"></div><div id="dust1" class="dust"></div><div id="dust2" class="dust"></div>
+    <div id="waferTilt"><div id="waferSpin" style="position:absolute;inset:0"><div id="wafer"></div><div id="sheen"></div><div id="notch"></div></div></div>
+    <div id="flash"></div>
+    <div id="dies"></div>
+  </div>
+  <div id="vig"></div>
+</div>
+<script src="./runtime/vendor/gsap.min.js"></script>
+<script src="./runtime/motion.js"></script>
+<script>
+const M = Motion.film({ fps: 24, duration: 166 / 24, width: 1080, height: 1920, clock: 'smooth' });
+/* each supplier's die crashes in on the frame its name is spoken (piece frame 0 = film frame 150) */
+const L = ['Google_2015_logo.svg', 'Nvidia_logo.svg', 'Microsoft_logo_(2012).svg', 'AMD_Logo.svg', 'Broadcom_logo_(2016-present).svg', 'Micron_Technology_logo_2024.svg', 'TSMC_wordmark.svg'];
+const AT = [1, 14, 33, 53, 74, 91, 107];
+const DROP = [11, 28, 48, 69, 86, 102, 136];          // when each die leaves the hero spot for its slot on the wafer
+const SLOT = [[400, 1040], [680, 1040], [255, 1250], [825, 1250], [400, 1460], [680, 1460], [540, 1250]];
+const HERO = [540, 660];
+const host = document.getElementById('dies');
+L.forEach((src, i) => {
+  host.insertAdjacentHTML('beforeend', `<div class="slot" id="w${i}"><div class="slot" id="s${i}" style="position:absolute;left:0;top:0"><div class="die"><img src="./logos/${src}"><div class="edge" id="e${i}"></div></div></div></div>`);
+  const w = '#w' + i, s = '#s' + i;
+  const [hx, hy] = HERO, [sx, sy] = SLOT[i];
+  // outer wrapper: hero spot -> its slot, laid flat onto the wafer
+  M.kf(w, 'x', [[AT[i], hx - 210], [DROP[i], hx - 210], [DROP[i] + 7, sx - 210, 'whip']]);
+  M.kf(w, 'y', [[AT[i], hy - 210], [DROP[i], hy - 210], [DROP[i] + 7, sy - 210, 'whip']]);
+  M.kf(w, 'scale', [[AT[i], 1.22], [DROP[i], 1.27], [DROP[i] + 7, 0.44, 'whip']]);
+  M.kf(w, 'rotationX', [[AT[i], 0], [DROP[i], -4], [DROP[i] + 7, 52, 'whip']]);
+  // inner: the crash-in from 3.5x with a smear
+  M.enter(s, { at: AT[i], frames: 8, ease: 'crashIn', from: { scale: 3.5, rotation: (i % 2 ? 7 : -7), opacity: 0 }, smear: { axis: 'y', px: 40, frames: 3 } });
+  // red edge flashes on landing in the slot, then fades
+  M.kf('#e' + i, 'opacity', [[DROP[i] + 7, 0], [DROP[i] + 8, 1], [DROP[i] + 16, 0.15]]);
+  M.mark(DROP[i] + 7, 'snap', 'die ' + i + ' lands');
+});
+// a white bloom on the wafer at every landing
+const FL = [[0, 0]]; DROP.forEach((d) => { FL.push([d + 6, 0], [d + 8, 0.9], [d + 14, 0]); });
+M.kf('#flash', 'opacity', FL);
+// the wafer never stops: slow spin, the sheen sweeps
+M.kf('#waferSpin', 'rotation', [[0, -8], [166, 26]]);
+M.kf('#sheen', 'x', [[0, -500], [166, 600]]);
+M.kf('#dust1', 'y', [[0, 0], [166, -260]]);
+M.kf('#dust2', 'y', [[0, 0], [166, -120]]);
+M.kf('#rig', 'opacity', [[0, 0.8], [83, 1], [166, 0.85]]);
+// camera: slow push through the names; pull back on "Seven companies" (f149); dive into the centre die at the end (cut to the chip macro)
+M.kf('#cam', 'scale', [[0, 1.0], [140, 1.06], [152, 0.9, 'softLand'], [158, 0.92], [166, 2.4, 'gentleIn']]);
+M.kf('#cam', 'y', [[0, 0], [140, -20], [152, -120, 'softLand'], [158, -110], [166, -520, 'gentleIn']]);
+M.kf('#cam', 'filter', [[0, 'blur(0px)'], [161, 'blur(0px)'], [166, 'blur(10px)']]);
+window.__ready = Motion.loaded();
+</script>
+</body>
+</html>

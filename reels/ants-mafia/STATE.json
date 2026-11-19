@@ -1,0 +1,51 @@
+{
+ "slug": "ants-mafia",
+ "title": "The next PayPal mafia builds in atoms (ANTS)",
+ "created": "2026-11-17 09:49",
+ "stages": {
+  "topic": {
+   "status": "done",
+   "updated": "2026-11-17 10:10",
+   "note": "approved with an A/B hook test (user, 2026-11-17)"
+  },
+  "script": {
+   "status": "done",
+   "updated": "2026-11-17 10:27",
+   "note": "approved, beats filled"
+  },
+  "voice": {
+   "status": "done",
+   "updated": "2026-11-17 10:27",
+   "note": "Artlist Explore, A 84.9 s / B 85.7 s, 2.9 w/s speech-only"
+  },
+  "visuals": {
+   "status": "needs-approval",
+   "updated": "2026-11-17 10:27",
+   "note": "storyboard written"
+  },
+  "receipts": {
+   "status": "todo"
+  },
+  "cut": {
+   "status": "todo"
+  },
+  "captions": {
+   "status": "todo"
+  },
+  "sound": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "grade": {
+   "status": "todo"
+  },
+  "publish": {
+   "status": "todo"
+  }
+ },
+ "kino": {
+  "projectId": null
+ }
+}

@@ -1,0 +1,261 @@
+{
+ "url": "https://www.ic3.gov/CSA/2026/260918.pdf",
+ "final_url": "https://www.ic3.gov/CSA/2026/260918.pdf",
+ "page": 1,
+ "boxes": [
+  {
+   "phrase": "infected at least 30,000 devices in more than 100 countries",
+   "x": 535,
+   "y": 766,
+   "w": 554,
+   "h": 26
+  },
+  {
+   "phrase": "pose as prospective employers",
+   "x": 486,
+   "y": 615,
+   "w": 290,
+   "h": 26
+  }
+ ],
+ "quotes": [
+  {
+   "phrase": "infected at least 30,000 devices in more than 100 countries",
+   "exact": "infected at least 30,000 devices in more than 100 countries",
+   "sentence": "WaterPlum actors have infected at least 30,000 devices in more than 100 countries and exfiltrated funds or account credentials from over 7,000 cryptocurrency wallets."
+  },
+  {
+   "phrase": "pose as prospective employers",
+   "exact": "pose as prospective employers",
+   "sentence": "WaterPlum actors pose as prospective employers to target software developers and IT professionals worldwide under the pretext of attractive job opportunities."
+  }
+ ],
+ "taken": "2026-11-06 15:07",
+ "source": {
+  "site": "IC3 (FBI) joint cybersecurity advisory CSA-260918",
+  "title": "North Korean \"WaterPlum,\" commonly referred to as \"Contagious Interview,\" Cyber Actor Group Targeting IT Professionals; Activities of North Korean IT Workers in Japan, the United States and Europe",
+  "published": "2026-09-18",
+  "author": "NPA and NCO (Japan), FBI and DC3 (US), ASD ACSC (Australia), BND and BfV (Germany)"
+ },
+ "lines": [
+  {
+   "x": 1091,
+   "y": 988,
+   "w": 120,
+   "h": 22,
+   "size": 17.74,
+   "weight": "400"
+  },
+  {
+   "x": 311,
+   "y": 10,
+   "w": 824,
+   "h": 26,
+   "size": 23.58,
+   "weight": "400"
+  },
+  {
+   "x": 311,
+   "y": 40,
+   "w": 824,
+   "h": 26,
+   "size": 23.58,
+   "weight": "400"
+  },
+  {
+   "x": 311,
+   "y": 70,
+   "w": 825,
+   "h": 26,
+   "size": 23.58,
+   "weight": "400"
+  },
+  {
+   "x": 311,
+   "y": 101,
+   "w": 825,
+   "h": 26,
+   "size": 23.58,
+   "weight": "400"
+  },
+  {
+   "x": 311,
+   "y": 131,
+   "w": 825,
+   "h": 26,
+   "size": 23.58,
+   "weight": "400"
+  },
+  {
+   "x": 311,
+   "y": 161,
+   "w": 139,
+   "h": 26,
+   "size": 23.58,
+   "weight": "400"
+  },
+  {
+   "x": 311,
+   "y": 221,
+   "w": 824,
+   "h": 26,
+   "size": 23.58,
+   "weight": "700"
+  },
+  {
+   "x": 311,
+   "y": 252,
+   "w": 428,
+   "h": 26,
+   "size": 23.58,
+   "weight": "700"
+  },
+  {
+   "x": 311,
+   "y": 312,
+   "w": 824,
+   "h": 26,
+   "size": 23.58,
+   "weight": "400"
+  },
+  {
+   "x": 311,
+   "y": 342,
+   "w": 824,
+   "h": 26,
+   "size": 23.58,
+   "weight": "400"
+  },
+  {
+   "x": 311,
+   "y": 373,
+   "w": 824,
+   "h": 26,
+   "size": 23.58,
+   "weight": "400"
+  },
+  {
+   "x": 311,
+   "y": 403,
+   "w": 831,
+   "h": 26,
+   "size": 23.58,
+   "weight": "400"
+  },
+  {
+   "x": 311,
+   "y": 433,
+   "w": 192,
+   "h": 26,
+   "size": 23.58,
+   "weight": "400"
+  },
+  {
+   "x": 311,
+   "y": 494,
+   "w": 824,
+   "h": 26,
+   "size": 23.58,
+   "weight": "400"
+  },
+  {
+   "x": 311,
+   "y": 524,
+   "w": 824,
+   "h": 26,
+   "size": 23.58,
+   "weight": "400"
+  },
+  {
+   "x": 311,
+   "y": 554,
+   "w": 655,
+   "h": 26,
+   "size": 23.58,
+   "weight": "400"
+  },
+  {
+   "x": 311,
+   "y": 615,
+   "w": 824,
+   "h": 26,
+   "size": 23.58,
+   "weight": "400"
+  },
+  {
+   "x": 311,
+   "y": 645,
+   "w": 825,
+   "h": 26,
+   "size": 23.58,
+   "weight": "400"
+  },
+  {
+   "x": 311,
+   "y": 675,
+   "w": 825,
+   "h": 26,
+   "size": 23.58,
+   "weight": "400"
+  },
+  {
+   "x": 311,
+   "y": 705,
+   "w": 604,
+   "h": 26,
+   "size": 23.58,
+   "weight": "400"
+  },
+  {
+   "x": 311,
+   "y": 766,
+   "w": 824,
+   "h": 26,
+   "size": 23.58,
+   "weight": "400"
+  },
+  {
+   "x": 311,
+   "y": 796,
+   "w": 824,
+   "h": 26,
+   "size": 23.58,
+   "weight": "400"
+  },
+  {
+   "x": 311,
+   "y": 826,
+   "w": 824,
+   "h": 26,
+   "size": 23.58,
+   "weight": "400"
+  },
+  {
+   "x": 311,
+   "y": 857,
+   "w": 824,
+   "h": 26,
+   "size": 23.58,
+   "weight": "400"
+  },
+  {
+   "x": 311,
+   "y": 887,
+   "w": 90,
+   "h": 26,
+   "size": 23.58,
+   "weight": "400"
+  }
+ ],
+ "how": "PDF page 1 rendered with PyMuPDF at 1.680x, centred on viewer grey; boxes from the PDF text layer",
+ "receipt": {
+  "id": "R14",
+  "script_lines": [
+   34,
+   35
+  ],
+  "fact": "F16",
+  "mode": "light",
+  "look": "liftout"
+ }
+}
