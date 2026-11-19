@@ -64,7 +64,7 @@ A theme is one file, `styles/editorial/theme.<name>.ts`, with the same exports a
 
 If you add a new font family, also add a loader to `kit.tsx` (`LOADERS`).
 
-Proof it locally without Kino: copy the pack into `C:/Users/Asus/motion-studio/src/edopack/editorial/` and run
+Proof it locally without Kino: copy the pack into `<motion-studio>/src/edopack/editorial/` (the separate motion-studio workspace) and run
 `node scripts_edopack_stills.mjs caption:M2:60 punch:x:40 pivot:x:50 count:M2:40 logo:x:40 chart:x:40 liftout:x:90`.
 Stubs stand in for `kino` and `@remotion/effects`. Stills land in `out/edopack/`.
 
