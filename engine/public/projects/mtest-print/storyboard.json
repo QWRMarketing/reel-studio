@@ -1,0 +1,168 @@
+{
+ "title": "motion test mtest-print",
+ "fps": 25,
+ "width": 1920,
+ "height": 1080,
+ "duration": 2.8,
+ "voice": "projects/mtest-print/silence.mp3",
+ "words": [
+  {
+   "text": "World",
+   "start": 0.1,
+   "end": 0.35
+  },
+  {
+   "text": "Labs",
+   "start": 0.35,
+   "end": 0.65
+  },
+  {
+   "text": "came",
+   "start": 0.7,
+   "end": 0.9
+  },
+  {
+   "text": "out",
+   "start": 0.9,
+   "end": 1.05
+  },
+  {
+   "text": "of",
+   "start": 1.05,
+   "end": 1.15
+  },
+  {
+   "text": "stealth",
+   "start": 1.15,
+   "end": 1.55
+  },
+  {
+   "text": "in",
+   "start": 1.55,
+   "end": 1.65
+  },
+  {
+   "text": "2024.",
+   "start": 1.65,
+   "end": 2.3
+  }
+ ],
+ "phrases": [
+  {
+   "from": 0,
+   "to": 7,
+   "layout": {
+    "mode": "center",
+    "y": 0.935
+   }
+  }
+ ],
+ "style": "metromedia",
+ "finish": {
+  "grainPages": 0.08
+ },
+ "shots": [
+  {
+   "kind": "paper",
+   "start": 0,
+   "end": 2.8,
+   "tone": "charcoal",
+   "stick": true,
+   "preroll": 0,
+   "items": [
+    {
+     "media": {
+      "src": "projects/mtest-print/media/R7_marble.png"
+     },
+     "x": 0.5,
+     "y": 0.47,
+     "w": 0.62,
+     "rot": -1.5,
+     "frame": "print",
+     "aspect": 1.7777777777777777,
+     "at": 0.12,
+     "enter": "slam"
+    }
+   ],
+   "camera": {
+    "steps": [
+     {
+      "at": 0,
+      "scale": 1
+     },
+     {
+      "at": 1.4,
+      "scale": 1.45,
+      "x": 0,
+      "y": -12
+     }
+    ]
+   },
+   "tags": [
+    {
+     "style": "tape",
+     "text": "World Labs · 2024",
+     "x": 0.2,
+     "y": 0.17,
+     "size": 44,
+     "rot": -3,
+     "at": 0.35,
+     "dur": 0.5
+    },
+    {
+     "style": "tape",
+     "text": "AI model and research lab",
+     "x": 0.4,
+     "y": 0.79,
+     "size": 38,
+     "rot": 2,
+     "at": 1.5,
+     "dur": 0.6,
+     "tape": "hot"
+    }
+   ],
+   "annotations": [
+    {
+     "type": "ellipse",
+     "rect": [
+      0.37,
+      0.47,
+      0.27,
+      0.28
+     ],
+     "at": 1.95
+    }
+   ],
+   "logic": "RECEIPT: the company own product demo, printed; labels carry the facts"
+  }
+ ],
+ "sfx": [
+  {
+   "src": "projects/mtest-print/kit/sfx/stamp-rubber.wav",
+   "at": 0.12,
+   "db": -12
+  },
+  {
+   "src": "projects/mtest-print/kit/sfx/typewriter-short.wav",
+   "at": 0.35,
+   "db": -8,
+   "dur": 0.5
+  },
+  {
+   "src": "projects/mtest-print/kit/sfx/stamp-rubber.wav",
+   "at": 0.85,
+   "db": -10
+  },
+  {
+   "src": "projects/mtest-print/kit/sfx/typewriter-short.wav",
+   "at": 1.5,
+   "db": -8,
+   "dur": 0.6
+  },
+  {
+   "src": "projects/mtest-print/kit/sfx/stamp-rubber.wav",
+   "at": 2.1,
+   "db": -10
+  }
+ ]
+}

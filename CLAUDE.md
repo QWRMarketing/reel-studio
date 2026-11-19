@@ -22,6 +22,13 @@ One shared project for making faceless documentary and founder-story reels in th
 Before a full reel, show 2-3 style frames and let the owner pick.
 
 ## House rules (the owner's verdicts. Follow them, and add new ones here)
+**These rules override any skill text.** Some skills were written before a verdict, and still mention:
+- ElevenLabs or Kino voice generation;
+- `imagegen.py`;
+- AI inserts;
+- sound-effect hits.
+
+Where a skill and this file disagree, this file wins.
 **Money and accounts**
 - Never spend through Kino: no `fal` or `reapi` runs. Use Kino only for free tools: editing, library, YouTube research and downloads, screenshots, export.
 - Voice, music and stock come through the Artlist MCP, under **your own** Artlist account.

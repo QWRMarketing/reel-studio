@@ -1,0 +1,16 @@
+{
+ "clip": "C4.c",
+ "fps": 25.0,
+ "frames": 102,
+ "cuts": [],
+ "shots": [
+  {
+   "t": 0.0,
+   "len": 4.08,
+   "hold": 4.08,
+   "luma": 48.2,
+   "events": []
+  }
+ ],
+ "dup_share": 0.0
+}

@@ -1,0 +1,3355 @@
+{
+ "title": "GTA 6 vs world models",
+ "fps": 25,
+ "width": 1920,
+ "height": 1080,
+ "duration": 84.52,
+ "voice": "projects/gta-world-model/voice.mp3",
+ "words": [
+  {
+   "text": "The",
+   "start": 0,
+   "end": 0.1
+  },
+  {
+   "text": "most",
+   "start": 0.14,
+   "end": 0.44
+  },
+  {
+   "text": "insane",
+   "start": 0.579,
+   "end": 1.179
+  },
+  {
+   "text": "thing",
+   "start": 1.279,
+   "end": 1.618
+  },
+  {
+   "text": "about",
+   "start": 1.858,
+   "end": 2.058
+  },
+  {
+   "text": "GTA",
+   "start": 2.098,
+   "end": 2.537
+  },
+  {
+   "text": "6",
+   "start": 2.797,
+   "end": 2.938
+  },
+  {
+   "text": "is",
+   "start": 3.058,
+   "end": 3.158
+  },
+  {
+   "text": "invisible.",
+   "start": 3.218,
+   "end": 3.737
+  },
+  {
+   "text": "Shoot",
+   "start": 3.857,
+   "end": 4.057
+  },
+  {
+   "text": "at",
+   "start": 4.097,
+   "end": 4.177
+  },
+  {
+   "text": "a",
+   "start": 4.217,
+   "end": 4.237
+  },
+  {
+   "text": "cop",
+   "start": 4.277,
+   "end": 4.517
+  },
+  {
+   "text": "truck,",
+   "start": 4.536,
+   "end": 4.836
+  },
+  {
+   "text": "it",
+   "start": 4.956,
+   "end": 5.016
+  },
+  {
+   "text": "flips.",
+   "start": 5.076,
+   "end": 5.416
+  },
+  {
+   "text": "Torch",
+   "start": 5.536,
+   "end": 5.835
+  },
+  {
+   "text": "the",
+   "start": 5.875,
+   "end": 5.955
+  },
+  {
+   "text": "getaway",
+   "start": 5.995,
+   "end": 6.315
+  },
+  {
+   "text": "car,",
+   "start": 6.355,
+   "end": 6.655
+  },
+  {
+   "text": "it",
+   "start": 6.775,
+   "end": 6.855
+  },
+  {
+   "text": "burns.",
+   "start": 6.895,
+   "end": 7.375
+  },
+  {
+   "text": "The",
+   "start": 7.495,
+   "end": 7.594
+  },
+  {
+   "text": "whole",
+   "start": 7.654,
+   "end": 7.934
+  },
+  {
+   "text": "city",
+   "start": 8.054,
+   "end": 8.334
+  },
+  {
+   "text": "reacts.",
+   "start": 8.394,
+   "end": 8.873
+  },
+  {
+   "text": "Every",
+   "start": 8.993,
+   "end": 9.253
+  },
+  {
+   "text": "one",
+   "start": 9.353,
+   "end": 9.473
+  },
+  {
+   "text": "of",
+   "start": 9.493,
+   "end": 9.553
+  },
+  {
+   "text": "those",
+   "start": 9.592,
+   "end": 9.772
+  },
+  {
+   "text": "reactions",
+   "start": 9.812,
+   "end": 10.332
+  },
+  {
+   "text": "was",
+   "start": 10.372,
+   "end": 10.512
+  },
+  {
+   "text": "built",
+   "start": 10.552,
+   "end": 10.812
+  },
+  {
+   "text": "by",
+   "start": 10.892,
+   "end": 11.032
+  },
+  {
+   "text": "people.",
+   "start": 11.092,
+   "end": 11.512
+  },
+  {
+   "text": "None",
+   "start": 11.631,
+   "end": 11.811
+  },
+  {
+   "text": "of",
+   "start": 11.851,
+   "end": 11.911
+  },
+  {
+   "text": "it",
+   "start": 12.031,
+   "end": 12.131
+  },
+  {
+   "text": "was",
+   "start": 12.311,
+   "end": 12.471
+  },
+  {
+   "text": "learned.",
+   "start": 12.551,
+   "end": 13.949
+  },
+  {
+   "text": "AI",
+   "start": 13.969,
+   "end": 14.009
+  },
+  {
+   "text": "is",
+   "start": 14.169,
+   "end": 14.249
+  },
+  {
+   "text": "now",
+   "start": 14.289,
+   "end": 14.429
+  },
+  {
+   "text": "learning",
+   "start": 14.489,
+   "end": 14.748
+  },
+  {
+   "text": "them",
+   "start": 14.768,
+   "end": 14.968
+  },
+  {
+   "text": "on",
+   "start": 15.128,
+   "end": 15.208
+  },
+  {
+   "text": "its",
+   "start": 15.248,
+   "end": 15.368
+  },
+  {
+   "text": "own.",
+   "start": 15.508,
+   "end": 15.667
+  },
+  {
+   "text": "Just",
+   "start": 15.787,
+   "end": 15.987
+  },
+  {
+   "text": "by",
+   "start": 16.047,
+   "end": 16.167
+  },
+  {
+   "text": "watching.",
+   "start": 16.227,
+   "end": 16.686
+  },
+  {
+   "text": "It's",
+   "start": 16.806,
+   "end": 16.926
+  },
+  {
+   "text": "called",
+   "start": 16.966,
+   "end": 17.306
+  },
+  {
+   "text": "a",
+   "start": 17.386,
+   "end": 17.426
+  },
+  {
+   "text": "world",
+   "start": 17.466,
+   "end": 17.765
+  },
+  {
+   "text": "model.",
+   "start": 17.825,
+   "end": 18.165
+  },
+  {
+   "text": "A",
+   "start": 18.285,
+   "end": 18.325
+  },
+  {
+   "text": "simulator",
+   "start": 18.385,
+   "end": 18.944
+  },
+  {
+   "text": "inside",
+   "start": 19.004,
+   "end": 19.324
+  },
+  {
+   "text": "the",
+   "start": 19.344,
+   "end": 19.444
+  },
+  {
+   "text": "AI.",
+   "start": 19.504,
+   "end": 19.923
+  },
+  {
+   "text": "You",
+   "start": 20.043,
+   "end": 20.203
+  },
+  {
+   "text": "have",
+   "start": 20.243,
+   "end": 20.363
+  },
+  {
+   "text": "one",
+   "start": 20.463,
+   "end": 20.583
+  },
+  {
+   "text": "too.",
+   "start": 20.623,
+   "end": 20.862
+  },
+  {
+   "text": "You",
+   "start": 20.982,
+   "end": 21.122
+  },
+  {
+   "text": "know",
+   "start": 21.162,
+   "end": 21.402
+  },
+  {
+   "text": "a",
+   "start": 21.422,
+   "end": 21.442
+  },
+  {
+   "text": "glass",
+   "start": 21.562,
+   "end": 21.821
+  },
+  {
+   "text": "shatters",
+   "start": 21.861,
+   "end": 22.281
+  },
+  {
+   "text": "before",
+   "start": 22.341,
+   "end": 22.581
+  },
+  {
+   "text": "it",
+   "start": 22.601,
+   "end": 22.641
+  },
+  {
+   "text": "hits",
+   "start": 22.661,
+   "end": 22.86
+  },
+  {
+   "text": "the",
+   "start": 22.88,
+   "end": 22.96
+  },
+  {
+   "text": "floor.",
+   "start": 23,
+   "end": 23.34
+  },
+  {
+   "text": "ChatGPT",
+   "start": 23.46,
+   "end": 24.279
+  },
+  {
+   "text": "predicts",
+   "start": 24.36,
+   "end": 24.64
+  },
+  {
+   "text": "the",
+   "start": 24.68,
+   "end": 24.759
+  },
+  {
+   "text": "next",
+   "start": 24.799,
+   "end": 24.979
+  },
+  {
+   "text": "word.",
+   "start": 25.039,
+   "end": 25.359
+  },
+  {
+   "text": "A",
+   "start": 25.479,
+   "end": 25.519
+  },
+  {
+   "text": "world",
+   "start": 25.579,
+   "end": 25.878
+  },
+  {
+   "text": "model",
+   "start": 25.938,
+   "end": 26.278
+  },
+  {
+   "text": "predicts",
+   "start": 26.398,
+   "end": 26.737
+  },
+  {
+   "text": "the",
+   "start": 26.777,
+   "end": 26.857
+  },
+  {
+   "text": "next",
+   "start": 26.897,
+   "end": 27.097
+  },
+  {
+   "text": "moment.",
+   "start": 27.177,
+   "end": 27.597
+  },
+  {
+   "text": "Why",
+   "start": 27.717,
+   "end": 27.896
+  },
+  {
+   "text": "now?",
+   "start": 27.936,
+   "end": 28.196
+  },
+  {
+   "text": "Because",
+   "start": 28.316,
+   "end": 28.537
+  },
+  {
+   "text": "we",
+   "start": 28.577,
+   "end": 28.677
+  },
+  {
+   "text": "ran",
+   "start": 28.736,
+   "end": 28.896
+  },
+  {
+   "text": "out",
+   "start": 28.936,
+   "end": 29.036
+  },
+  {
+   "text": "of",
+   "start": 29.076,
+   "end": 29.116
+  },
+  {
+   "text": "internet.",
+   "start": 29.176,
+   "end": 29.616
+  },
+  {
+   "text": "And",
+   "start": 32.976,
+   "end": 33.115
+  },
+  {
+   "text": "a",
+   "start": 33.135,
+   "end": 33.155
+  },
+  {
+   "text": "robot",
+   "start": 33.315,
+   "end": 33.655
+  },
+  {
+   "text": "can't",
+   "start": 33.675,
+   "end": 33.875
+  },
+  {
+   "text": "learn",
+   "start": 33.915,
+   "end": 34.114
+  },
+  {
+   "text": "by",
+   "start": 34.134,
+   "end": 34.254
+  },
+  {
+   "text": "crashing",
+   "start": 34.294,
+   "end": 34.654
+  },
+  {
+   "text": "a",
+   "start": 34.694,
+   "end": 34.734
+  },
+  {
+   "text": "million",
+   "start": 34.774,
+   "end": 35.094
+  },
+  {
+   "text": "real",
+   "start": 35.133,
+   "end": 35.373
+  },
+  {
+   "text": "cars.",
+   "start": 35.413,
+   "end": 35.853
+  },
+  {
+   "text": "It",
+   "start": 35.973,
+   "end": 36.033
+  },
+  {
+   "text": "has",
+   "start": 36.073,
+   "end": 36.212
+  },
+  {
+   "text": "to",
+   "start": 36.232,
+   "end": 36.312
+  },
+  {
+   "text": "rehearse",
+   "start": 36.352,
+   "end": 36.673
+  },
+  {
+   "text": "in",
+   "start": 36.693,
+   "end": 36.753
+  },
+  {
+   "text": "its",
+   "start": 36.813,
+   "end": 36.913
+  },
+  {
+   "text": "head",
+   "start": 36.973,
+   "end": 37.152
+  },
+  {
+   "text": "first.",
+   "start": 37.212,
+   "end": 37.592
+  },
+  {
+   "text": "This",
+   "start": 37.712,
+   "end": 37.892
+  },
+  {
+   "text": "split",
+   "start": 37.932,
+   "end": 38.211
+  },
+  {
+   "text": "the",
+   "start": 38.251,
+   "end": 38.331
+  },
+  {
+   "text": "biggest",
+   "start": 38.431,
+   "end": 38.771
+  },
+  {
+   "text": "names",
+   "start": 38.851,
+   "end": 39.19
+  },
+  {
+   "text": "in",
+   "start": 39.27,
+   "end": 39.33
+  },
+  {
+   "text": "AI.",
+   "start": 39.41,
+   "end": 39.83
+  },
+  {
+   "text": "One",
+   "start": 39.95,
+   "end": 40.05
+  },
+  {
+   "text": "camp",
+   "start": 40.09,
+   "end": 40.329
+  },
+  {
+   "text": "says,",
+   "start": 40.369,
+   "end": 40.729
+  },
+  {
+   "text": "build",
+   "start": 41.009,
+   "end": 41.229
+  },
+  {
+   "text": "a",
+   "start": 41.269,
+   "end": 41.289
+  },
+  {
+   "text": "bigger",
+   "start": 41.329,
+   "end": 41.549
+  },
+  {
+   "text": "map.",
+   "start": 41.589,
+   "end": 41.869
+  },
+  {
+   "text": "Altman",
+   "start": 41.989,
+   "end": 42.428
+  },
+  {
+   "text": "wants",
+   "start": 42.528,
+   "end": 42.728
+  },
+  {
+   "text": "a",
+   "start": 42.768,
+   "end": 42.808
+  },
+  {
+   "text": "gigawatt",
+   "start": 42.928,
+   "end": 43.507
+  },
+  {
+   "text": "of",
+   "start": 43.547,
+   "end": 43.607
+  },
+  {
+   "text": "AI",
+   "start": 43.747,
+   "end": 44.027
+  },
+  {
+   "text": "infrastructure",
+   "start": 44.087,
+   "end": 44.746
+  },
+  {
+   "text": "every",
+   "start": 44.986,
+   "end": 45.245
+  },
+  {
+   "text": "week.",
+   "start": 45.305,
+   "end": 45.605
+  },
+  {
+   "text": "Zuckerberg",
+   "start": 45.725,
+   "end": 46.244
+  },
+  {
+   "text": "is",
+   "start": 46.304,
+   "end": 46.384
+  },
+  {
+   "text": "spending",
+   "start": 46.404,
+   "end": 46.704
+  },
+  {
+   "text": "up",
+   "start": 46.744,
+   "end": 46.804
+  },
+  {
+   "text": "to",
+   "start": 46.844,
+   "end": 46.944
+  },
+  {
+   "text": "145",
+   "start": 47.204,
+   "end": 48.083
+  },
+  {
+   "text": "billion",
+   "start": 48.163,
+   "end": 48.582
+  },
+  {
+   "text": "this",
+   "start": 48.622,
+   "end": 48.782
+  },
+  {
+   "text": "year.",
+   "start": 48.842,
+   "end": 49.102
+  },
+  {
+   "text": "The",
+   "start": 49.221,
+   "end": 49.321
+  },
+  {
+   "text": "other",
+   "start": 49.361,
+   "end": 49.541
+  },
+  {
+   "text": "camp",
+   "start": 49.581,
+   "end": 49.841
+  },
+  {
+   "text": "says",
+   "start": 49.881,
+   "end": 50.201
+  },
+  {
+   "text": "a",
+   "start": 50.32,
+   "end": 50.36
+  },
+  {
+   "text": "bigger",
+   "start": 50.4,
+   "end": 50.66
+  },
+  {
+   "text": "map",
+   "start": 50.74,
+   "end": 51.061
+  },
+  {
+   "text": "won't",
+   "start": 51.201,
+   "end": 51.42
+  },
+  {
+   "text": "make",
+   "start": 51.46,
+   "end": 51.62
+  },
+  {
+   "text": "the",
+   "start": 51.66,
+   "end": 51.72
+  },
+  {
+   "text": "world",
+   "start": 51.76,
+   "end": 52
+  },
+  {
+   "text": "react.",
+   "start": 52.04,
+   "end": 52.499
+  },
+  {
+   "text": "Yann",
+   "start": 54.799,
+   "end": 55.019
+  },
+  {
+   "text": "LeCun",
+   "start": 55.059,
+   "end": 55.459
+  },
+  {
+   "text": "quit",
+   "start": 55.578,
+   "end": 55.798
+  },
+  {
+   "text": "Meta",
+   "start": 55.838,
+   "end": 56.098
+  },
+  {
+   "text": "after",
+   "start": 56.158,
+   "end": 56.358
+  },
+  {
+   "text": "twelve",
+   "start": 56.398,
+   "end": 56.677
+  },
+  {
+   "text": "years",
+   "start": 56.717,
+   "end": 57.097
+  },
+  {
+   "text": "and",
+   "start": 57.317,
+   "end": 57.397
+  },
+  {
+   "text": "raised",
+   "start": 57.457,
+   "end": 57.676
+  },
+  {
+   "text": "1.03",
+   "start": 57.836,
+   "end": 58.237
+  },
+  {
+   "text": "billion",
+   "start": 58.357,
+   "end": 58.816
+  },
+  {
+   "text": "to",
+   "start": 58.856,
+   "end": 58.936
+  },
+  {
+   "text": "build",
+   "start": 58.956,
+   "end": 59.196
+  },
+  {
+   "text": "them.",
+   "start": 59.216,
+   "end": 59.476
+  },
+  {
+   "text": "Fei-Fei",
+   "start": 59.595,
+   "end": 59.955
+  },
+  {
+   "text": "Li,",
+   "start": 60.015,
+   "end": 60.355
+  },
+  {
+   "text": "who",
+   "start": 60.455,
+   "end": 60.575
+  },
+  {
+   "text": "taught",
+   "start": 60.614,
+   "end": 60.854
+  },
+  {
+   "text": "AI",
+   "start": 60.934,
+   "end": 61.214
+  },
+  {
+   "text": "to",
+   "start": 61.254,
+   "end": 61.334
+  },
+  {
+   "text": "see,",
+   "start": 61.414,
+   "end": 61.713
+  },
+  {
+   "text": "just",
+   "start": 61.833,
+   "end": 62.033
+  },
+  {
+   "text": "agreed",
+   "start": 62.073,
+   "end": 62.333
+  },
+  {
+   "text": "to",
+   "start": 62.353,
+   "end": 62.433
+  },
+  {
+   "text": "sell",
+   "start": 62.474,
+   "end": 62.673
+  },
+  {
+   "text": "her",
+   "start": 62.713,
+   "end": 62.813
+  },
+  {
+   "text": "lab",
+   "start": 62.873,
+   "end": 63.113
+  },
+  {
+   "text": "to",
+   "start": 63.153,
+   "end": 63.213
+  },
+  {
+   "text": "AMD",
+   "start": 63.313,
+   "end": 63.792
+  },
+  {
+   "text": "for",
+   "start": 63.852,
+   "end": 63.992
+  },
+  {
+   "text": "8.2",
+   "start": 64.112,
+   "end": 64.631
+  },
+  {
+   "text": "billion.",
+   "start": 64.731,
+   "end": 65.211
+  },
+  {
+   "text": "Here's",
+   "start": 65.331,
+   "end": 65.571
+  },
+  {
+   "text": "the",
+   "start": 65.611,
+   "end": 65.69
+  },
+  {
+   "text": "twist.",
+   "start": 65.71,
+   "end": 66.11
+  },
+  {
+   "text": "In",
+   "start": 66.23,
+   "end": 66.31
+  },
+  {
+   "text": "GTA,",
+   "start": 66.35,
+   "end": 67.03
+  },
+  {
+   "text": "the",
+   "start": 67.15,
+   "end": 67.25
+  },
+  {
+   "text": "whole",
+   "start": 67.31,
+   "end": 67.55
+  },
+  {
+   "text": "world",
+   "start": 67.63,
+   "end": 67.949
+  },
+  {
+   "text": "runs",
+   "start": 68.029,
+   "end": 68.249
+  },
+  {
+   "text": "on",
+   "start": 68.309,
+   "end": 68.369
+  },
+  {
+   "text": "a",
+   "start": 68.389,
+   "end": 68.429
+  },
+  {
+   "text": "console.",
+   "start": 68.469,
+   "end": 68.988
+  },
+  {
+   "text": "In",
+   "start": 69.108,
+   "end": 69.188
+  },
+  {
+   "text": "real",
+   "start": 69.248,
+   "end": 69.468
+  },
+  {
+   "text": "life,",
+   "start": 69.508,
+   "end": 69.787
+  },
+  {
+   "text": "it",
+   "start": 69.907,
+   "end": 69.987
+  },
+  {
+   "text": "runs",
+   "start": 70.047,
+   "end": 70.307
+  },
+  {
+   "text": "on",
+   "start": 70.407,
+   "end": 70.507
+  },
+  {
+   "text": "eyes.",
+   "start": 70.786,
+   "end": 71.006
+  },
+  {
+   "text": "Cameras.",
+   "start": 71.126,
+   "end": 71.606
+  },
+  {
+   "text": "Sensors.",
+   "start": 71.725,
+   "end": 72.305
+  },
+  {
+   "text": "Glasses.",
+   "start": 72.425,
+   "end": 73.024
+  },
+  {
+   "text": "Someone",
+   "start": 73.144,
+   "end": 73.504
+  },
+  {
+   "text": "has",
+   "start": 73.544,
+   "end": 73.703
+  },
+  {
+   "text": "to",
+   "start": 73.743,
+   "end": 73.803
+  },
+  {
+   "text": "build",
+   "start": 73.823,
+   "end": 74.023
+  },
+  {
+   "text": "them.",
+   "start": 74.063,
+   "end": 74.243
+  },
+  {
+   "text": "Comment",
+   "start": 74.363,
+   "end": 74.722
+  },
+  {
+   "text": "WORLD",
+   "start": 74.762,
+   "end": 75.163
+  },
+  {
+   "text": "for",
+   "start": 75.203,
+   "end": 75.323
+  },
+  {
+   "text": "part",
+   "start": 75.363,
+   "end": 75.583
+  },
+  {
+   "text": "two,",
+   "start": 75.603,
+   "end": 75.882
+  },
+  {
+   "text": "who's",
+   "start": 76.002,
+   "end": 76.222
+  },
+  {
+   "text": "building",
+   "start": 76.262,
+   "end": 76.602
+  },
+  {
+   "text": "AI's",
+   "start": 76.702,
+   "end": 77.061
+  },
+  {
+   "text": "eyes,",
+   "start": 77.281,
+   "end": 77.501
+  },
+  {
+   "text": "and",
+   "start": 77.621,
+   "end": 77.721
+  },
+  {
+   "text": "where",
+   "start": 77.76,
+   "end": 77.94
+  },
+  {
+   "text": "India",
+   "start": 78,
+   "end": 78.3
+  },
+  {
+   "text": "stands.",
+   "start": 78.34,
+   "end": 78.759
+  },
+  {
+   "text": "The",
+   "start": 78.879,
+   "end": 78.979
+  },
+  {
+   "text": "last",
+   "start": 79.019,
+   "end": 79.279
+  },
+  {
+   "text": "revolution,",
+   "start": 79.34,
+   "end": 79.959
+  },
+  {
+   "text": "we",
+   "start": 80.079,
+   "end": 80.199
+  },
+  {
+   "text": "assembled.",
+   "start": 80.259,
+   "end": 80.858
+  },
+  {
+   "text": "This",
+   "start": 80.978,
+   "end": 81.158
+  },
+  {
+   "text": "one,",
+   "start": 81.318,
+   "end": 81.458
+  },
+  {
+   "text": "we",
+   "start": 81.578,
+   "end": 81.758
+  },
+  {
+   "text": "build.",
+   "start": 81.797,
+   "end": 82.017
+  },
+  {
+   "text": "we've",
+   "start": 29.77,
+   "end": 30.072
+  },
+  {
+   "text": "achieved",
+   "start": 30.293,
+   "end": 30.594
+  },
+  {
+   "text": "peak",
+   "start": 30.654,
+   "end": 30.855
+  },
+  {
+   "text": "data",
+   "start": 31.197,
+   "end": 31.619
+  },
+  {
+   "text": "and",
+   "start": 31.845,
+   "end": 32.026
+  },
+  {
+   "text": "there'll",
+   "start": 32.066,
+   "end": 32.287
+  },
+  {
+   "text": "be",
+   "start": 32.307,
+   "end": 32.367
+  },
+  {
+   "text": "no",
+   "start": 32.407,
+   "end": 32.508
+  },
+  {
+   "text": "more.",
+   "start": 32.528,
+   "end": 32.689
+  },
+  {
+   "text": "they",
+   "start": 52.657,
+   "end": 52.758
+  },
+  {
+   "text": "are",
+   "start": 52.778,
+   "end": 52.859
+  },
+  {
+   "text": "missing",
+   "start": 52.899,
+   "end": 53.182
+  },
+  {
+   "text": "essential",
+   "start": 53.303,
+   "end": 53.848
+  },
+  {
+   "text": "components.",
+   "start": 54.01,
+   "end": 54.515
+  }
+ ],
+ "phrases": [
+  {
+   "from": 0,
+   "to": 4,
+   "layout": {
+    "mode": "row",
+    "y": 0.5
+   },
+   "style": {},
+   "base": {
+    "size": "M"
+   }
+  },
+  {
+   "from": 5,
+   "to": 8,
+   "layout": {
+    "mode": "flank",
+    "y": 0.5,
+    "split": 2,
+    "gap": 0.12
+   },
+   "style": {
+    "5": {
+     "size": "L"
+    },
+    "6": {
+     "size": "L"
+    },
+    "8": {
+     "size": "XL",
+     "font": "serif"
+    }
+   },
+   "scrim": 0.3
+  },
+  {
+   "from": 9,
+   "to": 15,
+   "layout": {
+    "mode": "flank",
+    "y": 0.55,
+    "split": 5,
+    "gap": 0.2
+   },
+   "style": {
+    "12": {
+     "size": "L"
+    },
+    "13": {
+     "size": "L"
+    },
+    "15": {
+     "size": "XL"
+    }
+   },
+   "scrim": 0.3
+  },
+  {
+   "from": 16,
+   "to": 21,
+   "layout": {
+    "mode": "stack",
+    "align": "right",
+    "x": 0.94,
+    "y": 0.5
+   },
+   "style": {
+    "18": {
+     "size": "L"
+    },
+    "21": {
+     "size": "XL"
+    }
+   },
+   "scrim": 0.5
+  },
+  {
+   "from": 22,
+   "to": 25,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "25": {
+     "size": "XL"
+    }
+   },
+   "flicker": true,
+   "scrim": 0.3
+  },
+  {
+   "from": 26,
+   "to": 34,
+   "layout": {
+    "mode": "free",
+    "x": 0.5,
+    "y": 0.8
+   },
+   "style": {
+    "32": {
+     "size": "L"
+    },
+    "34": {
+     "size": "L"
+    }
+   },
+   "scrim": 0.4
+  },
+  {
+   "from": 35,
+   "to": 39,
+   "layout": {
+    "mode": "free",
+    "x": 0.5,
+    "y": 0.86
+   },
+   "style": {
+    "39": {
+     "size": "XL",
+     "font": "serif"
+    }
+   },
+   "scrim": 0.3
+  },
+  {
+   "from": 40,
+   "to": 47,
+   "layout": {
+    "mode": "flank",
+    "y": 0.5,
+    "split": 3,
+    "gap": 0.16
+   },
+   "style": {
+    "43": {
+     "size": "L"
+    }
+   },
+   "scrim": 0.4
+  },
+  {
+   "from": 48,
+   "to": 50,
+   "layout": {
+    "mode": "center",
+    "y": 0.62
+   },
+   "style": {
+    "50": {
+     "size": "XL",
+     "font": "serif"
+    }
+   }
+  },
+  {
+   "from": 51,
+   "to": 55,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "54": {
+     "size": "XL"
+    },
+    "55": {
+     "size": "XL"
+    }
+   },
+   "color": "charcoal"
+  },
+  {
+   "from": 56,
+   "to": 60,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "57": {
+     "size": "L"
+    }
+   },
+   "scrim": 0.4
+  },
+  {
+   "from": 61,
+   "to": 64,
+   "layout": {
+    "mode": "row",
+    "y": 0.5
+   },
+   "style": {},
+   "scrim": 0.5
+  },
+  {
+   "from": 65,
+   "to": 69,
+   "layout": {
+    "mode": "stack",
+    "align": "left",
+    "x": 0.06,
+    "y": 0.5
+   },
+   "style": {
+    "68": {
+     "size": "L"
+    },
+    "69": {
+     "size": "XL"
+    }
+   },
+   "scrim": 0.5
+  },
+  {
+   "from": 70,
+   "to": 74,
+   "layout": {
+    "mode": "stack",
+    "align": "right",
+    "x": 0.94,
+    "y": 0.5
+   },
+   "style": {
+    "74": {
+     "size": "L"
+    }
+   }
+  },
+  {
+   "from": 75,
+   "to": 79,
+   "layout": {
+    "mode": "stack",
+    "align": "left",
+    "x": 0.05,
+    "y": 0.5
+   },
+   "style": {
+    "75": {
+     "size": "L"
+    },
+    "79": {
+     "size": "XL"
+    }
+   },
+   "scrim": 0.3
+  },
+  {
+   "from": 80,
+   "to": 86,
+   "layout": {
+    "mode": "stack",
+    "align": "right",
+    "x": 0.95,
+    "y": 0.5
+   },
+   "style": {
+    "81": {
+     "size": "L"
+    },
+    "82": {
+     "size": "L"
+    },
+    "86": {
+     "size": "XL"
+    }
+   }
+  },
+  {
+   "from": 87,
+   "to": 88,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "88": {
+     "size": "XL",
+     "font": "serif"
+    }
+   }
+  },
+  {
+   "from": 89,
+   "to": 93,
+   "layout": {
+    "mode": "free",
+    "x": 0.5,
+    "y": 0.12
+   },
+   "style": {},
+   "color": "charcoal"
+  },
+  {
+   "from": 94,
+   "to": 94,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "94": {
+     "size": "XL"
+    }
+   },
+   "until": 29.676
+  },
+  {
+   "from": 95,
+   "to": 100,
+   "layout": {
+    "mode": "row",
+    "y": 0.5
+   },
+   "style": {},
+   "scrim": 0.4
+  },
+  {
+   "from": 101,
+   "to": 105,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "103": {
+     "size": "XL"
+    }
+   },
+   "flicker": true,
+   "scrim": 0.3
+  },
+  {
+   "from": 106,
+   "to": 113,
+   "layout": {
+    "mode": "flank",
+    "y": 0.5,
+    "split": 4,
+    "gap": 0.14
+   },
+   "style": {
+    "109": {
+     "size": "L"
+    }
+   },
+   "scrim": 0.4
+  },
+  {
+   "from": 114,
+   "to": 120,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "115": {
+     "size": "XL"
+    }
+   },
+   "flicker": true,
+   "scrim": 0.4
+  },
+  {
+   "from": 121,
+   "to": 127,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "126": {
+     "size": "XL"
+    },
+    "127": {
+     "size": "XL"
+    }
+   },
+   "scrim": 0.4
+  },
+  {
+   "from": 128,
+   "to": 130,
+   "layout": {
+    "mode": "flank",
+    "y": 0.5,
+    "split": 1,
+    "gap": 0.32
+   },
+   "style": {
+    "128": {
+     "size": "L"
+    }
+   },
+   "color": "charcoal"
+  },
+  {
+   "from": 131,
+   "to": 136,
+   "layout": {
+    "mode": "free",
+    "x": 0.5,
+    "y": 0.12
+   },
+   "style": {
+    "131": {
+     "size": "L"
+    }
+   },
+   "color": "charcoal"
+  },
+  {
+   "from": 137,
+   "to": 141,
+   "layout": {
+    "mode": "stack",
+    "align": "left",
+    "x": 0.05,
+    "y": 0.5
+   },
+   "style": {
+    "137": {
+     "size": "L"
+    }
+   },
+   "scrim": 0.3
+  },
+  {
+   "from": 142,
+   "to": 145,
+   "layout": {
+    "mode": "stack",
+    "align": "left",
+    "x": 0.05,
+    "y": 0.5
+   },
+   "style": {
+    "142": {
+     "size": "XL",
+     "color": "green",
+     "build": "chars"
+    },
+    "143": {
+     "size": "L",
+     "color": "green"
+    }
+   }
+  },
+  {
+   "from": 146,
+   "to": 152,
+   "layout": {
+    "mode": "row",
+    "y": 0.5
+   },
+   "style": {}
+  },
+  {
+   "from": 153,
+   "to": 157,
+   "layout": {
+    "mode": "stack",
+    "align": "right",
+    "x": 0.94,
+    "y": 0.5
+   },
+   "style": {
+    "157": {
+     "size": "XL"
+    }
+   },
+   "until": 52.559,
+   "scrim": 0.3
+  },
+  {
+   "from": 158,
+   "to": 159,
+   "layout": {
+    "mode": "flank",
+    "y": 0.5,
+    "split": 1,
+    "gap": 0.34
+   },
+   "style": {
+    "158": {
+     "size": "XL"
+    },
+    "159": {
+     "size": "XL"
+    }
+   },
+   "color": "charcoal"
+  },
+  {
+   "from": 160,
+   "to": 164,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "160": {
+     "size": "L"
+    },
+    "163": {
+     "size": "L"
+    }
+   },
+   "scrim": 0.4
+  },
+  {
+   "from": 165,
+   "to": 171,
+   "layout": {
+    "mode": "free",
+    "x": 0.5,
+    "y": 0.1
+   },
+   "style": {
+    "167": {
+     "size": "XL",
+     "color": "green",
+     "build": "chars"
+    },
+    "168": {
+     "size": "L",
+     "color": "green"
+    }
+   },
+   "color": "charcoal"
+  },
+  {
+   "from": 172,
+   "to": 178,
+   "layout": {
+    "mode": "flank",
+    "y": 0.5,
+    "split": 2,
+    "gap": 0.42
+   },
+   "style": {
+    "172": {
+     "size": "XL"
+    },
+    "173": {
+     "size": "XL"
+    },
+    "178": {
+     "size": "XL",
+     "font": "serif"
+    }
+   },
+   "scrim": 0.4
+  },
+  {
+   "from": 179,
+   "to": 189,
+   "layout": {
+    "mode": "free",
+    "x": 0.5,
+    "y": 0.8
+   },
+   "style": {
+    "186": {
+     "size": "L"
+    },
+    "188": {
+     "size": "XL",
+     "color": "green",
+     "build": "chars"
+    },
+    "189": {
+     "size": "L",
+     "color": "green"
+    }
+   }
+  },
+  {
+   "from": 190,
+   "to": 192,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "192": {
+     "size": "XL"
+    }
+   },
+   "color": "charcoal"
+  },
+  {
+   "from": 193,
+   "to": 201,
+   "layout": {
+    "mode": "flank",
+    "y": 0.5,
+    "split": 2,
+    "gap": 0.3
+   },
+   "style": {
+    "194": {
+     "size": "L"
+    },
+    "201": {
+     "size": "XL"
+    }
+   }
+  },
+  {
+   "from": 202,
+   "to": 208,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "208": {
+     "size": "XL",
+     "font": "serif"
+    }
+   }
+  },
+  {
+   "from": 209,
+   "to": 211,
+   "layout": {
+    "mode": "row",
+    "y": 0.5
+   },
+   "style": {
+    "209": {
+     "size": "L"
+    },
+    "210": {
+     "size": "L"
+    },
+    "211": {
+     "size": "L"
+    }
+   },
+   "scrim": 0.3
+  },
+  {
+   "from": 212,
+   "to": 216,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "215": {
+     "size": "XL"
+    }
+   }
+  },
+  {
+   "from": 217,
+   "to": 221,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "218": {
+     "size": "XXL"
+    }
+   },
+   "color": "charcoal"
+  },
+  {
+   "from": 222,
+   "to": 229,
+   "layout": {
+    "mode": "flank",
+    "y": 0.5,
+    "split": 4,
+    "gap": 0.2
+   },
+   "style": {
+    "228": {
+     "size": "XL"
+    }
+   },
+   "scrim": 0.3
+  },
+  {
+   "from": 230,
+   "to": 234,
+   "layout": {
+    "mode": "stack",
+    "align": "left",
+    "x": 0.06,
+    "y": 0.5
+   },
+   "style": {
+    "232": {
+     "size": "L"
+    },
+    "234": {
+     "size": "XL"
+    }
+   }
+  },
+  {
+   "from": 235,
+   "to": 238,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "238": {
+     "size": "XL"
+    }
+   },
+   "scrim": 0.3
+  },
+  {
+   "from": 239,
+   "to": 242,
+   "layout": {
+    "mode": "stack",
+    "align": "right",
+    "x": 0.94,
+    "y": 0.5
+   },
+   "style": {
+    "241": {
+     "size": "XL"
+    },
+    "242": {
+     "size": "XL"
+    }
+   },
+   "until": 31.676,
+   "color": "charcoal"
+  },
+  {
+   "from": 243,
+   "to": 247,
+   "layout": {
+    "mode": "stack",
+    "align": "right",
+    "x": 0.94,
+    "y": 0.5
+   },
+   "style": {
+    "246": {
+     "size": "XL"
+    },
+    "247": {
+     "size": "XL"
+    }
+   },
+   "until": 32.816,
+   "color": "charcoal"
+  },
+  {
+   "from": 248,
+   "to": 252,
+   "layout": {
+    "mode": "stack",
+    "align": "right",
+    "x": 0.94,
+    "y": 0.5
+   },
+   "style": {
+    "251": {
+     "size": "XL"
+    },
+    "252": {
+     "size": "XL"
+    }
+   },
+   "until": 54.638999999999996
+  }
+ ],
+ "shots": [
+  {
+   "start": 0,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R16.mp4"
+   },
+   "transition": "grid-blocks",
+   "camera": {
+    "scale": [
+     1,
+     1.08
+    ]
+   },
+   "logic": "POP-CULTURE",
+   "end": 0.499
+  },
+  {
+   "start": 0.499,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R1.mp4"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.08
+    ]
+   },
+   "end": 1.738
+  },
+  {
+   "start": 1.738,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R14.mp4",
+    "trim": 1
+   },
+   "end": 1.978
+  },
+  {
+   "start": 1.978,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R11.mp4"
+   },
+   "camera": {
+    "scale": [
+     1.15,
+     1
+    ]
+   },
+   "end": 3.178
+  },
+  {
+   "start": 3.178,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R11.mp4",
+    "trim": 1.2
+   },
+   "look": {
+    "bw": true,
+    "blur": [
+     0,
+     16
+    ]
+   },
+   "logic": "EMOTION: invisible",
+   "end": 3.777
+  },
+  {
+   "start": 3.777,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R17.mp4",
+    "trim": 1.6
+   },
+   "transition": "flash",
+   "end": 4.197
+  },
+  {
+   "start": 4.197,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R1.mp4",
+    "trim": 1.4
+   },
+   "end": 4.916
+  },
+  {
+   "start": 4.916,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R1.mp4",
+    "trim": 0.1
+   },
+   "camera": {
+    "steps": [
+     {
+      "at": 0,
+      "scale": 1
+     },
+     {
+      "at": 0.3,
+      "scale": 1.074
+     },
+     {
+      "at": 0.55,
+      "scale": 1.15
+     }
+    ]
+   },
+   "logic": "LITERAL: it flips",
+   "end": 5.496
+  },
+  {
+   "start": 5.496,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R2.mp4",
+    "trim": 0.7
+   },
+   "transition": "whip",
+   "end": 5.875
+  },
+  {
+   "start": 5.875,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R2.mp4",
+    "trim": 1
+   },
+   "end": 6.695
+  },
+  {
+   "start": 6.695,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R2.mp4",
+    "trim": 1.25
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.08
+    ]
+   },
+   "end": 7.455
+  },
+  {
+   "start": 7.455,
+   "kind": "burst",
+   "items": [
+    {
+     "src": "projects/gta-world-model/receipts/R3.mp4",
+     "trim": 1.2
+    },
+    {
+     "src": "projects/gta-world-model/receipts/R4.mp4",
+     "trim": 0.6
+    },
+    {
+     "src": "projects/gta-world-model/receipts/R5.mp4",
+     "trim": 0.2
+    },
+    {
+     "src": "projects/gta-world-model/receipts/R12.mp4",
+     "trim": 0.2
+    },
+    {
+     "src": "projects/gta-world-model/receipts/R15.mp4",
+     "trim": 2.2
+    },
+    {
+     "src": "projects/gta-world-model/receipts/R17.mp4",
+     "trim": 0.1
+    }
+   ],
+   "logic": "LITERAL: the whole city",
+   "end": 8.913
+  },
+  {
+   "start": 8.913,
+   "kind": "card",
+   "bg": "black",
+   "transition": "glitch",
+   "logic": "RECEIPT/METAPHOR: hand-built rules",
+   "card": {
+    "type": "code",
+    "title": "npc_reactions.cpp",
+    "lines": [
+     "if (shot_at(cop_truck))  truck.flip();",
+     "if (on_fire(car))        crowd.flee();",
+     "if (crash)               police.dispatch();",
+     "if (explosion)           npc.film_on_phone();"
+    ]
+   },
+   "end": 10.252
+  },
+  {
+   "start": 10.252,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A16.c.mp4"
+   },
+   "end": 10.852
+  },
+  {
+   "start": 10.852,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A17.c.mp4"
+   },
+   "end": 11.551
+  },
+  {
+   "start": 11.551,
+   "kind": "card",
+   "bg": "black",
+   "logic": "EMOTION: none of it learned",
+   "card": {
+    "type": "code",
+    "title": "npc_reactions.cpp",
+    "strikeAt": 0.25,
+    "lines": [
+     "if (shot_at(cop_truck))  truck.flip();",
+     "if (on_fire(car))        crowd.flee();",
+     "if (crash)               police.dispatch();",
+     "if (explosion)           npc.film_on_phone();"
+    ]
+   },
+   "end": 13.929
+  },
+  {
+   "start": 13.929,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R6.mp4"
+   },
+   "transition": "dissolve",
+   "overlap": 6,
+   "logic": "LITERAL: AI learning a world",
+   "end": 14.369
+  },
+  {
+   "start": 14.369,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R6.mp4",
+    "trim": 1.5
+   },
+   "end": 15.168
+  },
+  {
+   "start": 15.168,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R7.mp4",
+    "trim": 1.4
+   },
+   "end": 15.747
+  },
+  {
+   "start": 15.747,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A1.c.mp4"
+   },
+   "transition": "zoom-blur",
+   "logic": "METAPHOR: watching",
+   "end": 16.726
+  },
+  {
+   "start": 16.726,
+   "kind": "slate",
+   "bg": "white",
+   "transition": "flash",
+   "logic": "BRIDGE: name the idea",
+   "end": 18.245
+  },
+  {
+   "start": 18.245,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A2.c.mp4",
+    "trim": 6.5
+   },
+   "transition": "zoom-blur",
+   "camera": {
+    "scale": [
+     1,
+     1.08
+    ]
+   },
+   "logic": "METAPHOR: simulator",
+   "end": 18.884
+  },
+  {
+   "start": 18.884,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A18.c.mp4"
+   },
+   "end": 19.963
+  },
+  {
+   "start": 19.963,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A3.c.mp4"
+   },
+   "logic": "EMOTION: you have one",
+   "end": 20.942
+  },
+  {
+   "start": 20.942,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A4.c.mp4",
+    "trim": 2,
+    "rate": 1.5
+   },
+   "look": {
+    "blur": [
+     10,
+     0
+    ]
+   },
+   "logic": "LITERAL: glass",
+   "end": 21.522
+  },
+  {
+   "start": 21.522,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A4.c.mp4",
+    "trim": 4.5,
+    "rate": 1.5
+   },
+   "camera": {
+    "scale": [
+     1.2,
+     1.3
+    ]
+   },
+   "end": 22.301
+  },
+  {
+   "start": 22.301,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A19.c.mp4",
+    "trim": 1.5
+   },
+   "camera": {
+    "scale": [
+     1.1,
+     1.25
+    ]
+   },
+   "end": 23.38
+  },
+  {
+   "start": 23.38,
+   "kind": "split",
+   "layout": "1x2",
+   "panes": [
+    {
+     "src": "projects/gta-world-model/artlist/A5.c.mp4"
+    },
+    {
+     "src": "projects/gta-world-model/artlist/A5.c.mp4",
+     "trim": 1
+    }
+   ],
+   "transition": "flash",
+   "logic": "RECEIPT: next word",
+   "end": 25.399
+  },
+  {
+   "start": 25.399,
+   "kind": "split",
+   "layout": "1x2",
+   "panes": [
+    {
+     "src": "projects/gta-world-model/artlist/A5.c.mp4"
+    },
+    {
+     "src": "projects/gta-world-model/receipts/R1.mp4",
+     "trim": 0.202
+    }
+   ],
+   "logic": "RECEIPT: next moment",
+   "end": 27.677
+  },
+  {
+   "start": 27.677,
+   "kind": "slate",
+   "bg": "black",
+   "transition": "invert",
+   "logic": "BRIDGE: turn",
+   "end": 28.236
+  },
+  {
+   "start": 28.236,
+   "kind": "card",
+   "bg": "paper",
+   "logic": "METAPHOR: end of the internet",
+   "card": {
+    "type": "search",
+    "engine": "Search",
+    "query": "new human-written internet text",
+    "highlight": "end of the internet",
+    "results": [
+     {
+      "title": "No more results",
+      "url": "internet",
+      "snippet": "You've reached the end of the internet."
+     }
+    ]
+   },
+   "end": 29.136
+  },
+  {
+   "start": 29.136,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A20.c.mp4"
+   },
+   "transition": "pixelate",
+   "end": 29.676
+  },
+  {
+   "start": 29.676,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R8.mp4",
+    "trim": 0.62
+   },
+   "logic": "RECEIPT: his own words",
+   "transition": "flash",
+   "camera": {
+    "steps": [
+     {
+      "at": 0,
+      "scale": 1
+     },
+     {
+      "at": 0.9,
+      "scale": 1.15
+     }
+    ]
+   },
+   "end": 31.796
+  },
+  {
+   "start": 31.796,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R8.mp4",
+    "trim": 3.7
+   },
+   "logic": "RECEIPT: his own words",
+   "transition": "cut",
+   "camera": {
+    "steps": [
+     {
+      "at": 0,
+      "scale": 1.3
+     },
+     {
+      "at": 0.9,
+      "scale": 1.495
+     }
+    ]
+   },
+   "end": 32.896
+  },
+  {
+   "start": 32.896,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A21.c.mp4"
+   },
+   "transition": "flash",
+   "end": 33.595
+  },
+  {
+   "start": 33.595,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A22.c.mp4"
+   },
+   "end": 34.214
+  },
+  {
+   "start": 34.214,
+   "kind": "burst",
+   "items": [
+    {
+     "src": "projects/gta-world-model/artlist/A6.c.mp4",
+     "trim": 9
+    },
+    {
+     "src": "projects/gta-world-model/artlist/A23.c.mp4",
+     "trim": 1.9
+    },
+    {
+     "src": "projects/gta-world-model/artlist/A7.c.mp4",
+     "trim": 5
+    },
+    {
+     "src": "projects/gta-world-model/artlist/A24.c.mp4",
+     "trim": 8
+    }
+   ],
+   "logic": "LITERAL: crashing real cars",
+   "end": 35.933
+  },
+  {
+   "start": 35.933,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R10.mp4"
+   },
+   "transition": "whip",
+   "logic": "RECEIPT: rehearsing in simulation",
+   "end": 36.312
+  },
+  {
+   "start": 36.312,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R10.mp4",
+    "trim": 1.2
+   },
+   "end": 36.853
+  },
+  {
+   "start": 36.853,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R9.mp4"
+   },
+   "end": 37.632
+  },
+  {
+   "start": 37.632,
+   "kind": "split",
+   "layout": "2x2",
+   "panes": [
+    {
+     "src": "projects/gta-world-model/stock/altman.jpg"
+    },
+    {
+     "src": "projects/gta-world-model/stock/zuckerberg.jpg"
+    },
+    {
+     "src": "projects/gta-world-model/stock/lecun.jpg"
+    },
+    {
+     "src": "projects/gta-world-model/stock/feifei.jpg"
+    }
+   ],
+   "transition": "flash",
+   "logic": "LITERAL: the names",
+   "end": 38.311
+  },
+  {
+   "start": 38.311,
+   "kind": "burst",
+   "items": [
+    {
+     "src": "projects/gta-world-model/stock/altman.jpg"
+    },
+    {
+     "src": "projects/gta-world-model/stock/zuckerberg.jpg"
+    },
+    {
+     "src": "projects/gta-world-model/stock/sutskever.jpg"
+    },
+    {
+     "src": "projects/gta-world-model/stock/lecun.jpg"
+    },
+    {
+     "src": "projects/gta-world-model/stock/feifei.jpg"
+    }
+   ],
+   "logic": "LITERAL: one face per beat",
+   "end": 39.91
+  },
+  {
+   "start": 39.91,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R18.mp4"
+   },
+   "camera": {
+    "scale": [
+     1.15,
+     1
+    ]
+   },
+   "logic": "POP-CULTURE: bigger map",
+   "end": 40.889
+  },
+  {
+   "start": 40.889,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R11.mp4",
+    "trim": 1.6
+   },
+   "end": 41.209
+  },
+  {
+   "start": 41.209,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R11.mp4",
+    "trim": 2.2
+   },
+   "camera": {
+    "scale": [
+     1,
+     0.9
+    ]
+   },
+   "end": 41.869
+  },
+  {
+   "start": 41.869,
+   "kind": "paper",
+   "items": [
+    {
+     "media": {
+      "src": "projects/gta-world-model/stock/altman.jpg"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "w": 0.26,
+     "frame": "pin",
+     "rot": -2
+    }
+   ],
+   "transition": "flash",
+   "logic": "LITERAL: Altman",
+   "end": 42.848
+  },
+  {
+   "start": 42.848,
+   "kind": "card",
+   "bg": "paper",
+   "transition": "push-through",
+   "rect": {
+    "x": 0.5,
+    "y": 0.5,
+    "w": 0.26
+   },
+   "logic": "RECEIPT: his blog",
+   "card": {
+    "type": "screenshot",
+    "image": "projects/gta-world-model/img/altman_blog.png",
+    "highlight": [
+     15.9,
+     79.6,
+     17.4,
+     2.2
+    ],
+    "pan": {
+     "from": [
+      0,
+      0,
+      1
+     ],
+     "to": [
+      6,
+      52,
+      1.6
+     ]
+    }
+   },
+   "end": 43.967
+  },
+  {
+   "start": 43.967,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A25.c.mp4"
+   },
+   "end": 45.685,
+   "transition": "dip"
+  },
+  {
+   "start": 45.685,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A8.c.mp4"
+   },
+   "transition": "zoom-blur",
+   "logic": "LITERAL: data centers",
+   "overlays": [
+    {
+     "media": {
+      "src": "projects/gta-world-model/img/zuckerberg_cut.png"
+     },
+     "x": 0.78,
+     "y": 0.6,
+     "w": 0.28,
+     "at": 0.15,
+     "anim": "rise",
+     "outline": "sticker"
+    }
+   ],
+   "end": 46.704
+  },
+  {
+   "start": 46.704,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A9.c.mp4"
+   },
+   "end": 47.164
+  },
+  {
+   "start": 47.164,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A8.c.mp4",
+    "trim": 1
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.15
+    ]
+   },
+   "end": 49.181
+  },
+  {
+   "start": 49.181,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R12.mp4"
+   },
+   "end": 50.28
+  },
+  {
+   "start": 50.28,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R11.mp4",
+    "trim": 0.4
+   },
+   "end": 51.121
+  },
+  {
+   "start": 51.121,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R19.mp4",
+    "trim": 0.5
+   },
+   "end": 51.72
+  },
+  {
+   "start": 51.72,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R15.mp4",
+    "trim": 1.921
+   },
+   "end": 52.559
+  },
+  {
+   "start": 52.559,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R13.mp4",
+    "trim": 0.64
+   },
+   "logic": "RECEIPT: LeCun in his own words",
+   "transition": "flash",
+   "end": 53.068999999999996
+  },
+  {
+   "start": 53.068999999999996,
+   "kind": "still",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R13_lecun.jpg"
+   },
+   "camera": {
+    "steps": [
+     {
+      "at": 0,
+      "scale": 1.12
+     },
+     {
+      "at": 0.6,
+      "scale": 1.203
+     },
+     {
+      "at": 1.1,
+      "scale": 1.288
+     }
+    ]
+   },
+   "end": 54.759
+  },
+  {
+   "start": 54.759,
+   "kind": "paper",
+   "items": [
+    {
+     "media": {
+      "src": "projects/gta-world-model/stock/lecun.jpg"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "w": 0.3,
+     "frame": "polaroid",
+     "rot": 3
+    }
+   ],
+   "transition": "flash",
+   "logic": "LITERAL: name",
+   "end": 55.498
+  },
+  {
+   "start": 55.498,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A26.c.mp4"
+   },
+   "end": 56.318,
+   "transition": "dip"
+  },
+  {
+   "start": 56.318,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A27.c.mp4"
+   },
+   "end": 57.237
+  },
+  {
+   "start": 57.237,
+   "kind": "card",
+   "bg": "paper",
+   "logic": "RECEIPT: the round",
+   "card": {
+    "type": "headline",
+    "outlet": "TechCrunch",
+    "title": "Yann LeCun's AMI Labs raises $1.03 billion to build world models",
+    "dek": "March 9, 2026",
+    "highlight": "$1.03 billion"
+   },
+   "end": 59.475
+  },
+  {
+   "start": 59.475,
+   "kind": "mosaic",
+   "center": {
+    "src": "projects/gta-world-model/stock/feifei.jpg"
+   },
+   "tiles": [
+    {
+     "src": "projects/gta-world-model/stock/altman.jpg"
+    },
+    {
+     "src": "projects/gta-world-model/stock/zuckerberg.jpg"
+    },
+    {
+     "src": "projects/gta-world-model/stock/lecun.jpg"
+    },
+    {
+     "src": "projects/gta-world-model/stock/sutskever.jpg"
+    },
+    {
+     "src": "projects/gta-world-model/artlist/A33.c.mp4"
+    },
+    {
+     "src": "projects/gta-world-model/artlist/A34.c.mp4"
+    }
+   ],
+   "logic": "METAPHOR: taught AI to see",
+   "end": 60.574,
+   "transition": "dip"
+  },
+  {
+   "start": 60.574,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A28.c.mp4"
+   },
+   "end": 61.753
+  },
+  {
+   "start": 61.753,
+   "kind": "card",
+   "bg": "black",
+   "transition": "whip",
+   "logic": "RECEIPT: the deal",
+   "card": {
+    "type": "screenshot",
+    "image": "projects/gta-world-model/img/amd_worldlabs.png",
+    "highlight": [
+     32,
+     27.2,
+     32.5,
+     8.6
+    ],
+    "pan": {
+     "from": [
+      0,
+      0,
+      1
+     ],
+     "to": [
+      20,
+      14,
+      1.5
+     ]
+    }
+   },
+   "end": 63.193
+  },
+  {
+   "start": 63.193,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A9.c.mp4",
+    "trim": 1
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.08
+    ]
+   },
+   "end": 65.251
+  },
+  {
+   "start": 65.251,
+   "kind": "slate",
+   "bg": "white",
+   "transition": "flash",
+   "logic": "BRIDGE: the twist",
+   "end": 66.19
+  },
+  {
+   "start": 66.19,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R14.mp4",
+    "trim": 1.3
+   },
+   "end": 67.55,
+   "transition": "dip"
+  },
+  {
+   "start": 67.55,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/receipts/R11.mp4",
+    "trim": 0.9
+   },
+   "end": 68.269
+  },
+  {
+   "start": 68.269,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A10.c.mp4"
+   },
+   "logic": "LITERAL: console",
+   "end": 69.028
+  },
+  {
+   "start": 69.028,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A30.c.mp4"
+   },
+   "transition": "whip",
+   "end": 70.007
+  },
+  {
+   "start": 70.007,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A1.c.mp4",
+    "trim": 1
+   },
+   "transition": "zoom-blur",
+   "logic": "METAPHOR: eyes",
+   "end": 71.046
+  },
+  {
+   "start": 71.046,
+   "kind": "burst",
+   "items": [
+    {
+     "src": "projects/gta-world-model/artlist/A11.c.mp4"
+    },
+    {
+     "src": "projects/gta-world-model/artlist/A12.c.mp4"
+    },
+    {
+     "src": "projects/gta-world-model/artlist/A13.c.mp4"
+    }
+   ],
+   "logic": "LITERAL: one per word",
+   "end": 73.104
+  },
+  {
+   "start": 73.104,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A33.c.mp4",
+    "trim": 2
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.08
+    ]
+   },
+   "logic": "LITERAL: someone builds them",
+   "end": 73.783
+  },
+  {
+   "start": 73.783,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A34.c.mp4",
+    "trim": 3
+   },
+   "camera": {
+    "steps": [
+     {
+      "at": 0,
+      "scale": 1
+     },
+     {
+      "at": 0.35,
+      "scale": 1.15
+     }
+    ]
+   },
+   "end": 74.283
+  },
+  {
+   "start": 74.283,
+   "kind": "slate",
+   "bg": "white",
+   "transition": "flash",
+   "logic": "CTA",
+   "end": 75.882
+  },
+  {
+   "start": 75.882,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A13.c.mp4",
+    "trim": 1
+   },
+   "end": 77.201,
+   "transition": "dip"
+  },
+  {
+   "start": 77.201,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A14.c.mp4"
+   },
+   "end": 77.88
+  },
+  {
+   "start": 77.88,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A31.c.mp4"
+   },
+   "end": 78.759
+  },
+  {
+   "start": 78.759,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A32.c.mp4"
+   },
+   "look": {
+    "bw": true
+   },
+   "camera": {
+    "scale": [
+     1.14,
+     1.2
+    ]
+   },
+   "logic": "CONTRAST: the past, assembled",
+   "end": 79.999
+  },
+  {
+   "start": 79.999,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A33.c.mp4",
+    "trim": 8
+   },
+   "look": {
+    "bw": true
+   },
+   "end": 80.898
+  },
+  {
+   "start": 80.898,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A15.c.mp4"
+   },
+   "transition": "flash",
+   "logic": "CONTRAST: now, built",
+   "end": 81.498
+  },
+  {
+   "start": 81.498,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-world-model/artlist/A34.c.mp4",
+    "trim": 10
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.12
+    ]
+   },
+   "end": 84.52
+  }
+ ],
+ "inserts": [
+  {
+   "src": "projects/gta-world-model/receipts/R8.mp4",
+   "at": 29.676,
+   "trim": 0.62,
+   "duration": 2,
+   "db": 0,
+   "pre": 0.2,
+   "preDb": -14
+  },
+  {
+   "src": "projects/gta-world-model/receipts/R8.mp4",
+   "at": 31.796,
+   "trim": 3.7,
+   "duration": 1.02,
+   "db": 0,
+   "post": 0.25
+  },
+  {
+   "src": "projects/gta-world-model/receipts/R13.mp4",
+   "at": 52.559,
+   "trim": 0.64,
+   "duration": 2.08,
+   "db": 0,
+   "pre": 0.2,
+   "preDb": -14,
+   "post": 0.25
+  }
+ ],
+ "music": {
+  "src": "projects/gta-world-model/artlist/AM.wav",
+  "db": -9.3,
+  "trim": 37.549,
+  "fadeIn": 0.3,
+  "drops": [
+   {
+    "from": 29.676,
+    "to": 32.816
+   }
+  ],
+  "voiceDuck": {
+   "db": -5,
+   "attack": 0.04,
+   "release": 0.35
+  },
+  "ducks": [
+   {
+    "from": 32.816,
+    "to": 84.52,
+    "db": -14.6
+   },
+   {
+    "from": 52.559,
+    "to": 54.638999999999996,
+    "db": -6
+   }
+  ],
+  "fadeOut": {
+   "from": 82.02,
+   "to": 84.52
+  }
+ },
+ "sfx": [
+  {
+   "src": "projects/gta-world-model/sfx/glitch.wav",
+   "at": 0,
+   "db": -17
+  },
+  {
+   "src": "projects/gta-world-model/sfx/whoosh.wav",
+   "at": 5.116,
+   "db": -15
+  },
+  {
+   "src": "projects/gta-world-model/sfx/glitch.wav",
+   "at": 8.813,
+   "db": -17
+  },
+  {
+   "src": "projects/gta-world-model/sfx/whoosh_1.wav",
+   "at": 15.467,
+   "db": -15
+  },
+  {
+   "src": "projects/gta-world-model/sfx/impact.wav",
+   "at": 16.716,
+   "db": -11
+  },
+  {
+   "src": "projects/gta-world-model/sfx/whoosh_2.wav",
+   "at": 17.925,
+   "db": -15
+  },
+  {
+   "src": "projects/gta-world-model/sfx/impact_1.wav",
+   "at": 27.697,
+   "db": -11
+  },
+  {
+   "src": "projects/gta-world-model/sfx/glitch.wav",
+   "at": 29.036,
+   "db": -17
+  },
+  {
+   "src": "projects/gta-world-model/sfx/impact_2.wav",
+   "at": 32.836,
+   "db": -11
+  },
+  {
+   "src": "projects/gta-world-model/sfx/whoosh.wav",
+   "at": 35.553,
+   "db": -15
+  },
+  {
+   "src": "projects/gta-world-model/sfx/whoosh_1.wav",
+   "at": 42.568,
+   "db": -15
+  },
+  {
+   "src": "projects/gta-world-model/sfx/whoosh_2.wav",
+   "at": 45.365,
+   "db": -15
+  },
+  {
+   "src": "projects/gta-world-model/sfx/whoosh.wav",
+   "at": 61.373,
+   "db": -15
+  },
+  {
+   "src": "projects/gta-world-model/sfx/impact.wav",
+   "at": 65.241,
+   "db": -11
+  },
+  {
+   "src": "projects/gta-world-model/sfx/whoosh_1.wav",
+   "at": 68.748,
+   "db": -15
+  },
+  {
+   "src": "projects/gta-world-model/sfx/whoosh_2.wav",
+   "at": 69.687,
+   "db": -15
+  },
+  {
+   "src": "projects/gta-world-model/sfx/impact_1.wav",
+   "at": 74.303,
+   "db": -11
+  }
+ ],
+ "fontPreset": "helvetica",
+ "finish": {
+  "grain": 0.1,
+  "vignette": 0.38,
+  "saturation": 0.62,
+  "lift": 22
+ }
+}

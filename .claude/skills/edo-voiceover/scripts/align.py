@@ -20,7 +20,7 @@ import statistics as st
 import subprocess
 import sys
 
-WHISPERX = r"the repo's .venv\Scripts\whisperx.exe"
+WHISPERX = os.path.join(os.path.dirname(sys.executable), "whisperx.exe")  # next to the .venv python
 
 
 def script_lines(path):

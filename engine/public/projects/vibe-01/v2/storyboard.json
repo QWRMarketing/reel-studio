@@ -1,0 +1,904 @@
+{
+ "title": "The One Thing AI Can’t Vibe-Code — 01 hook",
+ "fps": 25,
+ "width": 1920,
+ "height": 1080,
+ "duration": 8.8,
+ "voice": "projects/vibe-01/voice.mp3",
+ "words": [
+  {
+   "text": "India's",
+   "start": 0.031,
+   "end": 0.362
+  },
+  {
+   "text": "biggest",
+   "start": 0.425,
+   "end": 0.66
+  },
+  {
+   "text": "tech",
+   "start": 0.707,
+   "end": 0.88
+  },
+  {
+   "text": "export",
+   "start": 0.943,
+   "end": 1.32
+  },
+  {
+   "text": "is",
+   "start": 1.395,
+   "end": 1.458
+  },
+  {
+   "text": "writing",
+   "start": 1.521,
+   "end": 1.788
+  },
+  {
+   "text": "code.",
+   "start": 1.835,
+   "end": 2.134
+  },
+  {
+   "text": "And",
+   "start": 2.209,
+   "end": 2.287
+  },
+  {
+   "text": "AI",
+   "start": 2.398,
+   "end": 2.681
+  },
+  {
+   "text": "just",
+   "start": 2.743,
+   "end": 2.869
+  },
+  {
+   "text": "learned",
+   "start": 2.9,
+   "end": 3.074
+  },
+  {
+   "text": "to",
+   "start": 3.09,
+   "end": 3.121
+  },
+  {
+   "text": "write",
+   "start": 3.168,
+   "end": 3.325
+  },
+  {
+   "text": "code.",
+   "start": 3.372,
+   "end": 3.655
+  },
+  {
+   "text": "So",
+   "start": 3.729,
+   "end": 3.839
+  },
+  {
+   "text": "what",
+   "start": 3.855,
+   "end": 3.949
+  },
+  {
+   "text": "does",
+   "start": 3.965,
+   "end": 4.091
+  },
+  {
+   "text": "India",
+   "start": 4.154,
+   "end": 4.374
+  },
+  {
+   "text": "sell",
+   "start": 4.421,
+   "end": 4.594
+  },
+  {
+   "text": "next?",
+   "start": 4.641,
+   "end": 4.94
+  },
+  {
+   "text": "There's",
+   "start": 5.364,
+   "end": 5.537
+  },
+  {
+   "text": "one",
+   "start": 5.6,
+   "end": 5.678
+  },
+  {
+   "text": "thing",
+   "start": 5.71,
+   "end": 5.851
+  },
+  {
+   "text": "AI",
+   "start": 5.945,
+   "end": 6.166
+  },
+  {
+   "text": "can't",
+   "start": 6.228,
+   "end": 6.433
+  },
+  {
+   "text": "vibe-code.",
+   "start": 6.464,
+   "end": 6.983
+  },
+  {
+   "text": "And",
+   "start": 7.057,
+   "end": 7.12
+  },
+  {
+   "text": "India",
+   "start": 7.199,
+   "end": 7.544
+  },
+  {
+   "text": "could",
+   "start": 7.67,
+   "end": 7.796
+  },
+  {
+   "text": "own",
+   "start": 7.906,
+   "end": 8.031
+  },
+  {
+   "text": "it.",
+   "start": 8.094,
+   "end": 8.141
+  }
+ ],
+ "phrases": [
+  {
+   "from": 0,
+   "to": 0,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {},
+   "scrim": 0.3
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "layout": {
+    "mode": "center",
+    "y": 0.85
+   },
+   "style": {
+    "1": {
+     "color": "charcoal"
+    },
+    "2": {
+     "color": "charcoal"
+    }
+   }
+  },
+  {
+   "from": 3,
+   "to": 3,
+   "layout": {
+    "mode": "center",
+    "y": 0.85
+   },
+   "style": {
+    "3": {
+     "size": "L",
+     "color": "charcoal"
+    }
+   }
+  },
+  {
+   "from": 4,
+   "to": 6,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "6": {
+     "size": "M"
+    }
+   },
+   "scrim": 0.3
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "8": {
+     "size": "L"
+    }
+   },
+   "scrim": 0.4
+  },
+  {
+   "from": 9,
+   "to": 11,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {},
+   "scrim": 0.4
+  },
+  {
+   "from": 12,
+   "to": 13,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "13": {
+     "size": "L"
+    }
+   },
+   "scrim": 0.45
+  },
+  {
+   "from": 14,
+   "to": 16,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {},
+   "scrim": 0.3
+  },
+  {
+   "from": 17,
+   "to": 17,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "17": {
+     "size": "M"
+    }
+   },
+   "scrim": 0.35
+  },
+  {
+   "from": 18,
+   "to": 19,
+   "layout": {
+    "mode": "center",
+    "y": 0.8
+   },
+   "style": {
+    "19": {
+     "size": "L",
+     "font": "serif"
+    }
+   },
+   "scrim": 0.35
+  },
+  {
+   "from": 20,
+   "to": 22,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "21": {
+     "size": "XL",
+     "font": "serif"
+    },
+    "22": {
+     "size": "XL",
+     "font": "serif"
+    }
+   },
+   "scrim": 0.25
+  },
+  {
+   "from": 23,
+   "to": 25,
+   "layout": {
+    "mode": "center",
+    "y": 0.85
+   },
+   "style": {
+    "25": {
+     "size": "L",
+     "fill": "rgb-split"
+    }
+   },
+   "scrim": 0.3
+  },
+  {
+   "from": 26,
+   "to": 27,
+   "layout": {
+    "mode": "center",
+    "y": 0.85
+   },
+   "style": {
+    "27": {
+     "size": "M"
+    }
+   },
+   "scrim": 0.3
+  },
+  {
+   "from": 28,
+   "to": 30,
+   "layout": {
+    "mode": "center",
+    "y": 0.85
+   },
+   "style": {
+    "29": {
+     "size": "L",
+     "color": "yellow"
+    }
+   },
+   "scrim": 0.3
+  }
+ ],
+ "shots": [
+  {
+   "start": 0,
+   "kind": "footage",
+   "media": {
+    "src": "projects/vibe-01/receipts/R4_infosys.mp4",
+    "trim": 0.4
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.08
+    ]
+   },
+   "logic": "RECEIPT: Indian IT",
+   "template": "ironyOpen",
+   "end": 0.385
+  },
+  {
+   "start": 0.385,
+   "kind": "card",
+   "bg": "paper",
+   "card": {
+    "type": "headline",
+    "outlet": "NASSCOM  ·  24 FEB 2026",
+    "title": "Exports are expected to rise 5.6% to $246 billion in FY26.",
+    "highlight": "$246 billion",
+    "read": "$246 billion"
+   },
+   "camera": {
+    "steps": [
+     {
+      "at": 0,
+      "scale": 1
+     },
+     {
+      "at": 0.598,
+      "scale": 1.45,
+      "x": 17.6,
+      "y": -6.7
+     }
+    ]
+   },
+   "logic": "RECEIPT: the export figure, step-zoom on \"export\"",
+   "template": "number",
+   "end": 1.275
+  },
+  {
+   "start": 1.275,
+   "kind": "card",
+   "bg": "black",
+   "card": {
+    "type": "flows",
+    "from": {
+     "lon": 10,
+     "lat": 26,
+     "zoom": 1
+    },
+    "focus": {
+     "lon": 22,
+     "lat": 24,
+     "zoom": 1.06
+    },
+    "origin": [
+     77.59,
+     12.97
+    ],
+    "routes": [
+     {
+      "to": [
+       -122.42,
+       37.77
+      ],
+      "name": "SAN FRANCISCO",
+      "label": "ne"
+     },
+     {
+      "to": [
+       -74,
+       40.71
+      ],
+      "name": "NEW YORK",
+      "label": "se"
+     },
+     {
+      "to": [
+       -79.38,
+       43.65
+      ],
+      "name": "TORONTO",
+      "label": "nw"
+     },
+     {
+      "to": [
+       -0.13,
+       51.51
+      ],
+      "name": "LONDON",
+      "label": "nw"
+     },
+     {
+      "to": [
+       8.68,
+       50.11
+      ],
+      "name": "FRANKFURT",
+      "label": "ne"
+     },
+     {
+      "to": [
+       151.21,
+       -33.87
+      ],
+      "name": "SYDNEY",
+      "label": "nw"
+     }
+    ],
+    "highlight": [
+     "India"
+    ],
+    "tempo": 3,
+    "payload": "code"
+   },
+   "logic": "MECHANISM: code ships out of India",
+   "template": "mechanism",
+   "end": 2.089
+  },
+  {
+   "start": 2.089,
+   "kind": "footage",
+   "media": {
+    "src": "projects/vibe-01/stock/D4_computer_room.mp4",
+    "trim": 0.6
+   },
+   "look": {
+    "bw": true,
+    "grain": 0.2
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.06
+    ]
+   },
+   "logic": "METAPHOR: the machine (archive)",
+   "template": "metaphor",
+   "end": 2.663
+  },
+  {
+   "start": 2.663,
+   "kind": "footage",
+   "media": {
+    "src": "projects/vibe-01/stock/D5_tape_drives.mp4",
+    "trim": 0.1
+   },
+   "look": {
+    "bw": true,
+    "grain": 0.2
+   },
+   "camera": {
+    "scale": [
+     1.04,
+     1
+    ]
+   },
+   "logic": "METAPHOR: the machine learns",
+   "template": "metaphor",
+   "end": 3.088
+  },
+  {
+   "start": 3.088,
+   "kind": "footage",
+   "media": {
+    "src": "projects/vibe-01/receipts/R5_robotyper.mp4",
+    "trim": 0.3
+   },
+   "look": {
+    "bw": true,
+    "grain": 0.25
+   },
+   "camera": {
+    "steps": [
+     {
+      "at": 0,
+      "scale": 1
+     },
+     {
+      "at": 0.244,
+      "scale": 1.35,
+      "x": 10.9,
+      "y": 10
+     }
+    ]
+   },
+   "logic": "METAPHOR: a typewriter writing by itself, step-zoom on \"code.\"",
+   "template": "metaphor",
+   "end": 3.689
+  },
+  {
+   "start": 3.689,
+   "kind": "card",
+   "bg": "black",
+   "card": {
+    "type": "flows",
+    "from": {
+     "lon": 10,
+     "lat": 26,
+     "zoom": 1
+    },
+    "focus": {
+     "lon": 22,
+     "lat": 24,
+     "zoom": 1.06
+    },
+    "origin": [
+     77.59,
+     12.97
+    ],
+    "routes": [
+     {
+      "to": [
+       -122.42,
+       37.77
+      ],
+      "name": "SAN FRANCISCO",
+      "label": "ne"
+     },
+     {
+      "to": [
+       -74,
+       40.71
+      ],
+      "name": "NEW YORK",
+      "label": "se"
+     },
+     {
+      "to": [
+       -79.38,
+       43.65
+      ],
+      "name": "TORONTO",
+      "label": "nw"
+     },
+     {
+      "to": [
+       -0.13,
+       51.51
+      ],
+      "name": "LONDON",
+      "label": "nw"
+     },
+     {
+      "to": [
+       8.68,
+       50.11
+      ],
+      "name": "FRANKFURT",
+      "label": "ne"
+     },
+     {
+      "to": [
+       151.21,
+       -33.87
+      ],
+      "name": "SYDNEY",
+      "label": "nw"
+     }
+    ],
+    "highlight": [
+     "India"
+    ],
+    "tempo": 3,
+    "payload": "code",
+    "mode": "dim",
+    "dimAt": 0.12,
+    "stepped": 1
+   },
+   "logic": "TURN: the trade goes dark on twos",
+   "template": "question",
+   "end": 4.034
+  },
+  {
+   "start": 4.034,
+   "kind": "still",
+   "media": {
+    "src": "projects/vibe-01/img/R4_still.png"
+   },
+   "look": {
+    "bw": true,
+    "grain": 0.3
+   },
+   "camera": {
+    "scale": [
+     1.06,
+     1.06
+    ]
+   },
+   "logic": "CALLBACK: the opening receipt, frozen",
+   "template": "question",
+   "end": 4.301
+  },
+  {
+   "start": 4.301,
+   "kind": "footage",
+   "media": {
+    "src": "projects/vibe-01/stock/D8_aperture.mp4",
+    "trim": 1.3
+   },
+   "look": {
+    "bw": true,
+    "grain": 0.25
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.12
+    ]
+   },
+   "logic": "WORLD: the lens (the question)",
+   "template": "question",
+   "end": 5.284
+  },
+  {
+   "start": 5.284,
+   "kind": "footage",
+   "media": {
+    "src": "projects/vibe-01/artlist/V7.c.mp4",
+    "trim": 8
+   },
+   "transition": "flash",
+   "camera": {
+    "scale": [
+     1,
+     1.08
+    ]
+   },
+   "logic": "WORLD: chapter title on the lens",
+   "template": "chapterTitle",
+   "end": 6.188
+  },
+  {
+   "start": 6.188,
+   "kind": "footage",
+   "media": {
+    "src": "projects/vibe-01/img/glyph_chip_fast.mp4"
+   },
+   "logic": "MECHANISM: code tries to become a chip, breaks on \"vibe-code.\"",
+   "template": "metaphor",
+   "end": 6.977
+  },
+  {
+   "start": 6.977,
+   "kind": "card",
+   "bg": "black",
+   "card": {
+    "type": "flows",
+    "from": {
+     "lon": 79,
+     "lat": 21,
+     "zoom": 2.3
+    },
+    "focus": {
+     "lon": 22,
+     "lat": 24,
+     "zoom": 1.06
+    },
+    "origin": [
+     77.59,
+     12.97
+    ],
+    "routes": [
+     {
+      "to": [
+       -122.42,
+       37.77
+      ],
+      "name": "SAN FRANCISCO",
+      "label": "ne",
+      "at": 2.199
+     },
+     {
+      "to": [
+       -74,
+       40.71
+      ],
+      "name": "NEW YORK",
+      "label": "se",
+      "at": 2.349
+     },
+     {
+      "to": [
+       -79.38,
+       43.65
+      ],
+      "name": "TORONTO",
+      "label": "nw",
+      "at": 2.499
+     },
+     {
+      "to": [
+       -0.13,
+       51.51
+      ],
+      "name": "LONDON",
+      "label": "nw",
+      "at": 2.649
+     },
+     {
+      "to": [
+       8.68,
+       50.11
+      ],
+      "name": "FRANKFURT",
+      "label": "ne",
+      "at": 2.799
+     },
+     {
+      "to": [
+       151.21,
+       -33.87
+      ],
+      "name": "SYDNEY",
+      "label": "nw",
+      "at": 2.949
+     }
+    ],
+    "highlight": [
+     "India"
+    ],
+    "tempo": 3,
+    "payload": "chip"
+   },
+   "logic": "PAYOFF: India lights gold, chips ship out",
+   "template": "payoff",
+   "end": 8.8
+  }
+ ],
+ "music": {
+  "src": "projects/vibe-code/music/signal_to_noise.wav",
+  "db": -14.5,
+  "trim": 36.486,
+  "voiceDuck": {
+   "db": -5,
+   "attack": 0.04,
+   "release": 0.35
+  },
+  "ducks": [
+   {
+    "from": 5.284,
+    "to": 8.8,
+    "db": -10.1
+   }
+  ],
+  "fadeOut": {
+   "from": 8.5,
+   "to": 8.8
+  }
+ },
+ "sfx": [
+  {
+   "src": "projects/vibe-code/sfx/AS_shutter.wav",
+   "at": 0.793,
+   "db": -15
+  },
+  {
+   "src": "projects/vibe-code/sfx/whoosh_2.wav",
+   "at": 1.075,
+   "db": -17
+  },
+  {
+   "src": "projects/vibe-code/sfx/impact_2.wav",
+   "at": 2.119,
+   "db": -17
+  },
+  {
+   "src": "projects/vibe-code/sfx/AS_typewriter.wav",
+   "at": 3.088,
+   "trim": 3,
+   "dur": 0.551,
+   "db": -17
+  },
+  {
+   "src": "projects/vibe-code/sfx/AS_bell.wav",
+   "at": 2.989,
+   "db": -19
+  },
+  {
+   "src": "projects/vibe-code/sfx/AS_tapestop.wav",
+   "at": 3.689,
+   "trim": 2.4,
+   "dur": 0.912,
+   "db": -16
+  },
+  {
+   "src": "projects/vibe-code/sfx/riser_1.wav",
+   "at": 3.484,
+   "db": -16
+  },
+  {
+   "src": "projects/vibe-code/sfx/AS_shutter.wav",
+   "at": 5.214,
+   "db": -9
+  },
+  {
+   "src": "projects/vibe-code/sfx/impact_1.wav",
+   "at": 5.314,
+   "db": -12
+  },
+  {
+   "src": "projects/vibe-code/sfx/subdrop_1.wav",
+   "at": 5.314,
+   "db": -14
+  },
+  {
+   "src": "projects/vibe-code/sfx/AS_glitch.wav",
+   "at": 6.499,
+   "db": -14
+  },
+  {
+   "src": "projects/vibe-code/sfx/impact_2.wav",
+   "at": 7.007,
+   "db": -18
+  },
+  {
+   "src": "projects/vibe-code/sfx/whoosh_1.wav",
+   "at": 7.44,
+   "db": -19
+  },
+  {
+   "src": "projects/vibe-code/sfx/AS_shutter.wav",
+   "at": 7.836,
+   "db": -13
+  }
+ ],
+ "inserts": [],
+ "style": "metromedia",
+ "finish": {
+  "grain": 0.14,
+  "grainPages": 0.08,
+  "vignette": 0.36,
+  "saturation": 0.75,
+  "lift": 22
+ }
+}

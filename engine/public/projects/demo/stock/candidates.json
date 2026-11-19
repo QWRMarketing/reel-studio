@@ -1,0 +1,53 @@
+[
+ {
+  "src": "archive",
+  "id": "labosca-Los_Angeles_County_Board_of_Supervisors_Board_Meeting_-_2_24_26",
+  "title": "Los Angeles County Board of Supervisors Board Meeting - 2/24/26",
+  "page": "https://archive.org/details/labosca-Los_Angeles_County_Board_of_Supervisors_Board_Meeting_-_2_24_26",
+  "author": "LA - BOS",
+  "license": "see item page (often public domain)"
+ },
+ {
+  "src": "archive",
+  "id": "videoplayback-59_202510",
+  "title": "=TopHat='s Flipnote [Sudomemo] - Might not finish",
+  "page": "https://archive.org/details/videoplayback-59_202510",
+  "author": "FlipnoteAnimation",
+  "license": "see item page (often public domain)"
+ },
+ {
+  "src": "archive",
+  "id": "how-to-fix-apple-i-mac-getting-slower-and-slower",
+  "title": "How to Fix Apple iMac Getting Slower and Slower",
+  "page": "https://archive.org/details/how-to-fix-apple-i-mac-getting-slower-and-slower",
+  "author": "",
+  "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+ },
+ {
+  "src": "nasa",
+  "id": "Computer Science at NASA_2",
+  "title": "Hack Into Computer Science With NASA - jsc2022m000283",
+  "page": "https://images.nasa.gov/details/Computer Science at NASA_2",
+  "manifest": "https://images-assets.nasa.gov/video/Computer Science at NASA_2/collection.json",
+  "author": "JSC",
+  "license": "NASA media (generally public domain)"
+ },
+ {
+  "src": "nasa",
+  "id": "Dennis Harris RadPC",
+  "title": "NASA to Test Solution for Radiation-Tolerant Computing in Space",
+  "page": "https://images.nasa.gov/details/Dennis Harris RadPC",
+  "manifest": "https://images-assets.nasa.gov/video/Dennis Harris RadPC/collection.json",
+  "author": "MSFC",
+  "license": "NASA media (generally public domain)"
+ },
+ {
+  "src": "nasa",
+  "id": "NHQ20201221ARMD",
+  "title": "Our Aeronautics Research is a Thing of Beauty",
+  "page": "https://images.nasa.gov/details/NHQ20201221ARMD",
+  "manifest": "https://images-assets.nasa.gov/video/NHQ20201221ARMD/collection.json",
+  "author": "HQ",
+  "license": "NASA media (generally public domain)"
+ }
+]

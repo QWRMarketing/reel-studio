@@ -19,13 +19,13 @@
     },
     "fablecut": {
       "type": "stdio",
-      "command": "npx",
-      "args": ["-y", "fablecut@1.18.0", "mcp"]
+      "command": "cmd",
+      "args": ["/c", "npx", "-y", "fablecut@1.18.0", "mcp"]
     },
     "cursorcam": {
       "type": "stdio",
-      "command": "npx",
-      "args": ["-y", "cursorcam@1.1.0", "mcp"]
+      "command": "cmd",
+      "args": ["/c", "npx", "-y", "cursorcam@1.1.0", "mcp"]
     }
   }
 }

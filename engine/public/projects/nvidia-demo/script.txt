@@ -1,0 +1,13 @@
+The most valuable company on Earth started in a Denny's.
+His name is Jensen Huang.
+In 1993, he and two friends sketched a chip company in a booth by the coffee.
+Their bet was simple. A CPU does one thing at a time. A GPU does thousands at once.
+For years, that only mattered for video games.
+But in 2012, three researchers trained an AI on two Nvidia gaming cards, and it crushed every rival.
+Suddenly every lab on the planet needed the same chip.
+Intel had the money. Nvidia had the software, CUDA, built since 2006.
+And the chips? Almost all of them are made in one place. Taiwan.
+In 2025, Nvidia became the first company worth five trillion dollars.
+The Denny's is still open.
+The booth now has a plaque.
+Comment CHIP for part two.

@@ -1,0 +1,1622 @@
+[
+ {
+  "text": "A",
+  "start": 0.06,
+  "end": 0.1,
+  "est": false
+ },
+ {
+  "text": "country",
+  "start": 0.16,
+  "end": 0.52,
+  "est": false
+ },
+ {
+  "text": "where",
+  "start": 0.56,
+  "end": 0.72,
+  "est": false
+ },
+ {
+  "text": "almost",
+  "start": 0.8,
+  "end": 1.12,
+  "est": false
+ },
+ {
+  "text": "nobody",
+  "start": 1.28,
+  "end": 1.66,
+  "est": false
+ },
+ {
+  "text": "is",
+  "start": 1.72,
+  "end": 1.78,
+  "est": false
+ },
+ {
+  "text": "allowed",
+  "start": 1.84,
+  "end": 2.18,
+  "est": false
+ },
+ {
+  "text": "online",
+  "start": 2.26,
+  "end": 2.761,
+  "est": false
+ },
+ {
+  "text": "stole",
+  "start": 3.381,
+  "end": 4.241,
+  "est": false
+ },
+ {
+  "text": "$1.5",
+  "start": 4.341,
+  "end": 4.721,
+  "est": false
+ },
+ {
+  "text": "billion",
+  "start": 4.881,
+  "end": 5.921,
+  "est": false
+ },
+ {
+  "text": "from",
+  "start": 6.261,
+  "end": 6.421,
+  "est": false
+ },
+ {
+  "text": "one",
+  "start": 6.681,
+  "end": 6.821,
+  "est": false
+ },
+ {
+  "text": "crypto",
+  "start": 6.961,
+  "end": 7.341,
+  "est": false
+ },
+ {
+  "text": "exchange.",
+  "start": 7.382,
+  "end": 7.882,
+  "est": false
+ },
+ {
+  "text": "That's",
+  "start": 8.442,
+  "end": 8.662,
+  "est": false
+ },
+ {
+  "text": "North",
+  "start": 8.702,
+  "end": 8.882,
+  "est": false
+ },
+ {
+  "text": "Korea.",
+  "start": 8.922,
+  "end": 9.322,
+  "est": false
+ },
+ {
+  "text": "And",
+  "start": 10.062,
+  "end": 10.142,
+  "est": false
+ },
+ {
+  "text": "it",
+  "start": 10.182,
+  "end": 10.242,
+  "est": false
+ },
+ {
+  "text": "picks",
+  "start": 10.302,
+  "end": 10.522,
+  "est": false
+ },
+ {
+  "text": "its",
+  "start": 10.582,
+  "end": 10.682,
+  "est": false
+ },
+ {
+  "text": "hackers",
+  "start": 10.702,
+  "end": 11.202,
+  "est": false
+ },
+ {
+  "text": "as",
+  "start": 11.582,
+  "end": 11.682,
+  "est": false
+ },
+ {
+  "text": "children.",
+  "start": 11.782,
+  "end": 12.242,
+  "est": false
+ },
+ {
+  "text": "Top",
+  "start": 12.803,
+  "end": 13.023,
+  "est": false
+ },
+ {
+  "text": "your",
+  "start": 13.043,
+  "end": 13.143,
+  "est": false
+ },
+ {
+  "text": "class",
+  "start": 13.183,
+  "end": 13.423,
+  "est": false
+ },
+ {
+  "text": "in",
+  "start": 13.463,
+  "end": 13.543,
+  "est": false
+ },
+ {
+  "text": "math",
+  "start": 13.583,
+  "end": 13.803,
+  "est": false
+ },
+ {
+  "text": "at",
+  "start": 13.843,
+  "end": 13.923,
+  "est": false
+ },
+ {
+  "text": "primary",
+  "start": 13.943,
+  "end": 14.323,
+  "est": false
+ },
+ {
+  "text": "school,",
+  "start": 14.363,
+  "end": 14.683,
+  "est": false
+ },
+ {
+  "text": "and",
+  "start": 14.963,
+  "end": 15.043,
+  "est": false
+ },
+ {
+  "text": "you're",
+  "start": 15.083,
+  "end": 15.223,
+  "est": false
+ },
+ {
+  "text": "sent",
+  "start": 15.243,
+  "end": 15.423,
+  "est": false
+ },
+ {
+  "text": "to",
+  "start": 15.463,
+  "end": 15.563,
+  "est": false
+ },
+ {
+  "text": "a",
+  "start": 15.603,
+  "end": 15.623,
+  "est": false
+ },
+ {
+  "text": "special",
+  "start": 15.663,
+  "end": 16.103,
+  "est": false
+ },
+ {
+  "text": "middle",
+  "start": 16.163,
+  "end": 16.403,
+  "est": false
+ },
+ {
+  "text": "school.",
+  "start": 16.443,
+  "end": 16.783,
+  "est": false
+ },
+ {
+  "text": "Then",
+  "start": 17.304,
+  "end": 17.484,
+  "est": false
+ },
+ {
+  "text": "to",
+  "start": 17.524,
+  "end": 17.624,
+  "est": false
+ },
+ {
+  "text": "Mirim",
+  "start": 17.684,
+  "end": 18.004,
+  "est": false
+ },
+ {
+  "text": "College,",
+  "start": 18.064,
+  "end": 18.504,
+  "est": false
+ },
+ {
+  "text": "a",
+  "start": 18.784,
+  "end": 18.844,
+  "est": false
+ },
+ {
+  "text": "university",
+  "start": 18.924,
+  "end": 19.484,
+  "est": false
+ },
+ {
+  "text": "built",
+  "start": 19.544,
+  "end": 19.744,
+  "est": false
+ },
+ {
+  "text": "in",
+  "start": 19.804,
+  "end": 19.864,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 19.884,
+  "end": 19.944,
+  "est": false
+ },
+ {
+  "text": "1980s",
+  "start": 20.024,
+  "end": 20.684,
+  "est": false
+ },
+ {
+  "text": "to",
+  "start": 20.744,
+  "end": 20.844,
+  "est": false
+ },
+ {
+  "text": "train",
+  "start": 20.904,
+  "end": 21.244,
+  "est": false
+ },
+ {
+  "text": "hackers.",
+  "start": 21.324,
+  "end": 21.844,
+  "est": false
+ },
+ {
+  "text": "Then",
+  "start": 22.525,
+  "end": 22.765,
+  "est": false
+ },
+ {
+  "text": "into",
+  "start": 22.865,
+  "end": 23.045,
+  "est": false
+ },
+ {
+  "text": "Bureau",
+  "start": 23.085,
+  "end": 23.425,
+  "est": false
+ },
+ {
+  "text": "121,",
+  "start": 23.565,
+  "end": 24.345,
+  "est": false
+ },
+ {
+  "text": "about",
+  "start": 24.925,
+  "end": 25.165,
+  "est": false
+ },
+ {
+  "text": "6,000",
+  "start": 25.285,
+  "end": 26.105,
+  "est": false
+ },
+ {
+  "text": "hackers",
+  "start": 26.145,
+  "end": 26.645,
+  "est": false
+ },
+ {
+  "text": "inside",
+  "start": 26.785,
+  "end": 27.126,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 27.166,
+  "end": 27.246,
+  "est": false
+ },
+ {
+  "text": "regime's",
+  "start": 27.286,
+  "end": 27.726,
+  "est": false
+ },
+ {
+  "text": "top",
+  "start": 27.806,
+  "end": 28.086,
+  "est": false
+ },
+ {
+  "text": "spy",
+  "start": 28.106,
+  "end": 28.426,
+  "est": false
+ },
+ {
+  "text": "agency.",
+  "start": 28.486,
+  "end": 29.026,
+  "est": false
+ },
+ {
+  "text": "Your",
+  "start": 29.546,
+  "end": 29.706,
+  "est": false
+ },
+ {
+  "text": "reward:",
+  "start": 29.746,
+  "end": 30.246,
+  "est": false
+ },
+ {
+  "text": "money,",
+  "start": 31.026,
+  "end": 31.346,
+  "est": false
+ },
+ {
+  "text": "privileges",
+  "start": 31.726,
+  "end": 32.367,
+  "est": false
+ },
+ {
+  "text": "and",
+  "start": 32.667,
+  "end": 32.767,
+  "est": false
+ },
+ {
+  "text": "internet",
+  "start": 32.867,
+  "end": 33.327,
+  "est": false
+ },
+ {
+  "text": "access.",
+  "start": 33.367,
+  "end": 33.787,
+  "est": false
+ },
+ {
+  "text": "Rare",
+  "start": 34.447,
+  "end": 34.727,
+  "est": false
+ },
+ {
+  "text": "things",
+  "start": 34.807,
+  "end": 35.187,
+  "est": false
+ },
+ {
+  "text": "in",
+  "start": 35.247,
+  "end": 35.327,
+  "est": false
+ },
+ {
+  "text": "North",
+  "start": 35.367,
+  "end": 35.567,
+  "est": false
+ },
+ {
+  "text": "Korea.",
+  "start": 35.607,
+  "end": 36.007,
+  "est": false
+ },
+ {
+  "text": "But",
+  "start": 36.527,
+  "end": 36.627,
+  "est": false
+ },
+ {
+  "text": "hacking",
+  "start": 36.687,
+  "end": 37.068,
+  "est": false
+ },
+ {
+  "text": "doesn't",
+  "start": 37.108,
+  "end": 37.408,
+  "est": false
+ },
+ {
+  "text": "need",
+  "start": 37.488,
+  "end": 37.728,
+  "est": false
+ },
+ {
+  "text": "prodigies",
+  "start": 37.808,
+  "end": 38.328,
+  "est": false
+ },
+ {
+  "text": "anymore.",
+  "start": 38.388,
+  "end": 38.868,
+  "est": false
+ },
+ {
+  "text": "A",
+  "start": 39.508,
+  "end": 39.548,
+  "est": false
+ },
+ {
+  "text": "hack",
+  "start": 39.588,
+  "end": 39.868,
+  "est": false
+ },
+ {
+  "text": "today",
+  "start": 39.888,
+  "end": 40.308,
+  "est": false
+ },
+ {
+  "text": "isn't",
+  "start": 40.488,
+  "end": 40.728,
+  "est": false
+ },
+ {
+  "text": "one",
+  "start": 40.948,
+  "end": 41.108,
+  "est": false
+ },
+ {
+  "text": "hacker.",
+  "start": 41.188,
+  "end": 41.648,
+  "est": false
+ },
+ {
+  "text": "It's",
+  "start": 42.169,
+  "end": 42.289,
+  "est": false
+ },
+ {
+  "text": "a",
+  "start": 42.349,
+  "end": 42.389,
+  "est": false
+ },
+ {
+  "text": "swarm.",
+  "start": 42.469,
+  "end": 43.029,
+  "est": false
+ },
+ {
+  "text": "One",
+  "start": 43.809,
+  "end": 43.949,
+  "est": false
+ },
+ {
+  "text": "AI",
+  "start": 44.089,
+  "end": 44.349,
+  "est": false
+ },
+ {
+  "text": "agent",
+  "start": 44.449,
+  "end": 44.749,
+  "est": false
+ },
+ {
+  "text": "maps",
+  "start": 44.829,
+  "end": 45.109,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 45.149,
+  "end": 45.229,
+  "est": false
+ },
+ {
+  "text": "network.",
+  "start": 45.269,
+  "end": 45.729,
+  "est": false
+ },
+ {
+  "text": "One",
+  "start": 46.369,
+  "end": 46.489,
+  "est": false
+ },
+ {
+  "text": "finds",
+  "start": 46.549,
+  "end": 46.81,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 46.85,
+  "end": 46.93,
+  "est": false
+ },
+ {
+  "text": "weak",
+  "start": 46.95,
+  "end": 47.15,
+  "est": false
+ },
+ {
+  "text": "spot.",
+  "start": 47.17,
+  "end": 47.55,
+  "est": false
+ },
+ {
+  "text": "One",
+  "start": 48.13,
+  "end": 48.29,
+  "est": false
+ },
+ {
+  "text": "breaks",
+  "start": 48.47,
+  "end": 48.79,
+  "est": false
+ },
+ {
+  "text": "in.",
+  "start": 48.91,
+  "end": 49.09,
+  "est": false
+ },
+ {
+  "text": "One",
+  "start": 49.83,
+  "end": 50.03,
+  "est": false
+ },
+ {
+  "text": "drags",
+  "start": 50.23,
+  "end": 50.53,
+  "est": false
+ },
+ {
+  "text": "out",
+  "start": 50.59,
+  "end": 50.71,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 50.75,
+  "end": 50.83,
+  "est": false
+ },
+ {
+  "text": "data.",
+  "start": 50.85,
+  "end": 51.21,
+  "est": false
+ },
+ {
+  "text": "A",
+  "start": 51.771,
+  "end": 51.811,
+  "est": false
+ },
+ {
+  "text": "boss",
+  "start": 51.871,
+  "end": 52.151,
+  "est": false
+ },
+ {
+  "text": "agent",
+  "start": 52.251,
+  "end": 52.591,
+  "est": false
+ },
+ {
+  "text": "ranks",
+  "start": 52.711,
+  "end": 52.991,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 53.031,
+  "end": 53.131,
+  "est": false
+ },
+ {
+  "text": "attack",
+  "start": 53.171,
+  "end": 53.451,
+  "est": false
+ },
+ {
+  "text": "paths",
+  "start": 53.491,
+  "end": 53.891,
+  "est": false
+ },
+ {
+  "text": "and",
+  "start": 54.091,
+  "end": 54.191,
+  "est": false
+ },
+ {
+  "text": "reassigns",
+  "start": 54.231,
+  "end": 54.731,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 54.771,
+  "end": 54.851,
+  "est": false
+ },
+ {
+  "text": "team",
+  "start": 54.891,
+  "end": 55.151,
+  "est": false
+ },
+ {
+  "text": "when",
+  "start": 55.191,
+  "end": 55.331,
+  "est": false
+ },
+ {
+  "text": "it's",
+  "start": 55.351,
+  "end": 55.471,
+  "est": false
+ },
+ {
+  "text": "blocked.",
+  "start": 55.491,
+  "end": 55.891,
+  "est": false
+ },
+ {
+  "text": "In",
+  "start": 56.471,
+  "end": 56.552,
+  "est": false
+ },
+ {
+  "text": "July,",
+  "start": 56.572,
+  "end": 57.052,
+  "est": false
+ },
+ {
+  "text": "a",
+  "start": 57.072,
+  "end": 57.092,
+  "est": false
+ },
+ {
+  "text": "swarm",
+  "start": 57.392,
+  "end": 57.672,
+  "est": false
+ },
+ {
+  "text": "like",
+  "start": 57.712,
+  "end": 57.852,
+  "est": false
+ },
+ {
+  "text": "that",
+  "start": 57.892,
+  "end": 58.132,
+  "est": false
+ },
+ {
+  "text": "hit",
+  "start": 58.212,
+  "end": 58.352,
+  "est": false
+ },
+ {
+  "text": "Taiwan's",
+  "start": 58.372,
+  "end": 58.852,
+  "est": false
+ },
+ {
+  "text": "government.",
+  "start": 58.892,
+  "end": 59.392,
+  "est": false
+ },
+ {
+  "text": "Eight",
+  "start": 60.012,
+  "end": 60.192,
+  "est": false
+ },
+ {
+  "text": "agents.",
+  "start": 60.312,
+  "end": 60.732,
+  "est": false
+ },
+ {
+  "text": "21",
+  "start": 61.132,
+  "end": 61.653,
+  "est": false
+ },
+ {
+  "text": "systems.",
+  "start": 61.733,
+  "end": 62.273,
+  "est": false
+ },
+ {
+  "text": "Four",
+  "start": 62.853,
+  "end": 63.193,
+  "est": false
+ },
+ {
+  "text": "days.",
+  "start": 63.293,
+  "end": 63.693,
+  "est": false
+ },
+ {
+  "text": "Almost",
+  "start": 64.333,
+  "end": 64.773,
+  "est": false
+ },
+ {
+  "text": "no",
+  "start": 65.013,
+  "end": 65.273,
+  "est": false
+ },
+ {
+  "text": "humans.",
+  "start": 65.393,
+  "end": 65.933,
+  "est": false
+ },
+ {
+  "text": "In",
+  "start": 66.574,
+  "end": 66.654,
+  "est": false
+ },
+ {
+  "text": "September,",
+  "start": 66.694,
+  "end": 67.274,
+  "est": false
+ },
+ {
+  "text": "one",
+  "start": 67.674,
+  "end": 67.794,
+  "est": false
+ },
+ {
+  "text": "hacker",
+  "start": 67.834,
+  "end": 68.194,
+  "est": false
+ },
+ {
+  "text": "used",
+  "start": 68.314,
+  "end": 68.454,
+  "est": false
+ },
+ {
+  "text": "a",
+  "start": 68.514,
+  "end": 68.534,
+  "est": false
+ },
+ {
+  "text": "free",
+  "start": 68.614,
+  "end": 68.834,
+  "est": false
+ },
+ {
+  "text": "agent",
+  "start": 68.914,
+  "end": 69.234,
+  "est": false
+ },
+ {
+  "text": "called",
+  "start": 69.294,
+  "end": 69.534,
+  "est": false
+ },
+ {
+  "text": "Cairn",
+  "start": 69.594,
+  "end": 70.034,
+  "est": false
+ },
+ {
+  "text": "to",
+  "start": 70.314,
+  "end": 70.414,
+  "est": false
+ },
+ {
+  "text": "break",
+  "start": 70.434,
+  "end": 70.654,
+  "est": false
+ },
+ {
+  "text": "into",
+  "start": 70.714,
+  "end": 70.914,
+  "est": false
+ },
+ {
+  "text": "over",
+  "start": 71.014,
+  "end": 71.234,
+  "est": false
+ },
+ {
+  "text": "100",
+  "start": 71.415,
+  "end": 71.755,
+  "est": false
+ },
+ {
+  "text": "companies.",
+  "start": 71.815,
+  "end": 72.335,
+  "est": false
+ },
+ {
+  "text": "Deere.",
+  "start": 72.935,
+  "end": 73.315,
+  "est": false
+ },
+ {
+  "text": "SharkNinja.",
+  "start": 73.715,
+  "end": 74.495,
+  "est": false
+ },
+ {
+  "text": "Cummins.",
+  "start": 74.915,
+  "end": 75.415,
+  "est": false
+ },
+ {
+  "text": "About",
+  "start": 76.075,
+  "end": 76.316,
+  "est": false
+ },
+ {
+  "text": "$50",
+  "start": 76.476,
+  "end": 76.816,
+  "est": false
+ },
+ {
+  "text": "a",
+  "start": 77.136,
+  "end": 77.316,
+  "est": false
+ },
+ {
+  "text": "site.",
+  "start": 77.476,
+  "end": 77.796,
+  "est": false
+ },
+ {
+  "text": "Now",
+  "start": 78.396,
+  "end": 78.576,
+  "est": false
+ },
+ {
+  "text": "look",
+  "start": 78.636,
+  "end": 78.776,
+  "est": false
+ },
+ {
+  "text": "at",
+  "start": 78.816,
+  "end": 78.876,
+  "est": false
+ },
+ {
+  "text": "who's",
+  "start": 78.916,
+  "end": 79.076,
+  "est": false
+ },
+ {
+  "text": "holding",
+  "start": 79.116,
+  "end": 79.396,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 79.416,
+  "end": 79.516,
+  "est": false
+ },
+ {
+  "text": "prompt.",
+  "start": 79.536,
+  "end": 79.936,
+  "est": false
+ },
+ {
+  "text": "Developers",
+  "start": 80.476,
+  "end": 81.116,
+  "est": false
+ },
+ {
+  "text": "aged",
+  "start": 81.237,
+  "end": 81.437,
+  "est": false
+ },
+ {
+  "text": "22",
+  "start": 81.597,
+  "end": 81.757,
+  "est": false
+ },
+ {
+  "text": "to",
+  "start": 81.817,
+  "end": 81.997,
+  "est": false
+ },
+ {
+  "text": "25",
+  "start": 82.437,
+  "end": 82.817,
+  "est": false
+ },
+ {
+  "text": "have",
+  "start": 83.077,
+  "end": 83.217,
+  "est": false
+ },
+ {
+  "text": "lost",
+  "start": 83.257,
+  "end": 83.517,
+  "est": false
+ },
+ {
+  "text": "nearly",
+  "start": 83.557,
+  "end": 83.857,
+  "est": false
+ },
+ {
+  "text": "20",
+  "start": 84.117,
+  "end": 84.317,
+  "est": false
+ },
+ {
+  "text": "percent",
+  "start": 84.397,
+  "end": 84.837,
+  "est": false
+ },
+ {
+  "text": "of",
+  "start": 84.877,
+  "end": 84.937,
+  "est": false
+ },
+ {
+  "text": "their",
+  "start": 84.977,
+  "end": 85.137,
+  "est": false
+ },
+ {
+  "text": "jobs",
+  "start": 85.177,
+  "end": 85.617,
+  "est": false
+ },
+ {
+  "text": "since",
+  "start": 85.677,
+  "end": 85.877,
+  "est": false
+ },
+ {
+  "text": "ChatGPT",
+  "start": 85.937,
+  "end": 86.658,
+  "est": false
+ },
+ {
+  "text": "arrived.",
+  "start": 86.698,
+  "end": 87.218,
+  "est": false
+ },
+ {
+  "text": "The",
+  "start": 87.718,
+  "end": 87.838,
+  "est": false
+ },
+ {
+  "text": "skills",
+  "start": 87.878,
+  "end": 88.318,
+  "est": false
+ },
+ {
+  "text": "nobody",
+  "start": 88.578,
+  "end": 88.958,
+  "est": false
+ },
+ {
+  "text": "will",
+  "start": 88.998,
+  "end": 89.158,
+  "est": false
+ },
+ {
+  "text": "hire",
+  "start": 89.198,
+  "end": 89.438,
+  "est": false
+ },
+ {
+  "text": "them",
+  "start": 89.478,
+  "end": 89.618,
+  "est": false
+ },
+ {
+  "text": "for",
+  "start": 89.698,
+  "end": 90.018,
+  "est": false
+ },
+ {
+  "text": "are",
+  "start": 90.618,
+  "end": 90.698,
+  "est": false
+ },
+ {
+  "text": "exactly",
+  "start": 90.738,
+  "end": 91.279,
+  "est": false
+ },
+ {
+  "text": "what",
+  "start": 91.319,
+  "end": 91.459,
+  "est": false
+ },
+ {
+  "text": "a",
+  "start": 91.499,
+  "end": 91.519,
+  "est": false
+ },
+ {
+  "text": "swarm",
+  "start": 91.579,
+  "end": 92.019,
+  "est": false
+ },
+ {
+  "text": "needs.",
+  "start": 92.119,
+  "end": 92.499,
+  "est": false
+ },
+ {
+  "text": "North",
+  "start": 93.159,
+  "end": 93.359,
+  "est": false
+ },
+ {
+  "text": "Korea's",
+  "start": 93.399,
+  "end": 93.779,
+  "est": false
+ },
+ {
+  "text": "fake",
+  "start": 93.859,
+  "end": 94.099,
+  "est": false
+ },
+ {
+  "text": "remote",
+  "start": 94.139,
+  "end": 94.419,
+  "est": false
+ },
+ {
+  "text": "workers",
+  "start": 94.459,
+  "end": 94.959,
+  "est": false
+ },
+ {
+  "text": "earn",
+  "start": 95.139,
+  "end": 95.299,
+  "est": false
+ },
+ {
+  "text": "up",
+  "start": 95.339,
+  "end": 95.559,
+  "est": false
+ },
+ {
+  "text": "to",
+  "start": 95.659,
+  "end": 96.4,
+  "est": false
+ },
+ {
+  "text": "$300,000",
+  "start": 96.42,
+  "end": 97.58,
+  "est": false
+ },
+ {
+  "text": "a",
+  "start": 97.64,
+  "end": 97.68,
+  "est": false
+ },
+ {
+  "text": "year.",
+  "start": 97.76,
+  "end": 98.1,
+  "est": false
+ },
+ {
+  "text": "The",
+  "start": 98.62,
+  "end": 98.72,
+  "est": false
+ },
+ {
+  "text": "regime",
+  "start": 98.76,
+  "end": 99.16,
+  "est": false
+ },
+ {
+  "text": "keeps",
+  "start": 99.26,
+  "end": 99.5,
+  "est": false
+ },
+ {
+  "text": "90",
+  "start": 99.52,
+  "end": 99.9,
+  "est": false
+ },
+ {
+  "text": "percent.",
+  "start": 99.96,
+  "end": 100.4,
+  "est": false
+ },
+ {
+  "text": "The",
+  "start": 100.941,
+  "end": 101.061,
+  "est": false
+ },
+ {
+  "text": "West",
+  "start": 101.101,
+  "end": 101.461,
+  "est": false
+ },
+ {
+  "text": "has",
+  "start": 101.561,
+  "end": 101.721,
+  "est": false
+ },
+ {
+  "text": "4.8",
+  "start": 101.741,
+  "end": 102.661,
+  "est": false
+ },
+ {
+  "text": "million",
+  "start": 102.881,
+  "end": 103.481,
+  "est": false
+ },
+ {
+  "text": "empty",
+  "start": 103.681,
+  "end": 103.941,
+  "est": false
+ },
+ {
+  "text": "chairs",
+  "start": 104.001,
+  "end": 104.381,
+  "est": false
+ },
+ {
+  "text": "in",
+  "start": 104.461,
+  "end": 104.561,
+  "est": false
+ },
+ {
+  "text": "cybersecurity,",
+  "start": 104.601,
+  "end": 105.481,
+  "est": false
+ },
+ {
+  "text": "and",
+  "start": 105.842,
+  "end": 105.962,
+  "est": false
+ },
+ {
+  "text": "won't",
+  "start": 106.042,
+  "end": 106.282,
+  "est": false
+ },
+ {
+  "text": "hire",
+  "start": 106.342,
+  "end": 106.622,
+  "est": false
+ },
+ {
+  "text": "juniors.",
+  "start": 106.682,
+  "end": 107.222,
+  "est": false
+ },
+ {
+  "text": "That",
+  "start": 107.842,
+  "end": 108.002,
+  "est": false
+ },
+ {
+  "text": "exchange",
+  "start": 108.062,
+  "end": 108.502,
+  "est": false
+ },
+ {
+  "text": "didn't",
+  "start": 108.542,
+  "end": 108.782,
+  "est": false
+ },
+ {
+  "text": "lose",
+  "start": 108.822,
+  "end": 109.102,
+  "est": false
+ },
+ {
+  "text": "$1.5",
+  "start": 109.122,
+  "end": 110.062,
+  "est": false
+ },
+ {
+  "text": "billion",
+  "start": 110.162,
+  "end": 111.063,
+  "est": false
+ },
+ {
+  "text": "to",
+  "start": 111.123,
+  "end": 111.263,
+  "est": false
+ },
+ {
+  "text": "a",
+  "start": 111.303,
+  "end": 111.323,
+  "est": false
+ },
+ {
+  "text": "genius.",
+  "start": 111.383,
+  "end": 111.883,
+  "est": false
+ },
+ {
+  "text": "It",
+  "start": 112.523,
+  "end": 112.603,
+  "est": false
+ },
+ {
+  "text": "lost",
+  "start": 112.643,
+  "end": 112.923,
+  "est": false
+ },
+ {
+  "text": "it",
+  "start": 112.983,
+  "end": 113.043,
+  "est": false
+ },
+ {
+  "text": "to",
+  "start": 113.083,
+  "end": 113.203,
+  "est": false
+ },
+ {
+  "text": "a",
+  "start": 113.243,
+  "end": 113.283,
+  "est": false
+ },
+ {
+  "text": "country",
+  "start": 113.343,
+  "end": 113.763,
+  "est": false
+ },
+ {
+  "text": "that",
+  "start": 113.863,
+  "end": 114.003,
+  "est": false
+ },
+ {
+  "text": "gave",
+  "start": 114.043,
+  "end": 114.243,
+  "est": false
+ },
+ {
+  "text": "its",
+  "start": 114.283,
+  "end": 114.403,
+  "est": false
+ },
+ {
+  "text": "kids",
+  "start": 114.523,
+  "end": 114.923,
+  "est": false
+ },
+ {
+  "text": "a",
+  "start": 115.123,
+  "end": 115.163,
+  "est": false
+ },
+ {
+  "text": "job.",
+  "start": 115.223,
+  "end": 115.624,
+  "est": false
+ },
+ {
+  "text": "Comment",
+  "start": 116.204,
+  "end": 116.604,
+  "est": false
+ },
+ {
+  "text": "CHAIR",
+  "start": 116.724,
+  "end": 117.124,
+  "est": false
+ },
+ {
+  "text": "and",
+  "start": 117.424,
+  "end": 117.504,
+  "est": false
+ },
+ {
+  "text": "I'll",
+  "start": 117.524,
+  "end": 117.644,
+  "est": false
+ },
+ {
+  "text": "send",
+  "start": 117.664,
+  "end": 117.824,
+  "est": false
+ },
+ {
+  "text": "you",
+  "start": 117.864,
+  "end": 117.964,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 118.004,
+  "end": 118.064,
+  "est": false
+ },
+ {
+  "text": "5",
+  "start": 118.144,
+  "end": 118.404,
+  "est": false
+ },
+ {
+  "text": "security",
+  "start": 118.464,
+  "end": 118.904,
+  "est": false
+ },
+ {
+  "text": "skills",
+  "start": 118.924,
+  "end": 119.324,
+  "est": false
+ },
+ {
+  "text": "nobody",
+  "start": 119.524,
+  "end": 119.844,
+  "est": false
+ },
+ {
+  "text": "can",
+  "start": 119.884,
+  "end": 120.004,
+  "est": false
+ },
+ {
+  "text": "hire",
+  "start": 120.044,
+  "end": 120.284,
+  "est": false
+ },
+ {
+  "text": "for",
+  "start": 120.364,
+  "end": 120.645,
+  "est": false
+ },
+ {
+  "text": "right",
+  "start": 120.905,
+  "end": 121.085,
+  "est": false
+ },
+ {
+  "text": "now.",
+  "start": 121.145,
+  "end": 121.385,
+  "est": false
+ }
+]

@@ -1,0 +1,53 @@
+{
+ "title": "motion test mtest-slam",
+ "fps": 25,
+ "width": 1920,
+ "height": 1080,
+ "duration": 3.85,
+ "voice": "projects/mtest-slam/silence.mp3",
+ "words": [],
+ "phrases": [],
+ "style": "metromedia",
+ "finish": {
+  "grainPages": 0.08
+ },
+ "shots": [
+  {
+   "kind": "slam",
+   "start": 0,
+   "end": 3.85,
+   "line": "AMD bought World Labs.",
+   "at": 0.5,
+   "strike": {
+    "at": 1.3,
+    "word": "bought"
+   },
+   "answer": {
+    "text": "The deal hasn't closed.",
+    "at": 2.1,
+    "hot": "hasn't closed",
+    "bg": "canvas"
+   },
+   "logic": "MYTH vs FACT"
+  }
+ ],
+ "sfx": [
+  {
+   "src": "projects/mtest-slam/kit/sfx/impact-kick.wav",
+   "at": 0.64,
+   "db": -8
+  },
+  {
+   "src": "projects/mtest-slam/kit/sfx/glitch-digital.wav",
+   "at": 1.42,
+   "db": -14,
+   "dur": 0.4
+  },
+  {
+   "src": "projects/mtest-slam/kit/sfx/whoosh-fast.wav",
+   "at": 2.15,
+   "db": -12,
+   "dur": 0.6
+  }
+ ]
+}

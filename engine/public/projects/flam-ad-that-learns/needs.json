@@ -1,0 +1,32 @@
+[
+ {
+  "shot": "C1",
+  "query": "old family photographs hands envelope",
+  "secs": 3,
+  "note": "\"His father mailed him a packet of childhood photographs\" — hands pulling old childhood photo prints out of an envelope, close-up, warm natural light"
+ },
+ {
+  "shot": "C2",
+  "query": "photo prints envelope mail",
+  "secs": 3,
+  "note": "\"He started a company mailing printed photos to strangers\" — printed photos going into envelopes / postcards dropped in a mailbox"
+ },
+ {
+  "shot": "C3",
+  "query": "computer mouse click macro",
+  "secs": 2,
+  "note": "\"Impressions and clicks.\" — macro finger clicking a computer mouse, dark, clean negative space"
+ },
+ {
+  "shot": "C4",
+  "query": "car interior dashboard driver pov",
+  "secs": 3,
+  "note": "\"Twenty seconds inside the car.\" — backup only if no Flam car demo exists: cinematic car interior, vertical"
+ },
+ {
+  "shot": "C5",
+  "query": "scrolling phone ads thumb",
+  "secs": 3,
+  "note": "\"A video ad holds attention for five seconds.\" — thumb flicking past a video on a phone, vertical; backup if no real skip-ad recording"
+ }
+]

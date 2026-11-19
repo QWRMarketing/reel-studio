@@ -1,0 +1,248 @@
+[
+ {
+  "text": "Side",
+  "start": 0.04,
+  "end": 0.24,
+  "est": false
+ },
+ {
+  "text": "one",
+  "start": 0.36,
+  "end": 0.5,
+  "est": false
+ },
+ {
+  "text": "says:",
+  "start": 0.56,
+  "end": 0.94,
+  "est": false
+ },
+ {
+  "text": "make",
+  "start": 1.3,
+  "end": 1.48,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 1.52,
+  "end": 1.62,
+  "est": false
+ },
+ {
+  "text": "map",
+  "start": 1.66,
+  "end": 1.881,
+  "est": false
+ },
+ {
+  "text": "bigger.",
+  "start": 1.941,
+  "end": 2.261,
+  "est": false
+ },
+ {
+  "text": "Sam",
+  "start": 2.821,
+  "end": 3.041,
+  "est": false
+ },
+ {
+  "text": "Altman,",
+  "start": 3.101,
+  "end": 3.481,
+  "est": false
+ },
+ {
+  "text": "Dario",
+  "start": 4.001,
+  "end": 4.501,
+  "est": false
+ },
+ {
+  "text": "Amodei,",
+  "start": 4.661,
+  "end": 5.181,
+  "est": false
+ },
+ {
+  "text": "Zuckerberg.",
+  "start": 5.702,
+  "end": 6.302,
+  "est": false
+ },
+ {
+  "text": "More",
+  "start": 6.842,
+  "end": 7.062,
+  "est": false
+ },
+ {
+  "text": "data",
+  "start": 7.102,
+  "end": 7.362,
+  "est": false
+ },
+ {
+  "text": "centers,",
+  "start": 7.382,
+  "end": 7.802,
+  "est": false
+ },
+ {
+  "text": "more",
+  "start": 8.282,
+  "end": 8.502,
+  "est": false
+ },
+ {
+  "text": "GPUs.",
+  "start": 8.542,
+  "end": 9.203,
+  "est": false
+ },
+ {
+  "text": "If",
+  "start": 9.843,
+  "end": 9.903,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 9.943,
+  "end": 10.043,
+  "est": false
+ },
+ {
+  "text": "map",
+  "start": 10.083,
+  "end": 10.303,
+  "est": false
+ },
+ {
+  "text": "is",
+  "start": 10.363,
+  "end": 10.463,
+  "est": false
+ },
+ {
+  "text": "big",
+  "start": 10.503,
+  "end": 10.663,
+  "est": false
+ },
+ {
+  "text": "enough,",
+  "start": 10.703,
+  "end": 11.023,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 11.523,
+  "end": 11.623,
+  "est": false
+ },
+ {
+  "text": "world",
+  "start": 11.683,
+  "end": 12.103,
+  "est": false
+ },
+ {
+  "text": "will",
+  "start": 12.303,
+  "end": 12.503,
+  "est": false
+ },
+ {
+  "text": "start",
+  "start": 12.523,
+  "end": 12.764,
+  "est": false
+ },
+ {
+  "text": "to",
+  "start": 12.804,
+  "end": 12.904,
+  "est": false
+ },
+ {
+  "text": "feel",
+  "start": 12.944,
+  "end": 13.184,
+  "est": false
+ },
+ {
+  "text": "real.",
+  "start": 13.264,
+  "end": 13.564,
+  "est": false
+ },
+ {
+  "text": "Side",
+  "start": 14.164,
+  "end": 14.384,
+  "est": false
+ },
+ {
+  "text": "two",
+  "start": 14.424,
+  "end": 14.624,
+  "est": false
+ },
+ {
+  "text": "says:",
+  "start": 14.704,
+  "end": 15.084,
+  "est": false
+ },
+ {
+  "text": "a",
+  "start": 15.744,
+  "end": 15.784,
+  "est": false
+ },
+ {
+  "text": "bigger",
+  "start": 15.824,
+  "end": 16.064,
+  "est": false
+ },
+ {
+  "text": "map",
+  "start": 16.124,
+  "end": 16.365,
+  "est": false
+ },
+ {
+  "text": "won't",
+  "start": 16.405,
+  "end": 16.605,
+  "est": false
+ },
+ {
+  "text": "make",
+  "start": 16.645,
+  "end": 16.805,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 16.825,
+  "end": 16.925,
+  "est": false
+ },
+ {
+  "text": "world",
+  "start": 16.965,
+  "end": 17.185,
+  "est": false
+ },
+ {
+  "text": "react.",
+  "start": 17.245,
+  "end": 17.645,
+  "est": false
+ }
+]

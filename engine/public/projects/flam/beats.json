@@ -1,0 +1,1247 @@
+{
+ "total": 67.06,
+ "timing": "voice",
+ "beats": [
+  {
+   "id": "b01",
+   "words": [
+    0,
+    13
+   ],
+   "text": "Google and Pokémon GO's makers are racing to map the entire world in 3D.",
+   "start": 0,
+   "end": 4.457,
+   "dur": 4.46,
+   "pos": 0,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E02",
+     "score": 0.9,
+     "why": []
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b02",
+   "words": [
+    14,
+    24
+   ],
+   "text": "A founder from Bengaluru bet they are building the wrong half.",
+   "start": 4.54,
+   "end": 7.44,
+   "dur": 2.9,
+   "pos": 0.07,
+   "cues": [
+    "place",
+    "person"
+   ],
+   "beforeInsert": false,
+   "template": "E02",
+   "suggestions": [
+    {
+     "id": "E02",
+     "score": 2.9,
+     "why": [
+      "person"
+     ]
+    },
+    {
+     "id": "E03",
+     "score": 2.1,
+     "why": [
+      "\"$[N]\""
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "name"
+  },
+  {
+   "id": "b03",
+   "words": [
+    25,
+    27
+   ],
+   "text": "Meet Shourya Agarwal.",
+   "start": 7.523,
+   "end": 8.88,
+   "dur": 1.36,
+   "pos": 0.11,
+   "cues": [
+    "person",
+    "name"
+   ],
+   "beforeInsert": false,
+   "template": "E02",
+   "suggestions": [
+    {
+     "id": "E02",
+     "score": 5.9,
+     "why": [
+      "\"meet\"",
+      "person",
+      "name"
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "name"
+  },
+  {
+   "id": "b04",
+   "words": [
+    28,
+    33
+   ],
+   "text": "His first startup made picture postcards.",
+   "start": 8.963,
+   "end": 11.329,
+   "dur": 2.37,
+   "pos": 0.13,
+   "cues": [
+    "absolute"
+   ],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E02",
+     "score": 0.9,
+     "why": []
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b05",
+   "words": [
+    34,
+    44
+   ],
+   "text": "In 2016, Pokémon GO had millions chasing creatures down real streets.",
+   "start": 11.411,
+   "end": 15.908,
+   "dur": 4.5,
+   "pos": 0.17,
+   "cues": [
+    "year",
+    "number"
+   ],
+   "beforeInsert": false,
+   "template": "E04",
+   "suggestions": [
+    {
+     "id": "E04",
+     "score": 3.5,
+     "why": [
+      "\"in [year]\"",
+      "year"
+     ]
+    },
+    {
+     "id": "E03",
+     "score": 2.1,
+     "why": [
+      "\"$[N]\""
+     ]
+    },
+    {
+     "id": "E02",
+     "score": 0.9,
+     "why": []
+    }
+   ],
+   "macro": "year"
+  },
+  {
+   "id": "b06",
+   "words": [
+    45,
+    49
+   ],
+   "text": "None of them were there.",
+   "start": 15.99,
+   "end": 17.139,
+   "dur": 1.15,
+   "pos": 0.24,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E02",
+     "score": 0.9,
+     "why": []
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b07",
+   "words": [
+    50,
+    54
+   ],
+   "text": "Niantic tried to own that.",
+   "start": 17.222,
+   "end": 18.7,
+   "dur": 1.48,
+   "pos": 0.26,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E02",
+     "score": 0.9,
+     "why": []
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b08",
+   "words": [
+    55,
+    57
+   ],
+   "text": "Bought 8th Wall.",
+   "start": 18.783,
+   "end": 19.722,
+   "dur": 0.94,
+   "pos": 0.28,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "E07",
+   "suggestions": [
+    {
+     "id": "E07",
+     "score": 3.5,
+     "why": [
+      "\"bought [X]\""
+     ]
+    },
+    {
+     "id": "E02",
+     "score": 0.9,
+     "why": []
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "logo"
+  },
+  {
+   "id": "b09",
+   "words": [
+    58,
+    63
+   ],
+   "text": "AR in the browser. No app.",
+   "start": 19.804,
+   "end": 21.8,
+   "dur": 2,
+   "pos": 0.3,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E02",
+     "score": 0.9,
+     "why": []
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b10",
+   "words": [
+    64,
+    70
+   ],
+   "text": "Then sold Pokémon GO for $3.85 billion.",
+   "start": 21.883,
+   "end": 25.205,
+   "dur": 3.32,
+   "pos": 0.33,
+   "cues": [
+    "money",
+    "number",
+    "turn"
+   ],
+   "beforeInsert": false,
+   "template": "E03",
+   "suggestions": [
+    {
+     "id": "E03",
+     "score": 6.1,
+     "why": [
+      "\"[N] billion\"",
+      "money"
+     ]
+    },
+    {
+     "id": "E05",
+     "score": 3.5,
+     "why": [
+      "turn"
+     ]
+    },
+    {
+     "id": "E02",
+     "score": 0.9,
+     "why": []
+    }
+   ],
+   "macro": "stat"
+  },
+  {
+   "id": "b11",
+   "words": [
+    71,
+    73
+   ],
+   "text": "Kept the map.",
+   "start": 25.288,
+   "end": 25.984,
+   "dur": 0.7,
+   "pos": 0.38,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E06",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b12",
+   "words": [
+    74,
+    82
+   ],
+   "text": "This February, it locked 8th Wall's logins for good.",
+   "start": 26.067,
+   "end": 28.846,
+   "dur": 2.78,
+   "pos": 0.39,
+   "cues": [
+    "name"
+   ],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E02",
+     "score": 1.4,
+     "why": [
+      "name"
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b13",
+   "words": [
+    83,
+    85
+   ],
+   "text": "Google went further.",
+   "start": 28.929,
+   "end": 29.99,
+   "dur": 1.06,
+   "pos": 0.43,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E06",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b14",
+   "words": [
+    86,
+    94
+   ],
+   "text": "Point a phone at any street it has photographed.",
+   "start": 30.072,
+   "end": 32.543,
+   "dur": 2.47,
+   "pos": 0.45,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E06",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b15",
+   "words": [
+    95,
+    98
+   ],
+   "text": "It knows the building.",
+   "start": 32.625,
+   "end": 33.721,
+   "dur": 1.1,
+   "pos": 0.49,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E06",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b16",
+   "words": [
+    99,
+    104
+   ],
+   "text": "And which way you are facing.",
+   "start": 33.803,
+   "end": 35.335,
+   "dur": 1.53,
+   "pos": 0.5,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E06",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b17",
+   "words": [
+    105,
+    110
+   ],
+   "text": "Here's what both of them skipped.",
+   "start": 35.417,
+   "end": 36.896,
+   "dur": 1.48,
+   "pos": 0.53,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E06",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b18",
+   "words": [
+    111,
+    118
+   ],
+   "text": "A map tells the phone where it is.",
+   "start": 36.978,
+   "end": 38.753,
+   "dur": 1.77,
+   "pos": 0.55,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E06",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b19",
+   "words": [
+    119,
+    123
+   ],
+   "text": "It cannot put anything there.",
+   "start": 38.836,
+   "end": 40.279,
+   "dur": 1.44,
+   "pos": 0.58,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E06",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b20",
+   "words": [
+    124,
+    130
+   ],
+   "text": "Shourya spent three years on that problem.",
+   "start": 40.362,
+   "end": 42.502,
+   "dur": 2.14,
+   "pos": 0.6,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E03",
+     "score": 2.1,
+     "why": [
+      "\"$[N]\""
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E06",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b21",
+   "words": [
+    131,
+    136
+   ],
+   "text": "3D that opens from a link.",
+   "start": 42.584,
+   "end": 44.463,
+   "dur": 1.88,
+   "pos": 0.64,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E06",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b22",
+   "words": [
+    137,
+    139
+   ],
+   "text": "Under 300 milliseconds.",
+   "start": 44.546,
+   "end": 46.268,
+   "dur": 1.72,
+   "pos": 0.66,
+   "cues": [
+    "number"
+   ],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E03",
+     "score": 2.1,
+     "why": [
+      "\"$[N]\""
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E06",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b23",
+   "words": [
+    140,
+    145
+   ],
+   "text": "Scan a code on a billboard.",
+   "start": 46.35,
+   "end": 47.86,
+   "dur": 1.51,
+   "pos": 0.69,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E06",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b24",
+   "words": [
+    146,
+    152
+   ],
+   "text": "The product lands in front of you.",
+   "start": 47.943,
+   "end": 49.821,
+   "dur": 1.88,
+   "pos": 0.71,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E06",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b25",
+   "words": [
+    153,
+    161
+   ],
+   "text": "Flam's campaigns have reached three hundred eighty million people.",
+   "start": 49.903,
+   "end": 53.012,
+   "dur": 3.11,
+   "pos": 0.74,
+   "cues": [
+    "money"
+   ],
+   "beforeInsert": false,
+   "template": "E03",
+   "suggestions": [
+    {
+     "id": "E03",
+     "score": 4.6,
+     "why": [
+      "\"$[N]\"",
+      "money"
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E06",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "stat"
+  },
+  {
+   "id": "b26",
+   "words": [
+    162,
+    167
+   ],
+   "text": "Officially, Flam was still in stealth.",
+   "start": 53.095,
+   "end": 54.938,
+   "dur": 1.84,
+   "pos": 0.79,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E06",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b27",
+   "words": [
+    168,
+    173
+   ],
+   "text": "One of its customers was Google.",
+   "start": 55.021,
+   "end": 56.599,
+   "dur": 1.58,
+   "pos": 0.82,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E03",
+     "score": 2.1,
+     "why": [
+      "\"$[N]\""
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E06",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b28",
+   "words": [
+    174,
+    177
+   ],
+   "text": "This September, $40 million.",
+   "start": 56.682,
+   "end": 58.364,
+   "dur": 1.68,
+   "pos": 0.85,
+   "cues": [
+    "money",
+    "number",
+    "name"
+   ],
+   "beforeInsert": false,
+   "template": "E03",
+   "suggestions": [
+    {
+     "id": "E03",
+     "score": 6.1,
+     "why": [
+      "\"[N] million\"",
+      "money"
+     ]
+    },
+    {
+     "id": "E02",
+     "score": 1.4,
+     "why": [
+      "name"
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "stat"
+  },
+  {
+   "id": "b29",
+   "words": [
+    178,
+    184
+   ],
+   "text": "Shah Rukh Khan's family office came in.",
+   "start": 58.447,
+   "end": 60.639,
+   "dur": 2.19,
+   "pos": 0.87,
+   "cues": [
+    "name"
+   ],
+   "beforeInsert": false,
+   "template": "E11",
+   "suggestions": [
+    {
+     "id": "E11",
+     "score": 2.6,
+     "why": []
+    },
+    {
+     "id": "E02",
+     "score": 1.4,
+     "why": [
+      "name"
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "cta"
+  },
+  {
+   "id": "b30",
+   "words": [
+    185,
+    191
+   ],
+   "text": "Everyone is racing to own the map.",
+   "start": 60.722,
+   "end": 62.509,
+   "dur": 1.79,
+   "pos": 0.91,
+   "cues": [
+    "absolute",
+    "compare",
+    "callback"
+   ],
+   "beforeInsert": false,
+   "template": "E11",
+   "suggestions": [
+    {
+     "id": "E11",
+     "score": 2.6,
+     "why": []
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "cta"
+  },
+  {
+   "id": "b31",
+   "words": [
+    192,
+    198
+   ],
+   "text": "Shourya is selling what stands on it.",
+   "start": 62.591,
+   "end": 64.557,
+   "dur": 1.97,
+   "pos": 0.93,
+   "cues": [
+    "compare"
+   ],
+   "beforeInsert": false,
+   "template": "E11",
+   "suggestions": [
+    {
+     "id": "E11",
+     "score": 2.6,
+     "why": []
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "cta"
+  }
+ ]
+}

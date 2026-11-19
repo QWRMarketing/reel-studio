@@ -19,17 +19,12 @@
 *.7z
 
 # folders that hold media or generated output
-**/footage/
-**/music/
-**/vo/
-**/sfx/
 **/out/
 **/renders/
 **/look/
 **/look-final/
 **/stills/
 **/frames/
-engine/public/projects/
 engine/kino-founded/*/
 !engine/kino-founded/mg/
 stock-library/

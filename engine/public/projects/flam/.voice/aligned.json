@@ -1,0 +1,1196 @@
+[
+ {
+  "text": "Google",
+  "start": 0.06,
+  "end": 0.46,
+  "est": false
+ },
+ {
+  "text": "and",
+  "start": 0.52,
+  "end": 0.62,
+  "est": false
+ },
+ {
+  "text": "Pok\u00e9mon",
+  "start": 0.66,
+  "end": 1.16,
+  "est": false
+ },
+ {
+  "text": "GO's",
+  "start": 1.18,
+  "end": 1.46,
+  "est": false
+ },
+ {
+  "text": "makers",
+  "start": 1.52,
+  "end": 1.94,
+  "est": false
+ },
+ {
+  "text": "are",
+  "start": 2.14,
+  "end": 2.24,
+  "est": false
+ },
+ {
+  "text": "racing",
+  "start": 2.3,
+  "end": 2.68,
+  "est": false
+ },
+ {
+  "text": "to",
+  "start": 2.74,
+  "end": 2.82,
+  "est": false
+ },
+ {
+  "text": "map",
+  "start": 2.88,
+  "end": 3.1,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 3.16,
+  "end": 3.24,
+  "est": false
+ },
+ {
+  "text": "entire",
+  "start": 3.3,
+  "end": 3.78,
+  "est": false
+ },
+ {
+  "text": "world",
+  "start": 3.86,
+  "end": 4.28,
+  "est": false
+ },
+ {
+  "text": "in",
+  "start": 4.5,
+  "end": 4.6,
+  "est": false
+ },
+ {
+  "text": "3D.",
+  "start": 4.64,
+  "end": 5.18,
+  "est": false
+ },
+ {
+  "text": "A",
+  "start": 5.74,
+  "end": 5.78,
+  "est": false
+ },
+ {
+  "text": "founder",
+  "start": 5.82,
+  "end": 6.121,
+  "est": false
+ },
+ {
+  "text": "from",
+  "start": 6.141,
+  "end": 6.261,
+  "est": false
+ },
+ {
+  "text": "Bengaluru",
+  "start": 6.301,
+  "end": 6.921,
+  "est": false
+ },
+ {
+  "text": "bet",
+  "start": 7.001,
+  "end": 7.221,
+  "est": false
+ },
+ {
+  "text": "they",
+  "start": 7.321,
+  "end": 7.461,
+  "est": false
+ },
+ {
+  "text": "are",
+  "start": 7.501,
+  "end": 7.581,
+  "est": false
+ },
+ {
+  "text": "building",
+  "start": 7.641,
+  "end": 8.061,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 8.341,
+  "end": 8.441,
+  "est": false
+ },
+ {
+  "text": "wrong",
+  "start": 8.481,
+  "end": 8.721,
+  "est": false
+ },
+ {
+  "text": "half.",
+  "start": 8.781,
+  "end": 9.101,
+  "est": false
+ },
+ {
+  "text": "Meet",
+  "start": 9.721,
+  "end": 9.921,
+  "est": false
+ },
+ {
+  "text": "Shourya",
+  "start": 9.981,
+  "end": 10.341,
+  "est": false
+ },
+ {
+  "text": "Agarwal.",
+  "start": 10.401,
+  "end": 10.881,
+  "est": false
+ },
+ {
+  "text": "His",
+  "start": 11.421,
+  "end": 11.541,
+  "est": false
+ },
+ {
+  "text": "first",
+  "start": 11.581,
+  "end": 11.801,
+  "est": false
+ },
+ {
+  "text": "startup",
+  "start": 11.841,
+  "end": 12.181,
+  "est": false
+ },
+ {
+  "text": "made",
+  "start": 12.221,
+  "end": 12.361,
+  "est": false
+ },
+ {
+  "text": "picture",
+  "start": 12.421,
+  "end": 12.701,
+  "est": false
+ },
+ {
+  "text": "postcards.",
+  "start": 12.721,
+  "end": 13.281,
+  "est": false
+ },
+ {
+  "text": "In",
+  "start": 14.101,
+  "end": 14.441,
+  "est": false
+ },
+ {
+  "text": "2016,",
+  "start": 14.481,
+  "end": 14.961,
+  "est": false
+ },
+ {
+  "text": "Pok\u00e9mon",
+  "start": 15.061,
+  "end": 15.521,
+  "est": false
+ },
+ {
+  "text": "GO",
+  "start": 15.541,
+  "end": 15.781,
+  "est": false
+ },
+ {
+  "text": "had",
+  "start": 15.841,
+  "end": 15.981,
+  "est": false
+ },
+ {
+  "text": "millions",
+  "start": 16.101,
+  "end": 16.601,
+  "est": false
+ },
+ {
+  "text": "chasing",
+  "start": 16.701,
+  "end": 17.041,
+  "est": false
+ },
+ {
+  "text": "creatures",
+  "start": 17.101,
+  "end": 17.501,
+  "est": false
+ },
+ {
+  "text": "down",
+  "start": 17.561,
+  "end": 17.761,
+  "est": false
+ },
+ {
+  "text": "real",
+  "start": 17.821,
+  "end": 18.081,
+  "est": false
+ },
+ {
+  "text": "streets.",
+  "start": 18.142,
+  "end": 18.542,
+  "est": false
+ },
+ {
+  "text": "None",
+  "start": 19.242,
+  "end": 19.382,
+  "est": false
+ },
+ {
+  "text": "of",
+  "start": 19.402,
+  "end": 19.442,
+  "est": false
+ },
+ {
+  "text": "them",
+  "start": 19.482,
+  "end": 19.622,
+  "est": false
+ },
+ {
+  "text": "were",
+  "start": 19.642,
+  "end": 19.782,
+  "est": false
+ },
+ {
+  "text": "there.",
+  "start": 19.802,
+  "end": 20.082,
+  "est": false
+ },
+ {
+  "text": "Niantic",
+  "start": 20.642,
+  "end": 21.162,
+  "est": false
+ },
+ {
+  "text": "tried",
+  "start": 21.222,
+  "end": 21.402,
+  "est": false
+ },
+ {
+  "text": "to",
+  "start": 21.442,
+  "end": 21.502,
+  "est": false
+ },
+ {
+  "text": "own",
+  "start": 21.602,
+  "end": 21.762,
+  "est": false
+ },
+ {
+  "text": "that.",
+  "start": 21.802,
+  "end": 22.082,
+  "est": false
+ },
+ {
+  "text": "Bought",
+  "start": 22.602,
+  "end": 22.842,
+  "est": false
+ },
+ {
+  "text": "8th",
+  "start": 22.922,
+  "end": 23.122,
+  "est": false
+ },
+ {
+  "text": "Wall.",
+  "start": 23.162,
+  "end": 23.462,
+  "est": false
+ },
+ {
+  "text": "AR",
+  "start": 24.062,
+  "end": 24.482,
+  "est": false
+ },
+ {
+  "text": "in",
+  "start": 24.642,
+  "end": 24.722,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 24.742,
+  "end": 24.822,
+  "est": false
+ },
+ {
+  "text": "browser.",
+  "start": 24.862,
+  "end": 25.342,
+  "est": false
+ },
+ {
+  "text": "No",
+  "start": 25.882,
+  "end": 26.042,
+  "est": false
+ },
+ {
+  "text": "app.",
+  "start": 26.222,
+  "end": 26.402,
+  "est": false
+ },
+ {
+  "text": "Then",
+  "start": 26.922,
+  "end": 27.142,
+  "est": false
+ },
+ {
+  "text": "sold",
+  "start": 27.202,
+  "end": 27.402,
+  "est": false
+ },
+ {
+  "text": "Pok\u00e9mon",
+  "start": 27.442,
+  "end": 27.862,
+  "est": false
+ },
+ {
+  "text": "GO",
+  "start": 27.882,
+  "end": 28.202,
+  "est": false
+ },
+ {
+  "text": "for",
+  "start": 28.302,
+  "end": 28.442,
+  "est": false
+ },
+ {
+  "text": "$3.85",
+  "start": 28.502,
+  "end": 29.702,
+  "est": false
+ },
+ {
+  "text": "billion.",
+  "start": 29.822,
+  "end": 30.763,
+  "est": false
+ },
+ {
+  "text": "Kept",
+  "start": 31.403,
+  "end": 31.603,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 31.643,
+  "end": 31.723,
+  "est": false
+ },
+ {
+  "text": "map.",
+  "start": 31.763,
+  "end": 32.043,
+  "est": false
+ },
+ {
+  "text": "This",
+  "start": 32.583,
+  "end": 32.743,
+  "est": false
+ },
+ {
+  "text": "February,",
+  "start": 32.783,
+  "end": 33.343,
+  "est": false
+ },
+ {
+  "text": "it",
+  "start": 33.723,
+  "end": 33.803,
+  "est": false
+ },
+ {
+  "text": "locked",
+  "start": 33.863,
+  "end": 34.143,
+  "est": false
+ },
+ {
+  "text": "8th",
+  "start": 34.163,
+  "end": 34.383,
+  "est": false
+ },
+ {
+  "text": "Wall's",
+  "start": 34.423,
+  "end": 34.683,
+  "est": false
+ },
+ {
+  "text": "logins",
+  "start": 34.723,
+  "end": 35.223,
+  "est": false
+ },
+ {
+  "text": "for",
+  "start": 35.583,
+  "end": 35.743,
+  "est": false
+ },
+ {
+  "text": "good.",
+  "start": 35.803,
+  "end": 36.123,
+  "est": false
+ },
+ {
+  "text": "Google",
+  "start": 36.643,
+  "end": 36.983,
+  "est": false
+ },
+ {
+  "text": "went",
+  "start": 37.023,
+  "end": 37.203,
+  "est": false
+ },
+ {
+  "text": "further.",
+  "start": 37.263,
+  "end": 37.663,
+  "est": false
+ },
+ {
+  "text": "Point",
+  "start": 38.203,
+  "end": 38.463,
+  "est": false
+ },
+ {
+  "text": "a",
+  "start": 38.503,
+  "end": 38.543,
+  "est": false
+ },
+ {
+  "text": "phone",
+  "start": 38.603,
+  "end": 38.923,
+  "est": false
+ },
+ {
+  "text": "at",
+  "start": 38.983,
+  "end": 39.043,
+  "est": false
+ },
+ {
+  "text": "any",
+  "start": 39.183,
+  "end": 39.343,
+  "est": false
+ },
+ {
+  "text": "street",
+  "start": 39.423,
+  "end": 39.743,
+  "est": false
+ },
+ {
+  "text": "it",
+  "start": 39.783,
+  "end": 39.823,
+  "est": false
+ },
+ {
+  "text": "has",
+  "start": 39.863,
+  "end": 39.963,
+  "est": false
+ },
+ {
+  "text": "photographed.",
+  "start": 40.003,
+  "end": 40.643,
+  "est": false
+ },
+ {
+  "text": "It",
+  "start": 41.363,
+  "end": 41.403,
+  "est": false
+ },
+ {
+  "text": "knows",
+  "start": 41.463,
+  "end": 41.723,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 41.763,
+  "end": 41.843,
+  "est": false
+ },
+ {
+  "text": "building.",
+  "start": 41.883,
+  "end": 42.344,
+  "est": false
+ },
+ {
+  "text": "And",
+  "start": 42.904,
+  "end": 43.104,
+  "est": false
+ },
+ {
+  "text": "which",
+  "start": 43.184,
+  "end": 43.364,
+  "est": false
+ },
+ {
+  "text": "way",
+  "start": 43.424,
+  "end": 43.564,
+  "est": false
+ },
+ {
+  "text": "you",
+  "start": 43.624,
+  "end": 43.724,
+  "est": false
+ },
+ {
+  "text": "are",
+  "start": 43.764,
+  "end": 43.864,
+  "est": false
+ },
+ {
+  "text": "facing.",
+  "start": 43.904,
+  "end": 44.404,
+  "est": false
+ },
+ {
+  "text": "Here's",
+  "start": 44.964,
+  "end": 45.144,
+  "est": false
+ },
+ {
+  "text": "what",
+  "start": 45.184,
+  "end": 45.324,
+  "est": false
+ },
+ {
+  "text": "both",
+  "start": 45.344,
+  "end": 45.544,
+  "est": false
+ },
+ {
+  "text": "of",
+  "start": 45.584,
+  "end": 45.644,
+  "est": false
+ },
+ {
+  "text": "them",
+  "start": 45.684,
+  "end": 45.844,
+  "est": false
+ },
+ {
+  "text": "skipped.",
+  "start": 45.904,
+  "end": 46.264,
+  "est": false
+ },
+ {
+  "text": "A",
+  "start": 46.824,
+  "end": 46.884,
+  "est": false
+ },
+ {
+  "text": "map",
+  "start": 46.944,
+  "end": 47.224,
+  "est": false
+ },
+ {
+  "text": "tells",
+  "start": 47.264,
+  "end": 47.484,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 47.544,
+  "end": 47.624,
+  "est": false
+ },
+ {
+  "text": "phone",
+  "start": 47.664,
+  "end": 48.024,
+  "est": false
+ },
+ {
+  "text": "where",
+  "start": 48.304,
+  "end": 48.524,
+  "est": false
+ },
+ {
+  "text": "it",
+  "start": 48.564,
+  "end": 48.624,
+  "est": false
+ },
+ {
+  "text": "is.",
+  "start": 48.744,
+  "end": 48.904,
+  "est": false
+ },
+ {
+  "text": "It",
+  "start": 49.584,
+  "end": 49.664,
+  "est": false
+ },
+ {
+  "text": "cannot",
+  "start": 49.704,
+  "end": 50.084,
+  "est": false
+ },
+ {
+  "text": "put",
+  "start": 50.284,
+  "end": 50.504,
+  "est": false
+ },
+ {
+  "text": "anything",
+  "start": 50.584,
+  "end": 50.984,
+  "est": false
+ },
+ {
+  "text": "there.",
+  "start": 51.024,
+  "end": 51.304,
+  "est": false
+ },
+ {
+  "text": "Shourya",
+  "start": 51.904,
+  "end": 52.264,
+  "est": false
+ },
+ {
+  "text": "spent",
+  "start": 52.284,
+  "end": 52.524,
+  "est": false
+ },
+ {
+  "text": "three",
+  "start": 52.604,
+  "end": 52.844,
+  "est": false
+ },
+ {
+  "text": "years",
+  "start": 52.884,
+  "end": 53.144,
+  "est": false
+ },
+ {
+  "text": "on",
+  "start": 53.204,
+  "end": 53.264,
+  "est": false
+ },
+ {
+  "text": "that",
+  "start": 53.304,
+  "end": 53.464,
+  "est": false
+ },
+ {
+  "text": "problem.",
+  "start": 53.504,
+  "end": 53.964,
+  "est": false
+ },
+ {
+  "text": "3D",
+  "start": 54.505,
+  "end": 54.965,
+  "est": false
+ },
+ {
+  "text": "that",
+  "start": 55.005,
+  "end": 55.125,
+  "est": false
+ },
+ {
+  "text": "opens",
+  "start": 55.225,
+  "end": 55.505,
+  "est": false
+ },
+ {
+  "text": "from",
+  "start": 55.545,
+  "end": 55.685,
+  "est": false
+ },
+ {
+  "text": "a",
+  "start": 55.725,
+  "end": 55.765,
+  "est": false
+ },
+ {
+  "text": "link.",
+  "start": 55.825,
+  "end": 56.085,
+  "est": false
+ },
+ {
+  "text": "Under",
+  "start": 56.585,
+  "end": 56.845,
+  "est": false
+ },
+ {
+  "text": "300",
+  "start": 57.125,
+  "end": 57.365,
+  "est": false
+ },
+ {
+  "text": "milliseconds.",
+  "start": 57.385,
+  "end": 58.085,
+  "est": false
+ },
+ {
+  "text": "Scan",
+  "start": 58.725,
+  "end": 58.965,
+  "est": false
+ },
+ {
+  "text": "a",
+  "start": 59.025,
+  "end": 59.045,
+  "est": false
+ },
+ {
+  "text": "code",
+  "start": 59.085,
+  "end": 59.285,
+  "est": false
+ },
+ {
+  "text": "on",
+  "start": 59.325,
+  "end": 59.385,
+  "est": false
+ },
+ {
+  "text": "a",
+  "start": 59.425,
+  "end": 59.445,
+  "est": false
+ },
+ {
+  "text": "billboard.",
+  "start": 59.485,
+  "end": 59.985,
+  "est": false
+ },
+ {
+  "text": "The",
+  "start": 60.465,
+  "end": 60.565,
+  "est": false
+ },
+ {
+  "text": "product",
+  "start": 60.605,
+  "end": 60.945,
+  "est": false
+ },
+ {
+  "text": "lands",
+  "start": 61.005,
+  "end": 61.325,
+  "est": false
+ },
+ {
+  "text": "in",
+  "start": 61.385,
+  "end": 61.465,
+  "est": false
+ },
+ {
+  "text": "front",
+  "start": 61.525,
+  "end": 61.685,
+  "est": false
+ },
+ {
+  "text": "of",
+  "start": 61.725,
+  "end": 61.785,
+  "est": false
+ },
+ {
+  "text": "you.",
+  "start": 61.825,
+  "end": 62.045,
+  "est": false
+ },
+ {
+  "text": "Flam's",
+  "start": 62.625,
+  "end": 62.965,
+  "est": false
+ },
+ {
+  "text": "campaigns",
+  "start": 63.005,
+  "end": 63.525,
+  "est": false
+ },
+ {
+  "text": "have",
+  "start": 63.545,
+  "end": 63.685,
+  "est": false
+ },
+ {
+  "text": "reached",
+  "start": 63.745,
+  "end": 64.025,
+  "est": false
+ },
+ {
+  "text": "three",
+  "start": 64.145,
+  "end": 64.385,
+  "est": false
+ },
+ {
+  "text": "hundred",
+  "start": 64.465,
+  "end": 64.785,
+  "est": false
+ },
+ {
+  "text": "eighty",
+  "start": 64.925,
+  "end": 65.205,
+  "est": false
+ },
+ {
+  "text": "million",
+  "start": 65.445,
+  "end": 65.945,
+  "est": false
+ },
+ {
+  "text": "people.",
+  "start": 66.025,
+  "end": 66.425,
+  "est": false
+ },
+ {
+  "text": "Officially,",
+  "start": 67.006,
+  "end": 67.586,
+  "est": false
+ },
+ {
+  "text": "Flam",
+  "start": 67.906,
+  "end": 68.186,
+  "est": false
+ },
+ {
+  "text": "was",
+  "start": 68.206,
+  "end": 68.326,
+  "est": false
+ },
+ {
+  "text": "still",
+  "start": 68.346,
+  "end": 68.546,
+  "est": false
+ },
+ {
+  "text": "in",
+  "start": 68.586,
+  "end": 68.666,
+  "est": false
+ },
+ {
+  "text": "stealth.",
+  "start": 68.726,
+  "end": 69.126,
+  "est": false
+ },
+ {
+  "text": "One",
+  "start": 69.746,
+  "end": 69.826,
+  "est": false
+ },
+ {
+  "text": "of",
+  "start": 69.866,
+  "end": 69.906,
+  "est": false
+ },
+ {
+  "text": "its",
+  "start": 69.966,
+  "end": 70.086,
+  "est": false
+ },
+ {
+  "text": "customers",
+  "start": 70.126,
+  "end": 70.706,
+  "est": false
+ },
+ {
+  "text": "was",
+  "start": 70.926,
+  "end": 71.066,
+  "est": false
+ },
+ {
+  "text": "Google.",
+  "start": 71.146,
+  "end": 71.546,
+  "est": false
+ },
+ {
+  "text": "This",
+  "start": 72.086,
+  "end": 72.226,
+  "est": false
+ },
+ {
+  "text": "September,",
+  "start": 72.266,
+  "end": 72.826,
+  "est": false
+ },
+ {
+  "text": "$40",
+  "start": 72.846,
+  "end": 73.766,
+  "est": false
+ },
+ {
+  "text": "million.",
+  "start": 73.926,
+  "end": 74.886,
+  "est": false
+ },
+ {
+  "text": "Shah",
+  "start": 75.566,
+  "end": 75.766,
+  "est": false
+ },
+ {
+  "text": "Rukh",
+  "start": 75.786,
+  "end": 75.946,
+  "est": false
+ },
+ {
+  "text": "Khan's",
+  "start": 75.986,
+  "end": 76.366,
+  "est": false
+ },
+ {
+  "text": "family",
+  "start": 76.406,
+  "end": 76.746,
+  "est": false
+ },
+ {
+  "text": "office",
+  "start": 76.806,
+  "end": 77.146,
+  "est": false
+ },
+ {
+  "text": "came",
+  "start": 77.186,
+  "end": 77.366,
+  "est": false
+ },
+ {
+  "text": "in.",
+  "start": 77.446,
+  "end": 77.586,
+  "est": false
+ },
+ {
+  "text": "Everyone",
+  "start": 78.206,
+  "end": 78.566,
+  "est": false
+ },
+ {
+  "text": "is",
+  "start": 78.627,
+  "end": 78.707,
+  "est": false
+ },
+ {
+  "text": "racing",
+  "start": 78.787,
+  "end": 79.227,
+  "est": false
+ },
+ {
+  "text": "to",
+  "start": 79.287,
+  "end": 79.387,
+  "est": false
+ },
+ {
+  "text": "own",
+  "start": 79.527,
+  "end": 79.707,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 79.747,
+  "end": 79.847,
+  "est": false
+ },
+ {
+  "text": "map.",
+  "start": 79.887,
+  "end": 80.207,
+  "est": false
+ },
+ {
+  "text": "Shourya",
+  "start": 80.887,
+  "end": 81.347,
+  "est": false
+ },
+ {
+  "text": "is",
+  "start": 81.427,
+  "end": 81.487,
+  "est": false
+ },
+ {
+  "text": "selling",
+  "start": 81.527,
+  "end": 81.887,
+  "est": false
+ },
+ {
+  "text": "what",
+  "start": 81.987,
+  "end": 82.147,
+  "est": false
+ },
+ {
+  "text": "stands",
+  "start": 82.207,
+  "end": 82.567,
+  "est": false
+ },
+ {
+  "text": "on",
+  "start": 82.667,
+  "end": 82.747,
+  "est": false
+ },
+ {
+  "text": "it.",
+  "start": 82.827,
+  "end": 82.927,
+  "est": false
+ }
+]

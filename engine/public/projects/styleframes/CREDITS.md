@@ -1,0 +1,4 @@
+- nasdaq_tower: "Nasdaq Tower May 2026.jpg" by Nielsoncaetanosalmeron — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Nasdaq_Tower_May_2026.jpg [1920x2880]
+- nasdaq_site: "NASDAQ Market Site 201506.jpg" by Luca Marfè at Italia all'ONU — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:NASDAQ_Market_Site_201506.jpg [1920x1280]
+- wallst_sign_2022: "Wall Street Sign April 2022.jpg" by Kidfly182 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Wall_Street_Sign_April_2022.jpg [1920x1440]
+- wallst_sign_cc: "Wall-Street-Sign-New-York.jpg" by Acediscovery — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Wall-Street-Sign-New-York.jpg [1920x1344]

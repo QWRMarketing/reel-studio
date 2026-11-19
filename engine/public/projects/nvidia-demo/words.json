@@ -1,0 +1,687 @@
+[
+ {
+  "text": "The",
+  "start": 0,
+  "end": 0.207
+ },
+ {
+  "text": "most",
+  "start": 0.231,
+  "end": 0.484
+ },
+ {
+  "text": "valuable",
+  "start": 0.512,
+  "end": 0.95
+ },
+ {
+  "text": "company",
+  "start": 0.999,
+  "end": 1.391
+ },
+ {
+  "text": "on",
+  "start": 1.434,
+  "end": 1.596
+ },
+ {
+  "text": "Earth",
+  "start": 1.614,
+  "end": 1.913
+ },
+ {
+  "text": "started",
+  "start": 1.947,
+  "end": 2.339
+ },
+ {
+  "text": "in",
+  "start": 2.382,
+  "end": 2.544
+ },
+ {
+  "text": "a",
+  "start": 2.561,
+  "end": 2.677
+ },
+ {
+  "text": "Denny's.",
+  "start": 2.69,
+  "end": 3.081
+ },
+ {
+  "text": "His",
+  "start": 3.245,
+  "end": 3.467
+ },
+ {
+  "text": "name",
+  "start": 3.492,
+  "end": 3.763
+ },
+ {
+  "text": "is",
+  "start": 3.793,
+  "end": 3.966
+ },
+ {
+  "text": "Jensen",
+  "start": 3.985,
+  "end": 4.355
+ },
+ {
+  "text": "Huang.",
+  "start": 4.396,
+  "end": 4.766
+ },
+ {
+  "text": "In",
+  "start": 4.928,
+  "end": 5.113
+ },
+ {
+  "text": "1993,",
+  "start": 5.133,
+  "end": 5.425
+ },
+ {
+  "text": "he",
+  "start": 5.457,
+  "end": 5.642
+ },
+ {
+  "text": "and",
+  "start": 5.663,
+  "end": 5.901
+ },
+ {
+  "text": "two",
+  "start": 5.928,
+  "end": 6.166
+ },
+ {
+  "text": "friends",
+  "start": 6.192,
+  "end": 6.642
+ },
+ {
+  "text": "sketched",
+  "start": 6.692,
+  "end": 7.195
+ },
+ {
+  "text": "a",
+  "start": 7.251,
+  "end": 7.383
+ },
+ {
+  "text": "chip",
+  "start": 7.398,
+  "end": 7.689
+ },
+ {
+  "text": "company",
+  "start": 7.722,
+  "end": 8.172
+ },
+ {
+  "text": "in",
+  "start": 8.222,
+  "end": 8.407
+ },
+ {
+  "text": "a",
+  "start": 8.428,
+  "end": 8.56
+ },
+ {
+  "text": "booth",
+  "start": 8.575,
+  "end": 8.919
+ },
+ {
+  "text": "by",
+  "start": 8.957,
+  "end": 9.142
+ },
+ {
+  "text": "the",
+  "start": 9.163,
+  "end": 9.401
+ },
+ {
+  "text": "coffee.",
+  "start": 9.428,
+  "end": 9.877
+ },
+ {
+  "text": "Their",
+  "start": 10.047,
+  "end": 10.401
+ },
+ {
+  "text": "bet",
+  "start": 10.441,
+  "end": 10.686
+ },
+ {
+  "text": "was",
+  "start": 10.713,
+  "end": 10.958
+ },
+ {
+  "text": "simple.",
+  "start": 10.985,
+  "end": 11.448
+ },
+ {
+  "text": "A",
+  "start": 11.499,
+  "end": 11.635
+ },
+ {
+  "text": "CPU",
+  "start": 11.65,
+  "end": 11.895
+ },
+ {
+  "text": "does",
+  "start": 11.922,
+  "end": 12.222
+ },
+ {
+  "text": "one",
+  "start": 12.255,
+  "end": 12.5
+ },
+ {
+  "text": "thing",
+  "start": 12.527,
+  "end": 12.881
+ },
+ {
+  "text": "at",
+  "start": 12.92,
+  "end": 13.111
+ },
+ {
+  "text": "a",
+  "start": 13.132,
+  "end": 13.268
+ },
+ {
+  "text": "time.",
+  "start": 13.283,
+  "end": 13.637
+ },
+ {
+  "text": "A",
+  "start": 13.677,
+  "end": 13.813
+ },
+ {
+  "text": "GPU",
+  "start": 13.828,
+  "end": 14.073
+ },
+ {
+  "text": "does",
+  "start": 14.1,
+  "end": 14.399
+ },
+ {
+  "text": "thousands",
+  "start": 14.433,
+  "end": 15.004
+ },
+ {
+  "text": "at",
+  "start": 15.068,
+  "end": 15.258
+ },
+ {
+  "text": "once.",
+  "start": 15.279,
+  "end": 15.633
+ },
+ {
+  "text": "For",
+  "start": 15.792,
+  "end": 15.995
+ },
+ {
+  "text": "years,",
+  "start": 16.017,
+  "end": 16.31
+ },
+ {
+  "text": "that",
+  "start": 16.342,
+  "end": 16.59
+ },
+ {
+  "text": "only",
+  "start": 16.617,
+  "end": 16.865
+ },
+ {
+  "text": "mattered",
+  "start": 16.892,
+  "end": 17.32
+ },
+ {
+  "text": "for",
+  "start": 17.367,
+  "end": 17.57
+ },
+ {
+  "text": "video",
+  "start": 17.592,
+  "end": 17.885
+ },
+ {
+  "text": "games.",
+  "start": 17.917,
+  "end": 18.255
+ },
+ {
+  "text": "But",
+  "start": 18.412,
+  "end": 18.623
+ },
+ {
+  "text": "in",
+  "start": 18.647,
+  "end": 18.811
+ },
+ {
+  "text": "2012,",
+  "start": 18.829,
+  "end": 19.087
+ },
+ {
+  "text": "three",
+  "start": 19.116,
+  "end": 19.42
+ },
+ {
+  "text": "researchers",
+  "start": 19.454,
+  "end": 20.04
+ },
+ {
+  "text": "trained",
+  "start": 20.105,
+  "end": 20.504
+ },
+ {
+  "text": "an",
+  "start": 20.548,
+  "end": 20.712
+ },
+ {
+  "text": "AI",
+  "start": 20.73,
+  "end": 20.894
+ },
+ {
+  "text": "on",
+  "start": 20.912,
+  "end": 21.077
+ },
+ {
+  "text": "two",
+  "start": 21.095,
+  "end": 21.306
+ },
+ {
+  "text": "Nvidia",
+  "start": 21.329,
+  "end": 21.681
+ },
+ {
+  "text": "gaming",
+  "start": 21.72,
+  "end": 22.071
+ },
+ {
+  "text": "cards,",
+  "start": 22.11,
+  "end": 22.415
+ },
+ {
+  "text": "and",
+  "start": 22.449,
+  "end": 22.66
+ },
+ {
+  "text": "it",
+  "start": 22.683,
+  "end": 22.847
+ },
+ {
+  "text": "crushed",
+  "start": 22.866,
+  "end": 23.264
+ },
+ {
+  "text": "every",
+  "start": 23.308,
+  "end": 23.613
+ },
+ {
+  "text": "rival.",
+  "start": 23.647,
+  "end": 23.998
+ },
+ {
+  "text": "Suddenly",
+  "start": 24.157,
+  "end": 24.603
+ },
+ {
+  "text": "every",
+  "start": 24.652,
+  "end": 24.957
+ },
+ {
+  "text": "lab",
+  "start": 24.991,
+  "end": 25.202
+ },
+ {
+  "text": "on",
+  "start": 25.225,
+  "end": 25.389
+ },
+ {
+  "text": "the",
+  "start": 25.407,
+  "end": 25.618
+ },
+ {
+  "text": "planet",
+  "start": 25.642,
+  "end": 25.993
+ },
+ {
+  "text": "needed",
+  "start": 26.032,
+  "end": 26.384
+ },
+ {
+  "text": "the",
+  "start": 26.423,
+  "end": 26.634
+ },
+ {
+  "text": "same",
+  "start": 26.657,
+  "end": 26.915
+ },
+ {
+  "text": "chip.",
+  "start": 26.944,
+  "end": 27.249
+ },
+ {
+  "text": "Intel",
+  "start": 27.402,
+  "end": 27.699
+ },
+ {
+  "text": "had",
+  "start": 27.732,
+  "end": 27.937
+ },
+ {
+  "text": "the",
+  "start": 27.96,
+  "end": 28.165
+ },
+ {
+  "text": "money.",
+  "start": 28.188,
+  "end": 28.53
+ },
+ {
+  "text": "Nvidia",
+  "start": 28.568,
+  "end": 28.91
+ },
+ {
+  "text": "had",
+  "start": 28.948,
+  "end": 29.153
+ },
+ {
+  "text": "the",
+  "start": 29.176,
+  "end": 29.381
+ },
+ {
+  "text": "software,",
+  "start": 29.404,
+  "end": 29.837
+ },
+ {
+  "text": "CUDA,",
+  "start": 29.886,
+  "end": 30.136
+ },
+ {
+  "text": "built",
+  "start": 30.164,
+  "end": 30.461
+ },
+ {
+  "text": "since",
+  "start": 30.494,
+  "end": 30.79
+ },
+ {
+  "text": "2006.",
+  "start": 30.823,
+  "end": 31.12
+ },
+ {
+  "text": "And",
+  "start": 31.273,
+  "end": 31.506
+ },
+ {
+  "text": "the",
+  "start": 31.532,
+  "end": 31.765
+ },
+ {
+  "text": "chips?",
+  "start": 31.791,
+  "end": 32.128
+ },
+ {
+  "text": "Almost",
+  "start": 32.166,
+  "end": 32.555
+ },
+ {
+  "text": "all",
+  "start": 32.598,
+  "end": 32.831
+ },
+ {
+  "text": "of",
+  "start": 32.857,
+  "end": 33.039
+ },
+ {
+  "text": "them",
+  "start": 33.059,
+  "end": 33.344
+ },
+ {
+  "text": "are",
+  "start": 33.376,
+  "end": 33.609
+ },
+ {
+  "text": "made",
+  "start": 33.635,
+  "end": 33.92
+ },
+ {
+  "text": "in",
+  "start": 33.952,
+  "end": 34.134
+ },
+ {
+  "text": "one",
+  "start": 34.154,
+  "end": 34.387
+ },
+ {
+  "text": "place.",
+  "start": 34.413,
+  "end": 34.802
+ },
+ {
+  "text": "Taiwan.",
+  "start": 34.845,
+  "end": 35.286
+ },
+ {
+  "text": "In",
+  "start": 35.455,
+  "end": 35.6
+ },
+ {
+  "text": "2025,",
+  "start": 35.616,
+  "end": 35.845
+ },
+ {
+  "text": "Nvidia",
+  "start": 35.87,
+  "end": 36.182
+ },
+ {
+  "text": "became",
+  "start": 36.216,
+  "end": 36.528
+ },
+ {
+  "text": "the",
+  "start": 36.562,
+  "end": 36.749
+ },
+ {
+  "text": "first",
+  "start": 36.77,
+  "end": 37.04
+ },
+ {
+  "text": "company",
+  "start": 37.07,
+  "end": 37.423
+ },
+ {
+  "text": "worth",
+  "start": 37.462,
+  "end": 37.732
+ },
+ {
+  "text": "five",
+  "start": 37.762,
+  "end": 37.99
+ },
+ {
+  "text": "trillion",
+  "start": 38.016,
+  "end": 38.41
+ },
+ {
+  "text": "dollars.",
+  "start": 38.454,
+  "end": 38.849
+ },
+ {
+  "text": "The",
+  "start": 39.012,
+  "end": 39.235
+ },
+ {
+  "text": "Denny's",
+  "start": 39.259,
+  "end": 39.629
+ },
+ {
+  "text": "is",
+  "start": 39.67,
+  "end": 39.843
+ },
+ {
+  "text": "still",
+  "start": 39.862,
+  "end": 40.183
+ },
+ {
+  "text": "open.",
+  "start": 40.219,
+  "end": 40.539
+ },
+ {
+  "text": "The",
+  "start": 40.695,
+  "end": 40.94
+ },
+ {
+  "text": "booth",
+  "start": 40.967,
+  "end": 41.321
+ },
+ {
+  "text": "now",
+  "start": 41.36,
+  "end": 41.605
+ },
+ {
+  "text": "has",
+  "start": 41.632,
+  "end": 41.877
+ },
+ {
+  "text": "a",
+  "start": 41.905,
+  "end": 42.041
+ },
+ {
+  "text": "plaque.",
+  "start": 42.056,
+  "end": 42.519
+ },
+ {
+  "text": "Comment",
+  "start": 42.69,
+  "end": 43.095
+ },
+ {
+  "text": "CHIP",
+  "start": 43.14,
+  "end": 43.402
+ },
+ {
+  "text": "for",
+  "start": 43.432,
+  "end": 43.646
+ },
+ {
+  "text": "part",
+  "start": 43.67,
+  "end": 43.932
+ },
+ {
+  "text": "two.",
+  "start": 43.961,
+  "end": 44.223
+ }
+]

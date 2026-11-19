@@ -1,0 +1,1071 @@
+{
+ "title": "The One Thing AI Can’t Vibe-Code — 01 hook",
+ "fps": 25,
+ "width": 1920,
+ "height": 1080,
+ "duration": 8.8,
+ "voice": "projects/vibe-01/voice.mp3",
+ "words": [
+  {
+   "text": "India's",
+   "start": 0.031,
+   "end": 0.362
+  },
+  {
+   "text": "biggest",
+   "start": 0.425,
+   "end": 0.66
+  },
+  {
+   "text": "tech",
+   "start": 0.707,
+   "end": 0.88
+  },
+  {
+   "text": "export",
+   "start": 0.943,
+   "end": 1.32
+  },
+  {
+   "text": "is",
+   "start": 1.395,
+   "end": 1.458
+  },
+  {
+   "text": "writing",
+   "start": 1.521,
+   "end": 1.788
+  },
+  {
+   "text": "code.",
+   "start": 1.835,
+   "end": 2.134
+  },
+  {
+   "text": "And",
+   "start": 2.209,
+   "end": 2.287
+  },
+  {
+   "text": "AI",
+   "start": 2.398,
+   "end": 2.681
+  },
+  {
+   "text": "just",
+   "start": 2.743,
+   "end": 2.869
+  },
+  {
+   "text": "learned",
+   "start": 2.9,
+   "end": 3.074
+  },
+  {
+   "text": "to",
+   "start": 3.09,
+   "end": 3.121
+  },
+  {
+   "text": "write",
+   "start": 3.168,
+   "end": 3.325
+  },
+  {
+   "text": "code.",
+   "start": 3.372,
+   "end": 3.655
+  },
+  {
+   "text": "So",
+   "start": 3.729,
+   "end": 3.839
+  },
+  {
+   "text": "what",
+   "start": 3.855,
+   "end": 3.949
+  },
+  {
+   "text": "does",
+   "start": 3.965,
+   "end": 4.091
+  },
+  {
+   "text": "India",
+   "start": 4.154,
+   "end": 4.374
+  },
+  {
+   "text": "sell",
+   "start": 4.421,
+   "end": 4.594
+  },
+  {
+   "text": "next?",
+   "start": 4.641,
+   "end": 4.94
+  },
+  {
+   "text": "There's",
+   "start": 5.364,
+   "end": 5.537
+  },
+  {
+   "text": "one",
+   "start": 5.6,
+   "end": 5.678
+  },
+  {
+   "text": "thing",
+   "start": 5.71,
+   "end": 5.851
+  },
+  {
+   "text": "AI",
+   "start": 5.945,
+   "end": 6.166
+  },
+  {
+   "text": "can't",
+   "start": 6.228,
+   "end": 6.433
+  },
+  {
+   "text": "vibe-code.",
+   "start": 6.464,
+   "end": 6.983
+  },
+  {
+   "text": "And",
+   "start": 7.057,
+   "end": 7.12
+  },
+  {
+   "text": "India",
+   "start": 7.199,
+   "end": 7.544
+  },
+  {
+   "text": "could",
+   "start": 7.67,
+   "end": 7.796
+  },
+  {
+   "text": "own",
+   "start": 7.906,
+   "end": 8.031
+  },
+  {
+   "text": "it.",
+   "start": 8.094,
+   "end": 8.141
+  }
+ ],
+ "phrases": [
+  {
+   "from": 0,
+   "to": 0,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {},
+   "scrim": 0.3
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "layout": {
+    "mode": "center",
+    "y": 0.86
+   },
+   "style": {},
+   "scrim": 0.45
+  },
+  {
+   "from": 3,
+   "to": 3,
+   "layout": {
+    "mode": "center",
+    "y": 0.86
+   },
+   "style": {
+    "3": {
+     "size": "L"
+    }
+   },
+   "scrim": 0.45
+  },
+  {
+   "from": 4,
+   "to": 6,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "6": {
+     "size": "L"
+    }
+   },
+   "scrim": 0.45
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "layout": {
+    "mode": "center",
+    "y": 0.86
+   },
+   "style": {
+    "8": {
+     "size": "L"
+    }
+   },
+   "scrim": 0.4
+  },
+  {
+   "from": 9,
+   "to": 11,
+   "layout": {
+    "mode": "center",
+    "y": 0.86
+   },
+   "style": {},
+   "scrim": 0.4
+  },
+  {
+   "from": 12,
+   "to": 13,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "13": {
+     "size": "L"
+    }
+   },
+   "scrim": 0.45
+  },
+  {
+   "from": 14,
+   "to": 16,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {},
+   "scrim": 0.45
+  },
+  {
+   "from": 17,
+   "to": 17,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "17": {
+     "size": "M"
+    }
+   },
+   "scrim": 0.35
+  },
+  {
+   "from": 18,
+   "to": 19,
+   "layout": {
+    "mode": "center",
+    "y": 0.8
+   },
+   "style": {
+    "19": {
+     "size": "L",
+     "font": "serif"
+    }
+   },
+   "scrim": 0.35
+  },
+  {
+   "from": 20,
+   "to": 22,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "21": {
+     "size": "XL",
+     "font": "serif"
+    },
+    "22": {
+     "size": "XL",
+     "font": "serif"
+    }
+   },
+   "scrim": 0.25
+  },
+  {
+   "from": 23,
+   "to": 24,
+   "layout": {
+    "mode": "center",
+    "y": 0.86
+   },
+   "style": {},
+   "scrim": 0.35
+  },
+  {
+   "from": 25,
+   "to": 25,
+   "layout": {
+    "mode": "free",
+    "x": 0.4,
+    "y": 0.45,
+    "align": "center"
+   },
+   "style": {
+    "25": {
+     "size": "XL",
+     "fill": "rgb-split"
+    }
+   },
+   "behind": true,
+   "until": 6.977
+  },
+  {
+   "from": 26,
+   "to": 27,
+   "layout": {
+    "mode": "center",
+    "y": 0.86
+   },
+   "style": {
+    "27": {
+     "size": "M"
+    }
+   },
+   "scrim": 0.35
+  },
+  {
+   "from": 28,
+   "to": 30,
+   "layout": {
+    "mode": "center",
+    "y": 0.86
+   },
+   "style": {
+    "29": {
+     "size": "L",
+     "color": "yellow"
+    }
+   },
+   "scrim": 0.6
+  }
+ ],
+ "shots": [
+  {
+   "start": 0,
+   "kind": "footage",
+   "media": {
+    "src": "projects/vibe-01/receipts/R8_ft_blr.mp4",
+    "trim": 23
+   },
+   "transition": "zoom-blur",
+   "camera": {
+    "scale": [
+     1.12,
+     1
+    ],
+    "ease": "snap",
+    "over": 0.2
+   },
+   "tags": [
+    {
+     "style": "pin",
+     "text": "Bengaluru",
+     "x": 0.6,
+     "y": 0.2,
+     "at": 0.06,
+     "size": 34
+    }
+   ],
+   "logic": "RECEIPT: Bengaluru street (FT Film)",
+   "template": "ironyOpen",
+   "end": 0.385
+  },
+  {
+   "start": 0.385,
+   "kind": "footage",
+   "media": {
+    "src": "projects/vibe-01/receipts/R8_ft_blr.mp4",
+    "trim": 38.6
+   },
+   "camera": {
+    "steps": [
+     {
+      "at": 0,
+      "scale": 1
+     },
+     {
+      "at": 0.242,
+      "scale": 1.25,
+      "x": -10,
+      "y": -8
+     },
+     {
+      "at": 0.478,
+      "scale": 1.6,
+      "x": -17,
+      "y": -8
+     }
+    ],
+    "shake": [
+     {
+      "at": 0.478,
+      "amp": 14
+     }
+    ]
+   },
+   "annotations": [
+    {
+     "type": "ellipse",
+     "rect": [
+      0.33,
+      0.3,
+      0.34,
+      0.42
+     ],
+     "at": 0.518
+    }
+   ],
+   "logic": "RECEIPT: FT's own exports chart, two step-ins onto Software (IT) services",
+   "template": "number",
+   "end": 1.275
+  },
+  {
+   "start": 1.275,
+   "kind": "footage",
+   "media": {
+    "src": "projects/vibe-01/receipts/R8_ft_blr.mp4",
+    "trim": 46.6
+   },
+   "transition": "whip",
+   "camera": {
+    "scale": [
+     1,
+     1.14
+    ],
+    "ease": "out"
+   },
+   "logic": "RECEIPT: India's IT floor (FT Film)",
+   "template": "literal",
+   "end": 1.795
+  },
+  {
+   "start": 1.795,
+   "kind": "footage",
+   "media": {
+    "src": "projects/vibe-01/receipts/R8_ft_blr.mp4",
+    "trim": 84,
+    "rate": 2
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.3
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "snap",
+    "over": 0.12
+   },
+   "overlays": [
+    {
+     "media": {
+      "src": "projects/vibe-01/img/code_wall.mp4"
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1,
+     "blend": "screen",
+     "anim": "none"
+    }
+   ],
+   "logic": "LITERAL: hands writing code, code glowing over them",
+   "template": "literal",
+   "end": 2.089
+  },
+  {
+   "start": 2.089,
+   "kind": "footage",
+   "media": {
+    "src": "projects/vibe-01/receipts/R6_jensen.mp4",
+    "trim": 1.2
+   },
+   "transition": "zoom-blur",
+   "camera": {
+    "scale": [
+     1,
+     1.35
+    ],
+    "x": [
+     0,
+     1
+    ],
+    "y": [
+     0,
+     12
+    ],
+    "ease": "snap",
+    "over": 0.16,
+    "shake": [
+     {
+      "at": 0.12,
+      "amp": 12
+     }
+    ]
+   },
+   "annotations": [
+    {
+     "type": "ellipse",
+     "rect": [
+      0.34,
+      0.14,
+      0.32,
+      0.62
+     ],
+     "at": 0.14
+    }
+   ],
+   "tags": [
+    {
+     "style": "name",
+     "text": "Jensen Huang · Nvidia",
+     "x": 0.05,
+     "y": 0.1,
+     "at": 0.1,
+     "align": "left",
+     "size": 38
+    }
+   ],
+   "logic": "RECEIPT: Jensen at WGS 2024 (\"nobody has to program\")",
+   "template": "receipt",
+   "end": 2.663
+  },
+  {
+   "start": 2.663,
+   "kind": "footage",
+   "media": {
+    "src": "projects/vibe-01/receipts/R7_dario.mp4",
+    "trim": 6
+   },
+   "transition": "whip",
+   "camera": {
+    "scale": [
+     1.25,
+     1.05
+    ],
+    "ease": "snap",
+    "over": 0.2
+   },
+   "tags": [
+    {
+     "style": "name",
+     "text": "Dario Amodei · Anthropic",
+     "x": 0.05,
+     "y": 0.1,
+     "at": 0.06,
+     "align": "left",
+     "size": 38
+    },
+    {
+     "style": "quote",
+     "text": "“AI is writing 90% of the code”",
+     "x": 0.72,
+     "y": 0.6,
+     "at": 0.14,
+     "size": 44
+    }
+   ],
+   "logic": "RECEIPT: Dario at CFR, his own words",
+   "template": "receipt",
+   "end": 3.332
+  },
+  {
+   "start": 3.332,
+   "kind": "footage",
+   "media": {
+    "src": "projects/vibe-01/img/robo_ramp.mp4",
+    "trim": 0.4
+   },
+   "look": {
+    "bw": true,
+    "grain": 0.25
+   },
+   "camera": {
+    "scale": [
+     1.15,
+     1.3
+    ],
+    "ease": "out"
+   },
+   "logic": "METAPHOR: the typewriter ramps into slow-mo on \"code.\"",
+   "template": "metaphor",
+   "end": 3.689
+  },
+  {
+   "start": 3.689,
+   "kind": "footage",
+   "media": {
+    "src": "projects/vibe-01/receipts/R10_tcs.mp4",
+    "trim": 23.4
+   },
+   "transition": "glitch",
+   "camera": {
+    "scale": [
+     1,
+     1.4
+    ],
+    "x": [
+     0,
+     1
+    ],
+    "y": [
+     0,
+     14.3
+    ],
+    "ease": "snap",
+    "over": 0.12,
+    "shake": [
+     {
+      "at": 0.12,
+      "amp": 16
+     }
+    ]
+   },
+   "annotations": [
+    {
+     "type": "box",
+     "rect": [
+      0.38,
+      0.03,
+      0.2,
+      0.15
+     ],
+     "at": 0.14
+    }
+   ],
+   "logic": "RECEIPT: ET Now — TCS to lay off 12,000",
+   "template": "receipt",
+   "end": 4.034
+  },
+  {
+   "start": 4.034,
+   "kind": "still",
+   "media": {
+    "src": "projects/vibe-01/img/ft_street_still.png"
+   },
+   "transition": "glitch",
+   "look": {
+    "bw": true,
+    "grain": 0.3
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.25
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "snap",
+    "over": 0.1
+   },
+   "logic": "CALLBACK: the opening street, frozen to B&W",
+   "template": "question",
+   "end": 4.301
+  },
+  {
+   "start": 4.301,
+   "kind": "footage",
+   "media": {
+    "src": "projects/vibe-01/receipts/R9_ft_karur.mp4",
+    "trim": 20.4
+   },
+   "look": {
+    "bw": true,
+    "grain": 0.25
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.25
+    ],
+    "x": [
+     0,
+     -6
+    ],
+    "y": [
+     0,
+     6
+    ],
+    "ease": "inOut"
+   },
+   "annotations": [
+    {
+     "type": "ellipse",
+     "rect": [
+      0.44,
+      0.1,
+      0.36,
+      0.42
+     ],
+     "at": 0.35,
+     "color": "#f4f3ef"
+    }
+   ],
+   "logic": "WORLD + RECEIPT: a worker wearing a camera to train robots (the slow dolly)",
+   "template": "question",
+   "end": 5.284
+  },
+  {
+   "start": 5.284,
+   "kind": "footage",
+   "media": {
+    "src": "projects/vibe-01/artlist/V7.c.mp4",
+    "trim": 8
+   },
+   "transition": "flash",
+   "look": {
+    "blur": [
+     16,
+     0
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.08
+    ],
+    "shake": [
+     {
+      "at": 0,
+      "amp": 20
+     }
+    ]
+   },
+   "logic": "WORLD: chapter title on the lens, rack focus on the slam",
+   "template": "chapterTitle",
+   "end": 5.865
+  },
+  {
+   "start": 5.865,
+   "kind": "footage",
+   "media": {
+    "src": "projects/vibe-01/receipts/R13_karpathy.mp4",
+    "trim": 3.4
+   },
+   "transition": "zoom-blur",
+   "camera": {
+    "scale": [
+     1,
+     1.4
+    ],
+    "x": [
+     0,
+     7.7
+    ],
+    "y": [
+     0,
+     14.3
+    ],
+    "ease": "snap",
+    "over": 0.14
+   },
+   "tags": [
+    {
+     "style": "name",
+     "text": "Andrej Karpathy · coined “vibe coding”",
+     "x": 0.05,
+     "y": 0.1,
+     "at": 0.08,
+     "align": "left",
+     "size": 36
+    }
+   ],
+   "logic": "RECEIPT: the man who coined \"vibe coding\"",
+   "template": "receipt",
+   "end": 6.344
+  },
+  {
+   "start": 6.344,
+   "kind": "still",
+   "media": {
+    "src": "projects/vibe-01/img/karpathy_freeze.png",
+    "matte": "projects/vibe-01/img/karpathy_matte.png"
+   },
+   "look": {
+    "grain": 0.3
+   },
+   "camera": {
+    "scale": [
+     1.4,
+     1.46
+    ],
+    "x": [
+     7.7,
+     7.7
+    ],
+    "y": [
+     14.3,
+     14.3
+    ],
+    "shake": [
+     {
+      "at": 0,
+      "amp": 18
+     }
+    ]
+   },
+   "logic": "FREEZE: \"vibe-code.\" behind him",
+   "template": "metaphor",
+   "end": 6.977
+  },
+  {
+   "start": 6.977,
+   "kind": "footage",
+   "media": {
+    "src": "projects/vibe-01/receipts/R11_modi_chip.mp4",
+    "trim": 1.4
+   },
+   "transition": "glitch",
+   "annotations": [
+    {
+     "type": "ellipse",
+     "rect": [
+      0.42,
+      0.33,
+      0.3,
+      0.56
+     ],
+     "at": 0.16
+    }
+   ],
+   "tags": [
+    {
+     "style": "name",
+     "text": "Vikram 3201 · ISRO",
+     "x": 0.05,
+     "y": 0.1,
+     "at": 0.1,
+     "align": "left",
+     "size": 38
+    },
+    {
+     "style": "stamp",
+     "text": "Made in India",
+     "x": 0.34,
+     "y": 0.62,
+     "at": 0.182,
+     "size": 66,
+     "rot": -9
+    }
+   ],
+   "logic": "RECEIPT: Modi receives the Vikram 3201; the stamp slams on \"India\"",
+   "template": "payoff",
+   "end": 7.59
+  },
+  {
+   "start": 7.59,
+   "kind": "footage",
+   "media": {
+    "src": "projects/vibe-01/receipts/R12_tata_fab.mp4",
+    "trim": 72
+   },
+   "transition": "whip",
+   "camera": {
+    "scale": [
+     1.3,
+     1.5
+    ],
+    "ease": "out",
+    "shake": [
+     {
+      "at": 0.236,
+      "amp": 12
+     }
+    ]
+   },
+   "logic": "RECEIPT: Tata Electronics' cleanroom, pushing in (burned-in subtitles cropped)",
+   "template": "payoff",
+   "end": 8.8
+  }
+ ],
+ "music": {
+  "src": "projects/vibe-code/music/signal_to_noise.wav",
+  "db": -14.5,
+  "trim": 36.486,
+  "voiceDuck": {
+   "db": -5,
+   "attack": 0.04,
+   "release": 0.35
+  },
+  "ducks": [
+   {
+    "from": 5.284,
+    "to": 8.8,
+    "db": -10.1
+   }
+  ],
+  "fadeOut": {
+   "from": 8.5,
+   "to": 8.8
+  }
+ },
+ "sfx": [
+  {
+   "src": "projects/vibe-code/sfx/AL_metalhit.wav",
+   "at": 0.764,
+   "db": -15
+  },
+  {
+   "src": "projects/vibe-code/sfx/AL_zip.wav",
+   "at": 0.567,
+   "db": -18
+  },
+  {
+   "src": "projects/vibe-code/sfx/AS_typing.wav",
+   "at": 1.275,
+   "dur": 0.814,
+   "db": -19
+  },
+  {
+   "src": "projects/vibe-code/sfx/AL_zoomwhoosh.wav",
+   "at": 1.765,
+   "db": -14
+  },
+  {
+   "src": "projects/vibe-code/sfx/AL_metalhit.wav",
+   "at": 2.11,
+   "db": -16
+  },
+  {
+   "src": "projects/vibe-code/sfx/AL_zip.wav",
+   "at": 1.955,
+   "db": -19
+  },
+  {
+   "src": "projects/vibe-code/sfx/AS_shutter.wav",
+   "at": 2.733,
+   "db": -17
+  },
+  {
+   "src": "projects/vibe-code/sfx/AS_typewriter.wav",
+   "at": 3.332,
+   "trim": 3,
+   "dur": 0.307,
+   "db": -17
+  },
+  {
+   "src": "projects/vibe-code/sfx/AS_bell.wav",
+   "at": 3.009,
+   "db": -19
+  },
+  {
+   "src": "projects/vibe-code/sfx/AL_glitchboom.wav",
+   "at": 3.541,
+   "dur": 0.9,
+   "db": -15
+  },
+  {
+   "src": "projects/vibe-code/sfx/AS_tapestop.wav",
+   "at": 3.689,
+   "trim": 2.4,
+   "dur": 0.912,
+   "db": -17
+  },
+  {
+   "src": "projects/vibe-code/sfx/AS_glitch.wav",
+   "at": 4.014,
+   "db": -16
+  },
+  {
+   "src": "projects/vibe-code/sfx/riser_1.wav",
+   "at": 3.484,
+   "db": -16
+  },
+  {
+   "src": "projects/vibe-code/sfx/AS_shutter.wav",
+   "at": 5.214,
+   "db": -9
+  },
+  {
+   "src": "projects/vibe-code/sfx/impact_1.wav",
+   "at": 5.314,
+   "db": -12
+  },
+  {
+   "src": "projects/vibe-code/sfx/subdrop_1.wav",
+   "at": 5.314,
+   "db": -14
+  },
+  {
+   "src": "projects/vibe-code/sfx/AL_zoomwhoosh.wav",
+   "at": 5.541,
+   "db": -16
+  },
+  {
+   "src": "projects/vibe-code/sfx/AS_glitch.wav",
+   "at": 6.324,
+   "db": -13
+  },
+  {
+   "src": "projects/vibe-code/sfx/AL_zip.wav",
+   "at": 6.269,
+   "db": -16
+  },
+  {
+   "src": "projects/vibe-code/sfx/AL_metalhit.wav",
+   "at": 7.038,
+   "db": -17
+  },
+  {
+   "src": "projects/vibe-code/sfx/AL_stamp.wav",
+   "at": 7.184,
+   "db": -8
+  },
+  {
+   "src": "projects/vibe-code/sfx/AL_zip.wav",
+   "at": 6.882,
+   "db": -19
+  },
+  {
+   "src": "projects/vibe-code/sfx/AS_shutter.wav",
+   "at": 7.756,
+   "db": -13
+  }
+ ],
+ "inserts": [],
+ "style": "metromedia",
+ "finish": {
+  "grain": 0.14,
+  "grainPages": 0.08,
+  "vignette": 0.36,
+  "saturation": 0.85,
+  "lift": 22
+ }
+}

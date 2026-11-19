@@ -1,0 +1,200 @@
+[
+ {
+  "shot": "A1",
+  "query": "extreme close up eye blink cinematic",
+  "secs": 1.5,
+  "note": "'just by watching'"
+ },
+ {
+  "shot": "A2",
+  "query": "digital wireframe city hologram abstract",
+  "secs": 2,
+  "note": "'a simulator inside the AI'"
+ },
+ {
+  "shot": "A3",
+  "query": "child watching curious close up",
+  "secs": 1.5,
+  "note": "'you have one too'"
+ },
+ {
+  "shot": "A4",
+  "query": "glass falling shatter slow motion",
+  "secs": 3,
+  "note": "'a glass shatters before it hits the floor'"
+ },
+ {
+  "shot": "A5",
+  "query": "typing on laptop close up dark",
+  "secs": 2,
+  "note": "left half of the next-word / next-moment split"
+ },
+ {
+  "shot": "A6",
+  "query": "crash test dummy slow motion",
+  "secs": 2,
+  "note": "'crashing a million real cars'"
+ },
+ {
+  "shot": "A7",
+  "query": "car crash test impact slow motion",
+  "secs": 1.5,
+  "note": "second crash shot"
+ },
+ {
+  "shot": "A8",
+  "query": "data center aerial drone",
+  "secs": 1.5,
+  "note": "'145 billion this year'"
+ },
+ {
+  "shot": "A9",
+  "query": "server room corridor lights",
+  "secs": 1.5,
+  "note": "second data center shot"
+ },
+ {
+  "shot": "A10",
+  "query": "game controller console dark room screen glow",
+  "secs": 2.9,
+  "note": "'runs on a console'"
+ },
+ {
+  "shot": "A11",
+  "query": "camera lens iris macro",
+  "secs": 1,
+  "note": "'Cameras'"
+ },
+ {
+  "shot": "A12",
+  "query": "lidar sensor self driving car roof",
+  "secs": 1,
+  "note": "'Sensors'"
+ },
+ {
+  "shot": "A13",
+  "query": "person wearing smart glasses city",
+  "secs": 1,
+  "note": "'Glasses'"
+ },
+ {
+  "shot": "A14",
+  "query": "Bengaluru city aerial night",
+  "secs": 2.6,
+  "note": "'where India stands'"
+ },
+ {
+  "shot": "A15",
+  "query": "engineer assembling electronics prototype",
+  "secs": 1.3,
+  "note": "'This one, we build.'"
+ },
+ {
+  "shot": "AM",
+  "query": "dark tension pulse cinematic documentary 90 bpm",
+  "secs": 90,
+  "note": "MUSIC bed (Artlist music)"
+ },
+ {
+  "shot": "AS",
+  "query": "whoosh transition + deep impact boom + glitch static",
+  "secs": 1,
+  "note": "SFX pack (Artlist SFX)"
+ },
+ {
+  "shot": "A16",
+  "query": "game developers working at desks studio",
+  "secs": 0.8,
+  "note": "built by people"
+ },
+ {
+  "shot": "A17",
+  "query": "motion capture actor suit studio",
+  "secs": 0.8,
+  "note": "built by people (animations)"
+ },
+ {
+  "shot": "A18",
+  "query": "neural network abstract glowing nodes",
+  "secs": 1,
+  "note": "simulator inside the AI"
+ },
+ {
+  "shot": "A19",
+  "query": "broken glass shards on floor slow motion",
+  "secs": 1,
+  "note": "hits the floor"
+ },
+ {
+  "shot": "A20",
+  "query": "server rack lights turning off",
+  "secs": 1,
+  "note": "ran out of internet"
+ },
+ {
+  "shot": "A21",
+  "query": "robot arm fails to grab object",
+  "secs": 1,
+  "note": "robot cannot learn"
+ },
+ {
+  "shot": "A22",
+  "query": "humanoid robot falls over",
+  "secs": 1,
+  "note": "robot cannot learn"
+ },
+ {
+  "shot": "A23",
+  "query": "car crash test frontal impact",
+  "secs": 0.5,
+  "note": "crash burst"
+ },
+ {
+  "shot": "A24",
+  "query": "airbag deploy slow motion",
+  "secs": 0.5,
+  "note": "crash burst"
+ },
+ {
+  "shot": "A25",
+  "query": "power plant transmission lines aerial",
+  "secs": 1,
+  "note": "a gigawatt"
+ },
+ {
+  "shot": "A26",
+  "query": "man walking out of office building",
+  "secs": 1,
+  "note": "quit Meta"
+ },
+ {
+  "shot": "A27",
+  "query": "calendar pages flipping time passing",
+  "secs": 1,
+  "note": "twelve years"
+ },
+ {
+  "shot": "A28",
+  "query": "computer vision object detection boxes street",
+  "secs": 1,
+  "note": "taught AI to see"
+ },
+ {
+  "shot": "A30",
+  "query": "city street POV walking crowd",
+  "secs": 1,
+  "note": "in real life"
+ },
+ {
+  "shot": "A31",
+  "query": "India street traffic Mumbai",
+  "secs": 0.8,
+  "note": "where India stands"
+ },
+ {
+  "shot": "A32",
+  "query": "vintage factory assembly line archival",
+  "secs": 0.8,
+  "note": "the last revolution, assembled"
+ }
+]

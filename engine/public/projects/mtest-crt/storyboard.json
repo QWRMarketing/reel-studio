@@ -1,0 +1,131 @@
+{
+ "title": "motion test mtest-crt",
+ "fps": 25,
+ "width": 1920,
+ "height": 1080,
+ "duration": 5,
+ "voice": "projects/mtest-crt/silence.mp3",
+ "words": [
+  {
+   "text": "Computers",
+   "start": 0.3,
+   "end": 0.75
+  },
+  {
+   "text": "once",
+   "start": 0.75,
+   "end": 0.95
+  },
+  {
+   "text": "filled",
+   "start": 0.95,
+   "end": 1.25
+  },
+  {
+   "text": "entire",
+   "start": 1.25,
+   "end": 1.6
+  },
+  {
+   "text": "rooms.",
+   "start": 1.6,
+   "end": 2.05
+  },
+  {
+   "text": "Data",
+   "start": 2.35,
+   "end": 2.65
+  },
+  {
+   "text": "lived",
+   "start": 2.65,
+   "end": 2.9
+  },
+  {
+   "text": "on",
+   "start": 2.9,
+   "end": 3
+  },
+  {
+   "text": "reels",
+   "start": 3,
+   "end": 3.35
+  },
+  {
+   "text": "of",
+   "start": 3.35,
+   "end": 3.45
+  },
+  {
+   "text": "tape.",
+   "start": 3.45,
+   "end": 3.95
+  }
+ ],
+ "phrases": [
+  {
+   "from": 0,
+   "to": 4,
+   "layout": {
+    "mode": "center",
+    "y": 0.955
+   }
+  },
+  {
+   "from": 5,
+   "to": 10,
+   "layout": {
+    "mode": "center",
+    "y": 0.955
+   }
+  }
+ ],
+ "style": "metromedia",
+ "finish": {
+  "grainPages": 0.08
+ },
+ "shots": [
+  {
+   "kind": "crt",
+   "start": 0,
+   "end": 5,
+   "powerOn": 0.28,
+   "reels": [
+    {
+     "media": {
+      "src": "projects/mtest-crt/media/D4_computer_room.mp4"
+     },
+     "at": 0
+    },
+    {
+     "media": {
+      "src": "projects/mtest-crt/media/D5_tape_drives.mp4"
+     },
+     "at": 2.92
+    },
+    {
+     "media": {
+      "src": "projects/mtest-crt/media/D4_computer_room.mp4",
+      "trim": 2.6
+     },
+     "at": 3.88
+    }
+   ],
+   "logic": "LITERAL: archival room-sized computer, tape drives on \"reels of tape\""
+  }
+ ],
+ "sfx": [
+  {
+   "src": "projects/mtest-crt/kit/sfx/tv-on-vintage.wav",
+   "at": 0.18,
+   "db": -10,
+   "dur": 1.2
+  },
+  {
+   "src": "projects/mtest-crt/kit/sfx/projector-old.wav",
+   "at": 0.3,
+   "db": -20,
+   "dur": 4.7
+  }
+ ]
+}

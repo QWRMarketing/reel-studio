@@ -1,0 +1,7 @@
+file './engine/public/projects/nk-hackers/.voice/p0.wav'
+file './engine/public/projects/nk-hackers/.voice/s1.wav'
+file './engine/public/projects/nk-hackers/.voice/p2.wav'
+file './engine/public/projects/nk-hackers/.voice/s3.wav'
+file './engine/public/projects/nk-hackers/.voice/p4.wav'
+file './engine/public/projects/nk-hackers/.voice/s5.wav'
+file './engine/public/projects/nk-hackers/.voice/p6.wav'

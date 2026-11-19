@@ -1,0 +1,80 @@
+[
+ {
+  "text": "GTA",
+  "start": 0.02,
+  "end": 0.481,
+  "est": false
+ },
+ {
+  "text": "VI",
+  "start": 0.562,
+  "end": 0.863,
+  "est": false
+ },
+ {
+  "text": "reacts",
+  "start": 0.963,
+  "end": 1.404,
+  "est": false
+ },
+ {
+  "text": "to",
+  "start": 1.444,
+  "end": 1.545,
+  "est": false
+ },
+ {
+  "text": "you.",
+  "start": 1.585,
+  "end": 1.825,
+  "est": false
+ },
+ {
+  "text": "ChatGPT",
+  "start": 2.367,
+  "end": 3.069,
+  "est": false
+ },
+ {
+  "text": "doesn't.",
+  "start": 3.109,
+  "end": 3.47,
+  "est": false
+ },
+ {
+  "text": "That",
+  "start": 4.012,
+  "end": 4.193,
+  "est": false
+ },
+ {
+  "text": "gap",
+  "start": 4.233,
+  "end": 4.494,
+  "est": false
+ },
+ {
+  "text": "is",
+  "start": 4.574,
+  "end": 4.654,
+  "est": false
+ },
+ {
+  "text": "AI's",
+  "start": 4.754,
+  "end": 5.075,
+  "est": false
+ },
+ {
+  "text": "biggest",
+  "start": 5.176,
+  "end": 5.497,
+  "est": false
+ },
+ {
+  "text": "fight.",
+  "start": 5.557,
+  "end": 5.817,
+  "est": false
+ }
+]

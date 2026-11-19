@@ -1,0 +1,974 @@
+{
+ "total": 63.45,
+ "timing": "voice",
+ "beats": [
+  {
+   "id": "b01",
+   "words": [
+    0,
+    10
+   ],
+   "text": "Elon Musk went on his honeymoon as the CEO of PayPal.",
+   "start": 0.018,
+   "end": 3.518,
+   "dur": 3.5,
+   "pos": 0,
+   "cues": [
+    "person",
+    "name"
+   ],
+   "beforeInsert": false,
+   "template": "E02",
+   "suggestions": [
+    {
+     "id": "E02",
+     "score": 4.4,
+     "why": [
+      "person",
+      "name"
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "name"
+  },
+  {
+   "id": "b02",
+   "words": [
+    11,
+    21
+   ],
+   "text": "And while he was gone, his own team pushed him out.",
+   "start": 3.603,
+   "end": 6.032,
+   "dur": 2.43,
+   "pos": 0.06,
+   "cues": [
+    "compare"
+   ],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E02",
+     "score": 0.9,
+     "why": []
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b03",
+   "words": [
+    22,
+    26
+   ],
+   "text": "They went to the board",
+   "start": 6.116,
+   "end": 7.011,
+   "dur": 0.9,
+   "pos": 0.1,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E02",
+     "score": 0.9,
+     "why": []
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b04",
+   "words": [
+    27,
+    32
+   ],
+   "text": "and Peter Thiel took his job.",
+   "start": 7.095,
+   "end": 8.706,
+   "dur": 1.61,
+   "pos": 0.11,
+   "cues": [
+    "name"
+   ],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E02",
+     "score": 2.4,
+     "why": [
+      "name"
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b05",
+   "words": [
+    33,
+    41
+   ],
+   "text": "Two years later, eBay bought PayPal for $1.5 billion",
+   "start": 8.791,
+   "end": 12.524,
+   "dur": 3.73,
+   "pos": 0.14,
+   "cues": [
+    "money",
+    "number"
+   ],
+   "beforeInsert": false,
+   "template": "E03",
+   "suggestions": [
+    {
+     "id": "E03",
+     "score": 6.1,
+     "why": [
+      "\"[N] billion\"",
+      "money"
+     ]
+    },
+    {
+     "id": "E04",
+     "score": 3.5,
+     "why": [
+      "\"[N] years later\""
+     ]
+    },
+    {
+     "id": "E07",
+     "score": 3.5,
+     "why": [
+      "\"bought [X]\""
+     ]
+    }
+   ],
+   "macro": "stat"
+  },
+  {
+   "id": "b06",
+   "words": [
+    42,
+    49
+   ],
+   "text": "and suddenly a lot of them were rich.",
+   "start": 12.775,
+   "end": 14.527,
+   "dur": 1.75,
+   "pos": 0.2,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E02",
+     "score": 0.9,
+     "why": []
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b07",
+   "words": [
+    50,
+    56
+   ],
+   "text": "And this is where it gets crazy.",
+   "start": 14.612,
+   "end": 16.347,
+   "dur": 1.74,
+   "pos": 0.23,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "E05",
+   "suggestions": [
+    {
+     "id": "E05",
+     "score": 3.5,
+     "why": [
+      "\"and this is where it gets\""
+     ]
+    },
+    {
+     "id": "E02",
+     "score": 0.9,
+     "why": []
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "pivot"
+  },
+  {
+   "id": "b08",
+   "words": [
+    57,
+    64
+   ],
+   "text": "Musk put his money into SpaceX and Tesla.",
+   "start": 16.432,
+   "end": 18.932,
+   "dur": 2.5,
+   "pos": 0.26,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E02",
+     "score": 0.9,
+     "why": []
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b09",
+   "words": [
+    65,
+    71
+   ],
+   "text": "Teal wrote Facebook its first outside check,",
+   "start": 19.017,
+   "end": 22.093,
+   "dur": 3.08,
+   "pos": 0.3,
+   "cues": [
+    "absolute"
+   ],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E06",
+     "score": 2.1,
+     "why": [
+      "\"wrote\""
+     ]
+    },
+    {
+     "id": "E02",
+     "score": 0.9,
+     "why": []
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b10",
+   "words": [
+    72,
+    79
+   ],
+   "text": "$500,000, and made over a billion from it.",
+   "start": 22.182,
+   "end": 24.718,
+   "dur": 2.54,
+   "pos": 0.35,
+   "cues": [
+    "money",
+    "number",
+    "list"
+   ],
+   "beforeInsert": false,
+   "template": "E03",
+   "suggestions": [
+    {
+     "id": "E03",
+     "score": 4.6,
+     "why": [
+      "\"$[N]\"",
+      "money"
+     ]
+    },
+    {
+     "id": "E07",
+     "score": 2,
+     "why": [
+      "list"
+     ]
+    },
+    {
+     "id": "E02",
+     "score": 0.9,
+     "why": []
+    }
+   ],
+   "macro": "stat"
+  },
+  {
+   "id": "b11",
+   "words": [
+    80,
+    89
+   ],
+   "text": "Reid Hoffman started LinkedIn, which Microsoft bought for $26 billion.",
+   "start": 24.803,
+   "end": 28.998,
+   "dur": 4.2,
+   "pos": 0.39,
+   "cues": [
+    "money",
+    "number",
+    "name"
+   ],
+   "beforeInsert": false,
+   "template": "E03",
+   "suggestions": [
+    {
+     "id": "E03",
+     "score": 6.1,
+     "why": [
+      "\"[N] billion\"",
+      "money"
+     ]
+    },
+    {
+     "id": "E07",
+     "score": 3.5,
+     "why": [
+      "\"started [X]\""
+     ]
+    },
+    {
+     "id": "E02",
+     "score": 1.4,
+     "why": [
+      "name"
+     ]
+    }
+   ],
+   "macro": "stat"
+  },
+  {
+   "id": "b12",
+   "words": [
+    90,
+    94
+   ],
+   "text": "Three PayPal guys started YouTube",
+   "start": 29.083,
+   "end": 31.157,
+   "dur": 2.07,
+   "pos": 0.46,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "E07",
+   "suggestions": [
+    {
+     "id": "E07",
+     "score": 3.5,
+     "why": [
+      "\"started [X]\""
+     ]
+    },
+    {
+     "id": "E10",
+     "score": 3.1,
+     "why": [
+      "\"three [X] guys\""
+     ]
+    },
+    {
+     "id": "E03",
+     "score": 2.1,
+     "why": [
+      "\"$[N]\""
+     ]
+    }
+   ],
+   "macro": "logo"
+  },
+  {
+   "id": "b13",
+   "words": [
+    95,
+    102
+   ],
+   "text": "and sold it to Google for $1.65 billion.",
+   "start": 31.242,
+   "end": 34.261,
+   "dur": 3.02,
+   "pos": 0.49,
+   "cues": [
+    "money",
+    "number"
+   ],
+   "beforeInsert": false,
+   "template": "E03",
+   "suggestions": [
+    {
+     "id": "E03",
+     "score": 6.1,
+     "why": [
+      "\"[N] billion\"",
+      "money"
+     ]
+    },
+    {
+     "id": "E07",
+     "score": 3.5,
+     "why": [
+      "\"sold it to\""
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "stat"
+  },
+  {
+   "id": "b14",
+   "words": [
+    103,
+    109
+   ],
+   "text": "Then came Yelp, Palantir, Yammer, and Affirm.",
+   "start": 34.345,
+   "end": 36.993,
+   "dur": 2.65,
+   "pos": 0.54,
+   "cues": [
+    "turn",
+    "list"
+   ],
+   "beforeInsert": false,
+   "template": "E07",
+   "suggestions": [
+    {
+     "id": "E07",
+     "score": 5,
+     "why": [
+      "\"then came\"",
+      "list"
+     ]
+    },
+    {
+     "id": "E05",
+     "score": 3.5,
+     "why": [
+      "turn"
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "logo"
+  },
+  {
+   "id": "b15",
+   "words": [
+    110,
+    120
+   ],
+   "text": "In 2007, Fortune put them in a bar in San Francisco,",
+   "start": 37.078,
+   "end": 40.49,
+   "dur": 3.41,
+   "pos": 0.58,
+   "cues": [
+    "place",
+    "year",
+    "number",
+    "name"
+   ],
+   "beforeInsert": false,
+   "template": "E04",
+   "suggestions": [
+    {
+     "id": "E04",
+     "score": 3.5,
+     "why": [
+      "\"in [year]\"",
+      "year"
+     ]
+    },
+    {
+     "id": "E03",
+     "score": 2.1,
+     "why": [
+      "\"$[N]\""
+     ]
+    },
+    {
+     "id": "E02",
+     "score": 1.4,
+     "why": [
+      "name"
+     ]
+    }
+   ],
+   "macro": "year"
+  },
+  {
+   "id": "b16",
+   "words": [
+    121,
+    129
+   ],
+   "text": "dressed like gangsters, and called them the PayPal Mafia.",
+   "start": 40.575,
+   "end": 43.504,
+   "dur": 2.93,
+   "pos": 0.64,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "E08",
+   "suggestions": [
+    {
+     "id": "E08",
+     "score": 3.5,
+     "why": [
+      "\"called them the\""
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "title"
+  },
+  {
+   "id": "b17",
+   "words": [
+    130,
+    136
+   ],
+   "text": "And Musk wasn't even in the photo.",
+   "start": 43.589,
+   "end": 45.788,
+   "dur": 2.2,
+   "pos": 0.69,
+   "cues": [
+    "name"
+   ],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E02",
+     "score": 1.4,
+     "why": [
+      "name"
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b18",
+   "words": [
+    137,
+    143
+   ],
+   "text": "A year later, Musk was almost broke,",
+   "start": 45.873,
+   "end": 47.929,
+   "dur": 2.06,
+   "pos": 0.72,
+   "cues": [
+    "callback"
+   ],
+   "beforeInsert": false,
+   "template": "E04",
+   "suggestions": [
+    {
+     "id": "E04",
+     "score": 3.5,
+     "why": [
+      "\"a year later\""
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "year"
+  },
+  {
+   "id": "b19",
+   "words": [
+    144,
+    151
+   ],
+   "text": "and Teal's fund put $20 million into SpaceX,",
+   "start": 48.014,
+   "end": 50.876,
+   "dur": 2.86,
+   "pos": 0.76,
+   "cues": [
+    "money",
+    "number"
+   ],
+   "beforeInsert": false,
+   "template": "E03",
+   "suggestions": [
+    {
+     "id": "E03",
+     "score": 6.1,
+     "why": [
+      "\"[N] million\"",
+      "money"
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E06",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "stat"
+  },
+  {
+   "id": "b20",
+   "words": [
+    152,
+    159
+   ],
+   "text": "the company of the guy they pushed out.",
+   "start": 50.961,
+   "end": 52.875,
+   "dur": 1.91,
+   "pos": 0.8,
+   "cues": [
+    "person",
+    "callback"
+   ],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E02",
+     "score": 1.9,
+     "why": [
+      "person"
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b21",
+   "words": [
+    160,
+    164
+   ],
+   "text": "They kept adding to it,",
+   "start": 52.96,
+   "end": 54.015,
+   "dur": 1.05,
+   "pos": 0.83,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "E01",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E06",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "line"
+  },
+  {
+   "id": "b22",
+   "words": [
+    165,
+    171
+   ],
+   "text": "and when SpaceX went public this June,",
+   "start": 54.1,
+   "end": 56.158,
+   "dur": 2.06,
+   "pos": 0.85,
+   "cues": [
+    "callback"
+   ],
+   "beforeInsert": false,
+   "template": "E11",
+   "suggestions": [
+    {
+     "id": "E11",
+     "score": 2.6,
+     "why": []
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "cta"
+  },
+  {
+   "id": "b23",
+   "words": [
+    172,
+    178
+   ],
+   "text": "that stake was worth over $50 billion.",
+   "start": 56.243,
+   "end": 58.33,
+   "dur": 2.09,
+   "pos": 0.89,
+   "cues": [
+    "money",
+    "number"
+   ],
+   "beforeInsert": false,
+   "template": "E03",
+   "suggestions": [
+    {
+     "id": "E03",
+     "score": 6.1,
+     "why": [
+      "\"[N] billion\"",
+      "money"
+     ]
+    },
+    {
+     "id": "E11",
+     "score": 2.6,
+     "why": []
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "stat"
+  },
+  {
+   "id": "b24",
+   "words": [
+    179,
+    189
+   ],
+   "text": "Send this to the people you'd start your own mafia with.",
+   "start": 58.415,
+   "end": 60.951,
+   "dur": 2.54,
+   "pos": 0.92,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "E11",
+   "suggestions": [
+    {
+     "id": "E11",
+     "score": 5.6,
+     "why": [
+      "\"send this to\""
+     ]
+    },
+    {
+     "id": "E01",
+     "score": 0.6,
+     "why": []
+    },
+    {
+     "id": "E03",
+     "score": 0.6,
+     "why": []
+    }
+   ],
+   "macro": "cta"
+  }
+ ]
+}

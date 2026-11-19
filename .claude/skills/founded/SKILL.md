@@ -82,7 +82,8 @@ Every reel lives in `reels/<slug>/`. Create it with the Edo tool so the folders 
    - Copy the nearest example and edit its `M` (media ids) and `S` (shots) tables:
      - `reels/anthropic-queue/build/storyboard.py` (9:16, cards, red and black slates, mg);
      - `reels/anthropic-ipo/06-cut/storyboard3.py` (16:9, mix track, motion-piece anchors, reframes).
-   - Write the output into the project's `mountDir` (from Kino's `getCurrentKinoContext`).
+   - Set `KINO_APP` to the `App.tsx` path in **your own** project's `mountDir` (from Kino's `getCurrentKinoContext`). The generators refuse to run without it, so nobody overwrites a live film.
+   - Film 1's `App.tsx` was hand-edited after generation, so never regenerate it from `storyboard.py`. The exact Kino sources of all three films are in each reel's `kino/` folder.
 7. **Render locally.** Kino's own export runs about 2 s a frame. From `engine/`:
    ```
    node tools/kino-founded-render.mjs <kino mountDir> <media_files.json> <name> <total frames> [--size=1920x1080] [--scale=0.5] [--frames=a-b]

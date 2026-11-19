@@ -7,7 +7,7 @@ Writes edo-sound/library.json:
    "music": {"<name>": {"file", "kinoId", "seconds", "lufs", "build": seconds where its fullest 20 s section starts}}}
 `peak` makes a hit land ON its frame: the clip starts at (frame - peak). For whooshes it is the crest, so the whoosh
 peaks on the cut. Roles are what plan_sound.py asks for; add more with --add.
-Sources: <shared media drive>/stock-library/artlist/{sfx,music} (Artlist, downloaded under the user's plan),
+Sources: <repo>/stock-library/artlist/{sfx,music} (Artlist, downloaded under the user's plan),
 procedural textures, and files the user approves from Artlist search (edo-sound SKILL.md). Kino ids of files already
 in the user's Kino library are recorded so they are never imported twice.
 """
@@ -20,7 +20,8 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "library.json")
-LIB = "<shared media drive>/stock-library/artlist"
+REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
+LIB = os.path.join(REPO, "stock-library", "artlist")
 FPS, SR = 30, 48000
 
 # role → file name in the local Artlist library (first match wins), with Kino ids already in the user's library
@@ -42,7 +43,7 @@ ROLES = {
     "glitch": ("Unrealsfx - Sci Tech Transitions - Low End Digital Glitch.wav", None),
 }
 MUSIC_KINO = {"darkdimensions.wav": "c1be0154-03a9-45c4-8b93-bf010403b0b1"}
-EXTRA_MUSIC = ["%USERPROFILE%/Videos/Kino/feifei-amd/music/darkdimensions.wav"]
+EXTRA_MUSIC = [os.path.join(LIB, "music", "darkdimensions.wav")]  # the house bed (Artlist "darkdimensions"): download it into stock-library/artlist/music
 
 
 def kweight(y):

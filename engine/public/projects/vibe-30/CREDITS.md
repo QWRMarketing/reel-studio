@@ -1,0 +1,7 @@
+- AI1_sensor: Artlist AI (Veo 3.1 Lite, 1080p, 4 s), AI-GENERATED metaphor plate (no real product), 400 credits, 2026-10-23
+- le_gras.jpg: Joseph Nicéphore Niépce, View from the Window at Le Gras (c. 1826), Wikimedia Commons — public domain; 2026-10-23
+- atr_reactor.jpg: The Advanced Test Reactor at Idaho National Laboratory (INL, Flickr 14676550274), Wikimedia Commons — public domain; 2026-10-23
+- tejas.jpg: HAL Tejas (LA-5018) of Squadron 18 Flying Bullets, Indian Air Force, Wikimedia Commons — GODL-India; 2026-10-23
+- brahmos.jpg: BrahMos-ER fired from INS Chennai, 5 March 2022, Indian Navy, Wikimedia Commons — GODL-India (downloaded, not used); 2026-10-23
+- optimus.jpg: Optimus Tesla, Wikimedia Commons — public domain; 2026-10-23
+- optimus2.jpg: Latest Tesla Optimus Humanoid Robot, Wikimedia Commons — CC BY 2.0 (downloaded, not used); 2026-10-23

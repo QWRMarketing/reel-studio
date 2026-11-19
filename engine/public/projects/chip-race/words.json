@@ -1,0 +1,872 @@
+[
+ {
+  "text": "The",
+  "start": 0.035,
+  "end": 0.157
+ },
+ {
+  "text": "country",
+  "start": 0.226,
+  "end": 0.609
+ },
+ {
+  "text": "the",
+  "start": 0.661,
+  "end": 0.765
+ },
+ {
+  "text": "whole",
+  "start": 0.852,
+  "end": 1.078
+ },
+ {
+  "text": "world",
+  "start": 1.183,
+  "end": 1.513
+ },
+ {
+  "text": "can't",
+  "start": 1.635,
+  "end": 1.896
+ },
+ {
+  "text": "do",
+  "start": 1.948,
+  "end": 2.087
+ },
+ {
+  "text": "without",
+  "start": 2.122,
+  "end": 2.487
+ },
+ {
+  "text": "could",
+  "start": 2.57,
+  "end": 2.691
+ },
+ {
+  "text": "have",
+  "start": 2.726,
+  "end": 2.813
+ },
+ {
+  "text": "been",
+  "start": 2.848,
+  "end": 2.987
+ },
+ {
+  "text": "India.",
+  "start": 3.039,
+  "end": 3.875
+ },
+ {
+  "text": "In",
+  "start": 4.475,
+  "end": 4.805
+ },
+ {
+  "text": "1987,",
+  "start": 4.84,
+  "end": 5.414
+ },
+ {
+  "text": "we",
+  "start": 5.497,
+  "end": 5.601
+ },
+ {
+  "text": "were",
+  "start": 5.636,
+  "end": 5.775
+ },
+ {
+  "text": "two",
+  "start": 5.862,
+  "end": 6.088
+ },
+ {
+  "text": "years",
+  "start": 6.157,
+  "end": 6.418
+ },
+ {
+  "text": "behind",
+  "start": 6.488,
+  "end": 6.766
+ },
+ {
+  "text": "the",
+  "start": 6.801,
+  "end": 6.888
+ },
+ {
+  "text": "best",
+  "start": 6.94,
+  "end": 7.183
+ },
+ {
+  "text": "chipmakers",
+  "start": 7.236,
+  "end": 7.81
+ },
+ {
+  "text": "on",
+  "start": 7.914,
+  "end": 8.001
+ },
+ {
+  "text": "earth.",
+  "start": 8.053,
+  "end": 8.244
+ },
+ {
+  "text": "TSMC",
+  "start": 8.327,
+  "end": 9.197
+ },
+ {
+  "text": "had",
+  "start": 9.301,
+  "end": 9.44
+ },
+ {
+  "text": "just",
+  "start": 9.562,
+  "end": 9.805
+ },
+ {
+  "text": "been",
+  "start": 9.857,
+  "end": 9.997
+ },
+ {
+  "text": "founded.",
+  "start": 10.066,
+  "end": 10.45
+ },
+ {
+  "text": "Then,",
+  "start": 10.532,
+  "end": 10.776
+ },
+ {
+  "text": "one",
+  "start": 10.858,
+  "end": 10.963
+ },
+ {
+  "text": "night",
+  "start": 11.032,
+  "end": 11.31
+ },
+ {
+  "text": "in",
+  "start": 11.45,
+  "end": 11.745
+ },
+ {
+  "text": "1989,",
+  "start": 11.763,
+  "end": 12.319
+ },
+ {
+  "text": "India's",
+  "start": 12.402,
+  "end": 12.732
+ },
+ {
+  "text": "chip",
+  "start": 12.819,
+  "end": 13.028
+ },
+ {
+  "text": "factory",
+  "start": 13.063,
+  "end": 13.497
+ },
+ {
+  "text": "burned",
+  "start": 13.602,
+  "end": 13.88
+ },
+ {
+  "text": "down.",
+  "start": 13.932,
+  "end": 14.297
+ },
+ {
+  "text": "Nobody",
+  "start": 14.78,
+  "end": 15.076
+ },
+ {
+  "text": "knows",
+  "start": 15.11,
+  "end": 15.337
+ },
+ {
+  "text": "how",
+  "start": 15.371,
+  "end": 15.493
+ },
+ {
+  "text": "it",
+  "start": 15.545,
+  "end": 15.615
+ },
+ {
+  "text": "started.",
+  "start": 15.65,
+  "end": 16.032
+ },
+ {
+  "text": "Everyone",
+  "start": 16.715,
+  "end": 17.097
+ },
+ {
+  "text": "says",
+  "start": 17.15,
+  "end": 17.463
+ },
+ {
+  "text": "Taiwan",
+  "start": 17.567,
+  "end": 18.123
+ },
+ {
+  "text": "won",
+  "start": 18.193,
+  "end": 18.384
+ },
+ {
+  "text": "the",
+  "start": 18.419,
+  "end": 18.489
+ },
+ {
+  "text": "chip",
+  "start": 18.523,
+  "end": 18.732
+ },
+ {
+  "text": "race.",
+  "start": 18.784,
+  "end": 19.028
+ },
+ {
+  "text": "Here's",
+  "start": 19.11,
+  "end": 19.319
+ },
+ {
+  "text": "what",
+  "start": 19.354,
+  "end": 19.476
+ },
+ {
+  "text": "they",
+  "start": 19.51,
+  "end": 19.65
+ },
+ {
+  "text": "skip.",
+  "start": 19.702,
+  "end": 20.015
+ },
+ {
+  "text": "India",
+  "start": 20.097,
+  "end": 20.428
+ },
+ {
+  "text": "and",
+  "start": 20.497,
+  "end": 20.584
+ },
+ {
+  "text": "Taiwan",
+  "start": 20.619,
+  "end": 21.21
+ },
+ {
+  "text": "started",
+  "start": 21.332,
+  "end": 21.732
+ },
+ {
+  "text": "it",
+  "start": 21.767,
+  "end": 21.819
+ },
+ {
+  "text": "together.",
+  "start": 21.906,
+  "end": 22.863
+ },
+ {
+  "text": "In",
+  "start": 23.263,
+  "end": 23.559
+ },
+ {
+  "text": "1976,",
+  "start": 23.611,
+  "end": 23.942
+ },
+ {
+  "text": "Taiwan",
+  "start": 24.024,
+  "end": 24.494
+ },
+ {
+  "text": "signed",
+  "start": 24.546,
+  "end": 24.737
+ },
+ {
+  "text": "a",
+  "start": 24.807,
+  "end": 24.842
+ },
+ {
+  "text": "deal",
+  "start": 24.894,
+  "end": 25.137
+ },
+ {
+  "text": "with",
+  "start": 25.172,
+  "end": 25.311
+ },
+ {
+  "text": "an",
+  "start": 25.346,
+  "end": 25.398
+ },
+ {
+  "text": "American",
+  "start": 25.468,
+  "end": 25.937
+ },
+ {
+  "text": "company",
+  "start": 26.007,
+  "end": 26.355
+ },
+ {
+  "text": "for",
+  "start": 26.424,
+  "end": 26.546
+ },
+ {
+  "text": "chip",
+  "start": 26.616,
+  "end": 26.824
+ },
+ {
+  "text": "technology.",
+  "start": 26.842,
+  "end": 27.503
+ },
+ {
+  "text": "That",
+  "start": 27.585,
+  "end": 27.742
+ },
+ {
+  "text": "same",
+  "start": 27.811,
+  "end": 28.055
+ },
+ {
+  "text": "year,",
+  "start": 28.09,
+  "end": 28.35
+ },
+ {
+  "text": "India's",
+  "start": 28.433,
+  "end": 28.746
+ },
+ {
+  "text": "cabinet",
+  "start": 28.816,
+  "end": 29.251
+ },
+ {
+  "text": "approved",
+  "start": 29.321,
+  "end": 29.703
+ },
+ {
+  "text": "its",
+  "start": 29.756,
+  "end": 29.86
+ },
+ {
+  "text": "own",
+  "start": 30.017,
+  "end": 30.156
+ },
+ {
+  "text": "chip",
+  "start": 30.208,
+  "end": 30.417
+ },
+ {
+  "text": "factory.",
+  "start": 30.451,
+  "end": 30.903
+ },
+ {
+  "text": "Taiwan",
+  "start": 30.986,
+  "end": 31.49
+ },
+ {
+  "text": "sent",
+  "start": 31.543,
+  "end": 31.734
+ },
+ {
+  "text": "19",
+  "start": 31.908,
+  "end": 32.308
+ },
+ {
+  "text": "young",
+  "start": 32.36,
+  "end": 32.551
+ },
+ {
+  "text": "engineers",
+  "start": 32.603,
+  "end": 33.125
+ },
+ {
+  "text": "to",
+  "start": 33.212,
+  "end": 33.317
+ },
+ {
+  "text": "America",
+  "start": 33.369,
+  "end": 33.803
+ },
+ {
+  "text": "to",
+  "start": 33.873,
+  "end": 33.977
+ },
+ {
+  "text": "learn.",
+  "start": 34.012,
+  "end": 34.308
+ },
+ {
+  "text": "They",
+  "start": 34.39,
+  "end": 34.512
+ },
+ {
+  "text": "came",
+  "start": 34.564,
+  "end": 34.79
+ },
+ {
+  "text": "back",
+  "start": 34.843,
+  "end": 35.103
+ },
+ {
+  "text": "and",
+  "start": 35.277,
+  "end": 35.364
+ },
+ {
+  "text": "built",
+  "start": 35.417,
+  "end": 35.643
+ },
+ {
+  "text": "a",
+  "start": 35.696,
+  "end": 35.73
+ },
+ {
+  "text": "factory.",
+  "start": 35.765,
+  "end": 36.235
+ },
+ {
+  "text": "India",
+  "start": 36.317,
+  "end": 36.63
+ },
+ {
+  "text": "built",
+  "start": 36.665,
+  "end": 36.857
+ },
+ {
+  "text": "one",
+  "start": 36.943,
+  "end": 37.065
+ },
+ {
+  "text": "too.",
+  "start": 37.117,
+  "end": 37.378
+ },
+ {
+  "text": "Semiconductor",
+  "start": 37.461,
+  "end": 38.243
+ },
+ {
+  "text": "Complex",
+  "start": 38.296,
+  "end": 38.783
+ },
+ {
+  "text": "Limited,",
+  "start": 38.852,
+  "end": 39.217
+ },
+ {
+  "text": "in",
+  "start": 39.461,
+  "end": 39.53
+ },
+ {
+  "text": "Mohali.",
+  "start": 39.565,
+  "end": 40.035
+ },
+ {
+  "text": "SCL.",
+  "start": 40.117,
+  "end": 40.761
+ },
+ {
+  "text": "By",
+  "start": 40.843,
+  "end": 40.965
+ },
+ {
+  "text": "1984,",
+  "start": 40.983,
+  "end": 41.975
+ },
+ {
+  "text": "SCL",
+  "start": 42.057,
+  "end": 42.492
+ },
+ {
+  "text": "was",
+  "start": 42.527,
+  "end": 42.649
+ },
+ {
+  "text": "making",
+  "start": 42.718,
+  "end": 42.997
+ },
+ {
+  "text": "chips",
+  "start": 43.083,
+  "end": 43.362
+ },
+ {
+  "text": "with",
+  "start": 43.449,
+  "end": 43.588
+ },
+ {
+  "text": "an",
+  "start": 43.64,
+  "end": 43.692
+ },
+ {
+  "text": "American",
+  "start": 43.744,
+  "end": 44.214
+ },
+ {
+  "text": "partner.",
+  "start": 44.266,
+  "end": 44.649
+ },
+ {
+  "text": "By",
+  "start": 44.731,
+  "end": 44.853
+ },
+ {
+  "text": "1987,",
+  "start": 44.975,
+  "end": 45.862
+ },
+ {
+  "text": "India",
+  "start": 45.944,
+  "end": 46.223
+ },
+ {
+  "text": "was",
+  "start": 46.275,
+  "end": 46.414
+ },
+ {
+  "text": "two",
+  "start": 46.518,
+  "end": 46.727
+ },
+ {
+  "text": "years",
+  "start": 46.779,
+  "end": 47.023
+ },
+ {
+  "text": "behind",
+  "start": 47.11,
+  "end": 47.51
+ },
+ {
+  "text": "the",
+  "start": 47.563,
+  "end": 47.65
+ },
+ {
+  "text": "cutting",
+  "start": 47.702,
+  "end": 47.98
+ },
+ {
+  "text": "edge.",
+  "start": 48.102,
+  "end": 48.293
+ },
+ {
+  "text": "That",
+  "start": 48.376,
+  "end": 48.567
+ },
+ {
+  "text": "year,",
+  "start": 48.637,
+  "end": 48.88
+ },
+ {
+  "text": "two",
+  "start": 48.963,
+  "end": 49.137
+ },
+ {
+  "text": "of",
+  "start": 49.189,
+  "end": 49.241
+ },
+ {
+  "text": "Taiwan's",
+  "start": 49.31,
+  "end": 49.832
+ },
+ {
+  "text": "19",
+  "start": 49.971,
+  "end": 50.302
+ },
+ {
+  "text": "engineers",
+  "start": 50.371,
+  "end": 50.91
+ },
+ {
+  "text": "were",
+  "start": 51.137,
+  "end": 51.276
+ },
+ {
+  "text": "running",
+  "start": 51.328,
+  "end": 51.571
+ },
+ {
+  "text": "its",
+  "start": 51.623,
+  "end": 51.745
+ },
+ {
+  "text": "first",
+  "start": 51.832,
+  "end": 52.11
+ },
+ {
+  "text": "chip",
+  "start": 52.18,
+  "end": 52.389
+ },
+ {
+  "text": "company.",
+  "start": 52.441,
+  "end": 52.789
+ },
+ {
+  "text": "And",
+  "start": 52.871,
+  "end": 52.976
+ },
+ {
+  "text": "TSMC",
+  "start": 53.045,
+  "end": 53.95
+ },
+ {
+  "text": "opened",
+  "start": 54.159,
+  "end": 54.42
+ },
+ {
+  "text": "its",
+  "start": 54.455,
+  "end": 54.577
+ },
+ {
+  "text": "doors.",
+  "start": 54.629,
+  "end": 55.029
+ },
+ {
+  "text": "Two",
+  "start": 55.111,
+  "end": 55.285
+ },
+ {
+  "text": "countries.",
+  "start": 55.337,
+  "end": 55.79
+ },
+ {
+  "text": "Same",
+  "start": 55.872,
+  "end": 56.133
+ },
+ {
+  "text": "start.",
+  "start": 56.203,
+  "end": 56.585
+ },
+ {
+  "text": "Same",
+  "start": 56.668,
+  "end": 56.929
+ },
+ {
+  "text": "decade.",
+  "start": 56.981,
+  "end": 57.433
+ },
+ {
+  "text": "Then,",
+  "start": 58.316,
+  "end": 58.577
+ },
+ {
+  "text": "February",
+  "start": 58.659,
+  "end": 59.129
+ },
+ {
+  "text": "7,",
+  "start": 59.356,
+  "end": 60.295
+ },
+ {
+  "text": "1989.",
+  "start": 60.382,
+  "end": 60.886
+ },
+ {
+  "text": "Late",
+  "start": 61.469,
+  "end": 61.677
+ },
+ {
+  "text": "at",
+  "start": 61.712,
+  "end": 61.782
+ },
+ {
+  "text": "night,",
+  "start": 61.851,
+  "end": 62.112
+ },
+ {
+  "text": "a",
+  "start": 62.195,
+  "end": 62.247
+ },
+ {
+  "text": "fire",
+  "start": 62.369,
+  "end": 62.682
+ },
+ {
+  "text": "broke",
+  "start": 62.734,
+  "end": 62.943
+ },
+ {
+  "text": "out",
+  "start": 63.047,
+  "end": 63.169
+ },
+ {
+  "text": "inside",
+  "start": 63.273,
+  "end": 63.638
+ },
+ {
+  "text": "SCL.",
+  "start": 63.847,
+  "end": 64.351
+ },
+ {
+  "text": "Sixty",
+  "start": 64.734,
+  "end": 65.099
+ },
+ {
+  "text": "crore",
+  "start": 65.186,
+  "end": 65.499
+ },
+ {
+  "text": "rupees",
+  "start": 65.534,
+  "end": 65.934
+ },
+ {
+  "text": "of",
+  "start": 66.003,
+  "end": 66.056
+ },
+ {
+  "text": "imported",
+  "start": 66.108,
+  "end": 66.543
+ },
+ {
+  "text": "machines,",
+  "start": 66.596,
+  "end": 67.117
+ },
+ {
+  "text": "destroyed.",
+  "start": 67.2,
+  "end": 67.826
+ }
+]

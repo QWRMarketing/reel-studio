@@ -1,0 +1,50 @@
+[
+ {
+  "shot": "B1",
+  "query": "camera aperture blades closing macro black background",
+  "secs": 3,
+  "note": "BG plate, camera world: questions and chapter titles (\"sell next?\", \"There's one thing\") with type over it"
+ },
+ {
+  "shot": "B2",
+  "query": "camera image sensor macro light reflections",
+  "secs": 3,
+  "note": "BG plate, camera world: seg 02 \"the companies making the camera sensors\", title plates"
+ },
+ {
+  "shot": "B3",
+  "query": "silicon wafer macro rainbow reflection rotating",
+  "secs": 3,
+  "note": "BG plate, atoms: \"the one thing AI can't vibe-code\", chips, numbers over it"
+ },
+ {
+  "shot": "B4",
+  "query": "microchip macro shallow depth of field slider dark",
+  "secs": 3,
+  "note": "BG plate, atoms: \"Chips.\" in seg 04, \"could own it\" payoff"
+ },
+ {
+  "shot": "B5",
+  "query": "film burn light leak black background",
+  "secs": 2,
+  "note": "Overlay (screen blend) on cuts and receipts: makes footage crazier"
+ },
+ {
+  "shot": "B6",
+  "query": "sparks falling slow motion black background",
+  "secs": 2,
+  "note": "Overlay (screen blend): hardware beats, \"atoms are hard\", fabs"
+ },
+ {
+  "shot": "B7",
+  "query": "molten metal pouring foundry slow motion",
+  "secs": 3,
+  "note": "BG plate, atoms: seg 05 \"Atoms are still hard. And hard is the new moat.\""
+ },
+ {
+  "shot": "B8",
+  "query": "industrial robot arm welding factory dark silhouette",
+  "secs": 3,
+  "note": "BG plate: seg 06 \"354,000 new factory robots\", numbers over it"
+ }
+]

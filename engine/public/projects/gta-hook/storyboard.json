@@ -1,0 +1,380 @@
+{
+ "title": "GTA VI reacts to you (hook)",
+ "fps": 25,
+ "width": 1920,
+ "height": 1080,
+ "duration": 7,
+ "voice": "projects/gta-hook/voice.mp3",
+ "words": [
+  {
+   "text": "GTA",
+   "start": 0.019,
+   "end": 0.448
+  },
+  {
+   "text": "VI",
+   "start": 0.524,
+   "end": 0.804
+  },
+  {
+   "text": "reacts",
+   "start": 0.898,
+   "end": 1.309
+  },
+  {
+   "text": "to",
+   "start": 1.346,
+   "end": 1.44
+  },
+  {
+   "text": "you.",
+   "start": 1.477,
+   "end": 1.701
+  },
+  {
+   "text": "ChatGPT",
+   "start": 1.989,
+   "end": 2.644
+  },
+  {
+   "text": "doesn't.",
+   "start": 2.681,
+   "end": 3.017
+  },
+  {
+   "text": "That",
+   "start": 3.806,
+   "end": 3.975
+  },
+  {
+   "text": "gap",
+   "start": 4.012,
+   "end": 4.255
+  },
+  {
+   "text": "is",
+   "start": 4.33,
+   "end": 4.404
+  },
+  {
+   "text": "AI's",
+   "start": 4.498,
+   "end": 4.797
+  },
+  {
+   "text": "biggest",
+   "start": 4.891,
+   "end": 5.19
+  },
+  {
+   "text": "fight.",
+   "start": 5.246,
+   "end": 5.488
+  }
+ ],
+ "phrases": [
+  {
+   "from": 0,
+   "to": 1,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "0": {
+     "size": "L"
+    },
+    "1": {
+     "size": "L"
+    }
+   },
+   "scrim": 0.35
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "2": {
+     "size": "L"
+    },
+    "4": {
+     "size": "M"
+    }
+   },
+   "scrim": 0.35
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "layout": {
+    "mode": "free",
+    "x": 0.75,
+    "y": 0.5,
+    "align": "center"
+   },
+   "style": {
+    "6": {
+     "size": "L"
+    }
+   },
+   "scrim": 0.3
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "layout": {
+    "mode": "flank",
+    "y": 0.5,
+    "split": 1,
+    "gap": 0.05
+   },
+   "style": {
+    "7": {
+     "size": "M"
+    },
+    "8": {
+     "size": "L"
+    }
+   },
+   "scrim": 0.35
+  },
+  {
+   "from": 9,
+   "to": 11,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "10": {
+     "size": "M"
+    },
+    "11": {
+     "size": "L"
+    }
+   },
+   "scrim": 0.35
+  },
+  {
+   "from": 12,
+   "to": 12,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "12": {
+     "size": "XXL",
+     "slam": true
+    }
+   },
+   "scrim": 0.3
+  }
+ ],
+ "shots": [
+  {
+   "start": 0,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-hook/receipts/R17.mp4",
+    "trim": 1.4
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.08
+    ]
+   },
+   "template": "ironyOpen",
+   "end": 0.818
+  },
+  {
+   "start": 0.818,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-hook/receipts/R2.mp4",
+    "trim": 0.9
+   },
+   "camera": {
+    "scale": [
+     1.02,
+     1.1
+    ]
+   },
+   "template": "ironyOpen",
+   "end": 1.869
+  },
+  {
+   "start": 1.869,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-hook/artlist/C1ui.mp4",
+    "trim": 0.1
+   },
+   "template": "turn",
+   "end": 2.641
+  },
+  {
+   "start": 2.641,
+   "kind": "still",
+   "media": {
+    "src": "projects/gta-hook/img/C1_freeze.png"
+   },
+   "look": {
+    "bw": true
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.12
+    ]
+   },
+   "template": "turn",
+   "end": 3.686
+  },
+  {
+   "start": 3.686,
+   "kind": "split",
+   "layout": "1x2",
+   "panes": [
+    {
+     "src": "projects/gta-hook/receipts/R14.mp4",
+     "trim": 0.5
+    },
+    {
+     "src": "projects/gta-hook/artlist/C1ui.mp4",
+     "trim": 0.1,
+     "focus": [
+      42,
+      50
+     ]
+    }
+   ],
+   "template": "contrastPair",
+   "overlays": [
+    {
+     "media": {
+      "src": "projects/gta-hook/artlist/C5.c.mp4",
+      "trim": 13.214
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1,
+     "at": 0.286,
+     "anim": "none",
+     "blend": "screen"
+    }
+   ],
+   "end": 4.458
+  },
+  {
+   "start": 4.458,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-hook/artlist/A22.c.mp4",
+    "trim": 3
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.08
+    ]
+   },
+   "template": "montage",
+   "end": 5.166
+  },
+  {
+   "start": 5.166,
+   "kind": "footage",
+   "media": {
+    "src": "projects/gta-hook/artlist/C4.c.mp4",
+    "trim": 1
+   },
+   "transition": "flash",
+   "camera": {
+    "scale": [
+     1,
+     1.06
+    ]
+   },
+   "template": "punchWord",
+   "end": 7
+  }
+ ],
+ "music": {
+  "src": "projects/gta-hook/artlist/AM.wav",
+  "db": -7.8,
+  "trim": 65.199,
+  "drops": [
+   {
+    "from": 1.869,
+    "to": 3.686
+   }
+  ],
+  "voiceDuck": {
+   "db": -5,
+   "attack": 0.04,
+   "release": 0.35
+  },
+  "ducks": [
+   {
+    "from": 5.166,
+    "to": 7,
+    "db": -8.6
+   }
+  ],
+  "fadeOut": {
+   "from": 6.5,
+   "to": 7
+  }
+ },
+ "sfx": [
+  {
+   "src": "projects/gta-hook/sfx/impact_2.wav",
+   "at": 0.14,
+   "db": -13
+  },
+  {
+   "src": "projects/gta-hook/sfx/AS_tapestop.wav",
+   "at": 0.659,
+   "db": -15
+  },
+  {
+   "src": "projects/gta-hook/sfx/AS_glass.wav",
+   "at": 3.602,
+   "db": -11
+  },
+  {
+   "src": "projects/gta-hook/sfx/riser_3.wav",
+   "at": 2.776,
+   "db": -14
+  },
+  {
+   "src": "projects/gta-hook/sfx/AS_punch.wav",
+   "at": 5.186,
+   "db": -7
+  },
+  {
+   "src": "projects/gta-hook/sfx/impact_1.wav",
+   "at": 5.196,
+   "db": -12
+  },
+  {
+   "src": "projects/gta-hook/sfx/subdrop_1.wav",
+   "at": 5.196,
+   "db": -12
+  }
+ ],
+ "inserts": [],
+ "style": "metromedia",
+ "finish": {
+  "grain": 0.1,
+  "vignette": 0.38,
+  "saturation": 0.62,
+  "lift": 22
+ }
+}

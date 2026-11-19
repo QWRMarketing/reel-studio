@@ -1,0 +1,274 @@
+{
+ "assets": {
+  "B01": {
+   "what": "Google and Pokémon GO's makers are racing to map the entire world in 3D. (1/8)"
+  },
+  "B01b": {
+   "what": "Google and Pokémon GO's makers are racing to map the entire world in 3D. (2/8)"
+  },
+  "B01c": {
+   "what": "Google and Pokémon GO's makers are racing to map the entire world in 3D. (3/8)"
+  },
+  "B01d": {
+   "what": "Google and Pokémon GO's makers are racing to map the entire world in 3D. (4/8)"
+  },
+  "B01e": {
+   "what": "Google and Pokémon GO's makers are racing to map the entire world in 3D. (5/8)"
+  },
+  "B01f": {
+   "what": "Google and Pokémon GO's makers are racing to map the entire world in 3D. (6/8)"
+  },
+  "B01g": {
+   "what": "Google and Pokémon GO's makers are racing to map the entire world in 3D. (7/8)"
+  },
+  "B01h": {
+   "what": "Google and Pokémon GO's makers are racing to map the entire world in 3D. (8/8)"
+  },
+  "B02": {
+   "what": "A founder from Bengaluru bet they are building the wrong half. (1/3)"
+  },
+  "B02b": {
+   "what": "A founder from Bengaluru bet they are building the wrong half. (2/3)"
+  },
+  "B02c": {
+   "what": "A founder from Bengaluru bet they are building the wrong half. (3/3)"
+  },
+  "B03": {
+   "what": "Meet Shourya Agarwal. (1/3)"
+  },
+  "B03b": {
+   "what": "Meet Shourya Agarwal. (2/3)"
+  },
+  "B03c": {
+   "what": "Meet Shourya Agarwal. (3/3)"
+  },
+  "B04": {
+   "what": "His first startup made picture postcards. (1/2)"
+  },
+  "B04b": {
+   "what": "His first startup made picture postcards. (2/2)"
+  },
+  "B05": {
+   "what": "In 2016, Pokémon GO had millions chasing creatures down real streets. (1/2)"
+  },
+  "B05b": {
+   "what": "In 2016, Pokémon GO had millions chasing creatures down real streets. (2/2)"
+  },
+  "B06": {
+   "what": "None of them were there. (1/3)"
+  },
+  "B06b": {
+   "what": "None of them were there. (2/3)"
+  },
+  "B06c": {
+   "what": "None of them were there. (3/3)"
+  },
+  "B07": {
+   "what": "Niantic tried to own that. (1/3)"
+  },
+  "B07b": {
+   "what": "Niantic tried to own that. (2/3)"
+  },
+  "B07c": {
+   "what": "Niantic tried to own that. (3/3)"
+  },
+  "B08": {
+   "what": "Bought 8th Wall. (1/1)"
+  },
+  "B09": {
+   "what": "AR in the browser. No app. (1/3)"
+  },
+  "B09b": {
+   "what": "AR in the browser. No app. (2/3)"
+  },
+  "B09c": {
+   "what": "AR in the browser. No app. (3/3)"
+  },
+  "B10": {
+   "what": "Then sold Pokémon GO for $3.85 billion. (1/3)"
+  },
+  "B10b": {
+   "what": "Then sold Pokémon GO for $3.85 billion. (2/3)"
+  },
+  "B10c": {
+   "what": "Then sold Pokémon GO for $3.85 billion. (3/3)"
+  },
+  "B11": {
+   "what": "Kept the map. (1/1)"
+  },
+  "B12": {
+   "what": "This February, it locked 8th Wall's logins for good. (1/5)"
+  },
+  "B12b": {
+   "what": "This February, it locked 8th Wall's logins for good. (2/5)"
+  },
+  "B12c": {
+   "what": "This February, it locked 8th Wall's logins for good. (3/5)"
+  },
+  "B12d": {
+   "what": "This February, it locked 8th Wall's logins for good. (4/5)"
+  },
+  "B12e": {
+   "what": "This February, it locked 8th Wall's logins for good. (5/5)"
+  },
+  "B13": {
+   "what": "Google went further. (1/2)"
+  },
+  "B13b": {
+   "what": "Google went further. (2/2)"
+  },
+  "B14": {
+   "what": "Point a phone at any street it has photographed. (1/5)"
+  },
+  "B14b": {
+   "what": "Point a phone at any street it has photographed. (2/5)"
+  },
+  "B14c": {
+   "what": "Point a phone at any street it has photographed. (3/5)"
+  },
+  "B14d": {
+   "what": "Point a phone at any street it has photographed. (4/5)"
+  },
+  "B14e": {
+   "what": "Point a phone at any street it has photographed. (5/5)"
+  },
+  "B15": {
+   "what": "It knows the building. (1/2)"
+  },
+  "B15b": {
+   "what": "It knows the building. (2/2)"
+  },
+  "B16": {
+   "what": "And which way you are facing. (1/3)"
+  },
+  "B16b": {
+   "what": "And which way you are facing. (2/3)"
+  },
+  "B16c": {
+   "what": "And which way you are facing. (3/3)"
+  },
+  "B17": {
+   "what": "Here's what both of them skipped. (1/3)"
+  },
+  "B17b": {
+   "what": "Here's what both of them skipped. (2/3)"
+  },
+  "B17c": {
+   "what": "Here's what both of them skipped. (3/3)"
+  },
+  "B18": {
+   "what": "A map tells the phone where it is. (1/4)"
+  },
+  "B18b": {
+   "what": "A map tells the phone where it is. (2/4)"
+  },
+  "B18c": {
+   "what": "A map tells the phone where it is. (3/4)"
+  },
+  "B18d": {
+   "what": "A map tells the phone where it is. (4/4)"
+  },
+  "B19": {
+   "what": "It cannot put anything there. (1/3)"
+  },
+  "B19b": {
+   "what": "It cannot put anything there. (2/3)"
+  },
+  "B19c": {
+   "what": "It cannot put anything there. (3/3)"
+  },
+  "B20": {
+   "what": "Shourya spent three years on that problem. (1/4)"
+  },
+  "B20b": {
+   "what": "Shourya spent three years on that problem. (2/4)"
+  },
+  "B20c": {
+   "what": "Shourya spent three years on that problem. (3/4)"
+  },
+  "B20d": {
+   "what": "Shourya spent three years on that problem. (4/4)"
+  },
+  "B21": {
+   "what": "3D that opens from a link. (1/3)"
+  },
+  "B21b": {
+   "what": "3D that opens from a link. (2/3)"
+  },
+  "B21c": {
+   "what": "3D that opens from a link. (3/3)"
+  },
+  "B22": {
+   "what": "Under 300 milliseconds. (1/2)"
+  },
+  "B22b": {
+   "what": "Under 300 milliseconds. (2/2)"
+  },
+  "B23": {
+   "what": "Scan a code on a billboard. (1/3)"
+  },
+  "B23b": {
+   "what": "Scan a code on a billboard. (2/3)"
+  },
+  "B23c": {
+   "what": "Scan a code on a billboard. (3/3)"
+  },
+  "B24": {
+   "what": "The product lands in front of you. (1/3)"
+  },
+  "B24b": {
+   "what": "The product lands in front of you. (2/3)"
+  },
+  "B24c": {
+   "what": "The product lands in front of you. (3/3)"
+  },
+  "B25": {
+   "what": "Flam's campaigns have reached three hundred eighty million people. (1/3)"
+  },
+  "B25b": {
+   "what": "Flam's campaigns have reached three hundred eighty million people. (2/3)"
+  },
+  "B25c": {
+   "what": "Flam's campaigns have reached three hundred eighty million people. (3/3)"
+  },
+  "B26": {
+   "what": "Officially, Flam was still in stealth. (1/3)"
+  },
+  "B26b": {
+   "what": "Officially, Flam was still in stealth. (2/3)"
+  },
+  "B26c": {
+   "what": "Officially, Flam was still in stealth. (3/3)"
+  },
+  "B27": {
+   "what": "One of its customers was Google. (1/4)"
+  },
+  "B27b": {
+   "what": "One of its customers was Google. (2/4)"
+  },
+  "B27c": {
+   "what": "One of its customers was Google. (3/4)"
+  },
+  "B27d": {
+   "what": "One of its customers was Google. (4/4)"
+  },
+  "B28": {
+   "what": "This September, $40 million. (1/3)"
+  },
+  "B28b": {
+   "what": "This September, $40 million. (2/3)"
+  },
+  "B28c": {
+   "what": "This September, $40 million. (3/3)"
+  },
+  "B29": {
+   "what": "the anchor picture again (the hook's photo / the founder)"
+  },
+  "B30": {
+   "what": "the anchor picture again (the hook's photo / the founder)"
+  },
+  "B31": {
+   "what": "the anchor picture again (the hook's photo / the founder)"
+  }
+ }
+}

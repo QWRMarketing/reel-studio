@@ -5,7 +5,7 @@ import json, os
 
 FPS = 24
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.expandvars(os.environ.get("KINO_APP", r"%USERPROFILE%\.kino\Projects.nosync\S3CpFx2l0P\App.tsx"))  # set KINO_APP to your Kino project mountDirApp.tsx
+OUT = os.environ.get("KINO_APP") or __import__("sys").exit("Set KINO_APP to the App.tsx path in YOUR Kino project mountDir (never a live film you did not make).")
 W = json.load(open(os.path.join(ROOT, "vo", "words.json")))
 TOTAL = 1726  # 71.9 s voice incl. tail
 

@@ -1,0 +1,101 @@
+{
+ "title": "motion test mtest-axis",
+ "fps": 25,
+ "width": 1920,
+ "height": 1080,
+ "duration": 2.2,
+ "voice": "projects/mtest-axis/silence.mp3",
+ "words": [
+  {
+   "text": "Twelve",
+   "start": 0.05,
+   "end": 0.3
+  },
+  {
+   "text": "years",
+   "start": 0.3,
+   "end": 0.5
+  },
+  {
+   "text": "after",
+   "start": 0.5,
+   "end": 0.68
+  },
+  {
+   "text": "AlexNet,",
+   "start": 0.68,
+   "end": 1.1
+  }
+ ],
+ "phrases": [
+  {
+   "from": 0,
+   "to": 3,
+   "color": "black",
+   "layout": {
+    "mode": "center",
+    "y": 0.86
+   },
+   "until": 0.88
+  }
+ ],
+ "style": "metromedia",
+ "finish": {
+  "grainPages": 0.08
+ },
+ "shots": [
+  {
+   "kind": "footage",
+   "start": 0,
+   "end": 0.9,
+   "media": {
+    "src": "projects/mtest-axis/media/R8.mp4",
+    "trim": 0.5
+   },
+   "camera": {
+    "scale": [
+     1.02,
+     1.08
+    ]
+   }
+  },
+  {
+   "kind": "card",
+   "start": 0.9,
+   "end": 2.2,
+   "bg": "black",
+   "card": {
+    "type": "timeline",
+    "style": "axis",
+    "gap": "12 years later",
+    "items": [
+     {
+      "year": 2012,
+      "label": "AlexNet wins ImageNet",
+      "at": 0
+     },
+     {
+      "year": 2024,
+      "label": "Sutskever: “Pre-training as we know it will end”",
+      "image": "projects/mtest-axis/media/R8_still.png",
+      "at": 0.62
+     }
+    ]
+   },
+   "logic": "YEAR STAMP"
+  }
+ ],
+ "sfx": [
+  {
+   "src": "projects/mtest-axis/kit/sfx/whoosh-cloth.wav",
+   "at": 1,
+   "db": -12
+  },
+  {
+   "src": "projects/mtest-axis/kit/sfx/ratchet-gear.wav",
+   "at": 1.1,
+   "db": -14,
+   "dur": 0.45
+  }
+ ]
+}

@@ -1,0 +1,2064 @@
+{
+  "version": 1,
+  "mediaId": "884d64ce-ed5e-4ec1-aecb-383eaf532ab2",
+  "ownerId": "/captions/ff69e899-e72a-45fd-adc2-028cac651c0c.json",
+  "segments": [
+    {
+      "id": "s00-a-country-where-almost-nobody-is-allowed",
+      "from": 2,
+      "durationInFrames": 72,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "A",
+          "from": 0,
+          "durationInFrames": 1
+        },
+        {
+          "text": "country",
+          "from": 2,
+          "durationInFrames": 10
+        },
+        {
+          "text": "where",
+          "from": 13,
+          "durationInFrames": 4
+        },
+        {
+          "text": "almost",
+          "from": 19,
+          "durationInFrames": 8
+        },
+        {
+          "text": "nobody",
+          "from": 31,
+          "durationInFrames": 10
+        },
+        {
+          "text": "is",
+          "from": 43,
+          "durationInFrames": 1
+        },
+        {
+          "text": "allowed",
+          "from": 46,
+          "durationInFrames": 9
+        },
+        {
+          "text": "online",
+          "from": 57,
+          "durationInFrames": 13
+        }
+      ]
+    },
+    {
+      "id": "s01-stole-1-5-billion-from-one-crypto-exchan",
+      "from": 74,
+      "durationInFrames": 114,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "stole",
+          "from": 0,
+          "durationInFrames": 23
+        },
+        {
+          "text": "$1.5",
+          "from": 26,
+          "durationInFrames": 9
+        },
+        {
+          "text": "billion",
+          "from": 40,
+          "durationInFrames": 27
+        },
+        {
+          "text": "from",
+          "from": 69,
+          "durationInFrames": 4
+        },
+        {
+          "text": "one",
+          "from": 80,
+          "durationInFrames": 4
+        },
+        {
+          "text": "crypto",
+          "from": 87,
+          "durationInFrames": 10
+        },
+        {
+          "text": "exchange.",
+          "from": 99,
+          "durationInFrames": 13
+        }
+      ],
+      "style": {
+        "top": "83%",
+        "width": "auto",
+        "maxWidth": "62%",
+        "padding": "10px 22px",
+        "borderRadius": 10,
+        "background": "rgba(10,10,10,0.82)",
+        "textShadow": "none"
+      }
+    },
+    {
+      "id": "s02-that-s-north-korea",
+      "from": 188,
+      "durationInFrames": 25,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "That's",
+          "from": 0,
+          "durationInFrames": 6
+        },
+        {
+          "text": "North",
+          "from": 7,
+          "durationInFrames": 5
+        },
+        {
+          "text": "Korea.",
+          "from": 13,
+          "durationInFrames": 10
+        }
+      ],
+      "key": [
+        1,
+        2
+      ],
+      "style": {
+        "top": "82%"
+      }
+    },
+    {
+      "id": "s03-and-it-picks-its-hackers-as-children",
+      "from": 213,
+      "durationInFrames": 52,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "And",
+          "from": 0,
+          "durationInFrames": 3
+        },
+        {
+          "text": "it",
+          "from": 4,
+          "durationInFrames": 1
+        },
+        {
+          "text": "picks",
+          "from": 7,
+          "durationInFrames": 5
+        },
+        {
+          "text": "its",
+          "from": 14,
+          "durationInFrames": 3
+        },
+        {
+          "text": "hackers",
+          "from": 17,
+          "durationInFrames": 13
+        },
+        {
+          "text": "as",
+          "from": 33,
+          "durationInFrames": 2
+        },
+        {
+          "text": "children.",
+          "from": 38,
+          "durationInFrames": 12
+        }
+      ],
+      "key": [
+        6,
+        6
+      ],
+      "style": {
+        "top": "87%",
+        "width": "auto",
+        "maxWidth": "62%",
+        "padding": "10px 22px",
+        "borderRadius": 10,
+        "background": "rgba(10,10,10,0.82)",
+        "textShadow": "none"
+      }
+    },
+    {
+      "id": "s04-top-your-class-in-math-at-primary-school",
+      "from": 265,
+      "durationInFrames": 57,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "Top",
+          "from": 0,
+          "durationInFrames": 6
+        },
+        {
+          "text": "your",
+          "from": 7,
+          "durationInFrames": 2
+        },
+        {
+          "text": "class",
+          "from": 10,
+          "durationInFrames": 7
+        },
+        {
+          "text": "in",
+          "from": 18,
+          "durationInFrames": 2
+        },
+        {
+          "text": "math",
+          "from": 21,
+          "durationInFrames": 5
+        },
+        {
+          "text": "at",
+          "from": 28,
+          "durationInFrames": 2
+        },
+        {
+          "text": "primary",
+          "from": 30,
+          "durationInFrames": 10
+        },
+        {
+          "text": "school,",
+          "from": 41,
+          "durationInFrames": 8
+        }
+      ],
+      "key": [
+        4,
+        4
+      ],
+      "style": {
+        "top": "87%",
+        "width": "auto",
+        "maxWidth": "62%",
+        "padding": "10px 22px",
+        "borderRadius": 10,
+        "background": "rgba(10,10,10,0.82)",
+        "textShadow": "none"
+      }
+    },
+    {
+      "id": "s05-and-you-re-sent-to-a-special-middle-scho",
+      "from": 322,
+      "durationInFrames": 50,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "and",
+          "from": 0,
+          "durationInFrames": 2
+        },
+        {
+          "text": "you're",
+          "from": 3,
+          "durationInFrames": 4
+        },
+        {
+          "text": "sent",
+          "from": 7,
+          "durationInFrames": 5
+        },
+        {
+          "text": "to",
+          "from": 13,
+          "durationInFrames": 2
+        },
+        {
+          "text": "a",
+          "from": 16,
+          "durationInFrames": 1
+        },
+        {
+          "text": "special",
+          "from": 18,
+          "durationInFrames": 11
+        },
+        {
+          "text": "middle",
+          "from": 31,
+          "durationInFrames": 6
+        },
+        {
+          "text": "school.",
+          "from": 38,
+          "durationInFrames": 9
+        }
+      ],
+      "style": {
+        "top": "87%",
+        "width": "auto",
+        "maxWidth": "62%",
+        "padding": "10px 22px",
+        "borderRadius": 10,
+        "background": "rgba(10,10,10,0.82)",
+        "textShadow": "none"
+      }
+    },
+    {
+      "id": "s06-then-to-mirim-college",
+      "from": 372,
+      "durationInFrames": 38,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "Then",
+          "from": 0,
+          "durationInFrames": 4
+        },
+        {
+          "text": "to",
+          "from": 5,
+          "durationInFrames": 3
+        },
+        {
+          "text": "Mirim",
+          "from": 10,
+          "durationInFrames": 8
+        },
+        {
+          "text": "College,",
+          "from": 20,
+          "durationInFrames": 11
+        }
+      ],
+      "key": [
+        2,
+        3
+      ],
+      "style": {
+        "top": "87%",
+        "width": "auto",
+        "maxWidth": "62%",
+        "padding": "10px 22px",
+        "borderRadius": 10,
+        "background": "rgba(10,10,10,0.82)",
+        "textShadow": "none"
+      }
+    },
+    {
+      "id": "s07-a-university-built-in-the-1980s-to-train",
+      "from": 410,
+      "durationInFrames": 83,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "a",
+          "from": 0,
+          "durationInFrames": 2
+        },
+        {
+          "text": "university",
+          "from": 4,
+          "durationInFrames": 15
+        },
+        {
+          "text": "built",
+          "from": 20,
+          "durationInFrames": 5
+        },
+        {
+          "text": "in",
+          "from": 27,
+          "durationInFrames": 1
+        },
+        {
+          "text": "the",
+          "from": 29,
+          "durationInFrames": 2
+        },
+        {
+          "text": "1980s",
+          "from": 33,
+          "durationInFrames": 17
+        },
+        {
+          "text": "to",
+          "from": 51,
+          "durationInFrames": 3
+        },
+        {
+          "text": "train",
+          "from": 56,
+          "durationInFrames": 8
+        },
+        {
+          "text": "hackers.",
+          "from": 67,
+          "durationInFrames": 13
+        }
+      ],
+      "style": {
+        "top": "82%"
+      }
+    },
+    {
+      "id": "s08-then-into-bureau-121",
+      "from": 493,
+      "durationInFrames": 50,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "Then",
+          "from": 0,
+          "durationInFrames": 6
+        },
+        {
+          "text": "into",
+          "from": 8,
+          "durationInFrames": 5
+        },
+        {
+          "text": "Bureau",
+          "from": 14,
+          "durationInFrames": 9
+        },
+        {
+          "text": "121,",
+          "from": 27,
+          "durationInFrames": 20
+        }
+      ],
+      "key": [
+        2,
+        3
+      ],
+      "style": {
+        "top": "87%",
+        "width": "auto",
+        "maxWidth": "62%",
+        "padding": "10px 22px",
+        "borderRadius": 10,
+        "background": "rgba(10,10,10,0.82)",
+        "textShadow": "none"
+      }
+    },
+    {
+      "id": "s09-about-6-000-hackers-inside-the-regime-s-",
+      "from": 543,
+      "durationInFrames": 109,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "about",
+          "from": 0,
+          "durationInFrames": 6
+        },
+        {
+          "text": "6,000",
+          "from": 9,
+          "durationInFrames": 21
+        },
+        {
+          "text": "hackers",
+          "from": 31,
+          "durationInFrames": 13
+        },
+        {
+          "text": "inside",
+          "from": 48,
+          "durationInFrames": 9
+        },
+        {
+          "text": "the",
+          "from": 58,
+          "durationInFrames": 2
+        },
+        {
+          "text": "regime's",
+          "from": 61,
+          "durationInFrames": 12
+        },
+        {
+          "text": "top",
+          "from": 75,
+          "durationInFrames": 7
+        },
+        {
+          "text": "spy",
+          "from": 83,
+          "durationInFrames": 8
+        },
+        {
+          "text": "agency.",
+          "from": 92,
+          "durationInFrames": 15
+        }
+      ],
+      "style": {
+        "top": "82%"
+      }
+    },
+    {
+      "id": "s10-your-reward-money-privileges-and-interne",
+      "from": 652,
+      "durationInFrames": 82,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "Your",
+          "from": 0,
+          "durationInFrames": 4
+        },
+        {
+          "text": "reward:",
+          "from": 5,
+          "durationInFrames": 13
+        },
+        {
+          "text": "money,",
+          "from": 21,
+          "durationInFrames": 8
+        },
+        {
+          "text": "privileges",
+          "from": 32,
+          "durationInFrames": 16
+        },
+        {
+          "text": "and",
+          "from": 51,
+          "durationInFrames": 2
+        },
+        {
+          "text": "internet",
+          "from": 56,
+          "durationInFrames": 12
+        },
+        {
+          "text": "access.",
+          "from": 69,
+          "durationInFrames": 11
+        }
+      ],
+      "key": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "s11-rare-things-in-north-korea",
+      "from": 734,
+      "durationInFrames": 44,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "Rare",
+          "from": 0,
+          "durationInFrames": 8
+        },
+        {
+          "text": "things",
+          "from": 10,
+          "durationInFrames": 10
+        },
+        {
+          "text": "in",
+          "from": 21,
+          "durationInFrames": 2
+        },
+        {
+          "text": "North",
+          "from": 24,
+          "durationInFrames": 6
+        },
+        {
+          "text": "Korea.",
+          "from": 31,
+          "durationInFrames": 10
+        }
+      ]
+    },
+    {
+      "id": "s12-but-hacking-doesn-t-need-prodigies-anymo",
+      "from": 778,
+      "durationInFrames": 78,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "But",
+          "from": 0,
+          "durationInFrames": 2
+        },
+        {
+          "text": "hacking",
+          "from": 4,
+          "durationInFrames": 10
+        },
+        {
+          "text": "doesn't",
+          "from": 15,
+          "durationInFrames": 8
+        },
+        {
+          "text": "need",
+          "from": 25,
+          "durationInFrames": 6
+        },
+        {
+          "text": "prodigies",
+          "from": 33,
+          "durationInFrames": 14
+        },
+        {
+          "text": "anymore.",
+          "from": 48,
+          "durationInFrames": 13
+        }
+      ],
+      "style": {
+        "top": "82%"
+      }
+    },
+    {
+      "id": "s13-a-hack-today-isn-t-one-hacker",
+      "from": 856,
+      "durationInFrames": 58,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "A",
+          "from": 0,
+          "durationInFrames": 1
+        },
+        {
+          "text": "hack",
+          "from": 2,
+          "durationInFrames": 8
+        },
+        {
+          "text": "today",
+          "from": 10,
+          "durationInFrames": 11
+        },
+        {
+          "text": "isn't",
+          "from": 26,
+          "durationInFrames": 6
+        },
+        {
+          "text": "one",
+          "from": 38,
+          "durationInFrames": 4
+        },
+        {
+          "text": "hacker.",
+          "from": 44,
+          "durationInFrames": 12
+        }
+      ],
+      "style": {
+        "top": "87%",
+        "width": "auto",
+        "maxWidth": "62%",
+        "padding": "10px 22px",
+        "borderRadius": 10,
+        "background": "rgba(10,10,10,0.82)",
+        "textShadow": "none"
+      }
+    },
+    {
+      "id": "s14-it-s-a-swarm",
+      "from": 914,
+      "durationInFrames": 25,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "It's",
+          "from": 0,
+          "durationInFrames": 4
+        },
+        {
+          "text": "a",
+          "from": 5,
+          "durationInFrames": 1
+        },
+        {
+          "text": "swarm.",
+          "from": 8,
+          "durationInFrames": 15
+        }
+      ],
+      "key": [
+        2,
+        2
+      ],
+      "style": {
+        "display": "none"
+      }
+    },
+    {
+      "id": "s15-one-ai-agent-maps-the-network",
+      "from": 939,
+      "durationInFrames": 53,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "One",
+          "from": 0,
+          "durationInFrames": 4
+        },
+        {
+          "text": "AI",
+          "from": 8,
+          "durationInFrames": 6
+        },
+        {
+          "text": "agent",
+          "from": 17,
+          "durationInFrames": 8
+        },
+        {
+          "text": "maps",
+          "from": 27,
+          "durationInFrames": 7
+        },
+        {
+          "text": "the",
+          "from": 35,
+          "durationInFrames": 2
+        },
+        {
+          "text": "network.",
+          "from": 38,
+          "durationInFrames": 12
+        }
+      ],
+      "style": {
+        "top": "87%",
+        "width": "auto",
+        "maxWidth": "62%",
+        "padding": "10px 22px",
+        "borderRadius": 10,
+        "background": "rgba(10,10,10,0.82)",
+        "textShadow": "none"
+      }
+    },
+    {
+      "id": "s16-one-finds-the-weak-spot",
+      "from": 992,
+      "durationInFrames": 33,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "One",
+          "from": 0,
+          "durationInFrames": 3
+        },
+        {
+          "text": "finds",
+          "from": 5,
+          "durationInFrames": 6
+        },
+        {
+          "text": "the",
+          "from": 12,
+          "durationInFrames": 3
+        },
+        {
+          "text": "weak",
+          "from": 15,
+          "durationInFrames": 5
+        },
+        {
+          "text": "spot.",
+          "from": 21,
+          "durationInFrames": 10
+        }
+      ],
+      "key": [
+        3,
+        4
+      ],
+      "style": {
+        "top": "87%",
+        "width": "auto",
+        "maxWidth": "62%",
+        "padding": "10px 22px",
+        "borderRadius": 10,
+        "background": "rgba(10,10,10,0.82)",
+        "textShadow": "none"
+      }
+    },
+    {
+      "id": "s17-one-breaks-in",
+      "from": 1025,
+      "durationInFrames": 28,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "One",
+          "from": 0,
+          "durationInFrames": 4
+        },
+        {
+          "text": "breaks",
+          "from": 9,
+          "durationInFrames": 8
+        },
+        {
+          "text": "in.",
+          "from": 21,
+          "durationInFrames": 4
+        }
+      ],
+      "style": {
+        "top": "87%",
+        "width": "auto",
+        "maxWidth": "62%",
+        "padding": "10px 22px",
+        "borderRadius": 10,
+        "background": "rgba(10,10,10,0.82)",
+        "textShadow": "none"
+      }
+    },
+    {
+      "id": "s18-one-drags-out-the-data",
+      "from": 1053,
+      "durationInFrames": 38,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "One",
+          "from": 0,
+          "durationInFrames": 5
+        },
+        {
+          "text": "drags",
+          "from": 10,
+          "durationInFrames": 8
+        },
+        {
+          "text": "out",
+          "from": 20,
+          "durationInFrames": 3
+        },
+        {
+          "text": "the",
+          "from": 24,
+          "durationInFrames": 2
+        },
+        {
+          "text": "data.",
+          "from": 26,
+          "durationInFrames": 10
+        }
+      ],
+      "style": {
+        "top": "87%",
+        "width": "auto",
+        "maxWidth": "62%",
+        "padding": "10px 22px",
+        "borderRadius": 10,
+        "background": "rgba(10,10,10,0.82)",
+        "textShadow": "none"
+      }
+    },
+    {
+      "id": "s19-a-boss-agent-ranks-the-attack-paths",
+      "from": 1091,
+      "durationInFrames": 61,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "A",
+          "from": 0,
+          "durationInFrames": 1
+        },
+        {
+          "text": "boss",
+          "from": 3,
+          "durationInFrames": 7
+        },
+        {
+          "text": "agent",
+          "from": 13,
+          "durationInFrames": 9
+        },
+        {
+          "text": "ranks",
+          "from": 25,
+          "durationInFrames": 7
+        },
+        {
+          "text": "the",
+          "from": 33,
+          "durationInFrames": 3
+        },
+        {
+          "text": "attack",
+          "from": 37,
+          "durationInFrames": 7
+        },
+        {
+          "text": "paths",
+          "from": 45,
+          "durationInFrames": 11
+        }
+      ],
+      "key": [
+        1,
+        2
+      ],
+      "style": {
+        "top": "87%",
+        "width": "auto",
+        "maxWidth": "62%",
+        "padding": "10px 22px",
+        "borderRadius": 10,
+        "background": "rgba(10,10,10,0.82)",
+        "textShadow": "none"
+      }
+    },
+    {
+      "id": "s20-and-reassigns-the-team-when-it-s-blocked",
+      "from": 1152,
+      "durationInFrames": 49,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "and",
+          "from": 0,
+          "durationInFrames": 2
+        },
+        {
+          "text": "reassigns",
+          "from": 3,
+          "durationInFrames": 13
+        },
+        {
+          "text": "the",
+          "from": 17,
+          "durationInFrames": 3
+        },
+        {
+          "text": "team",
+          "from": 21,
+          "durationInFrames": 6
+        },
+        {
+          "text": "when",
+          "from": 28,
+          "durationInFrames": 4
+        },
+        {
+          "text": "it's",
+          "from": 33,
+          "durationInFrames": 3
+        },
+        {
+          "text": "blocked.",
+          "from": 36,
+          "durationInFrames": 11
+        }
+      ],
+      "style": {
+        "top": "87%",
+        "width": "auto",
+        "maxWidth": "62%",
+        "padding": "10px 22px",
+        "borderRadius": 10,
+        "background": "rgba(10,10,10,0.82)",
+        "textShadow": "none"
+      }
+    },
+    {
+      "id": "s21-in-july-a-swarm-like-that-hit-taiwan-s-g",
+      "from": 1201,
+      "durationInFrames": 74,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "In",
+          "from": 0,
+          "durationInFrames": 2
+        },
+        {
+          "text": "July,",
+          "from": 3,
+          "durationInFrames": 12
+        },
+        {
+          "text": "a",
+          "from": 16,
+          "durationInFrames": 1
+        },
+        {
+          "text": "swarm",
+          "from": 19,
+          "durationInFrames": 7
+        },
+        {
+          "text": "like",
+          "from": 27,
+          "durationInFrames": 4
+        },
+        {
+          "text": "that",
+          "from": 32,
+          "durationInFrames": 6
+        },
+        {
+          "text": "hit",
+          "from": 40,
+          "durationInFrames": 4
+        },
+        {
+          "text": "Taiwan's",
+          "from": 44,
+          "durationInFrames": 13
+        },
+        {
+          "text": "government.",
+          "from": 58,
+          "durationInFrames": 13
+        }
+      ],
+      "key": [
+        7,
+        8
+      ],
+      "style": {
+        "top": "87%",
+        "width": "auto",
+        "maxWidth": "62%",
+        "padding": "10px 22px",
+        "borderRadius": 10,
+        "background": "rgba(10,10,10,0.82)",
+        "textShadow": "none"
+      }
+    },
+    {
+      "id": "s22-eight-agents-21-systems-four-days",
+      "from": 1275,
+      "durationInFrames": 77,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "Eight",
+          "from": 0,
+          "durationInFrames": 4
+        },
+        {
+          "text": "agents.",
+          "from": 7,
+          "durationInFrames": 11
+        },
+        {
+          "text": "21",
+          "from": 21,
+          "durationInFrames": 13
+        },
+        {
+          "text": "systems.",
+          "from": 36,
+          "durationInFrames": 15
+        },
+        {
+          "text": "Four",
+          "from": 53,
+          "durationInFrames": 9
+        },
+        {
+          "text": "days.",
+          "from": 65,
+          "durationInFrames": 10
+        }
+      ],
+      "style": {
+        "display": "none"
+      }
+    },
+    {
+      "id": "s23-almost-no-humans",
+      "from": 1352,
+      "durationInFrames": 45,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "Almost",
+          "from": 0,
+          "durationInFrames": 12
+        },
+        {
+          "text": "no",
+          "from": 18,
+          "durationInFrames": 7
+        },
+        {
+          "text": "humans.",
+          "from": 28,
+          "durationInFrames": 14
+        }
+      ],
+      "key": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "s24-in-september-one-hacker",
+      "from": 1397,
+      "durationInFrames": 37,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "In",
+          "from": 0,
+          "durationInFrames": 2
+        },
+        {
+          "text": "September,",
+          "from": 3,
+          "durationInFrames": 15
+        },
+        {
+          "text": "one",
+          "from": 20,
+          "durationInFrames": 4
+        },
+        {
+          "text": "hacker",
+          "from": 25,
+          "durationInFrames": 9
+        }
+      ]
+    },
+    {
+      "id": "s25-used-a-free-agent-called-cairn",
+      "from": 1434,
+      "durationInFrames": 52,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "used",
+          "from": 0,
+          "durationInFrames": 4
+        },
+        {
+          "text": "a",
+          "from": 5,
+          "durationInFrames": 1
+        },
+        {
+          "text": "free",
+          "from": 8,
+          "durationInFrames": 6
+        },
+        {
+          "text": "agent",
+          "from": 16,
+          "durationInFrames": 8
+        },
+        {
+          "text": "called",
+          "from": 26,
+          "durationInFrames": 6
+        },
+        {
+          "text": "Cairn",
+          "from": 33,
+          "durationInFrames": 12
+        }
+      ],
+      "key": [
+        5,
+        5
+      ],
+      "style": {
+        "top": "87%",
+        "width": "auto",
+        "maxWidth": "62%",
+        "padding": "10px 22px",
+        "borderRadius": 10,
+        "background": "rgba(10,10,10,0.82)",
+        "textShadow": "none"
+      }
+    },
+    {
+      "id": "s26-to-break-into-over-100-companies",
+      "from": 1486,
+      "durationInFrames": 55,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "to",
+          "from": 0,
+          "durationInFrames": 3
+        },
+        {
+          "text": "break",
+          "from": 3,
+          "durationInFrames": 6
+        },
+        {
+          "text": "into",
+          "from": 11,
+          "durationInFrames": 5
+        },
+        {
+          "text": "over",
+          "from": 19,
+          "durationInFrames": 5
+        },
+        {
+          "text": "100",
+          "from": 29,
+          "durationInFrames": 9
+        },
+        {
+          "text": "companies.",
+          "from": 39,
+          "durationInFrames": 14
+        }
+      ],
+      "style": {
+        "top": "87%",
+        "width": "auto",
+        "maxWidth": "62%",
+        "padding": "10px 22px",
+        "borderRadius": 10,
+        "background": "rgba(10,10,10,0.82)",
+        "textShadow": "none"
+      }
+    },
+    {
+      "id": "s27-deere-sharkninja-cummins",
+      "from": 1541,
+      "durationInFrames": 51,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "Deere.",
+          "from": 0,
+          "durationInFrames": 10
+        },
+        {
+          "text": "SharkNinja.",
+          "from": 13,
+          "durationInFrames": 20
+        },
+        {
+          "text": "Cummins.",
+          "from": 36,
+          "durationInFrames": 13
+        }
+      ],
+      "style": {
+        "display": "none"
+      }
+    },
+    {
+      "id": "s28-about-50-a-site",
+      "from": 1592,
+      "durationInFrames": 48,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "About",
+          "from": 0,
+          "durationInFrames": 6
+        },
+        {
+          "text": "$50",
+          "from": 11,
+          "durationInFrames": 9
+        },
+        {
+          "text": "a",
+          "from": 22,
+          "durationInFrames": 5
+        },
+        {
+          "text": "site.",
+          "from": 31,
+          "durationInFrames": 8
+        }
+      ],
+      "style": {
+        "top": "87%",
+        "width": "auto",
+        "maxWidth": "62%",
+        "padding": "10px 22px",
+        "borderRadius": 10,
+        "background": "rgba(10,10,10,0.82)",
+        "textShadow": "none"
+      }
+    },
+    {
+      "id": "s29-now-look-at-who-s-holding-the-prompt",
+      "from": 1640,
+      "durationInFrames": 42,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "Now",
+          "from": 0,
+          "durationInFrames": 4
+        },
+        {
+          "text": "look",
+          "from": 6,
+          "durationInFrames": 4
+        },
+        {
+          "text": "at",
+          "from": 11,
+          "durationInFrames": 1
+        },
+        {
+          "text": "who's",
+          "from": 13,
+          "durationInFrames": 4
+        },
+        {
+          "text": "holding",
+          "from": 18,
+          "durationInFrames": 8
+        },
+        {
+          "text": "the",
+          "from": 26,
+          "durationInFrames": 3
+        },
+        {
+          "text": "prompt.",
+          "from": 29,
+          "durationInFrames": 11
+        }
+      ],
+      "key": [
+        6,
+        6
+      ],
+      "style": {
+        "top": "87%",
+        "width": "auto",
+        "maxWidth": "62%",
+        "padding": "10px 22px",
+        "borderRadius": 10,
+        "background": "rgba(10,10,10,0.82)",
+        "textShadow": "none"
+      }
+    },
+    {
+      "id": "s30-developers-aged-22-to-25",
+      "from": 1682,
+      "durationInFrames": 59,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "Developers",
+          "from": 0,
+          "durationInFrames": 17
+        },
+        {
+          "text": "aged",
+          "from": 20,
+          "durationInFrames": 5
+        },
+        {
+          "text": "22",
+          "from": 30,
+          "durationInFrames": 4
+        },
+        {
+          "text": "to",
+          "from": 35,
+          "durationInFrames": 5
+        },
+        {
+          "text": "25",
+          "from": 42,
+          "durationInFrames": 10
+        }
+      ],
+      "key": [
+        2,
+        4
+      ],
+      "style": {
+        "top": "82%"
+      }
+    },
+    {
+      "id": "s31-have-lost-nearly-20-of-their-jobs",
+      "from": 1741,
+      "durationInFrames": 68,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "have",
+          "from": 0,
+          "durationInFrames": 4
+        },
+        {
+          "text": "lost",
+          "from": 5,
+          "durationInFrames": 7
+        },
+        {
+          "text": "nearly",
+          "from": 13,
+          "durationInFrames": 8
+        },
+        {
+          "text": "20%",
+          "from": 27,
+          "durationInFrames": 19
+        },
+        {
+          "text": "of",
+          "from": 47,
+          "durationInFrames": 2
+        },
+        {
+          "text": "their",
+          "from": 50,
+          "durationInFrames": 4
+        },
+        {
+          "text": "jobs",
+          "from": 55,
+          "durationInFrames": 11
+        }
+      ],
+      "style": {
+        "top": "87%",
+        "width": "auto",
+        "maxWidth": "62%",
+        "padding": "10px 22px",
+        "borderRadius": 10,
+        "background": "rgba(10,10,10,0.82)",
+        "textShadow": "none"
+      }
+    },
+    {
+      "id": "s32-since-chatgpt-arrived",
+      "from": 1809,
+      "durationInFrames": 43,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "since",
+          "from": 0,
+          "durationInFrames": 5
+        },
+        {
+          "text": "ChatGPT",
+          "from": 7,
+          "durationInFrames": 19
+        },
+        {
+          "text": "arrived.",
+          "from": 27,
+          "durationInFrames": 13
+        }
+      ],
+      "key": [
+        1,
+        1
+      ],
+      "style": {
+        "top": "87%",
+        "width": "auto",
+        "maxWidth": "62%",
+        "padding": "10px 22px",
+        "borderRadius": 10,
+        "background": "rgba(10,10,10,0.82)",
+        "textShadow": "none"
+      }
+    },
+    {
+      "id": "s33-the-skills-nobody-will-hire-them-for",
+      "from": 1852,
+      "durationInFrames": 62,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "The",
+          "from": 0,
+          "durationInFrames": 3
+        },
+        {
+          "text": "skills",
+          "from": 4,
+          "durationInFrames": 11
+        },
+        {
+          "text": "nobody",
+          "from": 22,
+          "durationInFrames": 10
+        },
+        {
+          "text": "will",
+          "from": 33,
+          "durationInFrames": 4
+        },
+        {
+          "text": "hire",
+          "from": 38,
+          "durationInFrames": 7
+        },
+        {
+          "text": "them",
+          "from": 46,
+          "durationInFrames": 3
+        },
+        {
+          "text": "for",
+          "from": 51,
+          "durationInFrames": 9
+        }
+      ],
+      "key": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "s34-are-exactly-what-a-swarm-needs",
+      "from": 1914,
+      "durationInFrames": 52,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "are",
+          "from": 0,
+          "durationInFrames": 2
+        },
+        {
+          "text": "exactly",
+          "from": 3,
+          "durationInFrames": 14
+        },
+        {
+          "text": "what",
+          "from": 18,
+          "durationInFrames": 4
+        },
+        {
+          "text": "a",
+          "from": 23,
+          "durationInFrames": 1
+        },
+        {
+          "text": "swarm",
+          "from": 25,
+          "durationInFrames": 12
+        },
+        {
+          "text": "needs.",
+          "from": 39,
+          "durationInFrames": 10
+        }
+      ]
+    },
+    {
+      "id": "s35-north-korea-s-fake-remote-workers",
+      "from": 1966,
+      "durationInFrames": 51,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "North",
+          "from": 0,
+          "durationInFrames": 5
+        },
+        {
+          "text": "Korea's",
+          "from": 6,
+          "durationInFrames": 10
+        },
+        {
+          "text": "fake",
+          "from": 18,
+          "durationInFrames": 6
+        },
+        {
+          "text": "remote",
+          "from": 25,
+          "durationInFrames": 8
+        },
+        {
+          "text": "workers",
+          "from": 34,
+          "durationInFrames": 13
+        }
+      ],
+      "key": [
+        2,
+        2
+      ],
+      "style": {
+        "top": "87%",
+        "width": "auto",
+        "maxWidth": "62%",
+        "padding": "10px 22px",
+        "borderRadius": 10,
+        "background": "rgba(10,10,10,0.82)",
+        "textShadow": "none"
+      }
+    },
+    {
+      "id": "s36-earn-up-to-300-000-a-year",
+      "from": 2017,
+      "durationInFrames": 80,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "earn",
+          "from": 0,
+          "durationInFrames": 5
+        },
+        {
+          "text": "up",
+          "from": 6,
+          "durationInFrames": 5
+        },
+        {
+          "text": "to",
+          "from": 14,
+          "durationInFrames": 19
+        },
+        {
+          "text": "$300,000",
+          "from": 34,
+          "durationInFrames": 30
+        },
+        {
+          "text": "a",
+          "from": 66,
+          "durationInFrames": 1
+        },
+        {
+          "text": "year.",
+          "from": 69,
+          "durationInFrames": 9
+        }
+      ],
+      "style": {
+        "top": "87%",
+        "width": "auto",
+        "maxWidth": "62%",
+        "padding": "10px 22px",
+        "borderRadius": 10,
+        "background": "rgba(10,10,10,0.82)",
+        "textShadow": "none"
+      }
+    },
+    {
+      "id": "s37-the-regime-keeps-90",
+      "from": 2097,
+      "durationInFrames": 49,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "The",
+          "from": 0,
+          "durationInFrames": 3
+        },
+        {
+          "text": "regime",
+          "from": 4,
+          "durationInFrames": 10
+        },
+        {
+          "text": "keeps",
+          "from": 17,
+          "durationInFrames": 6
+        },
+        {
+          "text": "90%.",
+          "from": 24,
+          "durationInFrames": 23
+        }
+      ],
+      "style": {
+        "top": "87%",
+        "width": "auto",
+        "maxWidth": "62%",
+        "padding": "10px 22px",
+        "borderRadius": 10,
+        "background": "rgba(10,10,10,0.82)",
+        "textShadow": "none"
+      }
+    },
+    {
+      "id": "s38-the-west-has-4-8-million-empty-chairs",
+      "from": 2146,
+      "durationInFrames": 92,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "The",
+          "from": 0,
+          "durationInFrames": 3
+        },
+        {
+          "text": "West",
+          "from": 4,
+          "durationInFrames": 10
+        },
+        {
+          "text": "has",
+          "from": 16,
+          "durationInFrames": 4
+        },
+        {
+          "text": "4.8",
+          "from": 21,
+          "durationInFrames": 24
+        },
+        {
+          "text": "million",
+          "from": 51,
+          "durationInFrames": 15
+        },
+        {
+          "text": "empty",
+          "from": 72,
+          "durationInFrames": 6
+        },
+        {
+          "text": "chairs",
+          "from": 80,
+          "durationInFrames": 10
+        }
+      ],
+      "key": [
+        5,
+        6
+      ],
+      "style": {
+        "top": "87%",
+        "width": "auto",
+        "maxWidth": "62%",
+        "padding": "10px 22px",
+        "borderRadius": 10,
+        "background": "rgba(10,10,10,0.82)",
+        "textShadow": "none"
+      }
+    },
+    {
+      "id": "s39-in-cybersecurity-and-won-t-hire-juniors",
+      "from": 2238,
+      "durationInFrames": 67,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "in",
+          "from": 0,
+          "durationInFrames": 2
+        },
+        {
+          "text": "cybersecurity,",
+          "from": 4,
+          "durationInFrames": 22
+        },
+        {
+          "text": "and",
+          "from": 29,
+          "durationInFrames": 3
+        },
+        {
+          "text": "won't",
+          "from": 34,
+          "durationInFrames": 6
+        },
+        {
+          "text": "hire",
+          "from": 42,
+          "durationInFrames": 7
+        },
+        {
+          "text": "juniors.",
+          "from": 51,
+          "durationInFrames": 14
+        }
+      ],
+      "key": [
+        5,
+        5
+      ],
+      "style": {
+        "top": "87%",
+        "width": "auto",
+        "maxWidth": "62%",
+        "padding": "10px 22px",
+        "borderRadius": 10,
+        "background": "rgba(10,10,10,0.82)",
+        "textShadow": "none"
+      }
+    },
+    {
+      "id": "s40-that-exchange-didn-t-lose-1-5-billion-to",
+      "from": 2305,
+      "durationInFrames": 108,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "That",
+          "from": 0,
+          "durationInFrames": 5
+        },
+        {
+          "text": "exchange",
+          "from": 6,
+          "durationInFrames": 12
+        },
+        {
+          "text": "didn't",
+          "from": 19,
+          "durationInFrames": 6
+        },
+        {
+          "text": "lose",
+          "from": 26,
+          "durationInFrames": 7
+        },
+        {
+          "text": "$1.5",
+          "from": 34,
+          "durationInFrames": 24
+        },
+        {
+          "text": "billion",
+          "from": 61,
+          "durationInFrames": 23
+        },
+        {
+          "text": "to",
+          "from": 86,
+          "durationInFrames": 4
+        },
+        {
+          "text": "a",
+          "from": 91,
+          "durationInFrames": 1
+        },
+        {
+          "text": "genius.",
+          "from": 93,
+          "durationInFrames": 13
+        }
+      ],
+      "key": [
+        8,
+        8
+      ],
+      "style": {
+        "top": "87%",
+        "width": "auto",
+        "maxWidth": "62%",
+        "padding": "10px 22px",
+        "borderRadius": 10,
+        "background": "rgba(10,10,10,0.82)",
+        "textShadow": "none"
+      }
+    },
+    {
+      "id": "s41-it-lost-it-to-a-country",
+      "from": 2413,
+      "durationInFrames": 35,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "It",
+          "from": 0,
+          "durationInFrames": 2
+        },
+        {
+          "text": "lost",
+          "from": 3,
+          "durationInFrames": 8
+        },
+        {
+          "text": "it",
+          "from": 12,
+          "durationInFrames": 2
+        },
+        {
+          "text": "to",
+          "from": 15,
+          "durationInFrames": 3
+        },
+        {
+          "text": "a",
+          "from": 19,
+          "durationInFrames": 1
+        },
+        {
+          "text": "country",
+          "from": 22,
+          "durationInFrames": 11
+        }
+      ]
+    },
+    {
+      "id": "s42-that-gave-its-kids-a-job",
+      "from": 2448,
+      "durationInFrames": 61,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "that",
+          "from": 0,
+          "durationInFrames": 4
+        },
+        {
+          "text": "gave",
+          "from": 5,
+          "durationInFrames": 5
+        },
+        {
+          "text": "its",
+          "from": 11,
+          "durationInFrames": 3
+        },
+        {
+          "text": "kids",
+          "from": 17,
+          "durationInFrames": 11
+        },
+        {
+          "text": "a",
+          "from": 33,
+          "durationInFrames": 1
+        },
+        {
+          "text": "job.",
+          "from": 36,
+          "durationInFrames": 10
+        }
+      ],
+      "key": [
+        4,
+        5
+      ],
+      "style": {
+        "top": "82%"
+      }
+    },
+    {
+      "id": "s43-comment-chair",
+      "from": 2509,
+      "durationInFrames": 26,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "Comment",
+          "from": 0,
+          "durationInFrames": 10
+        },
+        {
+          "text": "CHAIR",
+          "from": 13,
+          "durationInFrames": 11
+        }
+      ],
+      "key": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s44-and-i-ll-send-you-the-5-security-skills",
+      "from": 2535,
+      "durationInFrames": 55,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "and",
+          "from": 0,
+          "durationInFrames": 2
+        },
+        {
+          "text": "I'll",
+          "from": 3,
+          "durationInFrames": 3
+        },
+        {
+          "text": "send",
+          "from": 6,
+          "durationInFrames": 5
+        },
+        {
+          "text": "you",
+          "from": 12,
+          "durationInFrames": 2
+        },
+        {
+          "text": "the",
+          "from": 15,
+          "durationInFrames": 2
+        },
+        {
+          "text": "5",
+          "from": 19,
+          "durationInFrames": 7
+        },
+        {
+          "text": "security",
+          "from": 27,
+          "durationInFrames": 12
+        },
+        {
+          "text": "skills",
+          "from": 39,
+          "durationInFrames": 11
+        }
+      ]
+    },
+    {
+      "id": "s45-nobody-can-hire-for-right-now",
+      "from": 2590,
+      "durationInFrames": 72,
+      "zIndex": 10,
+      "words": [
+        {
+          "text": "nobody",
+          "from": 0,
+          "durationInFrames": 8
+        },
+        {
+          "text": "can",
+          "from": 9,
+          "durationInFrames": 3
+        },
+        {
+          "text": "hire",
+          "from": 13,
+          "durationInFrames": 7
+        },
+        {
+          "text": "for",
+          "from": 22,
+          "durationInFrames": 7
+        },
+        {
+          "text": "right",
+          "from": 36,
+          "durationInFrames": 5
+        },
+        {
+          "text": "now.",
+          "from": 42,
+          "durationInFrames": 7
+        }
+      ]
+    }
+  ]
+}

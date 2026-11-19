@@ -1,0 +1,4 @@
+- mk_thunderstorm: "thunderstorm at night" by Mixkit — Mixkit Free License (commercial OK, no attribution; no raw redistribution) — https://mixkit.co/free-stock-video/thunderstorm-at-night-4422/ [1920x1080]
+- mk_ocean_storm: "electric storm over the ocean" by Mixkit — Mixkit Free License (commercial OK, no attribution; no raw redistribution) — https://mixkit.co/free-stock-video/electric-storm-over-the-ocean-4059/ [1920x1080]
+- mk_clouds: "cloudy sky covered with thick clouds moving with the wind" by Mixkit — Mixkit Free License (commercial OK, no attribution; no raw redistribution) — https://mixkit.co/free-stock-video/cloudy-sky-covered-with-thick-clouds-moving-with-the-wind-21576/ [1920x1080]
+- mk_dice: "poker chips and a pair of dice" by Mixkit — Mixkit Free License (commercial OK, no attribution; no raw redistribution) — https://mixkit.co/free-stock-video/poker-chips-and-a-pair-of-dice-5248/ [1920x1080]

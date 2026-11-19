@@ -7,7 +7,7 @@ import json, os
 FPS = 24
 HERE = os.path.dirname(os.path.abspath(__file__))
 REEL = os.path.dirname(HERE)
-OUT = os.path.expandvars(os.environ.get("KINO_APP", r"%USERPROFILE%\.kino\Projects.nosync\Yh8h8tJDym\App.tsx"))  # set KINO_APP to your Kino project mountDirApp.tsx
+OUT = os.environ.get("KINO_APP") or __import__("sys").exit("Set KINO_APP to the App.tsx path in YOUR Kino project mountDir (never a live film you did not make).")
 TL = json.load(open(os.path.join(REEL, "03-voice", "timeline.json"), encoding="utf-8"))
 W = TL["words"]
 TOTAL = int(round(TL["duration"] * FPS))

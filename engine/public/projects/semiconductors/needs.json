@@ -1,0 +1,62 @@
+[
+ {
+  "shot": "A1",
+  "query": "cleanroom workers white safety suits",
+  "secs": 2,
+  "note": "fab people at work"
+ },
+ {
+  "shot": "A2",
+  "query": "semiconductor fab cleanroom yellow light",
+  "secs": 2,
+  "note": "fab interior wide"
+ },
+ {
+  "shot": "A3",
+  "query": "robotic arm holding silicon wafer",
+  "secs": 2,
+  "note": "wafer handling robot"
+ },
+ {
+  "shot": "A4",
+  "query": "robotic arm moving wafers automation",
+  "secs": 2,
+  "note": "fab automation"
+ },
+ {
+  "shot": "A5",
+  "query": "silicon wafer spinning rainbow",
+  "secs": 2,
+  "note": "wafer spin"
+ },
+ {
+  "shot": "A6",
+  "query": "silicon wafer close up laboratory",
+  "secs": 2,
+  "note": "wafer close-up"
+ },
+ {
+  "shot": "A7",
+  "query": "semiconductor wafer green reflection macro",
+  "secs": 2,
+  "note": "wafer macro"
+ },
+ {
+  "shot": "A8",
+  "query": "circuit board microchips macro",
+  "secs": 2,
+  "note": "chips on PCB"
+ },
+ {
+  "shot": "A9",
+  "query": "CPU installed into motherboard socket",
+  "secs": 2,
+  "note": "chip in hand"
+ },
+ {
+  "shot": "A10",
+  "query": "microchip neon glow animation",
+  "secs": 2,
+  "note": "abstract chip"
+ }
+]

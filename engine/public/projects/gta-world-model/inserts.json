@@ -1,0 +1,23 @@
+[
+ {
+  "src": "receipts/R8.mp4",
+  "at": 29.676,
+  "trim": 0.62,
+  "duration": 2,
+  "db": 0
+ },
+ {
+  "src": "receipts/R8.mp4",
+  "at": 31.796,
+  "trim": 3.7,
+  "duration": 1.02,
+  "db": 0
+ },
+ {
+  "src": "receipts/R13.mp4",
+  "at": 52.559,
+  "trim": 0.64,
+  "duration": 2.08,
+  "db": 0
+ }
+]

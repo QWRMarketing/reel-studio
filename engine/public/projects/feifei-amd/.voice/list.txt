@@ -1,0 +1,5 @@
+file './engine/public/projects/feifei-amd/.voice/p0.wav'
+file './engine/public/projects/feifei-amd/.voice/s1.wav'
+file './engine/public/projects/feifei-amd/.voice/p2.wav'
+file './engine/public/projects/feifei-amd/.voice/s3.wav'
+file './engine/public/projects/feifei-amd/.voice/p4.wav'

@@ -1,0 +1,997 @@
+[
+ {
+  "text": "Google",
+  "start": 0.058,
+  "end": 0.441
+ },
+ {
+  "text": "and",
+  "start": 0.499,
+  "end": 0.594
+ },
+ {
+  "text": "Pokémon",
+  "start": 0.633,
+  "end": 1.112
+ },
+ {
+  "text": "GO's",
+  "start": 1.131,
+  "end": 1.4
+ },
+ {
+  "text": "makers",
+  "start": 1.457,
+  "end": 1.86
+ },
+ {
+  "text": "are",
+  "start": 2.052,
+  "end": 2.148
+ },
+ {
+  "text": "racing",
+  "start": 2.205,
+  "end": 2.569
+ },
+ {
+  "text": "to",
+  "start": 2.627,
+  "end": 2.704
+ },
+ {
+  "text": "map",
+  "start": 2.761,
+  "end": 2.972
+ },
+ {
+  "text": "the",
+  "start": 3.03,
+  "end": 3.106
+ },
+ {
+  "text": "entire",
+  "start": 3.164,
+  "end": 3.624
+ },
+ {
+  "text": "world",
+  "start": 3.701,
+  "end": 4.104
+ },
+ {
+  "text": "in",
+  "start": 4.314,
+  "end": 4.41
+ },
+ {
+  "text": "3D.",
+  "start": 4.449,
+  "end": 4.966
+ },
+ {
+  "text": "A",
+  "start": 5.057,
+  "end": 5.096
+ },
+ {
+  "text": "founder",
+  "start": 5.134,
+  "end": 5.423
+ },
+ {
+  "text": "from",
+  "start": 5.442,
+  "end": 5.557
+ },
+ {
+  "text": "Bengaluru",
+  "start": 5.595,
+  "end": 6.19
+ },
+ {
+  "text": "bet",
+  "start": 6.266,
+  "end": 6.477
+ },
+ {
+  "text": "they",
+  "start": 6.573,
+  "end": 6.708
+ },
+ {
+  "text": "are",
+  "start": 6.746,
+  "end": 6.823
+ },
+ {
+  "text": "building",
+  "start": 6.88,
+  "end": 7.283
+ },
+ {
+  "text": "the",
+  "start": 7.551,
+  "end": 7.647
+ },
+ {
+  "text": "wrong",
+  "start": 7.685,
+  "end": 7.916
+ },
+ {
+  "text": "half.",
+  "start": 7.973,
+  "end": 8.28
+ },
+ {
+  "text": "Meet",
+  "start": 8.371,
+  "end": 8.563
+ },
+ {
+  "text": "Shourya",
+  "start": 8.62,
+  "end": 8.965
+ },
+ {
+  "text": "Agarwal.",
+  "start": 9.023,
+  "end": 9.483
+ },
+ {
+  "text": "His",
+  "start": 9.574,
+  "end": 9.689
+ },
+ {
+  "text": "first",
+  "start": 9.728,
+  "end": 9.939
+ },
+ {
+  "text": "startup",
+  "start": 9.977,
+  "end": 10.303
+ },
+ {
+  "text": "made",
+  "start": 10.341,
+  "end": 10.475
+ },
+ {
+  "text": "picture",
+  "start": 10.533,
+  "end": 10.801
+ },
+ {
+  "text": "postcards.",
+  "start": 10.821,
+  "end": 11.358
+ },
+ {
+  "text": "In",
+  "start": 11.449,
+  "end": 11.775
+ },
+ {
+  "text": "2016,",
+  "start": 11.813,
+  "end": 12.273
+ },
+ {
+  "text": "Pokémon",
+  "start": 12.369,
+  "end": 12.81
+ },
+ {
+  "text": "GO",
+  "start": 12.829,
+  "end": 13.059
+ },
+ {
+  "text": "had",
+  "start": 13.117,
+  "end": 13.251
+ },
+ {
+  "text": "millions",
+  "start": 13.366,
+  "end": 13.846
+ },
+ {
+  "text": "chasing",
+  "start": 13.941,
+  "end": 14.267
+ },
+ {
+  "text": "creatures",
+  "start": 14.325,
+  "end": 14.708
+ },
+ {
+  "text": "down",
+  "start": 14.766,
+  "end": 14.958
+ },
+ {
+  "text": "real",
+  "start": 15.015,
+  "end": 15.265
+ },
+ {
+  "text": "streets.",
+  "start": 15.323,
+  "end": 15.706
+ },
+ {
+  "text": "None",
+  "start": 15.798,
+  "end": 15.932
+ },
+ {
+  "text": "of",
+  "start": 15.951,
+  "end": 15.989
+ },
+ {
+  "text": "them",
+  "start": 16.028,
+  "end": 16.162
+ },
+ {
+  "text": "were",
+  "start": 16.181,
+  "end": 16.315
+ },
+ {
+  "text": "there.",
+  "start": 16.334,
+  "end": 16.603
+ },
+ {
+  "text": "Niantic",
+  "start": 16.694,
+  "end": 17.193
+ },
+ {
+  "text": "tried",
+  "start": 17.25,
+  "end": 17.423
+ },
+ {
+  "text": "to",
+  "start": 17.461,
+  "end": 17.519
+ },
+ {
+  "text": "own",
+  "start": 17.614,
+  "end": 17.768
+ },
+ {
+  "text": "that.",
+  "start": 17.806,
+  "end": 18.075
+ },
+ {
+  "text": "Bought",
+  "start": 18.166,
+  "end": 18.396
+ },
+ {
+  "text": "8th",
+  "start": 18.473,
+  "end": 18.664
+ },
+ {
+  "text": "Wall.",
+  "start": 18.703,
+  "end": 18.99
+ },
+ {
+  "text": "AR",
+  "start": 19.081,
+  "end": 19.484
+ },
+ {
+  "text": "in",
+  "start": 19.637,
+  "end": 19.714
+ },
+ {
+  "text": "the",
+  "start": 19.733,
+  "end": 19.81
+ },
+ {
+  "text": "browser.",
+  "start": 19.848,
+  "end": 20.309
+ },
+ {
+  "text": "No",
+  "start": 20.4,
+  "end": 20.553
+ },
+ {
+  "text": "app.",
+  "start": 20.726,
+  "end": 20.898
+ },
+ {
+  "text": "Then",
+  "start": 20.989,
+  "end": 21.2
+ },
+ {
+  "text": "sold",
+  "start": 21.258,
+  "end": 21.449
+ },
+ {
+  "text": "Pokémon",
+  "start": 21.488,
+  "end": 21.891
+ },
+ {
+  "text": "GO",
+  "start": 21.91,
+  "end": 22.217
+ },
+ {
+  "text": "for",
+  "start": 22.312,
+  "end": 22.447
+ },
+ {
+  "text": "$3.85",
+  "start": 22.504,
+  "end": 23.655
+ },
+ {
+  "text": "billion.",
+  "start": 23.77,
+  "end": 24.672
+ },
+ {
+  "text": "Kept",
+  "start": 24.763,
+  "end": 24.955
+ },
+ {
+  "text": "the",
+  "start": 24.993,
+  "end": 25.07
+ },
+ {
+  "text": "map.",
+  "start": 25.108,
+  "end": 25.377
+ },
+ {
+  "text": "This",
+  "start": 25.468,
+  "end": 25.621
+ },
+ {
+  "text": "February,",
+  "start": 25.659,
+  "end": 26.196
+ },
+ {
+  "text": "it",
+  "start": 26.287,
+  "end": 26.364
+ },
+ {
+  "text": "locked",
+  "start": 26.422,
+  "end": 26.69
+ },
+ {
+  "text": "8th",
+  "start": 26.709,
+  "end": 26.92
+ },
+ {
+  "text": "Wall's",
+  "start": 26.959,
+  "end": 27.208
+ },
+ {
+  "text": "logins",
+  "start": 27.246,
+  "end": 27.726
+ },
+ {
+  "text": "for",
+  "start": 27.817,
+  "end": 27.97
+ },
+ {
+  "text": "good.",
+  "start": 28.028,
+  "end": 28.334
+ },
+ {
+  "text": "Google",
+  "start": 28.425,
+  "end": 28.751
+ },
+ {
+  "text": "went",
+  "start": 28.79,
+  "end": 28.962
+ },
+ {
+  "text": "further.",
+  "start": 29.02,
+  "end": 29.403
+ },
+ {
+  "text": "Point",
+  "start": 29.494,
+  "end": 29.744
+ },
+ {
+  "text": "a",
+  "start": 29.782,
+  "end": 29.82
+ },
+ {
+  "text": "phone",
+  "start": 29.878,
+  "end": 30.185
+ },
+ {
+  "text": "at",
+  "start": 30.242,
+  "end": 30.3
+ },
+ {
+  "text": "any",
+  "start": 30.434,
+  "end": 30.587
+ },
+ {
+  "text": "street",
+  "start": 30.664,
+  "end": 30.971
+ },
+ {
+  "text": "it",
+  "start": 31.009,
+  "end": 31.048
+ },
+ {
+  "text": "has",
+  "start": 31.086,
+  "end": 31.182
+ },
+ {
+  "text": "photographed.",
+  "start": 31.22,
+  "end": 31.834
+ },
+ {
+  "text": "It",
+  "start": 31.925,
+  "end": 31.963
+ },
+ {
+  "text": "knows",
+  "start": 32.021,
+  "end": 32.27
+ },
+ {
+  "text": "the",
+  "start": 32.308,
+  "end": 32.385
+ },
+ {
+  "text": "building.",
+  "start": 32.424,
+  "end": 32.866
+ },
+ {
+  "text": "And",
+  "start": 32.957,
+  "end": 33.148
+ },
+ {
+  "text": "which",
+  "start": 33.225,
+  "end": 33.398
+ },
+ {
+  "text": "way",
+  "start": 33.455,
+  "end": 33.589
+ },
+ {
+  "text": "you",
+  "start": 33.647,
+  "end": 33.743
+ },
+ {
+  "text": "are",
+  "start": 33.781,
+  "end": 33.877
+ },
+ {
+  "text": "facing.",
+  "start": 33.915,
+  "end": 34.395
+ },
+ {
+  "text": "Here's",
+  "start": 34.486,
+  "end": 34.658
+ },
+ {
+  "text": "what",
+  "start": 34.697,
+  "end": 34.831
+ },
+ {
+  "text": "both",
+  "start": 34.85,
+  "end": 35.042
+ },
+ {
+  "text": "of",
+  "start": 35.08,
+  "end": 35.138
+ },
+ {
+  "text": "them",
+  "start": 35.176,
+  "end": 35.33
+ },
+ {
+  "text": "skipped.",
+  "start": 35.387,
+  "end": 35.732
+ },
+ {
+  "text": "A",
+  "start": 35.823,
+  "end": 35.881
+ },
+ {
+  "text": "map",
+  "start": 35.938,
+  "end": 36.207
+ },
+ {
+  "text": "tells",
+  "start": 36.245,
+  "end": 36.456
+ },
+ {
+  "text": "the",
+  "start": 36.514,
+  "end": 36.59
+ },
+ {
+  "text": "phone",
+  "start": 36.629,
+  "end": 36.974
+ },
+ {
+  "text": "where",
+  "start": 37.242,
+  "end": 37.453
+ },
+ {
+  "text": "it",
+  "start": 37.492,
+  "end": 37.549
+ },
+ {
+  "text": "is.",
+  "start": 37.664,
+  "end": 37.818
+ },
+ {
+  "text": "It",
+  "start": 37.909,
+  "end": 37.985
+ },
+ {
+  "text": "cannot",
+  "start": 38.024,
+  "end": 38.388
+ },
+ {
+  "text": "put",
+  "start": 38.58,
+  "end": 38.791
+ },
+ {
+  "text": "anything",
+  "start": 38.867,
+  "end": 39.251
+ },
+ {
+  "text": "there.",
+  "start": 39.289,
+  "end": 39.558
+ },
+ {
+  "text": "Shourya",
+  "start": 39.649,
+  "end": 39.994
+ },
+ {
+  "text": "spent",
+  "start": 40.013,
+  "end": 40.243
+ },
+ {
+  "text": "three",
+  "start": 40.32,
+  "end": 40.55
+ },
+ {
+  "text": "years",
+  "start": 40.588,
+  "end": 40.838
+ },
+ {
+  "text": "on",
+  "start": 40.895,
+  "end": 40.953
+ },
+ {
+  "text": "that",
+  "start": 40.991,
+  "end": 41.144
+ },
+ {
+  "text": "problem.",
+  "start": 41.183,
+  "end": 41.624
+ },
+ {
+  "text": "3D",
+  "start": 41.715,
+  "end": 42.156
+ },
+ {
+  "text": "that",
+  "start": 42.194,
+  "end": 42.309
+ },
+ {
+  "text": "opens",
+  "start": 42.405,
+  "end": 42.674
+ },
+ {
+  "text": "from",
+  "start": 42.712,
+  "end": 42.846
+ },
+ {
+  "text": "a",
+  "start": 42.885,
+  "end": 42.923
+ },
+ {
+  "text": "link.",
+  "start": 42.98,
+  "end": 43.23
+ },
+ {
+  "text": "Under",
+  "start": 43.321,
+  "end": 43.57
+ },
+ {
+  "text": "300",
+  "start": 43.839,
+  "end": 44.069
+ },
+ {
+  "text": "milliseconds.",
+  "start": 44.088,
+  "end": 44.759
+ },
+ {
+  "text": "Scan",
+  "start": 44.85,
+  "end": 45.08
+ },
+ {
+  "text": "a",
+  "start": 45.138,
+  "end": 45.157
+ },
+ {
+  "text": "code",
+  "start": 45.195,
+  "end": 45.387
+ },
+ {
+  "text": "on",
+  "start": 45.425,
+  "end": 45.483
+ },
+ {
+  "text": "a",
+  "start": 45.521,
+  "end": 45.54
+ },
+ {
+  "text": "billboard.",
+  "start": 45.579,
+  "end": 46.058
+ },
+ {
+  "text": "The",
+  "start": 46.149,
+  "end": 46.245
+ },
+ {
+  "text": "product",
+  "start": 46.283,
+  "end": 46.609
+ },
+ {
+  "text": "lands",
+  "start": 46.667,
+  "end": 46.974
+ },
+ {
+  "text": "in",
+  "start": 47.031,
+  "end": 47.108
+ },
+ {
+  "text": "front",
+  "start": 47.165,
+  "end": 47.319
+ },
+ {
+  "text": "of",
+  "start": 47.357,
+  "end": 47.415
+ },
+ {
+  "text": "you.",
+  "start": 47.453,
+  "end": 47.664
+ },
+ {
+  "text": "Flam's",
+  "start": 47.755,
+  "end": 48.081
+ },
+ {
+  "text": "campaigns",
+  "start": 48.119,
+  "end": 48.618
+ },
+ {
+  "text": "have",
+  "start": 48.637,
+  "end": 48.771
+ },
+ {
+  "text": "reached",
+  "start": 48.829,
+  "end": 49.097
+ },
+ {
+  "text": "three",
+  "start": 49.212,
+  "end": 49.443
+ },
+ {
+  "text": "hundred",
+  "start": 49.519,
+  "end": 49.826
+ },
+ {
+  "text": "eighty",
+  "start": 49.96,
+  "end": 50.229
+ },
+ {
+  "text": "million",
+  "start": 50.459,
+  "end": 50.938
+ },
+ {
+  "text": "people.",
+  "start": 51.015,
+  "end": 51.398
+ },
+ {
+  "text": "Officially,",
+  "start": 51.49,
+  "end": 52.046
+ },
+ {
+  "text": "Flam",
+  "start": 52.137,
+  "end": 52.405
+ },
+ {
+  "text": "was",
+  "start": 52.424,
+  "end": 52.539
+ },
+ {
+  "text": "still",
+  "start": 52.559,
+  "end": 52.75
+ },
+ {
+  "text": "in",
+  "start": 52.789,
+  "end": 52.865
+ },
+ {
+  "text": "stealth.",
+  "start": 52.923,
+  "end": 53.306
+ },
+ {
+  "text": "One",
+  "start": 53.397,
+  "end": 53.474
+ },
+ {
+  "text": "of",
+  "start": 53.513,
+  "end": 53.551
+ },
+ {
+  "text": "its",
+  "start": 53.608,
+  "end": 53.723
+ },
+ {
+  "text": "customers",
+  "start": 53.762,
+  "end": 54.318
+ },
+ {
+  "text": "was",
+  "start": 54.529,
+  "end": 54.663
+ },
+ {
+  "text": "Google.",
+  "start": 54.74,
+  "end": 55.123
+ },
+ {
+  "text": "This",
+  "start": 55.214,
+  "end": 55.349
+ },
+ {
+  "text": "September,",
+  "start": 55.387,
+  "end": 55.924
+ },
+ {
+  "text": "$40",
+  "start": 55.943,
+  "end": 56.825
+ },
+ {
+  "text": "million.",
+  "start": 56.978,
+  "end": 57.899
+ },
+ {
+  "text": "Shah",
+  "start": 57.99,
+  "end": 58.182
+ },
+ {
+  "text": "Rukh",
+  "start": 58.201,
+  "end": 58.354
+ },
+ {
+  "text": "Khan's",
+  "start": 58.393,
+  "end": 58.757
+ },
+ {
+  "text": "family",
+  "start": 58.795,
+  "end": 59.121
+ },
+ {
+  "text": "office",
+  "start": 59.179,
+  "end": 59.505
+ },
+ {
+  "text": "came",
+  "start": 59.543,
+  "end": 59.716
+ },
+ {
+  "text": "in.",
+  "start": 59.792,
+  "end": 59.927
+ },
+ {
+  "text": "Everyone",
+  "start": 60.018,
+  "end": 60.363
+ },
+ {
+  "text": "is",
+  "start": 60.421,
+  "end": 60.498
+ },
+ {
+  "text": "racing",
+  "start": 60.575,
+  "end": 60.997
+ },
+ {
+  "text": "to",
+  "start": 61.054,
+  "end": 61.15
+ },
+ {
+  "text": "own",
+  "start": 61.284,
+  "end": 61.457
+ },
+ {
+  "text": "the",
+  "start": 61.495,
+  "end": 61.591
+ },
+ {
+  "text": "map.",
+  "start": 61.629,
+  "end": 61.936
+ },
+ {
+  "text": "Shourya",
+  "start": 62.027,
+  "end": 62.468
+ },
+ {
+  "text": "is",
+  "start": 62.545,
+  "end": 62.603
+ },
+ {
+  "text": "selling",
+  "start": 62.641,
+  "end": 62.986
+ },
+ {
+  "text": "what",
+  "start": 63.082,
+  "end": 63.235
+ },
+ {
+  "text": "stands",
+  "start": 63.293,
+  "end": 63.638
+ },
+ {
+  "text": "on",
+  "start": 63.734,
+  "end": 63.811
+ },
+ {
+  "text": "it.",
+  "start": 63.887,
+  "end": 63.983
+ }
+]

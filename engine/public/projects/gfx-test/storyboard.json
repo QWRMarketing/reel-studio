@@ -1,0 +1,9 @@
+{"title":"gfx test","fps":25,"width":1920,"height":1080,"duration":11.2,"voice":"projects/gfx-test/voice.mp3","words":[],"phrases":[],
+"shots":[
+ {"start":0,"end":2.8,"kind":"card","bg":"paper","card":{"type":"diagram","title":"Where the money goes","flow":true,
+   "nodes":[{"id":"inv","label":"Investors","sub":"Bezos, Nvidia, Temasek","x":0.2,"y":0.55},{"id":"ami","label":"AMI Labs","sub":"Yann LeCun","x":0.5,"y":0.55,"accent":true},{"id":"gpu","label":"Compute","sub":"GPUs","x":0.8,"y":0.55}],
+   "edges":[{"from":"inv","to":"ami","label":"$1.03B"},{"from":"ami","to":"gpu","label":"world models"}]}},
+ {"start":2.8,"end":5.6,"kind":"card","bg":"paper","card":{"type":"timeline","items":[{"year":2013,"label":"LeCun starts FAIR at Meta","at":0},{"year":2022,"label":"ChatGPT launches","at":0.8},{"year":2025,"label":"He leaves Meta","at":1.6},{"year":2026,"label":"AMI Labs raises $1.03B","at":2.2}]}},
+ {"start":5.6,"end":8.4,"kind":"card","bg":"black","card":{"type":"map","focus":{"lon":77,"lat":17,"zoom":4.2},"highlight":["India"],"pins":[{"lon":77.59,"lat":12.97,"label":"Bengaluru"},{"lon":72.88,"lat":19.08,"label":"Mumbai"}],"label":"India"}},
+ {"start":8.4,"end":11.2,"kind":"card","bg":"black","card":{"type":"versus","left":{"label":"Mumbai","value":"assembles","media":{"src":"projects/gta-world-model/artlist/A14.c.mp4"}},"right":{"label":"Tokyo","value":"designs","media":{"src":"projects/gta-world-model/artlist/A30.c.mp4"}},"winner":"left","winAt":1.6}}
+]}

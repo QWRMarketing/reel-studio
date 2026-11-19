@@ -1,0 +1,1310 @@
+[
+ {
+  "text": "Anthropic",
+  "start": 0.2,
+  "end": 0.66,
+  "est": false
+ },
+ {
+  "text": "listed",
+  "start": 0.72,
+  "end": 1.04,
+  "est": false
+ },
+ {
+  "text": "this",
+  "start": 1.06,
+  "end": 1.22,
+  "est": false
+ },
+ {
+  "text": "week,",
+  "start": 1.28,
+  "end": 1.52,
+  "est": false
+ },
+ {
+  "text": "and",
+  "start": 2.02,
+  "end": 2.1,
+  "est": false
+ },
+ {
+  "text": "its",
+  "start": 2.14,
+  "end": 2.24,
+  "est": false
+ },
+ {
+  "text": "own",
+  "start": 2.34,
+  "end": 2.46,
+  "est": false
+ },
+ {
+  "text": "suppliers",
+  "start": 2.5,
+  "end": 2.96,
+  "est": false
+ },
+ {
+  "text": "bought",
+  "start": 2.98,
+  "end": 3.161,
+  "est": false
+ },
+ {
+  "text": "twenty-six",
+  "start": 3.221,
+  "end": 3.801,
+  "est": false
+ },
+ {
+  "text": "billion",
+  "start": 3.921,
+  "end": 4.341,
+  "est": false
+ },
+ {
+  "text": "dollars",
+  "start": 4.381,
+  "end": 4.721,
+  "est": false
+ },
+ {
+  "text": "of",
+  "start": 4.761,
+  "end": 4.841,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 4.861,
+  "end": 4.941,
+  "est": false
+ },
+ {
+  "text": "stock.",
+  "start": 4.981,
+  "end": 5.341,
+  "est": false
+ },
+ {
+  "text": "None",
+  "start": 6.161,
+  "end": 6.301,
+  "est": false
+ },
+ {
+  "text": "of",
+  "start": 6.321,
+  "end": 6.381,
+  "est": false
+ },
+ {
+  "text": "it",
+  "start": 6.421,
+  "end": 6.481,
+  "est": false
+ },
+ {
+  "text": "votes.",
+  "start": 6.521,
+  "end": 6.821,
+  "est": false
+ },
+ {
+  "text": "Google.",
+  "start": 7.881,
+  "end": 8.261,
+  "est": false
+ },
+ {
+  "text": "Nvidia.",
+  "start": 9.602,
+  "end": 10.162,
+  "est": false
+ },
+ {
+  "text": "Microsoft.",
+  "start": 11.182,
+  "end": 11.822,
+  "est": false
+ },
+ {
+  "text": "A",
+  "start": 12.782,
+  "end": 12.942,
+  "est": false
+ },
+ {
+  "text": "M",
+  "start": 13.542,
+  "end": 13.642,
+  "est": false
+ },
+ {
+  "text": "D.",
+  "start": 14.002,
+  "end": 14.262,
+  "est": false
+ },
+ {
+  "text": "Broadcom.",
+  "start": 15.122,
+  "end": 15.622,
+  "est": false
+ },
+ {
+  "text": "Micron.",
+  "start": 16.303,
+  "end": 16.783,
+  "est": false
+ },
+ {
+  "text": "T",
+  "start": 17.423,
+  "end": 17.723,
+  "est": false
+ },
+ {
+  "text": "S",
+  "start": 18.183,
+  "end": 18.263,
+  "est": false
+ },
+ {
+  "text": "M",
+  "start": 18.603,
+  "end": 18.703,
+  "est": false
+ },
+ {
+  "text": "C",
+  "start": 18.923,
+  "end": 19.183,
+  "est": false
+ },
+ {
+  "text": "partners.",
+  "start": 19.303,
+  "end": 19.763,
+  "est": false
+ },
+ {
+  "text": "Seven",
+  "start": 20.483,
+  "end": 20.763,
+  "est": false
+ },
+ {
+  "text": "companies",
+  "start": 20.803,
+  "end": 21.183,
+  "est": false
+ },
+ {
+  "text": "behind",
+  "start": 21.223,
+  "end": 21.503,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 21.543,
+  "end": 21.623,
+  "est": false
+ },
+ {
+  "text": "chips,",
+  "start": 21.663,
+  "end": 21.984,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 22.404,
+  "end": 22.504,
+  "est": false
+ },
+ {
+  "text": "memory",
+  "start": 22.564,
+  "end": 22.964,
+  "est": false
+ },
+ {
+  "text": "and",
+  "start": 23.104,
+  "end": 23.204,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 23.224,
+  "end": 23.284,
+  "est": false
+ },
+ {
+  "text": "cloud",
+  "start": 23.324,
+  "end": 23.644,
+  "est": false
+ },
+ {
+  "text": "it",
+  "start": 23.684,
+  "end": 23.744,
+  "est": false
+ },
+ {
+  "text": "runs",
+  "start": 23.784,
+  "end": 23.984,
+  "est": false
+ },
+ {
+  "text": "on.",
+  "start": 24.124,
+  "end": 24.244,
+  "est": false
+ },
+ {
+  "text": "Amazon",
+  "start": 25.124,
+  "end": 25.484,
+  "est": false
+ },
+ {
+  "text": "and",
+  "start": 25.504,
+  "end": 25.564,
+  "est": false
+ },
+ {
+  "text": "Google",
+  "start": 25.604,
+  "end": 25.884,
+  "est": false
+ },
+ {
+  "text": "will",
+  "start": 25.924,
+  "end": 26.044,
+  "est": false
+ },
+ {
+  "text": "hold",
+  "start": 26.084,
+  "end": 26.244,
+  "est": false
+ },
+ {
+  "text": "twenty-eight",
+  "start": 26.324,
+  "end": 26.784,
+  "est": false
+ },
+ {
+  "text": "point",
+  "start": 26.824,
+  "end": 27.044,
+  "est": false
+ },
+ {
+  "text": "four",
+  "start": 27.104,
+  "end": 27.304,
+  "est": false
+ },
+ {
+  "text": "percent",
+  "start": 27.344,
+  "end": 27.644,
+  "est": false
+ },
+ {
+  "text": "of",
+  "start": 27.664,
+  "end": 27.704,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 27.724,
+  "end": 27.804,
+  "est": false
+ },
+ {
+  "text": "company",
+  "start": 27.844,
+  "end": 28.124,
+  "est": false
+ },
+ {
+  "text": "between",
+  "start": 28.164,
+  "end": 28.465,
+  "est": false
+ },
+ {
+  "text": "them.",
+  "start": 28.505,
+  "end": 28.645,
+  "est": false
+ },
+ {
+  "text": "No",
+  "start": 29.265,
+  "end": 29.385,
+  "est": false
+ },
+ {
+  "text": "votes",
+  "start": 29.425,
+  "end": 29.665,
+  "est": false
+ },
+ {
+  "text": "there",
+  "start": 29.685,
+  "end": 29.865,
+  "est": false
+ },
+ {
+  "text": "either.",
+  "start": 29.905,
+  "end": 30.165,
+  "est": false
+ },
+ {
+  "text": "So",
+  "start": 30.585,
+  "end": 30.705,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 30.725,
+  "end": 30.805,
+  "est": false
+ },
+ {
+  "text": "vote",
+  "start": 30.845,
+  "end": 31.005,
+  "est": false
+ },
+ {
+  "text": "went",
+  "start": 31.045,
+  "end": 31.205,
+  "est": false
+ },
+ {
+  "text": "somewhere",
+  "start": 31.245,
+  "end": 31.545,
+  "est": false
+ },
+ {
+  "text": "else.",
+  "start": 31.605,
+  "end": 31.805,
+  "est": false
+ },
+ {
+  "text": "Into",
+  "start": 32.745,
+  "end": 32.925,
+  "est": false
+ },
+ {
+  "text": "a",
+  "start": 32.965,
+  "end": 33.005,
+  "est": false
+ },
+ {
+  "text": "single",
+  "start": 33.085,
+  "end": 33.385,
+  "est": false
+ },
+ {
+  "text": "share,",
+  "start": 33.445,
+  "end": 33.785,
+  "est": false
+ },
+ {
+  "text": "held",
+  "start": 34.105,
+  "end": 34.305,
+  "est": false
+ },
+ {
+  "text": "by",
+  "start": 34.345,
+  "end": 34.445,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 34.485,
+  "end": 34.566,
+  "est": false
+ },
+ {
+  "text": "founders.",
+  "start": 34.606,
+  "end": 35.046,
+  "est": false
+ },
+ {
+  "text": "It",
+  "start": 35.626,
+  "end": 35.686,
+  "est": false
+ },
+ {
+  "text": "carries",
+  "start": 35.706,
+  "end": 36.006,
+  "est": false
+ },
+ {
+  "text": "fifty",
+  "start": 36.146,
+  "end": 36.506,
+  "est": false
+ },
+ {
+  "text": "point",
+  "start": 36.566,
+  "end": 36.806,
+  "est": false
+ },
+ {
+  "text": "one",
+  "start": 36.966,
+  "end": 37.086,
+  "est": false
+ },
+ {
+  "text": "percent",
+  "start": 37.146,
+  "end": 37.486,
+  "est": false
+ },
+ {
+  "text": "of",
+  "start": 37.506,
+  "end": 37.566,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 37.586,
+  "end": 37.666,
+  "est": false
+ },
+ {
+  "text": "vote.",
+  "start": 37.706,
+  "end": 37.946,
+  "est": false
+ },
+ {
+  "text": "And",
+  "start": 38.506,
+  "end": 38.586,
+  "est": false
+ },
+ {
+  "text": "no",
+  "start": 38.646,
+  "end": 38.806,
+  "est": false
+ },
+ {
+  "text": "claim",
+  "start": 38.846,
+  "end": 39.086,
+  "est": false
+ },
+ {
+  "text": "on",
+  "start": 39.126,
+  "end": 39.186,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 39.226,
+  "end": 39.286,
+  "est": false
+ },
+ {
+  "text": "profits.",
+  "start": 39.326,
+  "end": 39.746,
+  "est": false
+ },
+ {
+  "text": "Not",
+  "start": 40.366,
+  "end": 40.546,
+  "est": false
+ },
+ {
+  "text": "one",
+  "start": 40.706,
+  "end": 40.807,
+  "est": false
+ },
+ {
+  "text": "dollar.",
+  "start": 40.867,
+  "end": 41.207,
+  "est": false
+ },
+ {
+  "text": "A",
+  "start": 41.807,
+  "end": 41.847,
+  "est": false
+ },
+ {
+  "text": "trust",
+  "start": 41.927,
+  "end": 42.247,
+  "est": false
+ },
+ {
+  "text": "picks",
+  "start": 42.307,
+  "end": 42.547,
+  "est": false
+ },
+ {
+  "text": "four",
+  "start": 42.707,
+  "end": 43.027,
+  "est": false
+ },
+ {
+  "text": "of",
+  "start": 43.067,
+  "end": 43.147,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 43.167,
+  "end": 43.247,
+  "est": false
+ },
+ {
+  "text": "seven",
+  "start": 43.307,
+  "end": 43.547,
+  "est": false
+ },
+ {
+  "text": "directors.",
+  "start": 43.567,
+  "end": 44.087,
+  "est": false
+ },
+ {
+  "text": "Its",
+  "start": 44.707,
+  "end": 44.827,
+  "est": false
+ },
+ {
+  "text": "trustees",
+  "start": 44.867,
+  "end": 45.347,
+  "est": false
+ },
+ {
+  "text": "own",
+  "start": 45.427,
+  "end": 45.567,
+  "est": false
+ },
+ {
+  "text": "no",
+  "start": 45.627,
+  "end": 45.787,
+  "est": false
+ },
+ {
+  "text": "stock.",
+  "start": 45.847,
+  "end": 46.187,
+  "est": false
+ },
+ {
+  "text": "The",
+  "start": 46.807,
+  "end": 46.887,
+  "est": false
+ },
+ {
+  "text": "filing",
+  "start": 46.947,
+  "end": 47.308,
+  "est": false
+ },
+ {
+  "text": "warns",
+  "start": 47.328,
+  "end": 47.608,
+  "est": false
+ },
+ {
+  "text": "that",
+  "start": 47.628,
+  "end": 47.768,
+  "est": false
+ },
+ {
+  "text": "safety",
+  "start": 47.848,
+  "end": 48.188,
+  "est": false
+ },
+ {
+  "text": "decisions",
+  "start": 48.228,
+  "end": 48.688,
+  "est": false
+ },
+ {
+  "text": "may",
+  "start": 48.808,
+  "end": 49.008,
+  "est": false
+ },
+ {
+  "text": "not",
+  "start": 49.068,
+  "end": 49.248,
+  "est": false
+ },
+ {
+  "text": "maximize",
+  "start": 49.288,
+  "end": 49.808,
+  "est": false
+ },
+ {
+  "text": "stockholder",
+  "start": 49.848,
+  "end": 50.368,
+  "est": false
+ },
+ {
+  "text": "value.",
+  "start": 50.408,
+  "end": 50.788,
+  "est": false
+ },
+ {
+  "text": "The",
+  "start": 51.308,
+  "end": 51.408,
+  "est": false
+ },
+ {
+  "text": "public",
+  "start": 51.468,
+  "end": 51.808,
+  "est": false
+ },
+ {
+  "text": "bought",
+  "start": 51.888,
+  "end": 52.088,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 52.108,
+  "end": 52.208,
+  "est": false
+ },
+ {
+  "text": "economics.",
+  "start": 52.268,
+  "end": 52.848,
+  "est": false
+ },
+ {
+  "text": "Here",
+  "start": 53.349,
+  "end": 53.569,
+  "est": false
+ },
+ {
+  "text": "is",
+  "start": 53.629,
+  "end": 53.689,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 53.729,
+  "end": 53.809,
+  "est": false
+ },
+ {
+  "text": "part",
+  "start": 53.849,
+  "end": 54.069,
+  "est": false
+ },
+ {
+  "text": "that",
+  "start": 54.089,
+  "end": 54.209,
+  "est": false
+ },
+ {
+  "text": "matters.",
+  "start": 54.249,
+  "end": 54.629,
+  "est": false
+ },
+ {
+  "text": "The",
+  "start": 54.989,
+  "end": 55.089,
+  "est": false
+ },
+ {
+  "text": "vote",
+  "start": 55.129,
+  "end": 55.289,
+  "est": false
+ },
+ {
+  "text": "is",
+  "start": 55.349,
+  "end": 55.409,
+  "est": false
+ },
+ {
+  "text": "not",
+  "start": 55.449,
+  "end": 55.589,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 55.629,
+  "end": 55.689,
+  "est": false
+ },
+ {
+  "text": "power",
+  "start": 55.729,
+  "end": 56.009,
+  "est": false
+ },
+ {
+  "text": "either.",
+  "start": 56.069,
+  "end": 56.349,
+  "est": false
+ },
+ {
+  "text": "Anthropic",
+  "start": 57.129,
+  "end": 57.609,
+  "est": false
+ },
+ {
+  "text": "has",
+  "start": 57.649,
+  "end": 57.769,
+  "est": false
+ },
+ {
+  "text": "promised",
+  "start": 57.809,
+  "end": 58.169,
+  "est": false
+ },
+ {
+  "text": "eight",
+  "start": 58.269,
+  "end": 58.429,
+  "est": false
+ },
+ {
+  "text": "hundred",
+  "start": 58.469,
+  "end": 58.709,
+  "est": false
+ },
+ {
+  "text": "and",
+  "start": 58.729,
+  "end": 58.809,
+  "est": false
+ },
+ {
+  "text": "ninety-five",
+  "start": 58.869,
+  "end": 59.449,
+  "est": false
+ },
+ {
+  "text": "point",
+  "start": 59.509,
+  "end": 59.71,
+  "est": false
+ },
+ {
+  "text": "four",
+  "start": 59.81,
+  "end": 60.05,
+  "est": false
+ },
+ {
+  "text": "billion",
+  "start": 60.17,
+  "end": 60.55,
+  "est": false
+ },
+ {
+  "text": "dollars",
+  "start": 60.57,
+  "end": 60.95,
+  "est": false
+ },
+ {
+  "text": "for",
+  "start": 61.01,
+  "end": 61.13,
+  "est": false
+ },
+ {
+  "text": "chips",
+  "start": 61.21,
+  "end": 61.49,
+  "est": false
+ },
+ {
+  "text": "and",
+  "start": 61.61,
+  "end": 61.69,
+  "est": false
+ },
+ {
+  "text": "data",
+  "start": 61.73,
+  "end": 61.99,
+  "est": false
+ },
+ {
+  "text": "centres.",
+  "start": 62.01,
+  "end": 62.43,
+  "est": false
+ },
+ {
+  "text": "Last",
+  "start": 63.23,
+  "end": 63.49,
+  "est": false
+ },
+ {
+  "text": "quarter",
+  "start": 63.53,
+  "end": 63.85,
+  "est": false
+ },
+ {
+  "text": "it",
+  "start": 63.95,
+  "end": 64.01,
+  "est": false
+ },
+ {
+  "text": "earned",
+  "start": 64.09,
+  "end": 64.29,
+  "est": false
+ },
+ {
+  "text": "seventeen",
+  "start": 64.39,
+  "end": 65.01,
+  "est": false
+ },
+ {
+  "text": "billion",
+  "start": 65.09,
+  "end": 65.45,
+  "est": false
+ },
+ {
+  "text": "dollars.",
+  "start": 65.47,
+  "end": 65.891,
+  "est": false
+ },
+ {
+  "text": "That",
+  "start": 66.571,
+  "end": 66.731,
+  "est": false
+ },
+ {
+  "text": "promise",
+  "start": 66.771,
+  "end": 67.111,
+  "est": false
+ },
+ {
+  "text": "buys",
+  "start": 67.171,
+  "end": 67.371,
+  "est": false
+ },
+ {
+  "text": "a",
+  "start": 67.431,
+  "end": 67.451,
+  "est": false
+ },
+ {
+  "text": "place",
+  "start": 67.491,
+  "end": 67.751,
+  "est": false
+ },
+ {
+  "text": "in",
+  "start": 67.811,
+  "end": 67.891,
+  "est": false
+ },
+ {
+  "text": "line.",
+  "start": 67.931,
+  "end": 68.231,
+  "est": false
+ },
+ {
+  "text": "AI",
+  "start": 68.991,
+  "end": 69.291,
+  "est": false
+ },
+ {
+  "text": "runs",
+  "start": 69.391,
+  "end": 69.591,
+  "est": false
+ },
+ {
+  "text": "like",
+  "start": 69.631,
+  "end": 69.771,
+  "est": false
+ },
+ {
+  "text": "a",
+  "start": 69.811,
+  "end": 69.851,
+  "est": false
+ },
+ {
+  "text": "ration",
+  "start": 69.911,
+  "end": 70.251,
+  "est": false
+ },
+ {
+  "text": "counter.",
+  "start": 70.291,
+  "end": 70.631,
+  "est": false
+ },
+ {
+  "text": "Money",
+  "start": 71.411,
+  "end": 71.631,
+  "est": false
+ },
+ {
+  "text": "opens",
+  "start": 71.751,
+  "end": 72.011,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 72.071,
+  "end": 72.152,
+  "est": false
+ },
+ {
+  "text": "door.",
+  "start": 72.192,
+  "end": 72.472,
+  "est": false
+ },
+ {
+  "text": "The",
+  "start": 73.132,
+  "end": 73.212,
+  "est": false
+ },
+ {
+  "text": "ticket",
+  "start": 73.252,
+  "end": 73.492,
+  "est": false
+ },
+ {
+  "text": "decides",
+  "start": 73.512,
+  "end": 73.892,
+  "est": false
+ },
+ {
+  "text": "who",
+  "start": 73.932,
+  "end": 74.072,
+  "est": false
+ },
+ {
+  "text": "gets",
+  "start": 74.112,
+  "end": 74.292,
+  "est": false
+ },
+ {
+  "text": "served,",
+  "start": 74.352,
+  "end": 74.752,
+  "est": false
+ },
+ {
+  "text": "and",
+  "start": 75.232,
+  "end": 75.292,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 75.332,
+  "end": 75.392,
+  "est": false
+ },
+ {
+  "text": "suppliers",
+  "start": 75.432,
+  "end": 75.952,
+  "est": false
+ },
+ {
+  "text": "print",
+  "start": 76.052,
+  "end": 76.272,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 76.292,
+  "end": 76.372,
+  "est": false
+ },
+ {
+  "text": "tickets.",
+  "start": 76.412,
+  "end": 76.812,
+  "est": false
+ },
+ {
+  "text": "Google",
+  "start": 77.312,
+  "end": 77.592,
+  "est": false
+ },
+ {
+  "text": "makes",
+  "start": 77.612,
+  "end": 77.812,
+  "est": false
+ },
+ {
+  "text": "TPUs.",
+  "start": 77.852,
+  "end": 78.453,
+  "est": false
+ },
+ {
+  "text": "Nvidia",
+  "start": 79.093,
+  "end": 79.473,
+  "est": false
+ },
+ {
+  "text": "makes",
+  "start": 79.513,
+  "end": 79.693,
+  "est": false
+ },
+ {
+  "text": "GPUs.",
+  "start": 79.733,
+  "end": 80.333,
+  "est": false
+ },
+ {
+  "text": "The",
+  "start": 80.813,
+  "end": 80.893,
+  "est": false
+ },
+ {
+  "text": "people",
+  "start": 80.933,
+  "end": 81.133,
+  "est": false
+ },
+ {
+  "text": "who",
+  "start": 81.153,
+  "end": 81.273,
+  "est": false
+ },
+ {
+  "text": "sell",
+  "start": 81.313,
+  "end": 81.473,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 81.513,
+  "end": 81.593,
+  "est": false
+ },
+ {
+  "text": "chips",
+  "start": 81.633,
+  "end": 81.893,
+  "est": false
+ },
+ {
+  "text": "never",
+  "start": 82.033,
+  "end": 82.253,
+  "est": false
+ },
+ {
+  "text": "needed",
+  "start": 82.293,
+  "end": 82.533,
+  "est": false
+ },
+ {
+  "text": "a",
+  "start": 82.573,
+  "end": 82.593,
+  "est": false
+ },
+ {
+  "text": "vote.",
+  "start": 82.653,
+  "end": 82.913,
+  "est": false
+ },
+ {
+  "text": "In",
+  "start": 83.713,
+  "end": 83.793,
+  "est": false
+ },
+ {
+  "text": "AI,",
+  "start": 83.933,
+  "end": 84.333,
+  "est": false
+ },
+ {
+  "text": "money",
+  "start": 84.714,
+  "end": 84.974,
+  "est": false
+ },
+ {
+  "text": "is",
+  "start": 85.014,
+  "end": 85.094,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 85.134,
+  "end": 85.214,
+  "est": false
+ },
+ {
+  "text": "commodity.",
+  "start": 85.234,
+  "end": 85.774,
+  "est": false
+ },
+ {
+  "text": "A",
+  "start": 86.434,
+  "end": 86.474,
+  "est": false
+ },
+ {
+  "text": "place",
+  "start": 86.514,
+  "end": 86.794,
+  "est": false
+ },
+ {
+  "text": "in",
+  "start": 86.854,
+  "end": 86.934,
+  "est": false
+ },
+ {
+  "text": "line",
+  "start": 86.994,
+  "end": 87.314,
+  "est": false
+ },
+ {
+  "text": "is",
+  "start": 87.454,
+  "end": 87.534,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 87.554,
+  "end": 87.654,
+  "est": false
+ },
+ {
+  "text": "asset.",
+  "start": 87.774,
+  "end": 88.134,
+  "est": false
+ }
+]

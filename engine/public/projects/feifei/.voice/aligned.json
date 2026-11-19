@@ -1,0 +1,1286 @@
+[
+ {
+  "text": "A",
+  "start": 0.04,
+  "end": 0.08,
+  "est": false
+ },
+ {
+  "text": "chip",
+  "start": 0.12,
+  "end": 0.32,
+  "est": false
+ },
+ {
+  "text": "company",
+  "start": 0.36,
+  "end": 0.74,
+  "est": false
+ },
+ {
+  "text": "just",
+  "start": 0.8,
+  "end": 0.98,
+  "est": false
+ },
+ {
+  "text": "paid",
+  "start": 1.02,
+  "end": 1.24,
+  "est": false
+ },
+ {
+  "text": "8.2",
+  "start": 1.26,
+  "end": 2.041,
+  "est": false
+ },
+ {
+  "text": "billion",
+  "start": 2.161,
+  "end": 2.601,
+  "est": false
+ },
+ {
+  "text": "dollars",
+  "start": 2.621,
+  "end": 3.081,
+  "est": false
+ },
+ {
+  "text": "for",
+  "start": 3.221,
+  "end": 3.361,
+  "est": false
+ },
+ {
+  "text": "forty",
+  "start": 3.441,
+  "end": 3.761,
+  "est": false
+ },
+ {
+  "text": "people",
+  "start": 3.821,
+  "end": 4.181,
+  "est": false
+ },
+ {
+  "text": "who",
+  "start": 4.441,
+  "end": 4.601,
+  "est": false
+ },
+ {
+  "text": "never",
+  "start": 4.701,
+  "end": 4.981,
+  "est": false
+ },
+ {
+  "text": "built",
+  "start": 5.021,
+  "end": 5.281,
+  "est": false
+ },
+ {
+  "text": "a",
+  "start": 5.341,
+  "end": 5.381,
+  "est": false
+ },
+ {
+  "text": "chip.",
+  "start": 5.421,
+  "end": 5.701,
+  "est": false
+ },
+ {
+  "text": "Meet",
+  "start": 6.242,
+  "end": 6.482,
+  "est": false
+ },
+ {
+  "text": "Fei-Fei",
+  "start": 6.662,
+  "end": 7.022,
+  "est": false
+ },
+ {
+  "text": "Li.",
+  "start": 7.102,
+  "end": 7.322,
+  "est": false
+ },
+ {
+  "text": "Seven",
+  "start": 7.902,
+  "end": 8.162,
+  "est": false
+ },
+ {
+  "text": "years",
+  "start": 8.202,
+  "end": 8.442,
+  "est": false
+ },
+ {
+  "text": "running",
+  "start": 8.502,
+  "end": 8.702,
+  "est": false
+ },
+ {
+  "text": "her",
+  "start": 8.762,
+  "end": 8.842,
+  "est": false
+ },
+ {
+  "text": "family's",
+  "start": 8.882,
+  "end": 9.222,
+  "est": false
+ },
+ {
+  "text": "dry",
+  "start": 9.262,
+  "end": 9.482,
+  "est": false
+ },
+ {
+  "text": "cleaner.",
+  "start": 9.522,
+  "end": 9.862,
+  "est": false
+ },
+ {
+  "text": "Took",
+  "start": 10.303,
+  "end": 10.463,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 10.483,
+  "end": 10.563,
+  "est": false
+ },
+ {
+  "text": "customer",
+  "start": 10.603,
+  "end": 10.983,
+  "est": false
+ },
+ {
+  "text": "calls.",
+  "start": 11.023,
+  "end": 11.383,
+  "est": false
+ },
+ {
+  "text": "Only",
+  "start": 11.963,
+  "end": 12.163,
+  "est": false
+ },
+ {
+  "text": "one",
+  "start": 12.243,
+  "end": 12.323,
+  "est": false
+ },
+ {
+  "text": "in",
+  "start": 12.363,
+  "end": 12.403,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 12.443,
+  "end": 12.523,
+  "est": false
+ },
+ {
+  "text": "house",
+  "start": 12.563,
+  "end": 12.783,
+  "est": false
+ },
+ {
+  "text": "who",
+  "start": 12.803,
+  "end": 12.923,
+  "est": false
+ },
+ {
+  "text": "spoke",
+  "start": 12.963,
+  "end": 13.203,
+  "est": false
+ },
+ {
+  "text": "English.",
+  "start": 13.263,
+  "end": 13.623,
+  "est": false
+ },
+ {
+  "text": "Princeton",
+  "start": 14.203,
+  "end": 14.604,
+  "est": false
+ },
+ {
+  "text": "physics.",
+  "start": 14.624,
+  "end": 15.064,
+  "est": false
+ },
+ {
+  "text": "Caltech",
+  "start": 15.404,
+  "end": 15.824,
+  "est": false
+ },
+ {
+  "text": "PhD.",
+  "start": 15.864,
+  "end": 16.464,
+  "est": false
+ },
+ {
+  "text": "In",
+  "start": 16.984,
+  "end": 17.604,
+  "est": false
+ },
+ {
+  "text": "2007",
+  "start": 17.644,
+  "end": 17.944,
+  "est": false
+ },
+ {
+  "text": "she",
+  "start": 18.004,
+  "end": 18.124,
+  "est": false
+ },
+ {
+  "text": "started",
+  "start": 18.164,
+  "end": 18.445,
+  "est": false
+ },
+ {
+  "text": "labeling",
+  "start": 18.505,
+  "end": 18.905,
+  "est": false
+ },
+ {
+  "text": "photographs.",
+  "start": 18.985,
+  "end": 19.645,
+  "est": false
+ },
+ {
+  "text": "Not",
+  "start": 20.225,
+  "end": 20.385,
+  "est": false
+ },
+ {
+  "text": "a",
+  "start": 20.425,
+  "end": 20.445,
+  "est": false
+ },
+ {
+  "text": "model.",
+  "start": 20.505,
+  "end": 20.865,
+  "est": false
+ },
+ {
+  "text": "A",
+  "start": 21.225,
+  "end": 21.265,
+  "est": false
+ },
+ {
+  "text": "dataset.",
+  "start": 21.305,
+  "end": 21.865,
+  "est": false
+ },
+ {
+  "text": "Princeton",
+  "start": 22.365,
+  "end": 22.746,
+  "est": false
+ },
+ {
+  "text": "faculty",
+  "start": 22.766,
+  "end": 23.206,
+  "est": false
+ },
+ {
+  "text": "would",
+  "start": 23.246,
+  "end": 23.386,
+  "est": false
+ },
+ {
+  "text": "not",
+  "start": 23.446,
+  "end": 23.666,
+  "est": false
+ },
+ {
+  "text": "join",
+  "start": 23.726,
+  "end": 23.966,
+  "est": false
+ },
+ {
+  "text": "her.",
+  "start": 24.026,
+  "end": 24.206,
+  "est": false
+ },
+ {
+  "text": "So",
+  "start": 24.806,
+  "end": 24.946,
+  "est": false
+ },
+ {
+  "text": "49,000",
+  "start": 25.026,
+  "end": 26.026,
+  "est": false
+ },
+ {
+  "text": "workers",
+  "start": 26.066,
+  "end": 26.567,
+  "est": false
+ },
+ {
+  "text": "in",
+  "start": 26.707,
+  "end": 26.827,
+  "est": false
+ },
+ {
+  "text": "167",
+  "start": 26.947,
+  "end": 27.927,
+  "est": false
+ },
+ {
+  "text": "countries",
+  "start": 27.987,
+  "end": 28.507,
+  "est": false
+ },
+ {
+  "text": "labeled",
+  "start": 28.927,
+  "end": 29.267,
+  "est": false
+ },
+ {
+  "text": "fourteen",
+  "start": 29.367,
+  "end": 29.927,
+  "est": false
+ },
+ {
+  "text": "million",
+  "start": 30.027,
+  "end": 30.427,
+  "est": false
+ },
+ {
+  "text": "images.",
+  "start": 30.548,
+  "end": 31.088,
+  "est": false
+ },
+ {
+  "text": "In",
+  "start": 31.688,
+  "end": 31.888,
+  "est": false
+ },
+ {
+  "text": "2009",
+  "start": 31.908,
+  "end": 32.568,
+  "est": false
+ },
+ {
+  "text": "it",
+  "start": 32.608,
+  "end": 32.668,
+  "est": false
+ },
+ {
+  "text": "was",
+  "start": 32.708,
+  "end": 32.808,
+  "est": false
+ },
+ {
+  "text": "a",
+  "start": 32.848,
+  "end": 32.888,
+  "est": false
+ },
+ {
+  "text": "poster",
+  "start": 32.928,
+  "end": 33.268,
+  "est": false
+ },
+ {
+  "text": "at",
+  "start": 33.308,
+  "end": 33.368,
+  "est": false
+ },
+ {
+  "text": "a",
+  "start": 33.408,
+  "end": 33.428,
+  "est": false
+ },
+ {
+  "text": "conference.",
+  "start": 33.488,
+  "end": 35.149,
+  "est": false
+ },
+ {
+  "text": "In",
+  "start": 35.169,
+  "end": 35.249,
+  "est": false
+ },
+ {
+  "text": "2012",
+  "start": 35.289,
+  "end": 35.709,
+  "est": false
+ },
+ {
+  "text": "a",
+  "start": 35.729,
+  "end": 35.749,
+  "est": false
+ },
+ {
+  "text": "model",
+  "start": 36.049,
+  "end": 36.389,
+  "est": false
+ },
+ {
+  "text": "trained",
+  "start": 36.429,
+  "end": 36.709,
+  "est": false
+ },
+ {
+  "text": "on",
+  "start": 36.789,
+  "end": 36.869,
+  "est": false
+ },
+ {
+  "text": "it",
+  "start": 36.949,
+  "end": 37.029,
+  "est": false
+ },
+ {
+  "text": "beat",
+  "start": 37.189,
+  "end": 37.409,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 37.449,
+  "end": 37.549,
+  "est": false
+ },
+ {
+  "text": "field",
+  "start": 37.589,
+  "end": 37.929,
+  "est": false
+ },
+ {
+  "text": "by",
+  "start": 38.009,
+  "end": 38.149,
+  "est": false
+ },
+ {
+  "text": "ten",
+  "start": 38.229,
+  "end": 38.469,
+  "est": false
+ },
+ {
+  "text": "points.",
+  "start": 38.549,
+  "end": 38.97,
+  "est": false
+ },
+ {
+  "text": "The",
+  "start": 39.57,
+  "end": 39.65,
+  "est": false
+ },
+ {
+  "text": "deep",
+  "start": 39.69,
+  "end": 39.89,
+  "est": false
+ },
+ {
+  "text": "learning",
+  "start": 39.95,
+  "end": 40.25,
+  "est": false
+ },
+ {
+  "text": "era",
+  "start": 40.33,
+  "end": 40.67,
+  "est": false
+ },
+ {
+  "text": "started",
+  "start": 40.73,
+  "end": 41.07,
+  "est": false
+ },
+ {
+  "text": "that",
+  "start": 41.13,
+  "end": 41.35,
+  "est": false
+ },
+ {
+  "text": "week.",
+  "start": 41.43,
+  "end": 41.71,
+  "est": false
+ },
+ {
+  "text": "She",
+  "start": 42.35,
+  "end": 42.59,
+  "est": false
+ },
+ {
+  "text": "built",
+  "start": 42.65,
+  "end": 42.871,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 42.891,
+  "end": 43.011,
+  "est": false
+ },
+ {
+  "text": "exam.",
+  "start": 43.051,
+  "end": 43.491,
+  "est": false
+ },
+ {
+  "text": "Everyone",
+  "start": 44.091,
+  "end": 44.391,
+  "est": false
+ },
+ {
+  "text": "else",
+  "start": 44.431,
+  "end": 44.591,
+  "est": false
+ },
+ {
+  "text": "got",
+  "start": 44.611,
+  "end": 44.791,
+  "est": false
+ },
+ {
+  "text": "famous",
+  "start": 44.831,
+  "end": 45.171,
+  "est": false
+ },
+ {
+  "text": "taking",
+  "start": 45.231,
+  "end": 45.551,
+  "est": false
+ },
+ {
+  "text": "it.",
+  "start": 45.651,
+  "end": 45.751,
+  "est": false
+ },
+ {
+  "text": "Then",
+  "start": 46.131,
+  "end": 46.391,
+  "est": false
+ },
+ {
+  "text": "in",
+  "start": 46.491,
+  "end": 46.551,
+  "est": false
+ },
+ {
+  "text": "September,",
+  "start": 46.591,
+  "end": 47.152,
+  "est": false
+ },
+ {
+  "text": "AMD",
+  "start": 47.532,
+  "end": 47.872,
+  "est": false
+ },
+ {
+  "text": "bought",
+  "start": 47.912,
+  "end": 48.092,
+  "est": false
+ },
+ {
+  "text": "her",
+  "start": 48.132,
+  "end": 48.232,
+  "est": false
+ },
+ {
+  "text": "new",
+  "start": 48.292,
+  "end": 48.432,
+  "est": false
+ },
+ {
+  "text": "company",
+  "start": 48.492,
+  "end": 48.892,
+  "est": false
+ },
+ {
+  "text": "for",
+  "start": 48.952,
+  "end": 49.072,
+  "est": false
+ },
+ {
+  "text": "8.2",
+  "start": 49.192,
+  "end": 49.832,
+  "est": false
+ },
+ {
+  "text": "billion",
+  "start": 49.992,
+  "end": 50.472,
+  "est": false
+ },
+ {
+  "text": "in",
+  "start": 50.612,
+  "end": 50.692,
+  "est": false
+ },
+ {
+  "text": "stock.",
+  "start": 50.732,
+  "end": 51.133,
+  "est": false
+ },
+ {
+  "text": "Forty",
+  "start": 51.733,
+  "end": 52.013,
+  "est": false
+ },
+ {
+  "text": "employees.",
+  "start": 52.053,
+  "end": 52.673,
+  "est": false
+ },
+ {
+  "text": "Two",
+  "start": 53.033,
+  "end": 53.173,
+  "est": false
+ },
+ {
+  "text": "years",
+  "start": 53.193,
+  "end": 53.413,
+  "est": false
+ },
+ {
+  "text": "old.",
+  "start": 53.513,
+  "end": 53.693,
+  "est": false
+ },
+ {
+  "text": "Here",
+  "start": 54.233,
+  "end": 54.373,
+  "est": false
+ },
+ {
+  "text": "is",
+  "start": 54.413,
+  "end": 54.493,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 54.513,
+  "end": 54.593,
+  "est": false
+ },
+ {
+  "text": "part",
+  "start": 54.633,
+  "end": 54.893,
+  "est": false
+ },
+ {
+  "text": "nobody",
+  "start": 54.974,
+  "end": 55.294,
+  "est": false
+ },
+ {
+  "text": "wrote",
+  "start": 55.334,
+  "end": 55.534,
+  "est": false
+ },
+ {
+  "text": "down.",
+  "start": 55.574,
+  "end": 55.874,
+  "est": false
+ },
+ {
+  "text": "Chips",
+  "start": 56.494,
+  "end": 56.714,
+  "est": false
+ },
+ {
+  "text": "get",
+  "start": 56.774,
+  "end": 56.914,
+  "est": false
+ },
+ {
+  "text": "designed",
+  "start": 56.934,
+  "end": 57.374,
+  "est": false
+ },
+ {
+  "text": "years",
+  "start": 57.474,
+  "end": 57.874,
+  "est": false
+ },
+ {
+  "text": "before",
+  "start": 57.934,
+  "end": 58.194,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 58.234,
+  "end": 58.314,
+  "est": false
+ },
+ {
+  "text": "workload",
+  "start": 58.354,
+  "end": 58.734,
+  "est": false
+ },
+ {
+  "text": "exists.",
+  "start": 58.774,
+  "end": 59.335,
+  "est": false
+ },
+ {
+  "text": "You",
+  "start": 60.035,
+  "end": 60.155,
+  "est": false
+ },
+ {
+  "text": "cannot",
+  "start": 60.215,
+  "end": 60.615,
+  "est": false
+ },
+ {
+  "text": "build",
+  "start": 60.655,
+  "end": 60.875,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 60.915,
+  "end": 60.995,
+  "est": false
+ },
+ {
+  "text": "road",
+  "start": 61.055,
+  "end": 61.415,
+  "est": false
+ },
+ {
+  "text": "until",
+  "start": 61.535,
+  "end": 61.755,
+  "est": false
+ },
+ {
+  "text": "you",
+  "start": 61.795,
+  "end": 61.895,
+  "est": false
+ },
+ {
+  "text": "know",
+  "start": 61.935,
+  "end": 62.155,
+  "est": false
+ },
+ {
+  "text": "what",
+  "start": 62.235,
+  "end": 62.355,
+  "est": false
+ },
+ {
+  "text": "is",
+  "start": 62.395,
+  "end": 62.455,
+  "est": false
+ },
+ {
+  "text": "driving",
+  "start": 62.495,
+  "end": 62.855,
+  "est": false
+ },
+ {
+  "text": "on",
+  "start": 62.975,
+  "end": 63.035,
+  "est": false
+ },
+ {
+  "text": "it.",
+  "start": 63.136,
+  "end": 63.256,
+  "est": false
+ },
+ {
+  "text": "AMD",
+  "start": 63.876,
+  "end": 64.176,
+  "est": false
+ },
+ {
+  "text": "is",
+  "start": 64.216,
+  "end": 64.296,
+  "est": false
+ },
+ {
+  "text": "not",
+  "start": 64.376,
+  "end": 64.556,
+  "est": false
+ },
+ {
+  "text": "buying",
+  "start": 64.616,
+  "end": 64.936,
+  "est": false
+ },
+ {
+  "text": "her",
+  "start": 64.996,
+  "end": 65.096,
+  "est": false
+ },
+ {
+  "text": "3D",
+  "start": 65.216,
+  "end": 65.496,
+  "est": false
+ },
+ {
+  "text": "tool.",
+  "start": 65.556,
+  "end": 65.916,
+  "est": false
+ },
+ {
+  "text": "They",
+  "start": 66.436,
+  "end": 66.556,
+  "est": false
+ },
+ {
+  "text": "are",
+  "start": 66.576,
+  "end": 66.676,
+  "est": false
+ },
+ {
+  "text": "buying",
+  "start": 66.696,
+  "end": 66.996,
+  "est": false
+ },
+ {
+  "text": "her",
+  "start": 67.056,
+  "end": 67.197,
+  "est": false
+ },
+ {
+  "text": "bet",
+  "start": 67.257,
+  "end": 67.537,
+  "est": false
+ },
+ {
+  "text": "that",
+  "start": 67.597,
+  "end": 67.697,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 67.737,
+  "end": 67.817,
+  "est": false
+ },
+ {
+  "text": "next",
+  "start": 67.877,
+  "end": 68.117,
+  "est": false
+ },
+ {
+  "text": "workload",
+  "start": 68.177,
+  "end": 68.697,
+  "est": false
+ },
+ {
+  "text": "is",
+  "start": 68.837,
+  "end": 68.937,
+  "est": false
+ },
+ {
+  "text": "not",
+  "start": 69.037,
+  "end": 69.317,
+  "est": false
+ },
+ {
+  "text": "text.",
+  "start": 69.397,
+  "end": 69.757,
+  "est": false
+ },
+ {
+  "text": "She",
+  "start": 70.377,
+  "end": 70.517,
+  "est": false
+ },
+ {
+  "text": "calls",
+  "start": 70.537,
+  "end": 70.817,
+  "est": false
+ },
+ {
+  "text": "today's",
+  "start": 70.857,
+  "end": 71.177,
+  "est": false
+ },
+ {
+  "text": "models",
+  "start": 71.238,
+  "end": 71.638,
+  "est": false
+ },
+ {
+  "text": "wordsmiths",
+  "start": 71.818,
+  "end": 72.478,
+  "est": false
+ },
+ {
+  "text": "in",
+  "start": 72.578,
+  "end": 72.638,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 72.678,
+  "end": 72.738,
+  "est": false
+ },
+ {
+  "text": "dark.",
+  "start": 72.778,
+  "end": 73.098,
+  "est": false
+ },
+ {
+  "text": "Eloquent,",
+  "start": 73.698,
+  "end": 74.218,
+  "est": false
+ },
+ {
+  "text": "inexperienced,",
+  "start": 74.498,
+  "end": 75.399,
+  "est": false
+ },
+ {
+  "text": "ungrounded.",
+  "start": 75.719,
+  "end": 76.379,
+  "est": false
+ },
+ {
+  "text": "AMD",
+  "start": 76.979,
+  "end": 77.299,
+  "est": false
+ },
+ {
+  "text": "didn't",
+  "start": 77.339,
+  "end": 77.559,
+  "est": false
+ },
+ {
+  "text": "buy",
+  "start": 77.599,
+  "end": 77.899,
+  "est": false
+ },
+ {
+  "text": "a",
+  "start": 77.919,
+  "end": 77.939,
+  "est": false
+ },
+ {
+  "text": "world",
+  "start": 78.159,
+  "end": 78.539,
+  "est": false
+ },
+ {
+  "text": "model.",
+  "start": 78.619,
+  "end": 78.999,
+  "est": false
+ },
+ {
+  "text": "They",
+  "start": 79.76,
+  "end": 79.88,
+  "est": false
+ },
+ {
+  "text": "bought",
+  "start": 79.9,
+  "end": 80.1,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 80.12,
+  "end": 80.22,
+  "est": false
+ },
+ {
+  "text": "blueprint",
+  "start": 80.26,
+  "end": 80.82,
+  "est": false
+ },
+ {
+  "text": "for",
+  "start": 80.9,
+  "end": 81.02,
+  "est": false
+ },
+ {
+  "text": "the",
+  "start": 81.04,
+  "end": 81.14,
+  "est": false
+ },
+ {
+  "text": "chip",
+  "start": 81.2,
+  "end": 81.44,
+  "est": false
+ },
+ {
+  "text": "that",
+  "start": 81.48,
+  "end": 81.6,
+  "est": false
+ },
+ {
+  "text": "runs",
+  "start": 81.66,
+  "end": 81.98,
+  "est": false
+ },
+ {
+  "text": "whatever",
+  "start": 82.1,
+  "end": 82.46,
+  "est": false
+ },
+ {
+  "text": "comes",
+  "start": 82.52,
+  "end": 82.72,
+  "est": false
+ },
+ {
+  "text": "after",
+  "start": 82.9,
+  "end": 83.2,
+  "est": false
+ },
+ {
+  "text": "language.",
+  "start": 83.26,
+  "end": 83.821,
+  "est": false
+ },
+ {
+  "text": "Send",
+  "start": 84.461,
+  "end": 84.621,
+  "est": false
+ },
+ {
+  "text": "this",
+  "start": 84.641,
+  "end": 84.781,
+  "est": false
+ },
+ {
+  "text": "to",
+  "start": 84.821,
+  "end": 84.921,
+  "est": false
+ },
+ {
+  "text": "someone",
+  "start": 84.961,
+  "end": 85.261,
+  "est": false
+ },
+ {
+  "text": "who",
+  "start": 85.301,
+  "end": 85.421,
+  "est": false
+ },
+ {
+  "text": "still",
+  "start": 85.441,
+  "end": 85.641,
+  "est": false
+ },
+ {
+  "text": "thinks",
+  "start": 85.681,
+  "end": 85.921,
+  "est": false
+ },
+ {
+  "text": "AI",
+  "start": 86.041,
+  "end": 86.361,
+  "est": false
+ },
+ {
+  "text": "is",
+  "start": 86.401,
+  "end": 86.481,
+  "est": false
+ },
+ {
+  "text": "just",
+  "start": 86.521,
+  "end": 86.721,
+  "est": false
+ },
+ {
+  "text": "chatbots.",
+  "start": 86.781,
+  "end": 87.441,
+  "est": false
+ }
+]

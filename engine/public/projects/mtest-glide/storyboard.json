@@ -1,0 +1,84 @@
+{
+ "title": "motion test mtest-glide",
+ "fps": 25,
+ "width": 1920,
+ "height": 1080,
+ "duration": 2.12,
+ "voice": "projects/mtest-glide/silence.mp3",
+ "words": [],
+ "phrases": [],
+ "style": "metromedia",
+ "finish": {
+  "grainPages": 0.08
+ },
+ "shots": [
+  {
+   "kind": "card",
+   "start": 0,
+   "end": 2.12,
+   "bg": "paper",
+   "card": {
+    "type": "screenshot",
+    "image": "projects/mtest-glide/media/altman_blog.png",
+    "glide": [
+     {
+      "at": 0.1,
+      "x": 28,
+      "y": 17,
+      "scale": 1.75
+     },
+     {
+      "at": 0.8,
+      "x": 29,
+      "y": 76,
+      "scale": 2
+     }
+    ],
+    "highlight": [
+     16.1,
+     79.4,
+     16.8,
+     2.5
+    ],
+    "highlightAt": 1.32,
+    "highlightColor": "hot"
+   },
+   "cursor": {
+    "size": 90,
+    "path": [
+     {
+      "at": 0,
+      "x": 0.86,
+      "y": 0.9
+     },
+     {
+      "at": 0.85,
+      "x": 0.86,
+      "y": 0.9
+     },
+     {
+      "at": 1.28,
+      "x": 0.243,
+      "y": 0.592
+     },
+     {
+      "at": 1.56,
+      "x": 0.576,
+      "y": 0.592
+     }
+    ],
+    "clicks": [
+     1.3
+    ]
+   },
+   "logic": "RECEIPT: the real blog line, highlighted"
+  }
+ ],
+ "sfx": [
+  {
+   "src": "projects/mtest-glide/kit/sfx/mouse-click.wav",
+   "at": 1.3,
+   "db": -8
+  }
+ ]
+}

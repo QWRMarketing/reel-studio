@@ -1,0 +1,727 @@
+{
+ "title": "P1 feature test",
+ "fps": 25,
+ "width": 1920,
+ "height": 1080,
+ "duration": 15.6,
+ "voice": "projects/demo/voice.mp3",
+ "words": [
+  {
+   "text": "Everyone",
+   "start": 0.04,
+   "end": 0.46
+  },
+  {
+   "text": "tells",
+   "start": 0.46,
+   "end": 0.75
+  },
+  {
+   "text": "you",
+   "start": 0.75,
+   "end": 0.92
+  },
+  {
+   "text": "India",
+   "start": 0.92,
+   "end": 1.21
+  },
+  {
+   "text": "is",
+   "start": 1.21,
+   "end": 1.32
+  },
+  {
+   "text": "still",
+   "start": 1.32,
+   "end": 1.61
+  },
+  {
+   "text": "behind",
+   "start": 1.61,
+   "end": 1.95
+  },
+  {
+   "text": "on",
+   "start": 1.95,
+   "end": 2.05
+  },
+  {
+   "text": "technology,",
+   "start": 2.05,
+   "end": 2.8
+  },
+  {
+   "text": "but",
+   "start": 2.8,
+   "end": 2.97
+  },
+  {
+   "text": "no",
+   "start": 2.97,
+   "end": 3.08
+  },
+  {
+   "text": "one",
+   "start": 3.08,
+   "end": 3.25
+  },
+  {
+   "text": "tells",
+   "start": 3.25,
+   "end": 3.54
+  },
+  {
+   "text": "you",
+   "start": 3.54,
+   "end": 3.71
+  },
+  {
+   "text": "why.",
+   "start": 3.71,
+   "end": 4.08
+  },
+  {
+   "text": "We're",
+   "start": 4.08,
+   "end": 4.34
+  },
+  {
+   "text": "the",
+   "start": 4.34,
+   "end": 4.5
+  },
+  {
+   "text": "second",
+   "start": 4.5,
+   "end": 4.82
+  },
+  {
+   "text": "biggest",
+   "start": 4.82,
+   "end": 5.19
+  },
+  {
+   "text": "smartphone",
+   "start": 5.19,
+   "end": 5.73
+  },
+  {
+   "text": "market",
+   "start": 5.73,
+   "end": 6.05
+  },
+  {
+   "text": "on",
+   "start": 6.05,
+   "end": 6.15
+  },
+  {
+   "text": "the",
+   "start": 6.15,
+   "end": 6.31
+  },
+  {
+   "text": "planet,",
+   "start": 6.31,
+   "end": 6.83
+  },
+  {
+   "text": "and",
+   "start": 6.83,
+   "end": 6.91
+  },
+  {
+   "text": "almost",
+   "start": 6.91,
+   "end": 7.2
+  },
+  {
+   "text": "every",
+   "start": 7.2,
+   "end": 7.44
+  },
+  {
+   "text": "phone",
+   "start": 7.44,
+   "end": 7.68
+  },
+  {
+   "text": "in",
+   "start": 7.68,
+   "end": 7.8
+  },
+  {
+   "text": "your",
+   "start": 7.8,
+   "end": 7.86
+  },
+  {
+   "text": "pocket",
+   "start": 7.86,
+   "end": 8.4
+  },
+  {
+   "text": "was",
+   "start": 8.4,
+   "end": 8.54
+  },
+  {
+   "text": "designed",
+   "start": 8.54,
+   "end": 8.93
+  },
+  {
+   "text": "somewhere",
+   "start": 8.93,
+   "end": 9.42
+  },
+  {
+   "text": "else.",
+   "start": 9.42,
+   "end": 9.72
+  },
+  {
+   "text": "A",
+   "start": 9.72,
+   "end": 9.79
+  },
+  {
+   "text": "PC",
+   "start": 9.79,
+   "end": 9.93
+  },
+  {
+   "text": "era,",
+   "start": 9.93,
+   "end": 10.28
+  },
+  {
+   "text": "we",
+   "start": 10.28,
+   "end": 10.42
+  },
+  {
+   "text": "wrote",
+   "start": 10.42,
+   "end": 10.78
+  },
+  {
+   "text": "the",
+   "start": 10.78,
+   "end": 11.01
+  },
+  {
+   "text": "software.",
+   "start": 11.01,
+   "end": 11.84
+  },
+  {
+   "text": "A",
+   "start": 11.84,
+   "end": 11.89
+  },
+  {
+   "text": "smartphone",
+   "start": 11.89,
+   "end": 12.45
+  },
+  {
+   "text": "era,",
+   "start": 12.45,
+   "end": 12.72
+  },
+  {
+   "text": "we",
+   "start": 12.72,
+   "end": 12.83
+  },
+  {
+   "text": "assembled",
+   "start": 12.83,
+   "end": 13.33
+  },
+  {
+   "text": "the",
+   "start": 13.33,
+   "end": 13.49
+  },
+  {
+   "text": "phones.",
+   "start": 13.49,
+   "end": 14.04
+  }
+ ],
+ "phrases": [
+  {
+   "from": 0,
+   "to": 2,
+   "layout": {
+    "mode": "row",
+    "y": 0.5
+   }
+  },
+  {
+   "from": 3,
+   "to": 8,
+   "behind": true,
+   "layout": {
+    "mode": "center",
+    "y": 0.42
+   },
+   "style": {
+    "3": {
+     "size": "XXL",
+     "upper": true
+    }
+   }
+  },
+  {
+   "from": 9,
+   "to": 14,
+   "layout": {
+    "mode": "center",
+    "y": 0.86
+   },
+   "style": {
+    "14": {
+     "size": "XL",
+     "fill": "rgb-split"
+    }
+   }
+  },
+  {
+   "from": 15,
+   "to": 23,
+   "layout": {
+    "mode": "free",
+    "x": 0.05,
+    "y": 0.12,
+    "align": "left"
+   },
+   "style": {
+    "19": {
+     "size": "L",
+     "fill": "chrome",
+     "build": "chars"
+    }
+   }
+  },
+  {
+   "from": 24,
+   "to": 30,
+   "color": "charcoal",
+   "layout": {
+    "mode": "free",
+    "x": 0.5,
+    "y": 0.08
+   },
+   "style": {
+    "30": {
+     "size": "M",
+     "mark": "yellow"
+    }
+   }
+  },
+  {
+   "from": 31,
+   "to": 41,
+   "flicker": true,
+   "layout": {
+    "mode": "free",
+    "x": 0.5,
+    "y": 0.9
+   },
+   "style": {
+    "33": {
+     "size": "M",
+     "fill": "outline"
+    },
+    "41": {
+     "size": "M",
+     "weight": "regular",
+     "tracking": -0.05
+    }
+   }
+  },
+  {
+   "from": 42,
+   "to": 48,
+   "layout": {
+    "mode": "stack",
+    "align": "left",
+    "x": 0.05,
+    "y": 0.55
+   },
+   "style": {
+    "46": {
+     "size": "XL",
+     "color": "cyan"
+    }
+   }
+  }
+ ],
+ "shots": [
+  {
+   "kind": "still",
+   "start": 0,
+   "end": 2.8,
+   "media": {
+    "src": "projects/demo/img/stage.jpg",
+    "matte": "projects/demo/img/stage_cut.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.06
+    ]
+   },
+   "overlays": [
+    {
+     "media": {
+      "src": "projects/demo/img/stage_cut.png"
+     },
+     "x": 0.84,
+     "y": 0.22,
+     "w": 0.22,
+     "at": 1.2,
+     "anim": "spring",
+     "outline": "sticker"
+    }
+   ],
+   "annotations": [
+    {
+     "type": "ellipse",
+     "rect": [
+      0.62,
+      0.05,
+      0.34,
+      0.36
+     ],
+     "at": 1.6
+    },
+    {
+     "type": "arrow",
+     "rect": [
+      0.45,
+      0.25,
+      0.15,
+      0.2
+     ],
+     "at": 2
+    }
+   ]
+  },
+  {
+   "kind": "card",
+   "start": 2.8,
+   "end": 4.08,
+   "bg": "black",
+   "transition": "pixelate",
+   "card": {
+    "type": "code",
+    "title": "npc_rules.js",
+    "lines": [
+     "if (crash) then spawnPolice()",
+     "if (fire) then panicCrowd()",
+     "if (gunshot) then flee()"
+    ],
+    "strikeAt": 0.9
+   }
+  },
+  {
+   "kind": "card",
+   "start": 4.08,
+   "end": 6.83,
+   "bg": "blue",
+   "transition": "light-leak",
+   "card": {
+    "type": "chart",
+    "label": "AR glasses shipments",
+    "values": [
+     100,
+     118,
+     136,
+     190,
+     238
+    ],
+    "labels": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4",
+     "Q1"
+    ],
+    "unit": "%",
+    "theme": "dark"
+   },
+   "cursor": {
+    "path": [
+     {
+      "at": 0,
+      "x": 0.3,
+      "y": 0.8
+     },
+     {
+      "at": 1.6,
+      "x": 0.78,
+      "y": 0.32
+     }
+    ],
+    "clicks": [
+     1.7
+    ]
+   }
+  },
+  {
+   "kind": "card",
+   "start": 6.83,
+   "end": 8.4,
+   "bg": "paper",
+   "transition": "dissolve",
+   "overlap": 8,
+   "card": {
+    "type": "list",
+    "title": "Follow requests",
+    "scroll": [
+     0,
+     3
+    ],
+    "active": [
+     {
+      "row": 2,
+      "at": 0.6
+     },
+     {
+      "row": 4,
+      "at": 1.1
+     }
+    ],
+    "rows": [
+     {
+      "avatar": "projects/demo/img/hands.jpg",
+      "title": "student_hands_2017",
+      "subtitle": "Roosevelt High",
+      "right": "Confirm"
+     },
+     {
+      "avatar": "projects/demo/img/person.jpg",
+      "title": "student_person_2018",
+      "subtitle": "Roosevelt High",
+      "right": "Confirm"
+     },
+     {
+      "avatar": "projects/demo/img/worker.jpg",
+      "title": "student_worker_2019",
+      "subtitle": "Roosevelt High",
+      "right": "Confirm"
+     },
+     {
+      "avatar": "projects/demo/img/stage.jpg",
+      "title": "student_stage_2020",
+      "subtitle": "Roosevelt High",
+      "right": "Confirm"
+     },
+     {
+      "avatar": "projects/demo/img/glasses.jpg",
+      "title": "student_glasses_2021",
+      "subtitle": "Roosevelt High",
+      "right": "Confirm"
+     },
+     {
+      "avatar": "projects/demo/img/crt.jpg",
+      "title": "student_crt_2022",
+      "subtitle": "Roosevelt High",
+      "right": "Confirm"
+     },
+     {
+      "avatar": "projects/demo/img/fab.jpg",
+      "title": "student_fab_2023",
+      "subtitle": "Roosevelt High",
+      "right": "Confirm"
+     },
+     {
+      "avatar": "projects/demo/img/grid.jpg",
+      "title": "student_grid_2024",
+      "subtitle": "Roosevelt High",
+      "right": "Confirm"
+     },
+     {
+      "avatar": "projects/demo/img/map.jpg",
+      "title": "student_map_2025",
+      "subtitle": "Roosevelt High",
+      "right": "Confirm"
+     },
+     {
+      "avatar": "projects/demo/img/bsod.jpg",
+      "title": "student_bsod_2026",
+      "subtitle": "Roosevelt High",
+      "right": "Confirm"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "inset",
+   "start": 8.4,
+   "end": 9.72,
+   "bg": "charcoal",
+   "transition": "scanline",
+   "media": {
+    "src": "projects/demo/clips/hands.mp4",
+    "trim": 1
+   },
+   "steps": [
+    {
+     "at": 0,
+     "x": 0.5,
+     "y": 0.5,
+     "w": 0.3
+    },
+    {
+     "at": 0.4,
+     "x": 0.5,
+     "y": 0.5,
+     "w": 0.5
+    },
+    {
+     "at": 0.8,
+     "x": 0.5,
+     "y": 0.5,
+     "w": 0.75
+    }
+   ]
+  },
+  {
+   "kind": "space",
+   "start": 9.72,
+   "end": 11.84,
+   "transition": "push-through",
+   "rect": {
+    "x": 0.5,
+    "y": 0.5,
+    "w": 0.75
+   },
+   "bg": "black",
+   "items": [
+    {
+     "media": {
+      "src": "projects/demo/img/crt.jpg"
+     },
+     "x": 0,
+     "y": 0,
+     "w": 700,
+     "label": "The PC era"
+    },
+    {
+     "media": {
+      "src": "projects/demo/img/worker.jpg"
+     },
+     "x": 900,
+     "y": -120,
+     "w": 700,
+     "label": "The smartphone era"
+    },
+    {
+     "media": {
+      "src": "projects/demo/img/fab.jpg"
+     },
+     "x": 1800,
+     "y": 60,
+     "w": 700,
+     "label": "The chip era"
+    },
+    {
+     "text": "SOFTWARE",
+     "x": 400,
+     "y": 520,
+     "w": 150
+    }
+   ],
+   "keys": [
+    {
+     "at": 0,
+     "x": 0,
+     "y": 0,
+     "zoom": 1.1
+    },
+    {
+     "at": 0.9,
+     "x": 0,
+     "y": 40,
+     "zoom": 1
+    },
+    {
+     "at": 1.15,
+     "x": 900,
+     "y": -100,
+     "zoom": 1
+    },
+    {
+     "at": 2.1,
+     "x": 1800,
+     "y": 60,
+     "zoom": 1.05,
+     "rotY": -6
+    }
+   ]
+  },
+  {
+   "kind": "footage",
+   "start": 11.84,
+   "end": 14,
+   "media": {
+    "src": "projects/demo/clips/assembly.mp4"
+   },
+   "transition": "shrink",
+   "rect": {
+    "x": 0.8,
+    "y": 0.24,
+    "w": 0.3,
+    "hold": true
+   },
+   "look": {
+    "texture": "vhs",
+    "blur": [
+     14,
+     0
+    ]
+   }
+  },
+  {
+   "kind": "end-card",
+   "start": 14,
+   "end": 15.6,
+   "logo": "projects/demo/img/logo.svg",
+   "bg": "black"
+  }
+ ],
+ "music": {
+  "src": "projects/features/bed.mp3",
+  "db": -12,
+  "fadeIn": 0.5,
+  "ducks": [
+   {
+    "from": 4.1,
+    "to": 6.8,
+    "db": -12
+   }
+  ],
+  "drops": [
+   {
+    "from": 9.72,
+    "to": 11
+   }
+  ],
+  "fadeOut": {
+   "from": 14.2,
+   "to": 15.6
+  }
+ },
+ "finish": {
+  "grain": 0.1,
+  "vignette": 0.38,
+  "saturation": 0.62,
+  "lift": 22
+ }
+}

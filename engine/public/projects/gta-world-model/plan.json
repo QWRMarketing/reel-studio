@@ -1,0 +1,315 @@
+{
+ "note": "Shot plan for 'GTA 6 vs world models' (16:9, Metromedia look). Each beat = one script line. asset ids: R* = receipt (needs approval), A* = Artlist (manual download), S* = stock/screenshot already downloaded, Q* = user's own QWR/XR footage, B = built in engine.",
+ "assets": {
+  "R1": {
+   "what": "GTA VI Trailer 2: car crash / flip in the chase (Extended Look is age-gated)",
+   "url": "https://www.youtube.com/watch?v=VQRLujxTm3c",
+   "window": "1:50.5-1:53.5",
+   "secs": 3
+  },
+  "R2": {
+   "what": "GTA VI Trailer 2: car burning next to police cars (Extended Look is age-gated)",
+   "url": "https://www.youtube.com/watch?v=VQRLujxTm3c",
+   "window": "1:47.8-1:50.5",
+   "secs": 2
+  },
+  "R3": {
+   "what": "GTA VI Trailer 1: people filming the chaos on phones",
+   "url": "https://www.youtube.com/watch?v=QdBZY2fkU-0",
+   "window": "~0:41-0:47",
+   "secs": 2
+  },
+  "R4": {
+   "what": "GTA VI Trailer 1: police bodycam breach / chase",
+   "url": "https://www.youtube.com/watch?v=QdBZY2fkU-0",
+   "window": "~0:49-0:52",
+   "secs": 1
+  },
+  "R5": {
+   "what": "GTA VI Trailer 1: in-game news covering a pursuit",
+   "url": "https://www.youtube.com/watch?v=QdBZY2fkU-0",
+   "window": "~1:00-1:05",
+   "secs": 1.5
+  },
+  "R6": {
+   "what": "Google DeepMind Genie 3 demo: prompt to explorable world",
+   "url": "https://www.youtube.com/watch?v=PDKhUknuQDg",
+   "window": "0:00-0:06",
+   "secs": 3
+  },
+  "R8": {
+   "what": "Ilya Sutskever, NeurIPS 2024: 'We've achieved peak data and there'll be no more' (AUDIO INSERT)",
+   "url": "https://www.youtube.com/watch?v=1yvBqasHLZs",
+   "window": "search transcript for 'peak data' (third-party upload; official copy on neurips.cc)",
+   "secs": 3.2,
+   "audio": true
+  },
+  "R10": {
+   "what": "NVIDIA Cosmos: simulated snowy road, a bear steps out (rare-event rehearsal)",
+   "url": "https://www.youtube.com/watch?v=9Uch931cDx8",
+   "window": "1:28.5-1:33.8",
+   "secs": 2.5
+  },
+  "R11": {
+   "what": "GTA VI Trailer 2: wide aerial of the city (the 'map')",
+   "url": "https://www.youtube.com/watch?v=VQRLujxTm3c",
+   "window": "scrub opening aerials",
+   "secs": 2.3
+  },
+  "R12": {
+   "what": "GTA VI Trailer 2: busy street, NPCs going about their day",
+   "url": "https://www.youtube.com/watch?v=VQRLujxTm3c",
+   "window": "scrub",
+   "secs": 2
+  },
+  "R13": {
+   "what": "Lex Fridman #416, Yann LeCun: 'they're missing essential components' (AUDIO INSERT)",
+   "url": "https://youtube.com/watch?v=5t1vTLU7s40&t=167",
+   "window": "2:47-2:51",
+   "secs": 4,
+   "audio": true
+  },
+  "A1": {
+   "query": "extreme close up eye blink cinematic",
+   "secs": 1.5,
+   "note": "'just by watching'"
+  },
+  "A2": {
+   "query": "digital wireframe city hologram abstract",
+   "secs": 2,
+   "note": "'a simulator inside the AI'"
+  },
+  "A3": {
+   "query": "child watching curious close up",
+   "secs": 1.5,
+   "note": "'you have one too'"
+  },
+  "A4": {
+   "query": "glass falling shatter slow motion",
+   "secs": 3,
+   "note": "'a glass shatters before it hits the floor'"
+  },
+  "A5": {
+   "query": "typing on laptop close up dark",
+   "secs": 2,
+   "note": "left half of the next-word / next-moment split"
+  },
+  "A6": {
+   "query": "crash test dummy slow motion",
+   "secs": 2,
+   "note": "'crashing a million real cars'"
+  },
+  "A7": {
+   "query": "car crash test impact slow motion",
+   "secs": 1.5,
+   "note": "second crash shot"
+  },
+  "A8": {
+   "query": "data center aerial drone",
+   "secs": 1.5,
+   "note": "'145 billion this year'"
+  },
+  "A9": {
+   "query": "server room corridor lights",
+   "secs": 1.5,
+   "note": "second data center shot"
+  },
+  "A10": {
+   "query": "game controller console dark room screen glow",
+   "secs": 2.9,
+   "note": "'runs on a console'"
+  },
+  "A11": {
+   "query": "camera lens iris macro",
+   "secs": 1,
+   "note": "'Cameras'"
+  },
+  "A12": {
+   "query": "lidar sensor self driving car roof",
+   "secs": 1,
+   "note": "'Sensors'"
+  },
+  "A13": {
+   "query": "person wearing smart glasses city",
+   "secs": 1,
+   "note": "'Glasses'"
+  },
+  "A14": {
+   "query": "Bengaluru city aerial night",
+   "secs": 2.6,
+   "note": "'where India stands'"
+  },
+  "A15": {
+   "query": "engineer assembling electronics prototype",
+   "secs": 1.3,
+   "note": "'This one, we build.'"
+  },
+  "AM": {
+   "query": "dark tension pulse cinematic documentary 90 bpm",
+   "secs": 90,
+   "note": "MUSIC bed (Artlist music)"
+  },
+  "AS": {
+   "query": "whoosh transition + deep impact boom + glitch static",
+   "secs": 1,
+   "note": "SFX pack (Artlist SFX)"
+  },
+  "S1": {
+   "file": "stock/altman.jpg"
+  },
+  "S2": {
+   "file": "stock/zuckerberg.jpg"
+  },
+  "S3": {
+   "file": "stock/lecun.jpg"
+  },
+  "S4": {
+   "file": "stock/feifei.jpg"
+  },
+  "S5": {
+   "file": "stock/sutskever.jpg"
+  },
+  "S6": {
+   "file": "img/altman_blog.png"
+  },
+  "S7": {
+   "file": "img/amd_worldlabs.png"
+  },
+  "Q1": {
+   "what": "Your XR reel: hands assembling phones (factory)",
+   "file": "q/assembly.mp4"
+  },
+  "Q2": {
+   "what": "Your XR reel: worker holding a phone frame",
+   "file": "q/worker.mp4"
+  },
+  "R7": {
+   "what": "World Labs Marble demo: image to explorable 3D world",
+   "url": "https://www.youtube.com/watch?v=UslQB4LUueI",
+   "window": "scrub, 1.5 s of world generation",
+   "secs": 1.5
+  },
+  "R9": {
+   "what": "NVIDIA Cosmos: warehouse robots in synthetic sim (Waymo clip is not on YouTube)",
+   "url": "https://www.youtube.com/watch?v=9Uch931cDx8",
+   "window": "1:47.5-1:52",
+   "secs": 1
+  },
+  "R14": {
+   "what": "GTA VI Trailer 2: city street life montage",
+   "url": "https://www.youtube.com/watch?v=VQRLujxTm3c",
+   "window": "scrub, 0.8 s",
+   "secs": 0.8
+  },
+  "R15": {
+   "what": "GTA VI Trailer 1: beach / street crowd",
+   "url": "https://www.youtube.com/watch?v=QdBZY2fkU-0",
+   "window": "~0:20-0:30, 0.6 s",
+   "secs": 0.6
+  },
+  "R16": {
+   "what": "GTA VI Launch Trailer: night hypercar chase",
+   "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY",
+   "window": "0:57.3-1:00.3",
+   "secs": 0.8
+  },
+  "R17": {
+   "what": "GTA VI Launch Trailer: police lights / helicopter at night (Extended Look is age-gated)",
+   "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY",
+   "window": "1:02.5-1:06.3",
+   "secs": 0.5
+  },
+  "R18": {
+   "what": "GTA VI Trailer 2: map / wide Leonida establishing shot",
+   "url": "https://www.youtube.com/watch?v=VQRLujxTm3c",
+   "window": "scrub, 1 s",
+   "secs": 1
+  },
+  "R19": {
+   "what": "GTA VI Trailer 2: bar crowd, NPCs going about their night (Extended Look is age-gated)",
+   "url": "https://www.youtube.com/watch?v=VQRLujxTm3c",
+   "window": "1:24-1:27.5",
+   "secs": 1
+  },
+  "A16": {
+   "query": "game developers working at desks studio",
+   "secs": 0.8,
+   "note": "built by people"
+  },
+  "A17": {
+   "query": "motion capture actor suit studio",
+   "secs": 0.8,
+   "note": "built by people (animations)"
+  },
+  "A18": {
+   "query": "neural network abstract glowing nodes",
+   "secs": 1,
+   "note": "simulator inside the AI"
+  },
+  "A19": {
+   "query": "broken glass shards on floor slow motion",
+   "secs": 1,
+   "note": "hits the floor"
+  },
+  "A20": {
+   "query": "server rack lights turning off",
+   "secs": 1,
+   "note": "ran out of internet"
+  },
+  "A21": {
+   "query": "robot arm fails to grab object",
+   "secs": 1,
+   "note": "robot cannot learn"
+  },
+  "A22": {
+   "query": "humanoid robot falls over",
+   "secs": 1,
+   "note": "robot cannot learn"
+  },
+  "A23": {
+   "query": "car crash test frontal impact",
+   "secs": 0.5,
+   "note": "crash burst"
+  },
+  "A24": {
+   "query": "airbag deploy slow motion",
+   "secs": 0.5,
+   "note": "crash burst"
+  },
+  "A25": {
+   "query": "power plant transmission lines aerial",
+   "secs": 1,
+   "note": "a gigawatt"
+  },
+  "A26": {
+   "query": "man walking out of office building",
+   "secs": 1,
+   "note": "quit Meta"
+  },
+  "A27": {
+   "query": "calendar pages flipping time passing",
+   "secs": 1,
+   "note": "twelve years"
+  },
+  "A28": {
+   "query": "computer vision object detection boxes street",
+   "secs": 1,
+   "note": "taught AI to see"
+  },
+  "A30": {
+   "query": "city street POV walking crowd",
+   "secs": 1,
+   "note": "in real life"
+  },
+  "A31": {
+   "query": "India street traffic Mumbai",
+   "secs": 0.8,
+   "note": "where India stands"
+  },
+  "A32": {
+   "query": "vintage factory assembly line archival",
+   "secs": 0.8,
+   "note": "the last revolution, assembled"
+  }
+ }
+}

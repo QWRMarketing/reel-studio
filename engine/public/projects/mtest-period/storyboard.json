@@ -1,0 +1,59 @@
+{
+ "title": "motion test mtest-period",
+ "fps": 25,
+ "width": 1920,
+ "height": 1080,
+ "duration": 3.8,
+ "voice": "projects/mtest-period/silence.mp3",
+ "words": [],
+ "phrases": [],
+ "style": "metromedia",
+ "finish": {
+  "grainPages": 0.08
+ },
+ "shots": [
+  {
+   "kind": "period",
+   "start": 0,
+   "end": 3.8,
+   "a": {
+    "src": "projects/mtest-period/media/R18.mp4",
+    "rate": 0.55
+   },
+   "b": {
+    "src": "projects/mtest-period/media/R16.mp4",
+    "trim": 0.1,
+    "rate": 0.32
+   },
+   "line": "Leonida by day.",
+   "words": [
+    0.5,
+    0.78,
+    0.95
+   ],
+   "bLine": "By night.",
+   "openAt": 1.6,
+   "openTo": 0.3,
+   "floodAt": 2.4,
+   "glide": 0.8,
+   "logic": "CONTRAST: the same city, two worlds"
+  }
+ ],
+ "sfx": [
+  {
+   "src": "projects/mtest-period/kit/sfx/mouse-click.wav",
+   "at": 1.58,
+   "db": -12
+  },
+  {
+   "src": "projects/mtest-period/kit/sfx/whoosh-cloth.wav",
+   "at": 1.6,
+   "db": -12
+  },
+  {
+   "src": "projects/mtest-period/kit/sfx/whoosh-cloth.wav",
+   "at": 2.4,
+   "db": -10
+  }
+ ]
+}

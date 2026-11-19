@@ -1,0 +1,2469 @@
+{
+ "title": "edo-concept-test",
+ "fps": 30,
+ "width": 1440,
+ "height": 1080,
+ "duration": 63.95,
+ "voice": "projects/edo-concept-test/voice.mp3",
+ "words": [
+  {
+   "text": "Elon",
+   "start": 0.018,
+   "end": 0.34
+  },
+  {
+   "text": "Musk",
+   "start": 0.393,
+   "end": 0.68
+  },
+  {
+   "text": "went",
+   "start": 0.823,
+   "end": 0.983
+  },
+  {
+   "text": "on",
+   "start": 1.019,
+   "end": 1.091
+  },
+  {
+   "text": "his",
+   "start": 1.127,
+   "end": 1.216
+  },
+  {
+   "text": "honeymoon",
+   "start": 1.27,
+   "end": 1.681
+  },
+  {
+   "text": "as",
+   "start": 1.766,
+   "end": 1.837
+  },
+  {
+   "text": "the",
+   "start": 1.891,
+   "end": 1.98
+  },
+  {
+   "text": "CEO",
+   "start": 2.052,
+   "end": 2.535
+  },
+  {
+   "text": "of",
+   "start": 2.749,
+   "end": 2.821
+  },
+  {
+   "text": "PayPal.",
+   "start": 2.892,
+   "end": 3.518
+  },
+  {
+   "text": "And",
+   "start": 3.603,
+   "end": 3.675
+  },
+  {
+   "text": "while",
+   "start": 3.71,
+   "end": 3.871
+  },
+  {
+   "text": "he",
+   "start": 3.907,
+   "end": 3.979
+  },
+  {
+   "text": "was",
+   "start": 4.014,
+   "end": 4.122
+  },
+  {
+   "text": "gone,",
+   "start": 4.175,
+   "end": 4.515
+  },
+  {
+   "text": "his",
+   "start": 4.6,
+   "end": 4.725
+  },
+  {
+   "text": "own",
+   "start": 4.833,
+   "end": 4.976
+  },
+  {
+   "text": "team",
+   "start": 5.029,
+   "end": 5.316
+  },
+  {
+   "text": "pushed",
+   "start": 5.406,
+   "end": 5.602
+  },
+  {
+   "text": "him",
+   "start": 5.638,
+   "end": 5.745
+  },
+  {
+   "text": "out.",
+   "start": 5.871,
+   "end": 6.032
+  },
+  {
+   "text": "They",
+   "start": 6.116,
+   "end": 6.242
+  },
+  {
+   "text": "went",
+   "start": 6.26,
+   "end": 6.403
+  },
+  {
+   "text": "to",
+   "start": 6.438,
+   "end": 6.51
+  },
+  {
+   "text": "the",
+   "start": 6.546,
+   "end": 6.617
+  },
+  {
+   "text": "board",
+   "start": 6.671,
+   "end": 7.011
+  },
+  {
+   "text": "and",
+   "start": 7.095,
+   "end": 7.185
+  },
+  {
+   "text": "Peter",
+   "start": 7.221,
+   "end": 7.525
+  },
+  {
+   "text": "Thiel",
+   "start": 7.596,
+   "end": 7.882
+  },
+  {
+   "text": "took",
+   "start": 7.954,
+   "end": 8.115
+  },
+  {
+   "text": "his",
+   "start": 8.15,
+   "end": 8.258
+  },
+  {
+   "text": "job.",
+   "start": 8.329,
+   "end": 8.706
+  },
+  {
+   "text": "Two",
+   "start": 8.791,
+   "end": 8.916
+  },
+  {
+   "text": "years",
+   "start": 8.952,
+   "end": 9.148
+  },
+  {
+   "text": "later,",
+   "start": 9.22,
+   "end": 9.488
+  },
+  {
+   "text": "eBay",
+   "start": 9.573,
+   "end": 9.895
+  },
+  {
+   "text": "bought",
+   "start": 9.949,
+   "end": 10.163
+  },
+  {
+   "text": "PayPal",
+   "start": 10.217,
+   "end": 10.7
+  },
+  {
+   "text": "for",
+   "start": 10.735,
+   "end": 11.164
+  },
+  {
+   "text": "$1.5",
+   "start": 11.343,
+   "end": 12.131
+  },
+  {
+   "text": "billion",
+   "start": 12.185,
+   "end": 12.524
+  },
+  {
+   "text": "and",
+   "start": 12.775,
+   "end": 12.864
+  },
+  {
+   "text": "suddenly",
+   "start": 12.954,
+   "end": 13.329
+  },
+  {
+   "text": "a",
+   "start": 13.562,
+   "end": 13.597
+  },
+  {
+   "text": "lot",
+   "start": 13.651,
+   "end": 13.812
+  },
+  {
+   "text": "of",
+   "start": 13.83,
+   "end": 13.883
+  },
+  {
+   "text": "them",
+   "start": 13.919,
+   "end": 14.026
+  },
+  {
+   "text": "were",
+   "start": 14.062,
+   "end": 14.205
+  },
+  {
+   "text": "rich.",
+   "start": 14.277,
+   "end": 14.527
+  },
+  {
+   "text": "And",
+   "start": 14.612,
+   "end": 14.701
+  },
+  {
+   "text": "this",
+   "start": 14.737,
+   "end": 14.916
+  },
+  {
+   "text": "is",
+   "start": 15.077,
+   "end": 15.184
+  },
+  {
+   "text": "where",
+   "start": 15.328,
+   "end": 15.471
+  },
+  {
+   "text": "it",
+   "start": 15.525,
+   "end": 15.579
+  },
+  {
+   "text": "gets",
+   "start": 15.596,
+   "end": 15.811
+  },
+  {
+   "text": "crazy.",
+   "start": 15.883,
+   "end": 16.347
+  },
+  {
+   "text": "Musk",
+   "start": 16.432,
+   "end": 16.701
+  },
+  {
+   "text": "put",
+   "start": 16.754,
+   "end": 16.862
+  },
+  {
+   "text": "his",
+   "start": 16.897,
+   "end": 16.987
+  },
+  {
+   "text": "money",
+   "start": 17.04,
+   "end": 17.273
+  },
+  {
+   "text": "into",
+   "start": 17.38,
+   "end": 17.559
+  },
+  {
+   "text": "SpaceX",
+   "start": 17.613,
+   "end": 18.238
+  },
+  {
+   "text": "and",
+   "start": 18.323,
+   "end": 18.413
+  },
+  {
+   "text": "Tesla.",
+   "start": 18.466,
+   "end": 18.932
+  },
+  {
+   "text": "Teal",
+   "start": 19.017,
+   "end": 19.25
+  },
+  {
+   "text": "wrote",
+   "start": 19.285,
+   "end": 19.5
+  },
+  {
+   "text": "Facebook",
+   "start": 19.554,
+   "end": 19.983
+  },
+  {
+   "text": "its",
+   "start": 20.144,
+   "end": 20.251
+  },
+  {
+   "text": "first",
+   "start": 20.323,
+   "end": 20.609
+  },
+  {
+   "text": "outside",
+   "start": 20.698,
+   "end": 21.109
+  },
+  {
+   "text": "check,",
+   "start": 21.199,
+   "end": 22.093
+  },
+  {
+   "text": "$500,000,",
+   "start": 22.182,
+   "end": 23.274
+  },
+  {
+   "text": "and",
+   "start": 23.359,
+   "end": 23.448
+  },
+  {
+   "text": "made",
+   "start": 23.484,
+   "end": 23.663
+  },
+  {
+   "text": "over",
+   "start": 23.717,
+   "end": 23.895
+  },
+  {
+   "text": "a",
+   "start": 23.931,
+   "end": 23.967
+  },
+  {
+   "text": "billion",
+   "start": 24.021,
+   "end": 24.378
+  },
+  {
+   "text": "from",
+   "start": 24.414,
+   "end": 24.557
+  },
+  {
+   "text": "it.",
+   "start": 24.629,
+   "end": 24.718
+  },
+  {
+   "text": "Reid",
+   "start": 24.803,
+   "end": 25
+  },
+  {
+   "text": "Hoffman",
+   "start": 25.035,
+   "end": 25.464
+  },
+  {
+   "text": "started",
+   "start": 25.554,
+   "end": 25.877
+  },
+  {
+   "text": "LinkedIn,",
+   "start": 25.948,
+   "end": 26.449
+  },
+  {
+   "text": "which",
+   "start": 26.534,
+   "end": 26.695
+  },
+  {
+   "text": "Microsoft",
+   "start": 26.766,
+   "end": 27.392
+  },
+  {
+   "text": "bought",
+   "start": 27.482,
+   "end": 27.714
+  },
+  {
+   "text": "for",
+   "start": 27.75,
+   "end": 28.215
+  },
+  {
+   "text": "$26",
+   "start": 28.286,
+   "end": 28.554
+  },
+  {
+   "text": "billion.",
+   "start": 28.639,
+   "end": 28.998
+  },
+  {
+   "text": "Three",
+   "start": 29.083,
+   "end": 29.28
+  },
+  {
+   "text": "PayPal",
+   "start": 29.333,
+   "end": 29.798
+  },
+  {
+   "text": "guys",
+   "start": 29.834,
+   "end": 30.192
+  },
+  {
+   "text": "started",
+   "start": 30.388,
+   "end": 30.692
+  },
+  {
+   "text": "YouTube",
+   "start": 30.71,
+   "end": 31.157
+  },
+  {
+   "text": "and",
+   "start": 31.242,
+   "end": 31.331
+  },
+  {
+   "text": "sold",
+   "start": 31.385,
+   "end": 31.6
+  },
+  {
+   "text": "it",
+   "start": 31.635,
+   "end": 31.707
+  },
+  {
+   "text": "to",
+   "start": 31.725,
+   "end": 31.814
+  },
+  {
+   "text": "Google",
+   "start": 31.85,
+   "end": 32.154
+  },
+  {
+   "text": "for",
+   "start": 32.19,
+   "end": 32.638
+  },
+  {
+   "text": "$1.65",
+   "start": 32.723,
+   "end": 33.831
+  },
+  {
+   "text": "billion.",
+   "start": 33.885,
+   "end": 34.261
+  },
+  {
+   "text": "Then",
+   "start": 34.345,
+   "end": 34.506
+  },
+  {
+   "text": "came",
+   "start": 34.56,
+   "end": 34.775
+  },
+  {
+   "text": "Yelp,",
+   "start": 34.846,
+   "end": 35.096
+  },
+  {
+   "text": "Palantir,",
+   "start": 35.347,
+   "end": 35.902
+  },
+  {
+   "text": "Yammer,",
+   "start": 36.009,
+   "end": 36.331
+  },
+  {
+   "text": "and",
+   "start": 36.474,
+   "end": 36.546
+  },
+  {
+   "text": "Affirm.",
+   "start": 36.599,
+   "end": 36.993
+  },
+  {
+   "text": "In",
+   "start": 37.078,
+   "end": 37.149
+  },
+  {
+   "text": "2007,",
+   "start": 37.203,
+   "end": 38.133
+  },
+  {
+   "text": "Fortune",
+   "start": 38.218,
+   "end": 38.593
+  },
+  {
+   "text": "put",
+   "start": 38.629,
+   "end": 38.772
+  },
+  {
+   "text": "them",
+   "start": 38.808,
+   "end": 38.933
+  },
+  {
+   "text": "in",
+   "start": 38.987,
+   "end": 39.04
+  },
+  {
+   "text": "a",
+   "start": 39.077,
+   "end": 39.113
+  },
+  {
+   "text": "bar",
+   "start": 39.166,
+   "end": 39.435
+  },
+  {
+   "text": "in",
+   "start": 39.506,
+   "end": 39.578
+  },
+  {
+   "text": "San",
+   "start": 39.613,
+   "end": 39.81
+  },
+  {
+   "text": "Francisco,",
+   "start": 39.846,
+   "end": 40.49
+  },
+  {
+   "text": "dressed",
+   "start": 40.575,
+   "end": 40.879
+  },
+  {
+   "text": "like",
+   "start": 40.95,
+   "end": 41.111
+  },
+  {
+   "text": "gangsters,",
+   "start": 41.183,
+   "end": 41.701
+  },
+  {
+   "text": "and",
+   "start": 41.786,
+   "end": 41.858
+  },
+  {
+   "text": "called",
+   "start": 41.911,
+   "end": 42.126
+  },
+  {
+   "text": "them",
+   "start": 42.162,
+   "end": 42.287
+  },
+  {
+   "text": "the",
+   "start": 42.359,
+   "end": 42.449
+  },
+  {
+   "text": "PayPal",
+   "start": 42.502,
+   "end": 43.021
+  },
+  {
+   "text": "Mafia.",
+   "start": 43.074,
+   "end": 43.504
+  },
+  {
+   "text": "And",
+   "start": 43.589,
+   "end": 43.678
+  },
+  {
+   "text": "Musk",
+   "start": 43.749,
+   "end": 44.071
+  },
+  {
+   "text": "wasn't",
+   "start": 44.286,
+   "end": 44.572
+  },
+  {
+   "text": "even",
+   "start": 44.822,
+   "end": 45.001
+  },
+  {
+   "text": "in",
+   "start": 45.055,
+   "end": 45.126
+  },
+  {
+   "text": "the",
+   "start": 45.144,
+   "end": 45.216
+  },
+  {
+   "text": "photo.",
+   "start": 45.305,
+   "end": 45.788
+  },
+  {
+   "text": "A",
+   "start": 45.873,
+   "end": 45.909
+  },
+  {
+   "text": "year",
+   "start": 45.944,
+   "end": 46.105
+  },
+  {
+   "text": "later,",
+   "start": 46.141,
+   "end": 46.409
+  },
+  {
+   "text": "Musk",
+   "start": 46.66,
+   "end": 46.946
+  },
+  {
+   "text": "was",
+   "start": 46.999,
+   "end": 47.143
+  },
+  {
+   "text": "almost",
+   "start": 47.232,
+   "end": 47.518
+  },
+  {
+   "text": "broke,",
+   "start": 47.625,
+   "end": 47.929
+  },
+  {
+   "text": "and",
+   "start": 48.014,
+   "end": 48.104
+  },
+  {
+   "text": "Teal's",
+   "start": 48.139,
+   "end": 48.479
+  },
+  {
+   "text": "fund",
+   "start": 48.551,
+   "end": 48.837
+  },
+  {
+   "text": "put",
+   "start": 48.908,
+   "end": 49.303
+  },
+  {
+   "text": "$20",
+   "start": 49.374,
+   "end": 49.625
+  },
+  {
+   "text": "million",
+   "start": 49.678,
+   "end": 49.964
+  },
+  {
+   "text": "into",
+   "start": 50,
+   "end": 50.161
+  },
+  {
+   "text": "SpaceX,",
+   "start": 50.232,
+   "end": 50.876
+  },
+  {
+   "text": "the",
+   "start": 50.961,
+   "end": 51.033
+  },
+  {
+   "text": "company",
+   "start": 51.086,
+   "end": 51.48
+  },
+  {
+   "text": "of",
+   "start": 51.569,
+   "end": 51.623
+  },
+  {
+   "text": "the",
+   "start": 51.659,
+   "end": 51.73
+  },
+  {
+   "text": "guy",
+   "start": 51.784,
+   "end": 52.088
+  },
+  {
+   "text": "they",
+   "start": 52.159,
+   "end": 52.302
+  },
+  {
+   "text": "pushed",
+   "start": 52.356,
+   "end": 52.588
+  },
+  {
+   "text": "out.",
+   "start": 52.731,
+   "end": 52.875
+  },
+  {
+   "text": "They",
+   "start": 52.96,
+   "end": 53.068
+  },
+  {
+   "text": "kept",
+   "start": 53.121,
+   "end": 53.318
+  },
+  {
+   "text": "adding",
+   "start": 53.443,
+   "end": 53.658
+  },
+  {
+   "text": "to",
+   "start": 53.711,
+   "end": 53.854
+  },
+  {
+   "text": "it,",
+   "start": 53.926,
+   "end": 54.015
+  },
+  {
+   "text": "and",
+   "start": 54.1,
+   "end": 54.172
+  },
+  {
+   "text": "when",
+   "start": 54.19,
+   "end": 54.333
+  },
+  {
+   "text": "SpaceX",
+   "start": 54.404,
+   "end": 55.012
+  },
+  {
+   "text": "went",
+   "start": 55.066,
+   "end": 55.209
+  },
+  {
+   "text": "public",
+   "start": 55.263,
+   "end": 55.567
+  },
+  {
+   "text": "this",
+   "start": 55.602,
+   "end": 55.745
+  },
+  {
+   "text": "June,",
+   "start": 55.835,
+   "end": 56.158
+  },
+  {
+   "text": "that",
+   "start": 56.243,
+   "end": 56.386
+  },
+  {
+   "text": "stake",
+   "start": 56.421,
+   "end": 56.672
+  },
+  {
+   "text": "was",
+   "start": 56.707,
+   "end": 56.833
+  },
+  {
+   "text": "worth",
+   "start": 56.886,
+   "end": 57.155
+  },
+  {
+   "text": "over",
+   "start": 57.351,
+   "end": 57.494
+  },
+  {
+   "text": "$50",
+   "start": 57.548,
+   "end": 57.87
+  },
+  {
+   "text": "billion.",
+   "start": 57.955,
+   "end": 58.33
+  },
+  {
+   "text": "Send",
+   "start": 58.415,
+   "end": 58.63
+  },
+  {
+   "text": "this",
+   "start": 58.683,
+   "end": 58.844
+  },
+  {
+   "text": "to",
+   "start": 58.934,
+   "end": 59.005
+  },
+  {
+   "text": "the",
+   "start": 59.041,
+   "end": 59.096
+  },
+  {
+   "text": "people",
+   "start": 59.131,
+   "end": 59.417
+  },
+  {
+   "text": "you'd",
+   "start": 59.502,
+   "end": 59.663
+  },
+  {
+   "text": "start",
+   "start": 59.699,
+   "end": 59.932
+  },
+  {
+   "text": "your",
+   "start": 59.967,
+   "end": 60.092
+  },
+  {
+   "text": "own",
+   "start": 60.164,
+   "end": 60.289
+  },
+  {
+   "text": "mafia",
+   "start": 60.361,
+   "end": 60.754
+  },
+  {
+   "text": "with.",
+   "start": 60.79,
+   "end": 60.951
+  }
+ ],
+ "phrases": [
+  {
+   "from": 0,
+   "to": 10,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.42
+   },
+   "style": {
+    "0": {
+     "box": "white"
+    },
+    "1": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 11,
+   "to": 15,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.42
+   },
+   "style": {}
+  },
+  {
+   "from": 16,
+   "to": 21,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.42
+   },
+   "style": {
+    "19": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 22,
+   "to": 26,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.42
+   },
+   "style": {
+    "26": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 27,
+   "to": 32,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.42
+   },
+   "style": {
+    "28": {
+     "box": "white"
+    },
+    "29": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 33,
+   "to": 39,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.42
+   },
+   "style": {
+    "38": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 40,
+   "to": 41,
+   "style": {},
+   "dim": 0.4,
+   "stat": {
+    "value": "$1.5",
+    "unit": "billion",
+    "at": [
+     {
+      "x": 0.72,
+      "y": 0.47
+     },
+     {
+      "t": 12.118,
+      "x": 0.32,
+      "y": 0.55
+     }
+    ]
+   }
+  },
+  {
+   "from": 42,
+   "to": 49,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.42
+   },
+   "style": {
+    "43": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 50,
+   "to": 56,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.42
+   },
+   "style": {}
+  },
+  {
+   "from": 57,
+   "to": 64,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.42
+   },
+   "style": {
+    "62": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 65,
+   "to": 71,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.42
+   },
+   "style": {
+    "67": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 72,
+   "to": 79,
+   "style": {},
+   "dim": 0.4,
+   "stat": {
+    "value": "$500,000",
+    "at": [
+     {
+      "x": 0.72,
+      "y": 0.47
+     },
+     {
+      "t": 23.384,
+      "x": 0.32,
+      "y": 0.55
+     }
+    ]
+   }
+  },
+  {
+   "from": 80,
+   "to": 83,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.42
+   },
+   "style": {
+    "80": {
+     "box": "white"
+    },
+    "81": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 84,
+   "to": 87,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.42
+   },
+   "style": {
+    "85": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 88,
+   "to": 89,
+   "style": {},
+   "dim": 0.4,
+   "stat": {
+    "value": "$26",
+    "unit": "billion",
+    "at": [
+     {
+      "x": 0.72,
+      "y": 0.47
+     },
+     {
+      "t": 28.572,
+      "x": 0.32,
+      "y": 0.55
+     }
+    ]
+   }
+  },
+  {
+   "from": 90,
+   "to": 90,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.42
+   },
+   "style": {
+    "90": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 91,
+   "to": 91,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "91": {
+     "size": "L"
+    }
+   },
+   "dim": 0.5
+  },
+  {
+   "from": 92,
+   "to": 94,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.42
+   },
+   "style": {
+    "94": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 95,
+   "to": 100,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.42
+   },
+   "style": {
+    "99": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 101,
+   "to": 102,
+   "style": {},
+   "dim": 0.4,
+   "stat": {
+    "value": "$1.65",
+    "unit": "billion",
+    "at": [
+     {
+      "x": 0.72,
+      "y": 0.47
+     },
+     {
+      "t": 33.785,
+      "x": 0.32,
+      "y": 0.55
+     }
+    ]
+   }
+  },
+  {
+   "from": 103,
+   "to": 104,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.42
+   },
+   "style": {}
+  },
+  {
+   "from": 105,
+   "to": 105,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "105": {
+     "size": "L"
+    }
+   },
+   "dim": 0.5
+  },
+  {
+   "from": 106,
+   "to": 109,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.42
+   },
+   "style": {
+    "106": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 110,
+   "to": 110,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.42
+   },
+   "style": {}
+  },
+  {
+   "from": 111,
+   "to": 111,
+   "style": {},
+   "dim": 0.3,
+   "stat": {
+    "value": "2007",
+    "size": 190
+   }
+  },
+  {
+   "from": 112,
+   "to": 120,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.42
+   },
+   "style": {
+    "119": {
+     "box": "white"
+    },
+    "120": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 121,
+   "to": 126,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.42
+   },
+   "style": {
+    "125": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 127,
+   "to": 129,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.9
+   },
+   "style": {},
+   "base": {
+    "size": "XL",
+    "upper": true
+   },
+   "dim": 0.45
+  },
+  {
+   "from": 130,
+   "to": 136,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.42
+   },
+   "style": {
+    "131": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 137,
+   "to": 143,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.42
+   },
+   "style": {
+    "140": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 144,
+   "to": 147,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.42
+   },
+   "style": {
+    "145": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 148,
+   "to": 151,
+   "style": {},
+   "dim": 0.4,
+   "stat": {
+    "value": "$20",
+    "unit": "million",
+    "at": [
+     {
+      "x": 0.72,
+      "y": 0.47
+     },
+     {
+      "t": 49.967,
+      "x": 0.32,
+      "y": 0.55
+     }
+    ]
+   }
+  },
+  {
+   "from": 152,
+   "to": 159,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.42
+   },
+   "style": {
+    "158": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 160,
+   "to": 164,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.42
+   },
+   "style": {
+    "162": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 165,
+   "to": 171,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.42
+   },
+   "style": {
+    "167": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 172,
+   "to": 176,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.42
+   },
+   "style": {
+    "175": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 177,
+   "to": 178,
+   "style": {},
+   "dim": 0.4,
+   "stat": {
+    "value": "$50",
+    "unit": "billion",
+    "at": [
+     {
+      "x": 0.72,
+      "y": 0.47
+     },
+     {
+      "t": 57.888,
+      "x": 0.32,
+      "y": 0.55
+     }
+    ]
+   }
+  },
+  {
+   "from": 179,
+   "to": 189,
+   "layout": {
+    "mode": "center",
+    "y": 0.5,
+    "wrap": 0.42
+   },
+   "style": {
+    "188": {
+     "box": "white"
+    }
+   }
+  }
+ ],
+ "shots": [
+  {
+   "start": 0,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B01.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "name",
+   "end": 1.027
+  },
+  {
+   "start": 1.027,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B01b.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "name",
+   "end": 1.791
+  },
+  {
+   "start": 1.791,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B01c.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "name",
+   "end": 3.536
+  },
+  {
+   "start": 3.536,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B02.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "line",
+   "end": 3.874
+  },
+  {
+   "start": 3.874,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B02b.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.024
+    ]
+   },
+   "template": "line",
+   "end": 3.981
+  },
+  {
+   "start": 3.981,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B02c.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 4.733
+  },
+  {
+   "start": 4.733,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B02d.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 5.306
+  },
+  {
+   "start": 5.306,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B02e.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 5.571
+  },
+  {
+   "start": 5.571,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B02f.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 6.083
+  },
+  {
+   "start": 6.083,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B03.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.024
+    ]
+   },
+   "template": "line",
+   "end": 6.193
+  },
+  {
+   "start": 6.193,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B03b.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 7.062
+  },
+  {
+   "start": 7.062,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B04.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "line",
+   "end": 7.854
+  },
+  {
+   "start": 7.854,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B04b.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 8.758
+  },
+  {
+   "start": 8.758,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B05.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "stat",
+   "end": 11.31
+  },
+  {
+   "start": 11.31,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B05b.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "stat",
+   "end": 12.118
+  },
+  {
+   "start": 12.118,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B05c.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "stat",
+   "end": 12.708
+  },
+  {
+   "start": 12.708,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B06.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.032
+    ]
+   },
+   "template": "line",
+   "end": 12.854
+  },
+  {
+   "start": 12.854,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B06b.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 13.551
+  },
+  {
+   "start": 13.551,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B06c.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 13.763
+  },
+  {
+   "start": 13.763,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B06d.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 14.029
+  },
+  {
+   "start": 14.029,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B06e.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 14.545
+  },
+  {
+   "start": 14.545,
+   "kind": "slate",
+   "bg": "black",
+   "template": "pivot",
+   "end": 16.399
+  },
+  {
+   "start": 16.399,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B08.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "line",
+   "end": 16.654
+  },
+  {
+   "start": 16.654,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B08b.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 17.007
+  },
+  {
+   "start": 17.007,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B08c.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 17.313
+  },
+  {
+   "start": 17.313,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B08d.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 18.984
+  },
+  {
+   "start": 18.984,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B09.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "line",
+   "end": 19.521
+  },
+  {
+   "start": 19.521,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B09b.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 20.111
+  },
+  {
+   "start": 20.111,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B09c.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 22.082
+  },
+  {
+   "start": 22.082,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B10.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "stat",
+   "end": 23.384
+  },
+  {
+   "start": 23.384,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B10c.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "stat",
+   "end": 24.736
+  },
+  {
+   "start": 24.736,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B11.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "stat",
+   "end": 28.253
+  },
+  {
+   "start": 28.253,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B11b.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "stat",
+   "end": 28.572
+  },
+  {
+   "start": 28.572,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B11c.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "stat",
+   "end": 29.233
+  },
+  {
+   "start": 29.233,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B12.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "logo",
+   "end": 31.175
+  },
+  {
+   "start": 31.175,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B13.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "stat",
+   "end": 32.656
+  },
+  {
+   "start": 32.656,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B13b.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "stat",
+   "end": 33.785
+  },
+  {
+   "start": 33.785,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B13c.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "stat",
+   "end": 34.813
+  },
+  {
+   "start": 34.813,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B14.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "logo",
+   "end": 37.011
+  },
+  {
+   "start": 37.011,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B15.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "year",
+   "end": 38.977
+  },
+  {
+   "start": 38.977,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B15b.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "year",
+   "end": 40.542
+  },
+  {
+   "start": 40.542,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B16.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.06
+    ]
+   },
+   "template": "title",
+   "end": 43.522
+  },
+  {
+   "start": 43.522,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B17.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.035
+    ]
+   },
+   "template": "line",
+   "end": 43.682
+  },
+  {
+   "start": 43.682,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B17b.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 44.955
+  },
+  {
+   "start": 44.955,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B17c.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 45.84
+  },
+  {
+   "start": 45.84,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B18.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "line",
+   "end": 46.932
+  },
+  {
+   "start": 46.932,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B18b.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 47.914
+  },
+  {
+   "start": 47.914,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B19.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "stat",
+   "end": 49.307
+  },
+  {
+   "start": 49.307,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B19b.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "stat",
+   "end": 49.967
+  },
+  {
+   "start": 49.967,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B19c.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "stat",
+   "end": 50.928
+  },
+  {
+   "start": 50.928,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B20.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.022
+    ]
+   },
+   "template": "line",
+   "end": 51.019
+  },
+  {
+   "start": 51.019,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B20b.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 51.626
+  },
+  {
+   "start": 51.626,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B20c.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.028
+    ]
+   },
+   "template": "line",
+   "end": 51.751
+  },
+  {
+   "start": 51.751,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B20d.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 52.323
+  },
+  {
+   "start": 52.323,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B20e.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 52.893
+  },
+  {
+   "start": 52.893,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B21.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "line",
+   "end": 53.343
+  },
+  {
+   "start": 53.343,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B21b.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 53.644
+  },
+  {
+   "start": 53.644,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B21c.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 54.033
+  },
+  {
+   "start": 54.033,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B22.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "cta",
+   "end": 56.143
+  },
+  {
+   "start": 56.143,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B23.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "stat",
+   "end": 57.448
+  },
+  {
+   "start": 57.448,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B23b.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "stat",
+   "end": 57.888
+  },
+  {
+   "start": 57.888,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B23c.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "stat",
+   "end": 58.348
+  },
+  {
+   "start": 58.348,
+   "kind": "footage",
+   "media": {
+    "src": "projects/edo-concept-test/ph/B24.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "cta",
+   "end": 63.95
+  }
+ ],
+ "inserts": [],
+ "style": "edo"
+}

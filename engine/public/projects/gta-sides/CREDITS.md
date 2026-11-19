@@ -1,0 +1,7 @@
+- gpu_h100a: "NVIDIA H100 (极客湾Geekerwan) 002.png" by 极客湾Geekerwan — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_002.png
+- gpu_h100b: "NVIDIA H100 (极客湾Geekerwan) 011.png" by 极客湾Geekerwan — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_011.png
+- gpu_h100c: "NVIDIA H100 (极客湾Geekerwan) 022.png" by 极客湾Geekerwan — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_022.png
+- amodei: "Dario Amodei in 2023.jpg" by UK Prime Minister — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Dario_Amodei_in_2023.jpg
+- amodei2: "Dario Amodei at TechCrunch Disrupt 2023 02.jpg" by TechCrunch — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_02.jpg
+- dc_ashburn: "Data centers in Ashburn.jpg" by Theodore Christopher — CC0 — https://commons.wikimedia.org/wiki/File:Data_centers_in_Ashburn.jpg
+- dc_google: "Google Data Center, Council Bluffs Iowa (49062863796).jpg" by Chad Davis — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Google_Data_Center,_Council_Bluffs_Iowa_(49062863796).jpg

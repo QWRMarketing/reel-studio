@@ -1,0 +1,744 @@
+{
+ "total": 46.72,
+ "timing": "voice",
+ "beats": [
+  {
+   "id": "b01",
+   "words": [
+    0,
+    9
+   ],
+   "text": "The most valuable company on Earth started in a Denny's.",
+   "start": 0,
+   "end": 3.081,
+   "dur": 3.08,
+   "pos": 0,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "T01_superlative_irony_open",
+   "suggestions": [
+    {
+     "id": "T01_superlative_irony_open",
+     "score": 6.6,
+     "why": [
+      "\"the most [adj] [noun] in\""
+     ]
+    },
+    {
+     "id": "T21_place_stamp",
+     "score": 3.6,
+     "why": [
+      "\"on earth\""
+     ]
+    },
+    {
+     "id": "T02_hidden_origin",
+     "score": 3.4,
+     "why": []
+    }
+   ],
+   "macro": "ironyOpen"
+  },
+  {
+   "id": "b02",
+   "words": [
+    10,
+    14
+   ],
+   "text": "His name is Jensen Huang.",
+   "start": 3.245,
+   "end": 4.766,
+   "dur": 1.52,
+   "pos": 0.07,
+   "cues": [
+    "person",
+    "name"
+   ],
+   "beforeInsert": false,
+   "template": "T08_name_reveal",
+   "suggestions": [
+    {
+     "id": "T08_name_reveal",
+     "score": 4.5,
+     "why": [
+      "person",
+      "name"
+     ]
+    },
+    {
+     "id": "T06_name_face_roll_call",
+     "score": 4.3,
+     "why": [
+      "person",
+      "name"
+     ]
+    },
+    {
+     "id": "T23_mechanism",
+     "score": 4.3,
+     "why": [
+      "person",
+      "name"
+     ]
+    }
+   ],
+   "macro": "nameReveal"
+  },
+  {
+   "id": "b03",
+   "words": [
+    15,
+    30
+   ],
+   "text": "In 1993, he and two friends sketched a chip company in a booth by the coffee.",
+   "start": 4.928,
+   "end": 9.877,
+   "dur": 4.95,
+   "pos": 0.11,
+   "cues": [
+    "year",
+    "number"
+   ],
+   "beforeInsert": false,
+   "template": "T15_year_stamp",
+   "suggestions": [
+    {
+     "id": "T15_year_stamp",
+     "score": 3.6,
+     "why": [
+      "\"in [year]\"",
+      "year"
+     ]
+    },
+    {
+     "id": "T09_origin_backstory",
+     "score": 2.4,
+     "why": [
+      "year"
+     ]
+    },
+    {
+     "id": "T07_company_intro",
+     "score": 1.1,
+     "why": []
+    }
+   ],
+   "macro": "timeline"
+  },
+  {
+   "id": "b04",
+   "words": [
+    31,
+    34
+   ],
+   "text": "Their bet was simple.",
+   "start": 10.047,
+   "end": 11.448,
+   "dur": 1.4,
+   "pos": 0.22,
+   "cues": [],
+   "beforeInsert": false,
+   "template": "LITERAL",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "T07_company_intro",
+     "score": 1.1,
+     "why": []
+    },
+    {
+     "id": "T08_name_reveal",
+     "score": 1,
+     "why": []
+    },
+    {
+     "id": "T11_the_turn",
+     "score": 1,
+     "why": []
+    }
+   ],
+   "macro": "literal"
+  },
+  {
+   "id": "b05",
+   "words": [
+    35,
+    42
+   ],
+   "text": "A CPU does one thing at a time.",
+   "start": 11.499,
+   "end": 13.637,
+   "dur": 2.14,
+   "pos": 0.25,
+   "cues": [
+    "compare"
+   ],
+   "beforeInsert": false,
+   "template": "T14_contrast_pair",
+   "suggestions": [
+    {
+     "id": "T14_contrast_pair",
+     "score": 3.6,
+     "why": [
+      "compare"
+     ]
+    },
+    {
+     "id": "T07_company_intro",
+     "score": 1.1,
+     "why": []
+    },
+    {
+     "id": "T08_name_reveal",
+     "score": 1,
+     "why": []
+    }
+   ],
+   "macro": "versus"
+  },
+  {
+   "id": "b06",
+   "words": [
+    43,
+    48
+   ],
+   "text": "A GPU does thousands at once.",
+   "start": 13.677,
+   "end": 15.633,
+   "dur": 1.96,
+   "pos": 0.29,
+   "cues": [
+    "compare"
+   ],
+   "beforeInsert": false,
+   "template": "T14_contrast_pair",
+   "suggestions": [
+    {
+     "id": "T14_contrast_pair",
+     "score": 3.6,
+     "why": [
+      "compare"
+     ]
+    },
+    {
+     "id": "T07_company_intro",
+     "score": 1.1,
+     "why": []
+    },
+    {
+     "id": "T08_name_reveal",
+     "score": 1,
+     "why": []
+    }
+   ],
+   "macro": "versus"
+  },
+  {
+   "id": "b07",
+   "words": [
+    49,
+    56
+   ],
+   "text": "For years, that only mattered for video games.",
+   "start": 15.792,
+   "end": 18.255,
+   "dur": 2.46,
+   "pos": 0.34,
+   "cues": [
+    "absolute"
+   ],
+   "beforeInsert": false,
+   "template": "LITERAL",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "T07_company_intro",
+     "score": 1.1,
+     "why": []
+    },
+    {
+     "id": "T08_name_reveal",
+     "score": 1,
+     "why": []
+    },
+    {
+     "id": "T11_the_turn",
+     "score": 1,
+     "why": []
+    }
+   ],
+   "macro": "literal"
+  },
+  {
+   "id": "b08",
+   "words": [
+    57,
+    69
+   ],
+   "text": "But in 2012, three researchers trained an AI on two Nvidia gaming cards,",
+   "start": 18.412,
+   "end": 22.415,
+   "dur": 4,
+   "pos": 0.39,
+   "cues": [
+    "year",
+    "number",
+    "turn"
+   ],
+   "beforeInsert": false,
+   "template": "T11_the_turn",
+   "suggestions": [
+    {
+     "id": "T11_the_turn",
+     "score": 4,
+     "why": [
+      "turn"
+     ]
+    },
+    {
+     "id": "T15_year_stamp",
+     "score": 3.6,
+     "why": [
+      "\"in [year]\"",
+      "year"
+     ]
+    },
+    {
+     "id": "T17_twist_reframe",
+     "score": 3.6,
+     "why": [
+      "turn"
+     ]
+    }
+   ],
+   "macro": "turn"
+  },
+  {
+   "id": "b09",
+   "words": [
+    70,
+    74
+   ],
+   "text": "and it crushed every rival.",
+   "start": 22.449,
+   "end": 23.998,
+   "dur": 1.55,
+   "pos": 0.48,
+   "cues": [
+    "absolute"
+   ],
+   "beforeInsert": false,
+   "template": "LITERAL",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "T22_list_beat",
+     "score": 2.4,
+     "why": [
+      "\"every\""
+     ]
+    },
+    {
+     "id": "T11_the_turn",
+     "score": 1,
+     "why": []
+    },
+    {
+     "id": "T19_receipt_drop",
+     "score": 0.9,
+     "why": []
+    }
+   ],
+   "macro": "literal"
+  },
+  {
+   "id": "b10",
+   "words": [
+    75,
+    84
+   ],
+   "text": "Suddenly every lab on the planet needed the same chip.",
+   "start": 24.157,
+   "end": 27.249,
+   "dur": 3.09,
+   "pos": 0.52,
+   "cues": [
+    "absolute"
+   ],
+   "beforeInsert": false,
+   "template": "LITERAL",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "T22_list_beat",
+     "score": 2.4,
+     "why": [
+      "\"every\""
+     ]
+    },
+    {
+     "id": "T11_the_turn",
+     "score": 1,
+     "why": []
+    },
+    {
+     "id": "T19_receipt_drop",
+     "score": 0.9,
+     "why": []
+    }
+   ],
+   "macro": "literal"
+  },
+  {
+   "id": "b11",
+   "words": [
+    85,
+    88
+   ],
+   "text": "Intel had the money.",
+   "start": 27.402,
+   "end": 28.53,
+   "dur": 1.13,
+   "pos": 0.59,
+   "cues": [
+    "compare"
+   ],
+   "beforeInsert": false,
+   "template": "T14_contrast_pair",
+   "suggestions": [
+    {
+     "id": "T14_contrast_pair",
+     "score": 3.6,
+     "why": [
+      "compare"
+     ]
+    },
+    {
+     "id": "T12_bookend_callback",
+     "score": 1.4,
+     "why": []
+    },
+    {
+     "id": "T28_payoff_legacy",
+     "score": 1.3,
+     "why": []
+    }
+   ],
+   "macro": "versus"
+  },
+  {
+   "id": "b12",
+   "words": [
+    89,
+    96
+   ],
+   "text": "Nvidia had the software, CUDA, built since 2006.",
+   "start": 28.568,
+   "end": 31.12,
+   "dur": 2.55,
+   "pos": 0.61,
+   "cues": [
+    "year",
+    "number",
+    "compare"
+   ],
+   "beforeInsert": false,
+   "template": "T14_contrast_pair",
+   "suggestions": [
+    {
+     "id": "T14_contrast_pair",
+     "score": 3.6,
+     "why": [
+      "compare"
+     ]
+    },
+    {
+     "id": "T15_year_stamp",
+     "score": 2.1,
+     "why": [
+      "year"
+     ]
+    },
+    {
+     "id": "T09_origin_backstory",
+     "score": 1.4,
+     "why": [
+      "year"
+     ]
+    }
+   ],
+   "macro": "versus"
+  },
+  {
+   "id": "b13",
+   "words": [
+    97,
+    99
+   ],
+   "text": "And the chips?",
+   "start": 31.273,
+   "end": 32.128,
+   "dur": 0.86,
+   "pos": 0.67,
+   "cues": [
+    "question"
+   ],
+   "beforeInsert": false,
+   "template": "LITERAL",
+   "suggestions": [
+    {
+     "id": "LITERAL",
+     "score": 0,
+     "why": [
+      "no strong template cue"
+     ]
+    },
+    {
+     "id": "T12_bookend_callback",
+     "score": 1.4,
+     "why": []
+    },
+    {
+     "id": "T28_payoff_legacy",
+     "score": 1.3,
+     "why": []
+    },
+    {
+     "id": "T29_thesis_zoom_out",
+     "score": 1.1,
+     "why": []
+    }
+   ],
+   "macro": "literal"
+  },
+  {
+   "id": "b14",
+   "words": [
+    100,
+    109
+   ],
+   "text": "Almost all of them are made in one place. Taiwan.",
+   "start": 32.166,
+   "end": 35.286,
+   "dur": 3.12,
+   "pos": 0.69,
+   "cues": [
+    "place",
+    "absolute"
+   ],
+   "beforeInsert": false,
+   "template": "T21_place_stamp",
+   "suggestions": [
+    {
+     "id": "T21_place_stamp",
+     "score": 3.1,
+     "why": [
+      "place"
+     ]
+    },
+    {
+     "id": "T22_list_beat",
+     "score": 2.4,
+     "why": [
+      "\"all\""
+     ]
+    },
+    {
+     "id": "T12_bookend_callback",
+     "score": 1.4,
+     "why": []
+    }
+   ],
+   "macro": "mapFly"
+  },
+  {
+   "id": "b15",
+   "words": [
+    110,
+    120
+   ],
+   "text": "In 2025, Nvidia became the first company worth five trillion dollars.",
+   "start": 35.455,
+   "end": 38.849,
+   "dur": 3.39,
+   "pos": 0.76,
+   "cues": [
+    "money",
+    "year",
+    "number",
+    "absolute",
+    "callback"
+   ],
+   "beforeInsert": false,
+   "template": "T20_number_reveal",
+   "suggestions": [
+    {
+     "id": "T20_number_reveal",
+     "score": 6.3,
+     "why": [
+      "\"$[N] million|billion|trillion\"",
+      "money"
+     ]
+    },
+    {
+     "id": "T12_bookend_callback",
+     "score": 3.9,
+     "why": [
+      "callback"
+     ]
+    },
+    {
+     "id": "T15_year_stamp",
+     "score": 3.6,
+     "why": [
+      "\"in [year]\"",
+      "year"
+     ]
+    }
+   ],
+   "macro": "numberReveal"
+  },
+  {
+   "id": "b16",
+   "words": [
+    121,
+    125
+   ],
+   "text": "The Denny's is still open.",
+   "start": 39.012,
+   "end": 40.539,
+   "dur": 1.53,
+   "pos": 0.83,
+   "cues": [
+    "name",
+    "callback"
+   ],
+   "beforeInsert": false,
+   "template": "T12_bookend_callback",
+   "suggestions": [
+    {
+     "id": "T12_bookend_callback",
+     "score": 3.9,
+     "why": [
+      "callback"
+     ]
+    },
+    {
+     "id": "T06_name_face_roll_call",
+     "score": 2.3,
+     "why": [
+      "name"
+     ]
+    },
+    {
+     "id": "T23_mechanism",
+     "score": 2.3,
+     "why": [
+      "name"
+     ]
+    }
+   ],
+   "macro": "literal"
+  },
+  {
+   "id": "b17",
+   "words": [
+    126,
+    131
+   ],
+   "text": "The booth now has a plaque.",
+   "start": 40.695,
+   "end": 42.519,
+   "dur": 1.82,
+   "pos": 0.87,
+   "cues": [
+    "callback"
+   ],
+   "beforeInsert": false,
+   "template": "T27_mirrored_close",
+   "suggestions": [
+    {
+     "id": "T27_mirrored_close",
+     "score": 5.4,
+     "why": [
+      "callback"
+     ]
+    },
+    {
+     "id": "T12_bookend_callback",
+     "score": 3.9,
+     "why": [
+      "callback"
+     ]
+    },
+    {
+     "id": "T26_sign_off",
+     "score": 3,
+     "why": []
+    }
+   ],
+   "macro": "mirrorClose"
+  },
+  {
+   "id": "b18",
+   "words": [
+    132,
+    136
+   ],
+   "text": "Comment CHIP for part two.",
+   "start": 42.69,
+   "end": 44.223,
+   "dur": 1.53,
+   "pos": 0.91,
+   "cues": [
+    "cta"
+   ],
+   "beforeInsert": false,
+   "template": "T30_brand_moment",
+   "suggestions": [
+    {
+     "id": "T30_brand_moment",
+     "score": 5.5,
+     "why": [
+      "cta"
+     ]
+    },
+    {
+     "id": "T26_sign_off",
+     "score": 3,
+     "why": []
+    },
+    {
+     "id": "T27_mirrored_close",
+     "score": 2.9,
+     "why": []
+    }
+   ],
+   "macro": "cta"
+  }
+ ]
+}

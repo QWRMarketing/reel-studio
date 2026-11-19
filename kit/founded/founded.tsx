@@ -93,9 +93,11 @@ export const Finish: React.FC<{ style?: React.CSSProperties }> = ({ style }) => 
 /* ---------- CAP: one phrase, built word by word, centred (re-centres as words land) ---------- */
 export type Word = { t: string; b?: boolean; at: number };
 export const Cap: React.FC<{ words: Word[]; y?: number; size?: number; color?: string; box?: boolean; dark?: boolean; style?: React.CSSProperties }> = ({
-  words, y = 91, size = 58, color = "#FFFFFF", box, dark, style,
+  words, y: yIn, size = 58, color = "#FFFFFF", box, dark, style,
 }) => {
   const f = useCurrentFrame();
+  const { width: CW, height: CH } = useVideoConfig();
+  const y = yIn ?? (CH > CW ? 49 : 91); // @founded: mid-frame (49 % H) on 9:16; lower third (91 %) on 16:9
   const shown = words.filter((w) => f >= w.at && w.t.length > 0);
   if (!shown.length) return null;
   const ink = dark ? INK : color;

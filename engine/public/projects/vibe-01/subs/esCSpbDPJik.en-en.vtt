@@ -1,0 +1,2608 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.018 --> 00:00:05.640
+FROMAN: Well, good evening, everybody. Welcome. My&nbsp;
+name is Mike Froman. I’m president of the Council.&nbsp;&nbsp;
+
+00:00:05.640 --> 00:00:13.480
+And it’s a great pleasure to have you here tonight&nbsp;
+for one of our CFR CEO Speaker Series, and to have&nbsp;&nbsp;
+
+00:00:13.480 --> 00:00:21.400
+the CEO and cofounder of Anthropic Dario Amodei&nbsp;
+with us tonight. Dario was vice president of&nbsp;&nbsp;
+
+00:00:21.400 --> 00:00:28.960
+research at OpenAI, where he helped develop GPT-2&nbsp;
+and -3. And before joining OpenAI, he worked at&nbsp;&nbsp;
+
+00:00:28.960 --> 00:00:34.960
+Google Brain as a senior research scientist.
+I’m going to talk with Dario for about thirty&nbsp;&nbsp;
+
+00:00:34.960 --> 00:00:39.880
+minutes. Then we’ll open it up to questions from&nbsp;
+people here in the hall. We have about 150 people&nbsp;&nbsp;
+
+00:00:39.880 --> 00:00:48.120
+here. We have about 350 online. And so we’ll&nbsp;
+try and get some of their questions in as well.&nbsp;
+
+00:00:48.120 --> 00:00:49.980
+Welcome.
+AMODEI: Thank you for having me.&nbsp;
+
+00:00:49.980 --> 00:00:58.040
+FROMAN: So you left OpenAI to start Anthropic,&nbsp;
+a mission-first public benefit corporation. Why&nbsp;&nbsp;
+
+00:00:58.040 --> 00:01:04.720
+leave? What are Anthropic’s core values? And how&nbsp;
+do they manifest themselves in your work? And let&nbsp;&nbsp;
+
+00:01:04.720 --> 00:01:10.560
+me just say, a cynic would say, well, this mission&nbsp;
+first, this is all marketing. You know, how can&nbsp;&nbsp;
+
+00:01:10.560 --> 00:01:15.800
+you—can you give us some specific examples of how&nbsp;
+your product and strategy reflect your mission?&nbsp;
+
+00:01:15.800 --> 00:01:22.640
+AMODEI: So, yeah, if I—if I were to, you know,&nbsp;
+just back up and kind of set the context. You&nbsp;&nbsp;
+
+00:01:22.640 --> 00:01:30.240
+know, we left at the end of 2020. I think in 2019&nbsp;
+and 2020 something was happening which I think&nbsp;&nbsp;
+
+00:01:30.240 --> 00:01:36.320
+myself and a group within OpenAI, which eventually&nbsp;
+became my cofounders at Anthropic, were, I think,&nbsp;&nbsp;
+
+00:01:36.320 --> 00:01:42.480
+among the first to recognize. They’re called&nbsp;
+kind of scaling laws, or the scaling hypothesis&nbsp;&nbsp;
+
+00:01:42.480 --> 00:01:49.640
+today. And the basic hypothesis is simple. It&nbsp;
+says that—and it’s a really remarkable thing,&nbsp;&nbsp;
+
+00:01:49.640 --> 00:01:55.760
+and I can’t overemphasize how unlikely it seemed&nbsp;
+at the time—if you take more computation and more&nbsp;&nbsp;
+
+00:01:55.760 --> 00:02:02.720
+data to train AI systems with relatively&nbsp;
+simple algorithms, they get better at all&nbsp;&nbsp;
+
+00:02:02.720 --> 00:02:09.680
+kinds of cognitive tasks across the board.
+And we were measuring these trends back when&nbsp;&nbsp;
+
+00:02:09.680 --> 00:02:15.960
+models cost $1,000 or $10,000 to train. So&nbsp;
+that’s a kind of an academic grant budget&nbsp;&nbsp;
+
+00:02:15.960 --> 00:02:23.040
+level. And we forecast that these trends would&nbsp;
+continue, even when models cost 100 million,&nbsp;&nbsp;
+
+00:02:23.040 --> 00:02:31.000
+a billion, $10 billion to train, which now we’re&nbsp;
+getting to. And, indeed, that if the quality of&nbsp;&nbsp;
+
+00:02:31.000 --> 00:02:34.920
+the models and their level of intelligence&nbsp;
+continued, they would have huge implications&nbsp;&nbsp;
+
+00:02:34.920 --> 00:02:39.360
+for the economy. It was even the first time we&nbsp;
+realized that they would likely have very serious&nbsp;&nbsp;
+
+00:02:39.360 --> 00:02:45.800
+national security implications. We generally felt&nbsp;
+that the leadership at OpenAI was on board with&nbsp;&nbsp;
+
+00:02:45.800 --> 00:02:51.520
+this general scaling hypothesis, although, you&nbsp;
+know, many people inside and outside were not.&nbsp;
+
+00:02:51.520 --> 00:02:57.080
+But the second realization we had was that,&nbsp;
+you know, if the technology was going to have&nbsp;&nbsp;
+
+00:02:57.080 --> 00:03:03.520
+this level of significance, we really needed to&nbsp;
+do a good job of building it. We really needed&nbsp;&nbsp;
+
+00:03:03.520 --> 00:03:09.840
+to get it right. In particular, on one hand,&nbsp;
+these models are very unpredictable. They’re&nbsp;&nbsp;
+
+00:03:09.840 --> 00:03:14.360
+inherently statistical systems. One thing I&nbsp;
+often say is we grow them more than we build&nbsp;&nbsp;
+
+00:03:14.360 --> 00:03:19.760
+them. They’re like a child’s brain developing.&nbsp;
+So controlling them, making them reliable,&nbsp;&nbsp;
+
+00:03:19.760 --> 00:03:24.720
+is very difficult. The process of training&nbsp;
+them is not straightforward. So just from&nbsp;&nbsp;
+
+00:03:24.720 --> 00:03:29.840
+a systems safety perspective making these things&nbsp;
+predictable and safe is very important. And then,&nbsp;&nbsp;
+
+00:03:29.840 --> 00:03:34.840
+of course, there’s the use of them—the use of them&nbsp;
+by people, the use of them by nation-states, the&nbsp;&nbsp;
+
+00:03:34.840 --> 00:03:41.240
+effect that they have when companies deploy them.
+And so we really felt like we needed to build&nbsp;&nbsp;
+
+00:03:41.240 --> 00:03:48.800
+this technology in, you know, absolutely the right&nbsp;
+way. You know, OpenAI, a bit as you’ve alluded to,&nbsp;&nbsp;
+
+00:03:48.800 --> 00:03:55.880
+was founded with some claims about—you know, that&nbsp;
+they would do exactly this. But for a number of&nbsp;&nbsp;
+
+00:03:55.880 --> 00:04:01.120
+reasons, which I won’t get into in detail, we&nbsp;
+didn’t feel that the leadership there was taking&nbsp;&nbsp;
+
+00:04:01.120 --> 00:04:06.040
+these things seriously. And so we decided to go&nbsp;
+off and do this on our own. And the last four&nbsp;&nbsp;
+
+00:04:06.040 --> 00:04:11.160
+years have actually been a kind of, you know,&nbsp;
+almost a side-by-side experiment of, you know,&nbsp;&nbsp;
+
+00:04:11.160 --> 00:04:14.040
+what happens when you try and do things one&nbsp;
+way and what happens when you try and do&nbsp;&nbsp;
+
+00:04:14.040 --> 00:04:19.200
+things the other the, and how it has played out.
+So, you know, I’ll give a few examples of how,&nbsp;&nbsp;
+
+00:04:19.200 --> 00:04:25.960
+you know, we’ve really, I think, displayed a&nbsp;
+commitment to these ideas. One is we invested very&nbsp;&nbsp;
+
+00:04:25.960 --> 00:04:31.400
+early in the science of what is called mechanistic&nbsp;
+interpretability, which is looking inside the AI&nbsp;&nbsp;
+
+00:04:31.400 --> 00:04:36.120
+models and trying to understand exactly why they&nbsp;
+do what they do. One of our seven cofounders,&nbsp;&nbsp;
+
+00:04:36.120 --> 00:04:42.160
+Chris Olah, is the founder of the field of&nbsp;
+mechanistic interpretability. This had no&nbsp;&nbsp;
+
+00:04:42.160 --> 00:04:47.200
+commercial value, or at least no commercial&nbsp;
+value for the—you know, the first, you know,&nbsp;&nbsp;
+
+00:04:47.200 --> 00:04:51.920
+four years that we worked on it. It’s just&nbsp;
+starting to be a little bit—a little bit in the&nbsp;&nbsp;
+
+00:04:51.920 --> 00:04:57.000
+distance. But nevertheless, we had a team working&nbsp;
+on this the whole time in the—you know, in the&nbsp;&nbsp;
+
+00:04:57.000 --> 00:05:01.040
+presence of fierce commercial competition, because&nbsp;
+we believe that understanding what is going on&nbsp;&nbsp;
+
+00:05:01.040 --> 00:05:06.440
+inside these models is a public good that benefits&nbsp;
+everyone. And we published all of our work on&nbsp;&nbsp;
+
+00:05:06.440 --> 00:05:12.600
+it so others could benefit from it as well.
+You know, I think another example is we came&nbsp;&nbsp;
+
+00:05:12.600 --> 00:05:19.400
+up with this idea of constitutional AI, which is&nbsp;
+training AI systems to follow a set of principles.&nbsp;&nbsp;
+
+00:05:19.400 --> 00:05:27.520
+You know, instead of training them from data,&nbsp;
+or from—you know, mass data or human feedback.&nbsp;&nbsp;
+
+00:05:27.520 --> 00:05:32.680
+You know, this allows you to get up, say, you&nbsp;
+know, in front of, you know, Congress, and say:&nbsp;&nbsp;
+
+00:05:32.680 --> 00:05:39.320
+These are the principles according to which we&nbsp;
+trained our model. When we first came to—you know,&nbsp;&nbsp;
+
+00:05:39.320 --> 00:05:43.560
+when we had our first product, our—you know, our&nbsp;
+first version of Claude, which is our model, we&nbsp;&nbsp;
+
+00:05:43.560 --> 00:05:50.560
+actually delayed the release of that model roughly&nbsp;
+six months because this was such a new technology&nbsp;&nbsp;
+
+00:05:50.560 --> 00:05:55.520
+that, you know, we just—we weren’t sure of the&nbsp;
+safety properties. We weren’t sure we wanted to&nbsp;&nbsp;
+
+00:05:55.520 --> 00:06:02.160
+be the ones to kind of kick off a race. This was&nbsp;
+just before ChatGPT. So, you know, we arguably&nbsp;&nbsp;
+
+00:06:02.160 --> 00:06:08.840
+had the opportunity to—you know, to seize the&nbsp;
+ChatGPT moment and, you know, we chose to release&nbsp;&nbsp;
+
+00:06:08.840 --> 00:06:14.240
+a little later. Which I think had real commercial&nbsp;
+consequences, but set the culture of the company.&nbsp;
+
+00:06:14.240 --> 00:06:19.760
+A final example I would give is we were the&nbsp;
+first to have something called a responsible&nbsp;&nbsp;
+
+00:06:19.760 --> 00:06:29.240
+scaling policy. So what this does is it measures&nbsp;
+categories of risk of models as they scale. And&nbsp;&nbsp;
+
+00:06:29.240 --> 00:06:35.880
+we have to take increasingly strict security&nbsp;
+deployment measures as we meet these points.&nbsp;&nbsp;
+
+00:06:35.880 --> 00:06:40.480
+And so we were the first one to release this,&nbsp;
+the first one to commit to it. And then a few&nbsp;&nbsp;
+
+00:06:40.480 --> 00:06:44.280
+months—within a few months of when we did, the&nbsp;
+other companies all followed suit. And so we were&nbsp;&nbsp;
+
+00:06:44.280 --> 00:06:50.720
+able to set an example for the ecosystem. And,&nbsp;
+you know, when I look at what the other companies&nbsp;&nbsp;
+
+00:06:50.720 --> 00:06:54.880
+have done, we’ve often led the way on these&nbsp;
+issues, and often cause the other companies to&nbsp;&nbsp;
+
+00:06:54.880 --> 00:07:00.200
+follow us. Not always. Sometimes they do something&nbsp;
+great and we follow them. But I think, you know,&nbsp;&nbsp;
+
+00:07:00.200 --> 00:07:06.440
+there’s been a good—there’s been a good history&nbsp;
+of us, you know, sticking to our commitments. And,&nbsp;&nbsp;
+
+00:07:06.440 --> 00:07:10.440
+you know, I would contrast that with what&nbsp;
+we’ve seen from some of the other companies&nbsp;&nbsp;
+
+00:07:10.440 --> 00:07:16.760
+in their behavior. We now have several years of&nbsp;
+history. And, you know, so far, fingers crossed,&nbsp;&nbsp;
+
+00:07:16.760 --> 00:07:20.920
+I think our commitments have held up pretty well.
+FROMAN: I want to talk about both the risks and&nbsp;&nbsp;
+
+00:07:20.920 --> 00:07:24.840
+the opportunities that you you’ve cited&nbsp;
+around AI. But since you mentioned the&nbsp;&nbsp;
+
+00:07:24.840 --> 00:07:30.520
+responsible scaling issue, let’s go&nbsp;
+back to that. We’re at level two now.&nbsp;
+
+00:07:30.520 --> 00:07:31.760
+AMODEI: Yeah, so—
+FROMAN: And at what&nbsp;&nbsp;
+
+00:07:31.760 --> 00:07:39.920
+level is it existential? How will we know when&nbsp;
+we hit level three? And if you hit level three,&nbsp;&nbsp;
+
+00:07:39.920 --> 00:07:45.320
+can you go backwards, or does it only get worse?
+AMODEI: Yeah. So the way our responsible scaling&nbsp;&nbsp;
+
+00:07:45.320 --> 00:07:52.960
+policy is set up is we basically said—you know,&nbsp;
+and the analogy was to biosafety levels. So,&nbsp;&nbsp;
+
+00:07:52.960 --> 00:07:58.320
+you know, the biosafety level system is, like, you&nbsp;
+know, how dangerous various pathogens are. And so&nbsp;&nbsp;
+
+00:07:58.320 --> 00:08:04.040
+we said, let’s have AI safety levels. And so AI&nbsp;
+safety level two is a level we’re currently at.&nbsp;&nbsp;
+
+00:08:04.040 --> 00:08:09.440
+And that’s, you know, systems that are powerful&nbsp;
+but the risks they pose are comparable to the&nbsp;&nbsp;
+
+00:08:09.440 --> 00:08:18.480
+risks that, you know, other kinds of technology&nbsp;
+pose. ASL-3, which, actually, I think our models&nbsp;&nbsp;
+
+00:08:18.480 --> 00:08:23.120
+are starting to approach—the last model we&nbsp;
+released, we said this model isn’t ASL-3 yet but&nbsp;&nbsp;
+
+00:08:23.120 --> 00:08:29.000
+it’s getting there. ASL-3 is characterized—and,&nbsp;
+you know, we focus very much on the national&nbsp;&nbsp;
+
+00:08:29.000 --> 00:08:35.400
+security side. Very kind of serious risks that&nbsp;
+are out of proportion to the risks that normal&nbsp;&nbsp;
+
+00:08:35.400 --> 00:08:41.760
+technologies have. So an ASL-3 model is designed&nbsp;
+as one that could allow you—in the areas of,&nbsp;&nbsp;
+
+00:08:41.760 --> 00:08:49.040
+say, chemical, biological, or radiological&nbsp;
+weapons—could allow an unskilled person,&nbsp;&nbsp;
+
+00:08:49.040 --> 00:08:53.880
+simply by talking to the model and following its&nbsp;
+instructions, to do things that you would have to&nbsp;&nbsp;
+
+00:08:53.880 --> 00:08:59.600
+have, say, a PhD in virology to do today.
+So once that is possible, if those risks&nbsp;&nbsp;
+
+00:08:59.600 --> 00:09:05.000
+aren’t mitigated then that would enhance&nbsp;
+the number of people in the world who are&nbsp;&nbsp;
+
+00:09:05.000 --> 00:09:10.000
+able to do these highly destructive things from,&nbsp;
+say, in the ten thousands today to in the tens&nbsp;&nbsp;
+
+00:09:10.000 --> 00:09:15.200
+of millions once the models are available.&nbsp;
+And so when the models are capable of this,&nbsp;&nbsp;
+
+00:09:15.200 --> 00:09:19.240
+we have to put in mitigation so that&nbsp;
+the models are not willing to actually,&nbsp;&nbsp;
+
+00:09:19.240 --> 00:09:24.960
+you know, provide this information, and&nbsp;
+security restrictions so that, you know,&nbsp;&nbsp;
+
+00:09:24.960 --> 00:09:29.520
+the models won’t be stolen. And, you know, I&nbsp;
+think we’re approaching that. We may actually&nbsp;&nbsp;
+
+00:09:29.520 --> 00:09:37.000
+hit that this year. And we believe we have a story&nbsp;
+for how to deploy those kinds of models safely by,&nbsp;&nbsp;
+
+00:09:37.000 --> 00:09:41.920
+you know, removing their ability to do&nbsp;
+this very narrow range of dangerous tasks&nbsp;&nbsp;
+
+00:09:41.920 --> 00:09:46.600
+without compromising their commercial viability.
+FROMAN: So this is a fairly narrow set of tasks.&nbsp;&nbsp;
+
+00:09:46.600 --> 00:09:49.480
+As you say, you’re just going to prevent&nbsp;
+the model from answering those questions,&nbsp;
+
+00:09:49.480 --> 00:09:54.600
+AMODEI: Yeah, prevent the model from engaging&nbsp;
+in those kinds of tasks. Which is—it’s not&nbsp;&nbsp;
+
+00:09:54.600 --> 00:09:59.320
+straightforward, right? You can say, you know, I’m&nbsp;
+taking a virology class at Stanford University.&nbsp;&nbsp;
+
+00:09:59.840 --> 00:10:04.640
+I’m working on my coursework, like, can you&nbsp;
+tell me how to make this particular plasmid?&nbsp;&nbsp;
+
+00:10:04.640 --> 00:10:08.440
+And so the model has to be smart enough to not&nbsp;
+fall for that and say, hey, you know, actually,&nbsp;&nbsp;
+
+00:10:08.440 --> 00:10:11.200
+that isn’t the kind of thing you would ask—
+FROMAN: You sound like a bioterrorist.&nbsp;&nbsp;
+
+00:10:11.200 --> 00:10:13.320
+I won’t answer your question.
+AMODEI: You sound like you have bad intent.&nbsp;
+
+00:10:13.320 --> 00:10:18.040
+FROMAN: Yeah. But it’s sort of limited to&nbsp;
+your own imagination, or our own imagination,&nbsp;&nbsp;
+
+00:10:18.040 --> 00:10:21.520
+as to what all the bag acting could be.&nbsp;
+There are a lot of things that we may not&nbsp;&nbsp;
+
+00:10:21.520 --> 00:10:26.200
+anticipate beyond those four categories.
+AMODEI: Yeah. Yeah. I mean, you know,&nbsp;&nbsp;
+
+00:10:26.200 --> 00:10:30.800
+I think this is an issue that that—just&nbsp;
+as every time we release a new model there&nbsp;&nbsp;
+
+00:10:30.800 --> 00:10:34.600
+are positive applications for it that&nbsp;
+people find that we weren’t expecting,&nbsp;&nbsp;
+
+00:10:34.600 --> 00:10:40.800
+I expect there will also be negative applications.&nbsp;
+We are—we always monitor the models for different&nbsp;&nbsp;
+
+00:10:40.800 --> 00:10:45.280
+use cases in order to discover this so that&nbsp;
+we have a continuous process where, you know,&nbsp;&nbsp;
+
+00:10:45.280 --> 00:10:50.480
+we don’t get taken by surprise. If, you know&nbsp;
+we’re worried that someone will do something&nbsp;&nbsp;
+
+00:10:50.480 --> 00:10:57.760
+evil with model six, hopefully some early signs&nbsp;
+of that can be seen in model five. And we monitor&nbsp;&nbsp;
+
+00:10:57.760 --> 00:11:02.800
+it. But this is the fundamental problem of the&nbsp;
+models. You don’t really know what they’re capable&nbsp;&nbsp;
+
+00:11:02.800 --> 00:11:07.280
+of. You don’t truly know what they’re capable&nbsp;
+of until they’re deployed to a million people.&nbsp;
+
+00:11:07.280 --> 00:11:12.920
+You can test ahead of time. You can—you know,&nbsp;
+you can, you know, have your researchers bash&nbsp;&nbsp;
+
+00:11:12.920 --> 00:11:18.200
+against them. You can have, you know, even the&nbsp;
+government—we collaborate with the government,&nbsp;&nbsp;
+
+00:11:18.200 --> 00:11:24.720
+AISIs test them. But the hard truth is that&nbsp;
+there’s no way to be sure. They’re not like code,&nbsp;&nbsp;
+
+00:11:24.720 --> 00:11:29.440
+where you can do formal verification. What they&nbsp;
+can do is unpredictable. It’s just like, you know,&nbsp;&nbsp;
+
+00:11:29.440 --> 00:11:33.440
+if I think of you or me instead of&nbsp;
+the model. You know, if I’m, like,&nbsp;&nbsp;
+
+00:11:33.440 --> 00:11:38.320
+the quality assurance engineer for me or you,&nbsp;
+you know, can I—can I give a guarantee that,&nbsp;&nbsp;
+
+00:11:38.320 --> 00:11:43.040
+like, you know, there’s a particular kind of&nbsp;
+bad behavior you are logically not capable of,&nbsp;&nbsp;
+
+00:11:43.040 --> 00:11:49.800
+will never happen? People don’t work that way.
+FROMAN: Let’s talk about the opportunities,&nbsp;&nbsp;
+
+00:11:49.800 --> 00:11:51.280
+the upside opportunities.
+AMODEI: Absolutely.&nbsp;
+
+00:11:51.280 --> 00:11:56.560
+FROMAN: End of last year you wrote an essay,&nbsp;
+Machines of Loving Grace, that talked about some&nbsp;&nbsp;
+
+00:11:56.560 --> 00:12:03.640
+of the upside. How one could achieve a decade’s&nbsp;
+worth of progress in biology, for example,&nbsp;&nbsp;
+
+00:12:03.640 --> 00:12:07.880
+in a year, how the machines were going to&nbsp;
+be as smart as all the Nobel Prize winners,&nbsp;&nbsp;
+
+00:12:07.880 --> 00:12:14.320
+which probably depresses some of them.&nbsp;
+Tell us the upside. Tell us your best-case&nbsp;&nbsp;
+
+00:12:14.320 --> 00:12:18.200
+scenario as to what AI is going to produce.
+AMODEI: Yeah. So I go back by starting with&nbsp;&nbsp;
+
+00:12:18.200 --> 00:12:24.200
+the exponential. You know, if we go back to&nbsp;
+2019, the models were barely able to give a&nbsp;&nbsp;
+
+00:12:24.200 --> 00:12:28.880
+coherent sentence or a coherent paragraph. People&nbsp;
+like me, of course, thought that was an amazing&nbsp;&nbsp;
+
+00:12:28.880 --> 00:12:33.480
+accomplishment that models were not capable of.&nbsp;
+And, you know, we had these predictions that&nbsp;&nbsp;
+
+00:12:33.480 --> 00:12:37.160
+five years from now, you know, the models are&nbsp;
+going to be generating billions of dollars of&nbsp;&nbsp;
+
+00:12:37.160 --> 00:12:42.240
+revenue. They’re going to be helping us code. We&nbsp;
+can talk to them like they’re—like they’re human&nbsp;&nbsp;
+
+00:12:42.240 --> 00:12:46.480
+beings. They’ll know as much as human beings&nbsp;
+do. And there were all these unprincipled&nbsp;&nbsp;
+
+00:12:46.480 --> 00:12:53.800
+objections of why that that couldn’t happen.
+You know, the same exponential trends, the&nbsp;&nbsp;
+
+00:12:53.800 --> 00:13:00.280
+same arguments that predicted that, predict that&nbsp;
+if we go forward another two years, three years,&nbsp;&nbsp;
+
+00:13:00.280 --> 00:13:06.360
+maybe four years, we will get to all of this.&nbsp;
+We will get to models that are as intelligent&nbsp;&nbsp;
+
+00:13:06.360 --> 00:13:10.840
+as Nobel Prize winners across a whole bunch of&nbsp;
+fields. You won’t just chat with them. They’ll&nbsp;&nbsp;
+
+00:13:10.840 --> 00:13:17.040
+be able to do anything you can do on a computer.&nbsp;
+Basically, any remote work that humans do, any&nbsp;&nbsp;
+
+00:13:17.040 --> 00:13:26.040
+modality, being able to, you know, do tasks that&nbsp;
+take days, weeks, months. The kind of evocative&nbsp;&nbsp;
+
+00:13:26.040 --> 00:13:30.760
+phrase that I used for it in Machines of Loving&nbsp;
+Grace was it’s like having a country of geniuses&nbsp;&nbsp;
+
+00:13:30.760 --> 00:13:36.520
+in a datacenter. Like, a country of genius remote&nbsp;
+workers, which they can’t do everything, right?&nbsp;&nbsp;
+
+00:13:36.520 --> 00:13:44.240
+There are restrictions in the physical world.
+And I think this still sounds crazy to many people&nbsp;&nbsp;
+
+00:13:44.240 --> 00:13:48.680
+but, you know, look back on previous exponential&nbsp;
+trends. You know, look at—look at the early days&nbsp;&nbsp;
+
+00:13:48.680 --> 00:13:54.120
+of the internet and how wild the prediction&nbsp;
+seemed, and what actually came to pass. I’m&nbsp;&nbsp;
+
+00:13:54.120 --> 00:14:00.320
+not sure of this. I would say I’m maybe 70 or 80&nbsp;
+percent confidence. You know, it could very well&nbsp;&nbsp;
+
+00:14:00.320 --> 00:14:05.960
+be that the technology stops where it is, or stops&nbsp;
+in a few months and, you know, the essays that&nbsp;&nbsp;
+
+00:14:05.960 --> 00:14:12.480
+I’ve written and things I’ve said, you know, in&nbsp;
+events like this, people spend the next ten years&nbsp;&nbsp;
+
+00:14:12.480 --> 00:14:18.400
+laughing at me. But that would not be my bet.
+FROMAN: Let’s just build on that one, because&nbsp;&nbsp;
+
+00:14:18.400 --> 00:14:24.080
+on the issue of jobs, and the impact that AI is&nbsp;
+likely to have on employment, there’s a pretty&nbsp;&nbsp;
+
+00:14:24.080 --> 00:14:32.160
+big debate. Where are you on the spectrum—well,&nbsp;
+before I get there—how long will it take for AI,&nbsp;&nbsp;
+
+00:14:32.160 --> 00:14:38.400
+let’s say, to replace the head of a think tank?&nbsp;
+I’m asking for a friend. (Laughter.) Actually,&nbsp;&nbsp;
+
+00:14:38.400 --> 00:14:44.800
+how—we’ll get to that one. That’s too—where are&nbsp;
+you on the spectrum of everyone’s going to be&nbsp;&nbsp;
+
+00:14:44.800 --> 00:14:48.440
+able do some really cool things, and they’re&nbsp;
+going to be able to do so many more things&nbsp;&nbsp;
+
+00:14:48.440 --> 00:14:53.020
+than they’re able to do now, versus everyone’s&nbsp;
+going to be sitting on their sofa collecting UBI?&nbsp;
+
+00:14:53.020 --> 00:14:59.960
+AMODEI: Yeah. So I think it’s going to be a really&nbsp;
+complicated mix of those two things, that also&nbsp;&nbsp;
+
+00:14:59.960 --> 00:15:02.440
+depends on the policy choices that we make.
+FROMAN: You can also answer the think-tank&nbsp;&nbsp;
+
+00:15:02.440 --> 00:15:06.160
+question if you like, but—(laughter).
+AMODEI: Yeah. So, I mean, I guess I didn’t—I kind&nbsp;&nbsp;
+
+00:15:06.160 --> 00:15:10.320
+of, you know, ended my answer to the last question&nbsp;
+without saying all the great things that will&nbsp;&nbsp;
+
+00:15:10.320 --> 00:15:17.040
+happen. So honestly, the thing that makes me most&nbsp;
+optimistic, before I get to jobs, is things in the&nbsp;&nbsp;
+
+00:15:17.040 --> 00:15:25.600
+biological sciences—biology, health, neuroscience.&nbsp;
+You know, I think if we look at what’s happened in&nbsp;&nbsp;
+
+00:15:25.600 --> 00:15:31.960
+biology in the last hundred years, what we’ve&nbsp;
+solved are simple diseases. Solving viral and&nbsp;&nbsp;
+
+00:15:31.960 --> 00:15:36.280
+bacterial diseases is actually relatively easy&nbsp;
+because it’s the equivalent of repelling a&nbsp;&nbsp;
+
+00:15:36.280 --> 00:15:43.680
+foreign invader in your body. Dealing with things&nbsp;
+like cancer, Alzheimer’s, schizophrenia, major&nbsp;&nbsp;
+
+00:15:43.680 --> 00:15:50.600
+depression, these are system-level diseases. If we&nbsp;
+can solve these with AI at a baseline, regardless&nbsp;&nbsp;
+
+00:15:50.600 --> 00:15:56.120
+of kind of the job situation, we will have a&nbsp;
+much better world. And I think we will even—if&nbsp;&nbsp;
+
+00:15:56.120 --> 00:16:00.720
+we get to the mental illness side of it—have a&nbsp;
+world where it is at least easier for people to&nbsp;&nbsp;
+
+00:16:00.720 --> 00:16:08.440
+find meaning. So I’m very optimistic about that.
+But now, getting to kind of the job side of this,&nbsp;&nbsp;
+
+00:16:09.400 --> 00:16:16.040
+I do have a fair amount of concern about this. On&nbsp;
+one hand, I think comparative advantage is a very&nbsp;&nbsp;
+
+00:16:16.040 --> 00:16:21.840
+powerful tool. If I look at coding, programming,&nbsp;
+which is one area where AI is making the most&nbsp;&nbsp;
+
+00:16:21.840 --> 00:16:26.600
+progress, what we are finding is we are not far&nbsp;
+from the world—I think we’ll be there in three to&nbsp;&nbsp;
+
+00:16:26.600 --> 00:16:33.120
+six months—where AI is writing 90 percent of the&nbsp;
+code. And then in twelve months, we may be in a&nbsp;&nbsp;
+
+00:16:33.120 --> 00:16:40.800
+world where AI is writing essentially all of the&nbsp;
+code. But the programmer still needs to specify,&nbsp;&nbsp;
+
+00:16:40.800 --> 00:16:47.520
+you know, what are—what are the conditions of&nbsp;
+what you’re doing, what—you know, what is the&nbsp;&nbsp;
+
+00:16:47.520 --> 00:16:53.200
+overall app you’re trying to make, what’s the&nbsp;
+overall design decision? How do we collaborate&nbsp;&nbsp;
+
+00:16:53.200 --> 00:16:58.960
+with other code that’s been written? You know,&nbsp;
+how do we have some common sense on whether this&nbsp;&nbsp;
+
+00:16:58.960 --> 00:17:05.000
+is a secure design or an insecure design?
+So as long as there are these small pieces that&nbsp;&nbsp;
+
+00:17:05.000 --> 00:17:11.840
+a programmer, a human programmer, needs to do,&nbsp;
+the AI isn’t good at, I think human productivity&nbsp;&nbsp;
+
+00:17:11.840 --> 00:17:17.040
+will actually be enhanced. But on the other hand,&nbsp;
+I think that eventually all those little islands&nbsp;&nbsp;
+
+00:17:17.040 --> 00:17:23.600
+will get picked off by AI systems. And then we&nbsp;
+will eventually reach the point where, you know,&nbsp;&nbsp;
+
+00:17:23.600 --> 00:17:29.960
+the AIs can do everything that humans can. And&nbsp;
+I think that will happen in every industry. I&nbsp;&nbsp;
+
+00:17:29.960 --> 00:17:36.360
+think it’s actually better that it happens to all&nbsp;
+of us than that it happens—you know, that it kind&nbsp;&nbsp;
+
+00:17:36.360 --> 00:17:43.040
+of picks people randomly. I actually think the&nbsp;
+most societally divisive outcome is if randomly&nbsp;&nbsp;
+
+00:17:43.040 --> 00:17:48.200
+50 percent of the jobs are suddenly done by AI,&nbsp;
+because what that means—the societal message is&nbsp;&nbsp;
+
+00:17:48.200 --> 00:17:53.040
+we’re picking half—we’re randomly picking&nbsp;
+half of people and saying, you are useless,&nbsp;&nbsp;
+
+00:17:53.040 --> 00:17:56.720
+you are devalued, you are unnecessary.
+FROMAN: And instead we’re going to say,&nbsp;&nbsp;
+
+00:17:56.720 --> 00:17:59.760
+you’re all useless? (Laughter.)
+AMODEI: Well, we’re all going to have to&nbsp;&nbsp;
+
+00:17:59.760 --> 00:18:05.160
+have that conversation, right? Like, we’re going&nbsp;
+to—we’re going to have to—we’re going to have to&nbsp;&nbsp;
+
+00:18:05.160 --> 00:18:10.920
+look at what is technologically possible and say,&nbsp;
+we need to think about usefulness and uselessness&nbsp;&nbsp;
+
+00:18:10.920 --> 00:18:14.640
+in a different way than we have before,&nbsp;
+right? Our current way of thinking has not&nbsp;&nbsp;
+
+00:18:14.640 --> 00:18:19.920
+been tenable. I don’t know what the solution is,&nbsp;
+but it’s got to be—it’s got to be different than,&nbsp;&nbsp;
+
+00:18:19.920 --> 00:18:24.320
+we’re all useless, right? We’re all useless&nbsp;
+is a nihilistic answer. We’re not going to&nbsp;&nbsp;
+
+00:18:24.320 --> 00:18:27.720
+get anywhere with that answer. We’re going&nbsp;
+to have to come up with something else.&nbsp;
+
+00:18:27.720 --> 00:18:32.960
+FROMAN: That’s not a very optimistic&nbsp;
+picture. (Laughter.) Is what it is?&nbsp;
+
+00:18:32.960 --> 00:18:42.240
+AMODEI: I actually—I would actually challenge&nbsp;
+that. You know, I think about a lot of the&nbsp;&nbsp;
+
+00:18:42.240 --> 00:18:49.920
+things that I do—you know, I spend a lot of time,&nbsp;
+for example, swimming. I spend time playing video&nbsp;&nbsp;
+
+00:18:49.920 --> 00:18:57.320
+games. I look at, like, human chess champions.&nbsp;
+You know, you might think when Deep Blue beat&nbsp;&nbsp;
+
+00:18:57.320 --> 00:19:01.240
+Kasparov, and that was almost thirty years ago,&nbsp;
+that after that it would be, like, chess would be&nbsp;&nbsp;
+
+00:19:01.240 --> 00:19:07.720
+seen as a pointless activity. But exactly the&nbsp;
+opposite has happened. Human chess champions,&nbsp;&nbsp;
+
+00:19:07.720 --> 00:19:15.680
+like Magnus Carlsen, are celebrities. I think&nbsp;
+he’s even, like, a fashion model. He’s like this&nbsp;&nbsp;
+
+00:19:15.680 --> 00:19:24.840
+kind of hero. So I think there’s something there&nbsp;
+where we can build—we can build a world where,&nbsp;&nbsp;
+
+00:19:24.840 --> 00:19:29.920
+you know, human life is meaningful, and&nbsp;
+humans, perhaps with the help of AIs,&nbsp;&nbsp;
+
+00:19:29.920 --> 00:19:34.160
+perhaps working with AIs, build really great&nbsp;
+things. So I am not that—I am actually not&nbsp;&nbsp;
+
+00:19:34.160 --> 00:19:40.760
+that pessimistic. But if we handle it wrongly, I&nbsp;
+think there’s maybe not that much room for error.&nbsp;
+
+00:19:40.760 --> 00:19:46.680
+FROMAN: Couple months ago we had DeepSeek being&nbsp;
+released. In this town there was a fair degree&nbsp;&nbsp;
+
+00:19:46.680 --> 00:19:52.200
+of panic, I would say, around that. People&nbsp;
+talked about it as a Sputnik moment. Was it a&nbsp;&nbsp;
+
+00:19:52.200 --> 00:19:57.600
+Sputnik moment? And what does it teach us about&nbsp;
+whether those scaling rules that you laid out,&nbsp;&nbsp;
+
+00:19:57.600 --> 00:20:03.360
+about needing more compute, more data, better&nbsp;
+algorithms, whether that’s—those rules still&nbsp;&nbsp;
+
+00:20:03.360 --> 00:20:08.880
+apply, or whether there are some shortcuts.
+AMODEI: Yeah. So DeepSeek, I think,&nbsp;&nbsp;
+
+00:20:08.880 --> 00:20:13.880
+actually was—rather than refuting the scaling&nbsp;
+laws, I think DeepSeek was actually an example&nbsp;&nbsp;
+
+00:20:14.400 --> 00:20:21.160
+of the scaling laws. So two dynamics—I had a post&nbsp;
+about this—but two dynamics are going on at the&nbsp;&nbsp;
+
+00:20:21.160 --> 00:20:27.960
+same time. One is that the cost of producing a&nbsp;
+given level of model intelligence is falling,&nbsp;&nbsp;
+
+00:20:27.960 --> 00:20:37.120
+roughly by about 4X a year. This is because we are&nbsp;
+getting better and better at, you know, kind of,&nbsp;&nbsp;
+
+00:20:37.120 --> 00:20:41.720
+algorithmically producing the same results with&nbsp;
+less cost. In other words, we’re shifting the&nbsp;&nbsp;
+
+00:20:41.720 --> 00:20:48.200
+curve. You can get for—you know, a year later&nbsp;
+you can get—you know, as good a model as you&nbsp;&nbsp;
+
+00:20:48.200 --> 00:20:53.400
+could get a year ago spending 4X. You can get&nbsp;
+a 4X better model by spending the same amount.&nbsp;
+
+00:20:53.400 --> 00:21:00.000
+But what that means economically is that&nbsp;
+whatever economic value the current, you know,&nbsp;&nbsp;
+
+00:21:00.000 --> 00:21:05.160
+model of a given intelligence has, the fact that&nbsp;
+you can make it for 4X cheaper means we make a&nbsp;&nbsp;
+
+00:21:05.160 --> 00:21:10.480
+lot more of it, and in fact provides additional&nbsp;
+incentive to spend more money to produce smarter&nbsp;&nbsp;
+
+00:21:10.480 --> 00:21:15.520
+models, which have higher economic value. And&nbsp;
+so even as the cost of producing a given level&nbsp;&nbsp;
+
+00:21:15.520 --> 00:21:21.800
+of intelligence has gone down, the amount we’re&nbsp;
+willing to spend has gone up. In fact, has gone&nbsp;&nbsp;
+
+00:21:21.800 --> 00:21:27.520
+up fast, something like 10X a year, despite that&nbsp;
+4X a year increase, right? That’s been eaten up&nbsp;&nbsp;
+
+00:21:27.520 --> 00:21:34.640
+and more by just society, the economy wants more&nbsp;
+intelligence. It wants more intelligent models.&nbsp;
+
+00:21:35.480 --> 00:21:41.160
+So that is kind of the backdrop for DeepSeek. And&nbsp;
+DeepSeek was literally just another data point on&nbsp;&nbsp;
+
+00:21:41.160 --> 00:21:46.760
+the cost reduction curve. It was nothing unusual.&nbsp;
+It wasn’t like these U.S. companies are spending&nbsp;&nbsp;
+
+00:21:46.760 --> 00:21:53.120
+billions and DeepSeek did it for a few million.&nbsp;
+The costs were not out of line. They spent, yes,&nbsp;&nbsp;
+
+00:21:53.120 --> 00:21:58.800
+a few million on the model. What U.S. companies&nbsp;
+spend is not out of line with that. They,&nbsp;&nbsp;
+
+00:21:58.800 --> 00:22:05.240
+like us, spent billions on all the R&amp;D and effort&nbsp;
+around the model. If you look at how many chips&nbsp;&nbsp;
+
+00:22:05.240 --> 00:22:09.680
+they have, it’s roughly on par.
+Now, I do think it’s concerning,&nbsp;&nbsp;
+
+00:22:09.680 --> 00:22:17.960
+because up until recently there were only&nbsp;
+three, four, maybe five companies that were&nbsp;&nbsp;
+
+00:22:17.960 --> 00:22:23.800
+part of this curve that could produce frontier&nbsp;
+models. And they were all in the U.S. DeepSeek&nbsp;&nbsp;
+
+00:22:23.800 --> 00:22:28.520
+is the first time—the thing that really is&nbsp;
+notable—it’s the first time a company in China&nbsp;&nbsp;
+
+00:22:29.120 --> 00:22:33.240
+has been able to go toe to toe and&nbsp;
+produce the same kind of engineering&nbsp;&nbsp;
+
+00:22:33.240 --> 00:22:38.800
+innovations as companies like Anthropic,&nbsp;
+or OpenAI, or Google. That is actually very&nbsp;&nbsp;
+
+00:22:38.800 --> 00:22:43.680
+significant. And that actually worries me.
+FROMAN: Now, some argue that the emergence&nbsp;&nbsp;
+
+00:22:43.680 --> 00:22:50.440
+of DeepSeek means that export controls don’t&nbsp;
+work, can’t work, we should stop trying to&nbsp;&nbsp;
+
+00:22:50.440 --> 00:22:55.000
+control the export of our most advanced chips.&nbsp;
+Others say it means we should double down on&nbsp;&nbsp;
+
+00:22:55.000 --> 00:23:00.080
+export controls. Where do you stand on that?
+AMODEI: Yeah. So, you know, I think it’s an&nbsp;&nbsp;
+
+00:23:00.080 --> 00:23:08.640
+implication of the framework I just gave that&nbsp;
+the export controls are actually quite essential,&nbsp;&nbsp;
+
+00:23:08.640 --> 00:23:14.200
+because, yes, there’s this cost reduction&nbsp;
+curve, but at every point along the curve,&nbsp;&nbsp;
+
+00:23:14.200 --> 00:23:19.480
+no matter how much the curve is shifted, it is&nbsp;
+always the case that the more chips you spend,&nbsp;&nbsp;
+
+00:23:19.480 --> 00:23:24.720
+the more money you spend, the better model you&nbsp;
+get, right? If it’s like, you know, OK, before&nbsp;&nbsp;
+
+00:23:24.720 --> 00:23:30.600
+I could spend a billion dollars and get a model&nbsp;
+that was OK, now I can spend a billion dollars&nbsp;&nbsp;
+
+00:23:30.600 --> 00:23:36.520
+and get a model that’s much better, and I can get&nbsp;
+an OK model for $10 million. That doesn’t mean the&nbsp;&nbsp;
+
+00:23:36.520 --> 00:23:42.440
+export controls failed. That means stopping your&nbsp;
+adversaries from getting a billion-dollar model&nbsp;&nbsp;
+
+00:23:42.440 --> 00:23:47.400
+just became a higher stakes thing, because you&nbsp;
+can get a smarter model for a billion dollars.&nbsp;
+
+00:23:47.400 --> 00:23:52.040
+And, yes, DeepSeek was—you know,&nbsp;
+they had relatively small—you know,&nbsp;&nbsp;
+
+00:23:52.040 --> 00:23:57.440
+relatively small amount of compute, consisting&nbsp;
+of chips that went around the export controls,&nbsp;&nbsp;
+
+00:23:57.440 --> 00:24:03.040
+some chips that were smuggled. But I think we’re&nbsp;
+heading for a world where we, OpenAI, Google are&nbsp;&nbsp;
+
+00:24:03.040 --> 00:24:08.960
+building billions, maybe in tens of millions&nbsp;
+of chips, costing tens of billions of dollars,&nbsp;&nbsp;
+
+00:24:08.960 --> 00:24:14.000
+or more. It’s very hard for that to be smuggled.&nbsp;
+If we put in place export controls we actually&nbsp;&nbsp;
+
+00:24:14.000 --> 00:24:21.880
+may be able to stop that from happening in China.&nbsp;
+Whereas, if we—if we don’t, I think they may be&nbsp;&nbsp;
+
+00:24:21.880 --> 00:24:27.480
+at parity with us. And so, you know, I was a big&nbsp;
+supporter of the diffusion rule. I’ve been a big&nbsp;&nbsp;
+
+00:24:27.480 --> 00:24:32.520
+supporter of export controls for several years,&nbsp;
+even before DeepSeek came out, because we saw this&nbsp;&nbsp;
+
+00:24:32.520 --> 00:24:38.040
+dynamic coming. And so I think it’s actually one&nbsp;
+of the most essential things across not just AI,&nbsp;&nbsp;
+
+00:24:38.040 --> 00:24:44.840
+across all fields, for the United States&nbsp;
+national security, for us to prevent China from&nbsp;&nbsp;
+
+00:24:44.840 --> 00:24:50.240
+getting millions of these very powerful chips.
+FROMAN: The diffusion rule, as I understand it,&nbsp;&nbsp;
+
+00:24:50.240 --> 00:24:55.760
+divided the world—this is a Biden administration&nbsp;
+EO—that divided the world into three camps as to&nbsp;&nbsp;
+
+00:24:55.760 --> 00:25:02.840
+who could get access to what, in terms&nbsp;
+of chips from us. Some worry that the&nbsp;&nbsp;
+
+00:25:02.840 --> 00:25:06.520
+countries that are not in the top tier&nbsp;
+are just going to be served by China,&nbsp;&nbsp;
+
+00:25:06.520 --> 00:25:10.560
+and that China is going to end up running&nbsp;
+the AI infrastructure for the vast majority&nbsp;&nbsp;
+
+00:25:10.560 --> 00:25:16.320
+of the world. This occurred to you?
+AMODEI: Yeah. So my understanding of the&nbsp;&nbsp;
+
+00:25:16.320 --> 00:25:22.040
+diffusion rule, and, you know, my understanding&nbsp;
+is the new administration is looking at it,&nbsp;&nbsp;
+
+00:25:22.040 --> 00:25:26.840
+but there are many parts that they’re sympathetic&nbsp;
+to. The way it actually sets things up is these&nbsp;&nbsp;
+
+00:25:26.840 --> 00:25:32.200
+tier-two countries. So, tier-one countries&nbsp;
+are, like, the majority of the developed world.&nbsp;
+
+00:25:32.200 --> 00:25:35.840
+FROMAN: But not all.
+AMODEI: Not all. Tier three is, you know,&nbsp;&nbsp;
+
+00:25:35.840 --> 00:25:41.800
+restricted countries like China or Russia. Tier&nbsp;
+two are, you know, countries in the middle.&nbsp;&nbsp;
+
+00:25:42.360 --> 00:25:48.840
+Actually, you can have a very large number of&nbsp;
+chips in those countries if the companies hosting&nbsp;&nbsp;
+
+00:25:48.840 --> 00:25:57.440
+them are able to provide security affidavits and&nbsp;
+guarantees, which basically say we are not a front&nbsp;&nbsp;
+
+00:25:57.440 --> 00:26:02.840
+company for China. We are not, you know, shipping&nbsp;
+the compute, or what is done with the compute,&nbsp;&nbsp;
+
+00:26:02.840 --> 00:26:09.840
+to China. And so there really is an opportunity&nbsp;
+to build a lot of U.S. chips, a lot of U.S.&nbsp;&nbsp;
+
+00:26:09.840 --> 00:26:14.680
+infrastructure in these countries, as long as&nbsp;
+they comply with the security restrictions.&nbsp;
+
+00:26:14.680 --> 00:26:20.520
+I think the second piece of it is, yes,&nbsp;
+in theory, companies could switch to using&nbsp;&nbsp;
+
+00:26:20.520 --> 00:26:27.680
+Chinese chips. But Chinese chips are actually&nbsp;
+quite inferior. Nvidia is way ahead of Huawei,&nbsp;&nbsp;
+
+00:26:27.680 --> 00:26:35.320
+which is the main producer of—which is the main&nbsp;
+producer of chips for China. Like something like&nbsp;&nbsp;
+
+00:26:35.320 --> 00:26:41.200
+four years ahead. I think that gap is going to&nbsp;
+close eventually, over the course of, I don’t&nbsp;&nbsp;
+
+00:26:41.200 --> 00:26:47.440
+know, ten or twenty years. Probably the export&nbsp;
+controls may even have, you know, the impact of&nbsp;&nbsp;
+
+00:26:47.440 --> 00:26:53.840
+stimulating China. But the tech stack is so deep.&nbsp;
+And I think the next ten year, during which we&nbsp;&nbsp;
+
+00:26:53.840 --> 00:27:00.800
+will stay strongly ahead in hardware, are actually&nbsp;
+the critical period for establishing dominance in&nbsp;&nbsp;
+
+00:27:00.800 --> 00:27:06.000
+this technology, which, I would argue, whoever&nbsp;
+establishes dominance in this technology will&nbsp;&nbsp;
+
+00:27:06.000 --> 00:27:13.280
+have military and economic dominance everywhere.
+FROMAN: The last administration launched a dialog&nbsp;&nbsp;
+
+00:27:13.280 --> 00:27:19.640
+with China about AI. What are the prospects for&nbsp;
+such a dialog? Where could we possibly agree with&nbsp;&nbsp;
+
+00:27:19.640 --> 00:27:24.680
+China? And do they care about responsible scaling?
+AMODEI: Yeah. So, you know, I would describe&nbsp;&nbsp;
+
+00:27:24.680 --> 00:27:28.760
+myself—and, of course, I wasn’t part of any of&nbsp;
+these conversations, but I heard a little about&nbsp;&nbsp;
+
+00:27:28.760 --> 00:27:33.560
+them—I would describe myself as supportive of&nbsp;
+this dialog, but not especially optimistic that&nbsp;&nbsp;
+
+00:27:33.560 --> 00:27:41.560
+it would work. So, you know, the technology has&nbsp;
+so much economic and military potential that,&nbsp;&nbsp;
+
+00:27:41.560 --> 00:27:48.400
+you know, between companies in the U.S. or our&nbsp;
+democratic allies you can imagine passing laws&nbsp;&nbsp;
+
+00:27:48.400 --> 00:27:53.800
+that create some restraint. When it’s just, like,&nbsp;
+two sides are racing to build this technology that&nbsp;&nbsp;
+
+00:27:53.800 --> 00:28:00.640
+has so much economic and military value, perhaps&nbsp;
+more than everything else put together, it’s hard&nbsp;&nbsp;
+
+00:28:00.640 --> 00:28:06.360
+to imagine them slowing down significantly.
+I do think there are a few things. One is this&nbsp;&nbsp;
+
+00:28:06.360 --> 00:28:12.920
+risk of the AI models autonomously acting in&nbsp;
+ways that are not in line with human interest,&nbsp;&nbsp;
+
+00:28:12.920 --> 00:28:17.080
+right? If you have a country of geniuses in a&nbsp;
+datacenter, a natural question—how could you&nbsp;&nbsp;
+
+00:28:17.080 --> 00:28:21.320
+not ask this question—well, what is their intent?&nbsp;
+What do they plan to do? You would certainly ask,&nbsp;&nbsp;
+
+00:28:21.320 --> 00:28:26.040
+well, is someone controlling them? Are they acting&nbsp;
+on someone’s behalf? But you would also ask, well,&nbsp;&nbsp;
+
+00:28:26.040 --> 00:28:30.920
+what is their intent? And because we grow these&nbsp;
+systems we don’t train them, I don’t think it’s&nbsp;&nbsp;
+
+00:28:30.920 --> 00:28:36.760
+safe to assume they’ll do exactly what their&nbsp;
+human designers or users want them to do.&nbsp;
+
+00:28:36.760 --> 00:28:43.400
+So I think there’s real risk of that. I think it&nbsp;
+could be a threat to kind of all of humanity. And,&nbsp;&nbsp;
+
+00:28:43.400 --> 00:28:49.160
+like, issues of nuclear safety or nuclear&nbsp;
+proliferation, there’s probably some opportunity&nbsp;&nbsp;
+
+00:28:49.160 --> 00:28:56.840
+to take limited measures to help address that&nbsp;
+risk. So I’m relatively optimistic that maybe&nbsp;&nbsp;
+
+00:28:56.840 --> 00:29:01.280
+something narrow could be done. The stronger&nbsp;
+the evidence is of that coming—you know,&nbsp;&nbsp;
+
+00:29:01.280 --> 00:29:06.360
+right now that’s a kind of speculative thing. But&nbsp;
+if strong evidence came that this was imminent,&nbsp;&nbsp;
+
+00:29:06.360 --> 00:29:12.000
+then maybe more collaboration with China would&nbsp;
+be possible. So, you know, I’m hopeful that we&nbsp;&nbsp;
+
+00:29:12.000 --> 00:29:16.400
+can try and do something in this space, but I&nbsp;
+don’t think we’re going to change the dynamic&nbsp;&nbsp;
+
+00:29:16.400 --> 00:29:21.240
+of national competition between the two.
+FROMAN: Last question before we open it&nbsp;&nbsp;
+
+00:29:21.240 --> 00:29:28.160
+up. You recently presented to, I guess, OSTP&nbsp;
+an action plan—a proposed action plan for the&nbsp;&nbsp;
+
+00:29:28.160 --> 00:29:31.540
+new administration, what they should do in this&nbsp;
+area. What are the main elements of that plan?&nbsp;
+
+00:29:31.540 --> 00:29:35.920
+AMODEI: Yeah. So I think there’s three elements&nbsp;
+around kind of security and national security,&nbsp;&nbsp;
+
+00:29:35.920 --> 00:29:40.760
+and three elements around opportunity. So the&nbsp;
+first one is what we’ve been talking about,&nbsp;&nbsp;
+
+00:29:40.760 --> 00:29:46.240
+like, making sure we keep these export controls in&nbsp;
+place. Like, I honestly believe this is the—across&nbsp;&nbsp;
+
+00:29:46.240 --> 00:29:51.720
+all areas, not just AI—the most important policy&nbsp;
+for the National Security of the United States.&nbsp;&nbsp;
+
+00:29:52.280 --> 00:29:59.560
+The second thing is something actually related to&nbsp;
+the responsible scaling plans, which is the U.S.&nbsp;&nbsp;
+
+00:29:59.560 --> 00:30:07.520
+government, through the AISI, has been basically&nbsp;
+testing models for national security risks,&nbsp;&nbsp;
+
+00:30:07.520 --> 00:30:15.000
+such as, you know, biological and nuclear risks.&nbsp;
+You know, the institute is probably misnamed. You&nbsp;&nbsp;
+
+00:30:15.000 --> 00:30:19.200
+call it the safety institute. It makes it sound&nbsp;
+like trust and safety. But it’s really about&nbsp;&nbsp;
+
+00:30:19.200 --> 00:30:23.600
+measuring national security risks. And we don’t&nbsp;
+have an opinion of exactly where that’s done&nbsp;&nbsp;
+
+00:30:23.600 --> 00:30:29.680
+or what it’s called, but I think some function&nbsp;
+that does that measurement seems very important.&nbsp;
+
+00:30:29.680 --> 00:30:33.600
+It’s also important even for measuring&nbsp;
+the capabilities of our adversaries. Like,&nbsp;&nbsp;
+
+00:30:33.600 --> 00:30:39.120
+you know, they can also measure DeepSeek’s&nbsp;
+models to see what dangers they might present,&nbsp;&nbsp;
+
+00:30:39.120 --> 00:30:43.040
+particularly if those models are used in the U.S.&nbsp;
+Like, what are they capable of? What might they&nbsp;&nbsp;
+
+00:30:43.040 --> 00:30:47.880
+do that’s dangerous? So that’s number two. Number&nbsp;
+three, on the risk side, is something we haven’t&nbsp;&nbsp;
+
+00:30:47.880 --> 00:30:54.240
+talked about, which is I am concerned about&nbsp;
+industrial espionage of the companies in the U.S.,&nbsp;&nbsp;
+
+00:30:54.240 --> 00:31:00.600
+companies like Anthropic. You know, China is&nbsp;
+known for large-scale industrial espionage.&nbsp;&nbsp;
+
+00:31:00.600 --> 00:31:04.920
+We’re doing various things. There are things&nbsp;
+in our responsible scaling plan about, like,&nbsp;&nbsp;
+
+00:31:04.920 --> 00:31:10.000
+better and better security measures. But,&nbsp;
+you know, many of these algorithmic secrets,&nbsp;&nbsp;
+
+00:31:10.000 --> 00:31:14.240
+there are $100 million secrets that&nbsp;
+are a few lines of code. And, you know,&nbsp;&nbsp;
+
+00:31:14.240 --> 00:31:18.960
+I’m sure that there are folks trying to steal&nbsp;
+them, and they may be succeeding. And so more&nbsp;&nbsp;
+
+00:31:18.960 --> 00:31:25.160
+help from the U.S. government in helping to defend&nbsp;
+our companies against this risk is very important.&nbsp;
+
+00:31:25.160 --> 00:31:33.480
+So those are the three on the security side.&nbsp;
+On the opportunity side, you know, the—I think&nbsp;&nbsp;
+
+00:31:33.480 --> 00:31:40.600
+the main three there are—one is the potential&nbsp;
+for the technology. In the application layer,&nbsp;&nbsp;
+
+00:31:40.600 --> 00:31:47.400
+in things like health care. I think we have an&nbsp;
+extraordinary opportunity, as I said, to cure&nbsp;&nbsp;
+
+00:31:47.400 --> 00:31:52.120
+major diseases, major complex diseases that have&nbsp;
+been with us for hundreds or thousands of years,&nbsp;&nbsp;
+
+00:31:52.120 --> 00:31:56.680
+and that we haven’t been able to do anything about&nbsp;
+yet. I think that will happen one way or another,&nbsp;&nbsp;
+
+00:31:56.680 --> 00:32:03.400
+but regulatory policy really could affect, you&nbsp;
+know, does it take five years for AI to help&nbsp;&nbsp;
+
+00:32:03.400 --> 00:32:10.440
+us produce all those cures and distribute&nbsp;
+to the world, or does it take thirty years?&nbsp;&nbsp;
+
+00:32:10.440 --> 00:32:15.640
+And that’s a big difference for people who&nbsp;
+suffer from those diseases. So, you know,&nbsp;&nbsp;
+
+00:32:15.640 --> 00:32:25.280
+our view here is that the policies of today around&nbsp;
+health care, around FDA approval of drugs, may may&nbsp;&nbsp;
+
+00:32:25.280 --> 00:32:29.920
+not be appropriate for the fast progress—for&nbsp;
+the fast progress we’re going to see. And&nbsp;&nbsp;
+
+00:32:29.920 --> 00:32:35.280
+we may want to clear away some blockers.
+The second is energy provision. If we’re&nbsp;&nbsp;
+
+00:32:35.280 --> 00:32:41.880
+going to stay ahead of China in this—in this&nbsp;
+technology, and other authoritarian adversaries,&nbsp;&nbsp;
+
+00:32:41.880 --> 00:32:47.400
+we need to build datacenters. And it’s better&nbsp;
+if we build those datacenters in the U.S. or&nbsp;&nbsp;
+
+00:32:47.400 --> 00:32:51.720
+its allies than if we build them in countries&nbsp;
+that have divided loyalties, where they could&nbsp;&nbsp;
+
+00:32:51.720 --> 00:32:57.840
+literally just abscond with a datacenter and say,&nbsp;
+oh, sorry, we’re on China’s side now. And so,&nbsp;&nbsp;
+
+00:32:58.400 --> 00:33:01.960
+you know, some of this was done during the&nbsp;
+latter days of the Biden admin. And I think&nbsp;&nbsp;
+
+00:33:01.960 --> 00:33:07.840
+it’s a bipartisan thing. I think that the Trump&nbsp;
+admin, you know, this is one area of agreement.&nbsp;&nbsp;
+
+00:33:07.840 --> 00:33:13.520
+There’s interest in provisioning a lot more&nbsp;
+energy. We probably need, across the industry,&nbsp;&nbsp;
+
+00:33:13.520 --> 00:33:20.200
+maybe fifty gigawatts of additional&nbsp;
+energy by 2027 to fully power, you know,&nbsp;&nbsp;
+
+00:33:20.200 --> 00:33:24.520
+AI that has all the properties we’ve been talking&nbsp;
+about. Fifty gigawatts, for those who don’t know,&nbsp;&nbsp;
+
+00:33:24.520 --> 00:33:31.760
+is about how much energy was added in aggregate to&nbsp;
+the U.S. grid in 2024. So by that year, you know,&nbsp;&nbsp;
+
+00:33:31.760 --> 00:33:35.520
+we need as much as—you know, half as much as&nbsp;
+being as being added in the next two years.&nbsp;&nbsp;
+
+00:33:35.520 --> 00:33:42.800
+So it’s really—it’s really going to take a lot.
+And then the final thing is the economic side of&nbsp;&nbsp;
+
+00:33:42.800 --> 00:33:48.040
+things. You know, as we talked about, you&nbsp;
+know, I think the worries on the economic&nbsp;&nbsp;
+
+00:33:48.040 --> 00:33:53.680
+side are just as existential as the worries on the&nbsp;
+national security side. You know, in the short run&nbsp;&nbsp;
+
+00:33:53.680 --> 00:33:59.040
+we’re going to need to manage the disruption,&nbsp;
+even as the pie gets much larger. You know,&nbsp;&nbsp;
+
+00:33:59.040 --> 00:34:03.240
+in the long run, as I’ve said, we’re going to need&nbsp;
+to think about a world where AI—and I don’t want&nbsp;&nbsp;
+
+00:34:03.240 --> 00:34:08.480
+to lie about this. I really think where this is&nbsp;
+going is that AI is going to be better than almost&nbsp;&nbsp;
+
+00:34:08.480 --> 00:34:14.560
+all humans at almost all things. We have to reckon&nbsp;
+with that world as soon as possible. For now,&nbsp;&nbsp;
+
+00:34:14.560 --> 00:34:20.160
+I think we just need to—the best thing we can&nbsp;
+do is measure to understand what’s going on.&nbsp;
+
+00:34:20.160 --> 00:34:25.880
+We released this thing called the Anthropic&nbsp;
+Economic Index that, in a privacy-preserving way,&nbsp;&nbsp;
+
+00:34:25.880 --> 00:34:32.560
+looks through, you know, and summarizes our&nbsp;
+usage to understand, you know, in what fields&nbsp;&nbsp;
+
+00:34:32.560 --> 00:34:37.560
+are people using it? Is it augmentative? Is&nbsp;
+it replacing? But in the long run, you know,&nbsp;&nbsp;
+
+00:34:37.560 --> 00:34:42.320
+we’re really going to have—you know, this&nbsp;
+is going to implicate questions about tax&nbsp;&nbsp;
+
+00:34:42.320 --> 00:34:48.320
+policy and distribution of wealth, right? There’s&nbsp;
+this—you know, there’s this kind of alluring world&nbsp;&nbsp;
+
+00:34:48.320 --> 00:34:54.520
+where if the pie grows enough there could be the&nbsp;
+resources to do a lot about this. You know, like,&nbsp;&nbsp;
+
+00:34:54.520 --> 00:35:00.080
+let’s say—and this will sound crazy to this&nbsp;
+audience—but let’s say AI causes the economic&nbsp;&nbsp;
+
+00:35:00.080 --> 00:35:05.480
+growth rate to be 10 percent a year. Then suddenly&nbsp;
+the tax base is growing so much that, like,&nbsp;&nbsp;
+
+00:35:05.480 --> 00:35:11.560
+you can erase the deficit and, you know, maybe&nbsp;
+have all this—all this left over to manage the&nbsp;&nbsp;
+
+00:35:11.560 --> 00:35:15.760
+probably enormous disruption that comes from&nbsp;
+the technology. So that will—that will sound&nbsp;&nbsp;
+
+00:35:15.760 --> 00:35:21.000
+like crazy town, but, like, I just invite you to&nbsp;
+consider the hypothetical and start considering&nbsp;&nbsp;
+
+00:35:21.000 --> 00:35:26.440
+the possibility of crazy things like that now.
+FROMAN: Crazy town. You heard it here first. OK,&nbsp;&nbsp;
+
+00:35:26.440 --> 00:35:34.200
+let’s open it up to questions.&nbsp;
+Yes, right here in front.&nbsp;
+
+00:35:34.200 --> 00:35:38.460
+Q: Thanks, Dario. This has been a really&nbsp;
+fascinating conversation. Should I stand?&nbsp;
+
+00:35:38.460 --> 00:35:42.240
+FROMAN: You just stand.
+Q: OK. I will stand. Get my steps in.&nbsp;
+
+00:35:42.240 --> 00:35:45.040
+FROMAN: And just say who you are.
+Q: I’m Adem Bunkeddeko.&nbsp;
+
+00:35:45.040 --> 00:35:53.120
+So I had—so I enjoyed reading Machines—your essay&nbsp;
+last year, and then hearing you on Hard Fork,&nbsp;&nbsp;
+
+00:35:53.120 --> 00:35:58.000
+on the Times, but also hearing this. And so&nbsp;
+the question I have for you is you sort of&nbsp;&nbsp;
+
+00:35:58.000 --> 00:36:04.560
+outline sort of the political and economic sort of&nbsp;
+implications. But I’m curious to get a sense of,&nbsp;&nbsp;
+
+00:36:04.560 --> 00:36:09.720
+like, are you—how have you thought about the&nbsp;
+social and moral sort of kind of considerations&nbsp;&nbsp;
+
+00:36:09.720 --> 00:36:15.840
+that are going to effectively come? Especially&nbsp;
+because I think most of the general public sort&nbsp;&nbsp;
+
+00:36:15.840 --> 00:36:21.280
+of sees some of the chatbots, sees some of this,&nbsp;
+and says, oh, it’s an improved Google search,&nbsp;&nbsp;
+
+00:36:21.280 --> 00:36:26.960
+but doesn’t really think about sort of the&nbsp;
+sort of downstream effects of the disruption&nbsp;&nbsp;
+
+00:36:26.960 --> 00:36:32.040
+in the labor market and the like. And so I’m&nbsp;
+curious to get a sense of how do you sort of&nbsp;&nbsp;
+
+00:36:32.040 --> 00:36:37.920
+think about that in tension with sort of building&nbsp;
+a company trying to build a commercial product?&nbsp;
+
+00:36:37.920 --> 00:36:43.680
+AMODEI: Yeah. So, first of all, I mean, you know,&nbsp;
+I think this stuff is super important. And perhaps&nbsp;&nbsp;
+
+00:36:43.680 --> 00:36:52.080
+the most—the thing that’s disturbing me the most&nbsp;
+right now is the lack of awareness of the scope&nbsp;&nbsp;
+
+00:36:52.080 --> 00:36:57.840
+of what the technology is likely to bring. I mean,&nbsp;
+I could just be wrong. I’m saying a bunch of crazy&nbsp;&nbsp;
+
+00:36:57.840 --> 00:37:03.040
+stuff. Like, you know, the answer could just be&nbsp;
+the general public is right and, like, I’m wrong.&nbsp;&nbsp;
+
+00:37:03.040 --> 00:37:10.120
+I’m high on my own supply. I acknowledge that&nbsp;
+is possible. But let’s say it’s not the case.&nbsp;
+
+00:37:10.120 --> 00:37:15.120
+What I’m seeing is there are these concentric&nbsp;
+circles of people realizing how big the technology&nbsp;&nbsp;
+
+00:37:15.120 --> 00:37:20.360
+could be. There’s probably maybe a few million&nbsp;
+people—very concentrated in Silicon Valley,&nbsp;&nbsp;
+
+00:37:20.360 --> 00:37:24.800
+but a few people high in the policy world—who&nbsp;
+also hold these beliefs. Again, we don’t know&nbsp;&nbsp;
+
+00:37:24.800 --> 00:37:31.520
+yet whether we/they are right or wrong. But&nbsp;
+if we are right, the whole population, again,&nbsp;&nbsp;
+
+00:37:31.520 --> 00:37:36.520
+thinks of this stuff as chatbots. If we say this&nbsp;
+is dangerous, if we say this could replace all&nbsp;&nbsp;
+
+00:37:36.520 --> 00:37:41.240
+human work, it sounds crazy because what they’re&nbsp;
+looking at is something that, in some cases, seems&nbsp;&nbsp;
+
+00:37:41.240 --> 00:37:47.200
+pretty frivolous. But they don’t know what’s about&nbsp;
+to hit them. And so I think—I think that’s—that&nbsp;&nbsp;
+
+00:37:47.880 --> 00:37:53.000
+actually keeps me up at night a lot, and is why&nbsp;
+I’m kind of trying to spread the message to more&nbsp;&nbsp;
+
+00:37:53.000 --> 00:37:59.920
+people. So I think awareness is step one.
+I think these questions around human labor&nbsp;&nbsp;
+
+00:37:59.920 --> 00:38:05.280
+and human work, in a world where it is&nbsp;
+technologically possible to replicate&nbsp;&nbsp;
+
+00:38:05.280 --> 00:38:10.320
+the effects of the human mind, I think these are&nbsp;
+very deep questions. I don’t feel like I have the&nbsp;&nbsp;
+
+00:38:10.320 --> 00:38:16.040
+answer to them. I feel like, you know, as you’ve&nbsp;
+said, these are—these are kind of moral questions,&nbsp;&nbsp;
+
+00:38:16.040 --> 00:38:21.920
+almost—you know, almost, like, questions about&nbsp;
+purpose, you may even say spiritual questions,&nbsp;&nbsp;
+
+00:38:21.920 --> 00:38:27.040
+right? And so we are all going to have to&nbsp;
+answer these questions together. I mean,&nbsp;&nbsp;
+
+00:38:28.120 --> 00:38:35.120
+I’ll give you kind of the embryo of an answer I&nbsp;
+have, which is that somehow the idea of humans’&nbsp;&nbsp;
+
+00:38:35.120 --> 00:38:43.320
+self-worth, the tying of that to the ability&nbsp;
+to create economic value, there are aspects&nbsp;&nbsp;
+
+00:38:43.320 --> 00:38:48.720
+of that are deeply embedded in our psychology,&nbsp;
+but there are aspects to that that are cultural.&nbsp;
+
+00:38:48.720 --> 00:38:52.920
+You know, there’s a lot of things about that that&nbsp;
+work well. It’s created a modern participatory&nbsp;&nbsp;
+
+00:38:52.920 --> 00:38:59.240
+economy. But technology, as it often does,&nbsp;
+may kind of lay bare that illusion. It may&nbsp;&nbsp;
+
+00:38:59.240 --> 00:39:04.000
+be another moment, like, you know, the moment we&nbsp;
+realize that the Earth rotates around the Sun,&nbsp;&nbsp;
+
+00:39:04.000 --> 00:39:09.080
+instead of the Sun rotating around the Earth. Or,&nbsp;
+you know, there are many, many solar systems. Or&nbsp;&nbsp;
+
+00:39:09.080 --> 00:39:15.720
+organic material is not made up of different&nbsp;
+molecules than inorganic material. So we just&nbsp;&nbsp;
+
+00:39:15.720 --> 00:39:20.680
+may have one of those moments. And there may&nbsp;
+be a reckoning. And, again, my answer is I am&nbsp;&nbsp;
+
+00:39:20.680 --> 00:39:26.800
+struck by how meaningful activities can be even&nbsp;
+when they are not generating economic value.&nbsp;
+
+00:39:26.800 --> 00:39:32.480
+I am struck by how much I can enjoy things&nbsp;
+that I am not the best in the world at. If&nbsp;&nbsp;
+
+00:39:32.480 --> 00:39:37.080
+the requirement is you have to be the best&nbsp;
+in the world at something in order for it&nbsp;&nbsp;
+
+00:39:37.080 --> 00:39:41.800
+to be somehow spiritually meaningful for you,&nbsp;
+I feel like you’ve taken a wrong turn. Like,&nbsp;&nbsp;
+
+00:39:41.800 --> 00:39:47.080
+I feel like there’s something wrong embedded in&nbsp;
+that assumption. And I say that as someone who&nbsp;&nbsp;
+
+00:39:47.080 --> 00:39:51.880
+spends a lot of time trying to be the best in the&nbsp;
+world, you know, at something I think is really&nbsp;&nbsp;
+
+00:39:51.880 --> 00:40:01.440
+important. But somehow we’re—our source of meaning&nbsp;
+is going to have to be something other than that.&nbsp;
+
+00:40:01.440 --> 00:40:14.040
+FROMAN: Yes, Cam.
+Q: Thanks. Cam Kerry at the Brookings Institution.&nbsp;
+
+00:40:15.520 --> 00:40:24.200
+One of the things that leapt out at me in the—from&nbsp;
+the U.K. AI Safety Report is the possibility that,&nbsp;&nbsp;
+
+00:40:24.200 --> 00:40:33.320
+come 2030 or so, that scaling up may run&nbsp;
+out of data. How do you then scale? How&nbsp;&nbsp;
+
+00:40:33.320 --> 00:40:43.360
+do you make the models smarter? And what&nbsp;
+are the limitations of that data? I mean,&nbsp;&nbsp;
+
+00:40:43.360 --> 00:40:53.120
+there’s tremendous amount of text, video&nbsp;
+information that’s digitized, a tremendous&nbsp;&nbsp;
+
+00:40:53.120 --> 00:40:59.472
+amount that resides in our minds and in the&nbsp;
+universe that is not. How do you deal with that?&nbsp;
+
+00:40:59.472 --> 00:41:05.960
+AMODEI: Yeah. So a couple answers on this. One&nbsp;
+is that in the last six months there have been&nbsp;&nbsp;
+
+00:41:05.960 --> 00:41:13.160
+some innovations—actually not developed by us.&nbsp;
+You know, first, came from OpenAI, actually,&nbsp;&nbsp;
+
+00:41:14.120 --> 00:41:22.640
+but others that we have made—that obviate the&nbsp;
+need for as much data as we need before. These&nbsp;&nbsp;
+
+00:41:22.640 --> 00:41:28.800
+are the so-called reasoning models, where they&nbsp;
+basically—they have thoughts. They start to think&nbsp;&nbsp;
+
+00:41:28.800 --> 00:41:35.960
+through the answers to complex questions. And&nbsp;
+then they train on kind of their own thoughts.&nbsp;
+
+00:41:35.960 --> 00:41:40.360
+You can think about how humans do this, where&nbsp;
+sometimes I can learn things by—you know, I’ll&nbsp;&nbsp;
+
+00:41:40.360 --> 00:41:45.440
+make a plan in my head and then I’ll think about&nbsp;
+it again and I’ll say, oh, actually, you know,&nbsp;&nbsp;
+
+00:41:45.440 --> 00:41:50.200
+on second thought, that doesn’t really make much&nbsp;
+sense. Like, what are you thinking, right? And&nbsp;&nbsp;
+
+00:41:50.200 --> 00:41:53.240
+then you kind of learn something from this. Of&nbsp;
+course, you also have to act in the world. You&nbsp;&nbsp;
+
+00:41:53.240 --> 00:41:59.600
+also have to act in the real world. But AIs have&nbsp;
+not been making use of that kind of cognition at&nbsp;&nbsp;
+
+00:41:59.600 --> 00:42:09.600
+all until recently. So far, that’s mostly applied&nbsp;
+to tasks like math and computer programming. But&nbsp;&nbsp;
+
+00:42:09.600 --> 00:42:14.760
+my view, without being too specific, is that it’s&nbsp;
+not going to be terribly difficult to extend that&nbsp;&nbsp;
+
+00:42:14.760 --> 00:42:21.040
+kind of thinking to a much wider range of tasks.
+The second point is, even if we do run out of&nbsp;&nbsp;
+
+00:42:21.040 --> 00:42:27.320
+data in 2030, if the exponential continues&nbsp;
+for even two or three more years it may&nbsp;&nbsp;
+
+00:42:27.320 --> 00:42:33.840
+get us to a point where we’re kind of already&nbsp;
+at the—at the genius level. And, you know, that&nbsp;&nbsp;
+
+00:42:33.840 --> 00:42:38.120
+that may be enough for a lot of these changes.&nbsp;
+And we may also be able to ask the models, hey,&nbsp;&nbsp;
+
+00:42:38.120 --> 00:42:43.600
+we have this problem. Human scientists weren’t&nbsp;
+able to solve it. Can you help us solve this&nbsp;&nbsp;
+
+00:42:44.280 --> 00:42:52.080
+problem? I do still give a small likelihood that,&nbsp;
+for whatever reason, both of those things won’t&nbsp;&nbsp;
+
+00:42:52.080 --> 00:42:55.760
+work out or aren’t as they appear, and data&nbsp;
+could be one of the plausible things that&nbsp;&nbsp;
+
+00:42:55.760 --> 00:43:01.200
+could—that could block us. I thought it was a very&nbsp;
+plausible blocker one or two years ago. I thought&nbsp;&nbsp;
+
+00:43:01.200 --> 00:43:04.840
+one or two years ago if something would stop&nbsp;
+the show, this was in the top three of the list&nbsp;&nbsp;
+
+00:43:04.840 --> 00:43:14.240
+of things that would. But I think my potential&nbsp;
+skepticism here has been not completely refuted,&nbsp;&nbsp;
+
+00:43:14.240 --> 00:43:17.120
+but I think reasonably well refuted.
+FROMAN: What are the top three&nbsp;&nbsp;
+
+00:43:17.120 --> 00:43:22.160
+things that could stop the show?
+AMODEI: So, actually, at this point&nbsp;&nbsp;
+
+00:43:22.160 --> 00:43:26.960
+I think the number-one thing that could stop it&nbsp;
+would be an interruption to the supply of GPUs.&nbsp;&nbsp;
+
+00:43:27.680 --> 00:43:34.200
+If, for instance, the small, disputed territory&nbsp;
+where all the GPU is produced had some military&nbsp;&nbsp;
+
+00:43:34.200 --> 00:43:43.080
+conflict, that would certainly do it. I think&nbsp;
+another thing would be if there’s a large enough&nbsp;&nbsp;
+
+00:43:43.080 --> 00:43:48.200
+disruption to the stock market that messes with&nbsp;
+the capitalization of these companies. Basically,&nbsp;&nbsp;
+
+00:43:48.200 --> 00:43:57.760
+a kind of—a kind of belief that the technology&nbsp;
+will not, you know, move forward, and that&nbsp;&nbsp;
+
+00:43:57.760 --> 00:44:02.720
+kind of creates a self-fulfilling prophecy&nbsp;
+where there’s not enough capitalization. And,&nbsp;&nbsp;
+
+00:44:02.720 --> 00:44:10.040
+third, I would say, if I or we, the field, are&nbsp;
+kind of wrong about the promising-ness of this&nbsp;&nbsp;
+
+00:44:10.040 --> 00:44:17.200
+new paradigm of kind of learning from your own&nbsp;
+data. If somehow it’s not as broad as it seems,&nbsp;&nbsp;
+
+00:44:17.200 --> 00:44:22.560
+or just there’s more to getting it right that&nbsp;
+we think there are some insights missing.&nbsp;
+
+00:44:22.560 --> 00:44:27.320
+FROMAN: We’ll go to an online question.
+OPERATOR: We’ll take the next question&nbsp;&nbsp;
+
+00:44:27.320 --> 00:44:34.280
+from Esther Dyson.
+AMODEI: I recognize that name.&nbsp;
+
+00:44:34.280 --> 00:44:47.360
+OPERATOR: Ms. Dyson, please unmute your line.
+Q: Thank you. Apologies. Esther Dyson,&nbsp;&nbsp;
+
+00:44:47.360 --> 00:44:56.520
+writing a book called Term Limits on term&nbsp;
+limits for people, and for AIs, and so forth.&nbsp;
+
+00:44:56.520 --> 00:45:03.560
+I have a question about this whole existential&nbsp;
+risk thing. It seems to me that the bigger risks,&nbsp;&nbsp;
+
+00:45:03.560 --> 00:45:09.800
+honestly, are humans, who are even more&nbsp;
+unexplainable than AIs, but humans and their&nbsp;&nbsp;
+
+00:45:09.800 --> 00:45:17.800
+business models using AIs. And then specifically&nbsp;
+there’s the famous paper clip problem, where you&nbsp;&nbsp;
+
+00:45:17.800 --> 00:45:27.320
+ask the AI to make paper clips and it does that&nbsp;
+to the exclusion of anything else. And this is&nbsp;&nbsp;
+
+00:45:27.320 --> 00:45:35.640
+slightly metaphorical, but the world seems to&nbsp;
+be going mad for datacenters. And it really is&nbsp;&nbsp;
+
+00:45:35.640 --> 00:45:42.480
+kind of draining resources from everything&nbsp;
+else to fund datacenters, AI, data pools,&nbsp;&nbsp;
+
+00:45:42.480 --> 00:45:52.440
+whatever. And so in a sense, AI is creating a&nbsp;
+fitness function for society that is, I think,&nbsp;&nbsp;
+
+00:45:52.440 --> 00:46:00.760
+harming the value of humans, which is not&nbsp;
+just their intellectual capacity. That’s&nbsp;&nbsp;
+
+00:46:00.760 --> 00:46:04.360
+the end of the question. Thank you.
+AMODEI: So, you know, I would say,&nbsp;&nbsp;
+
+00:46:04.360 --> 00:46:10.400
+just as there are many different benefits of&nbsp;
+AI—and every time we produce a new AI—every&nbsp;&nbsp;
+
+00:46:10.400 --> 00:46:16.280
+time we produce a new AI model it has, you know,&nbsp;
+a long list of ten benefits that we anticipated&nbsp;&nbsp;
+
+00:46:16.280 --> 00:46:19.440
+and then a bunch more that we didn’t. Like,&nbsp;
+every time we release a new model there’s,&nbsp;&nbsp;
+
+00:46:19.440 --> 00:46:24.000
+like, new use cases and customers are, like, I&nbsp;
+didn’t even think of doing that with an AI system.&nbsp;&nbsp;
+
+00:46:24.000 --> 00:46:29.560
+It is unfortunately also the case that, like,&nbsp;
+there is—you know, we shouldn’t say this risk is&nbsp;&nbsp;
+
+00:46:29.560 --> 00:46:34.320
+distraction from that risk. It just unfortunately&nbsp;
+is the case that there are many different risks to&nbsp;&nbsp;
+
+00:46:34.320 --> 00:46:38.320
+the AI systems. And if we want to get through&nbsp;
+this, we somehow have to deal with them all.&nbsp;
+
+00:46:38.320 --> 00:46:43.800
+So I think it is a big risk that humans&nbsp;
+will misuse the AI systems. I think it is&nbsp;&nbsp;
+
+00:46:43.800 --> 00:46:49.360
+a big risk that the AI systems themselves we&nbsp;
+may have difficulty controlling them. Again,&nbsp;&nbsp;
+
+00:46:49.360 --> 00:46:55.680
+to use the analogy of a country of geniuses in a&nbsp;
+datacenter, we plop down a country of, you know,&nbsp;&nbsp;
+
+00:46:55.680 --> 00:47:01.920
+ten million geniuses in, you know, Antarctica or&nbsp;
+something. We’re going to have multiple questions&nbsp;&nbsp;
+
+00:47:01.920 --> 00:47:06.880
+about what that will do to humanity. You know,&nbsp;
+we’re going to ask, well, who’s—you know, is some&nbsp;&nbsp;
+
+00:47:06.880 --> 00:47:11.720
+existing—does some existing country own them? Is&nbsp;
+it—is it doing their bidding? And what will that&nbsp;&nbsp;
+
+00:47:11.720 --> 00:47:17.640
+do? You know, are the benefits—you know, is the&nbsp;
+outcome of that beneficial? We’ll say, you know,&nbsp;&nbsp;
+
+00:47:17.640 --> 00:47:21.920
+are there—are there individuals who could misuse&nbsp;
+it? And we’ll say, what are the intentions,&nbsp;&nbsp;
+
+00:47:22.440 --> 00:47:27.480
+you know, of that country of geniuses itself?
+And then to get at the question you asked near&nbsp;&nbsp;
+
+00:47:27.480 --> 00:47:33.920
+the end, like, are there kind of more distributed&nbsp;
+societal things? Like, I certainly believe that&nbsp;&nbsp;
+
+00:47:33.920 --> 00:47:39.600
+if, you know, more and more of the world is—more&nbsp;
+and more of our energy is devoted to AI systems,&nbsp;&nbsp;
+
+00:47:39.600 --> 00:47:43.760
+like, you know, it’ll be great. They’ll do&nbsp;
+things really efficiently. But, like, you know,&nbsp;&nbsp;
+
+00:47:43.760 --> 00:47:47.520
+also could that make some of our existing&nbsp;
+environmental problems worse? Like, I think&nbsp;&nbsp;
+
+00:47:47.520 --> 00:47:52.160
+that’s a real risk. And then you can say, well,&nbsp;
+will the AIs be better at helping us to solve&nbsp;&nbsp;
+
+00:47:52.160 --> 00:47:57.240
+our environmental problems? So we spend a bunch of&nbsp;
+energy, and then the AI—the AI systems, you know,&nbsp;&nbsp;
+
+00:47:57.240 --> 00:48:04.400
+it kind of—you know, it turns—we end up better&nbsp;
+than we started if we’re able to solve it. So I’m&nbsp;&nbsp;
+
+00:48:04.400 --> 00:48:08.840
+optimistic that that will be the case, but that’s,&nbsp;
+like, another risk. Like, a number of things&nbsp;&nbsp;
+
+00:48:08.840 --> 00:48:14.520
+have to be true for it to turn out that way.
+So, you know, I just think we’re at a time of&nbsp;&nbsp;
+
+00:48:14.520 --> 00:48:25.200
+great change. And therefore, you know, we have to&nbsp;
+make extraordinarily wise choices to get through&nbsp;&nbsp;
+
+00:48:25.200 --> 00:48:30.280
+it. I mean, you know, I recognize the name of&nbsp;
+the person asking the question. And I might—I&nbsp;&nbsp;
+
+00:48:30.280 --> 00:48:34.480
+might get this wrong, but I think it was your—I&nbsp;
+think it was your father who said—I listened to&nbsp;&nbsp;
+
+00:48:34.480 --> 00:48:39.160
+a video of him, because I was—I was a physicist.&nbsp;
+And I listened to a video of him, where, you know,&nbsp;&nbsp;
+
+00:48:39.160 --> 00:48:45.360
+he said, we have all these problems today and&nbsp;
+we—you know, it seems like we can’t solve them.&nbsp;&nbsp;
+
+00:48:45.360 --> 00:48:50.480
+But, you know, I remember—I remember in my&nbsp;
+day, you know, it really seemed like we had&nbsp;&nbsp;
+
+00:48:50.480 --> 00:48:55.920
+all these, you know, severe, severe, you know,&nbsp;
+problem—you know, thinking of just World War II,&nbsp;&nbsp;
+
+00:48:55.920 --> 00:48:59.920
+or the Cold War, or nuclear annihilation.&nbsp;
+And somehow we made it through. So it&nbsp;&nbsp;
+
+00:48:59.920 --> 00:49:07.920
+doesn’t mean we will again, but. (Laughter.)
+FROMAN: Yes. The woman in the back, there.&nbsp;
+
+00:49:07.920 --> 00:49:14.560
+Q: Hi. My name is Carmem Domingues. I’m an AI&nbsp;
+specialist with a background in development,&nbsp;&nbsp;
+
+00:49:14.560 --> 00:49:18.560
+implementation, and, more recently,&nbsp;
+focusing a bit more on the policy side.&nbsp;
+
+00:49:18.560 --> 00:49:23.440
+I hear loud and clear on the lack of awareness&nbsp;
+generally of what is AI and what is not AI,&nbsp;&nbsp;
+
+00:49:23.440 --> 00:49:28.600
+and what it can and cannot do. But I’m going to&nbsp;
+skip over that. I do some science communication&nbsp;&nbsp;
+
+00:49:28.600 --> 00:49:35.720
+around that too. But my question today is around&nbsp;
+a few months ago you brought on Kyle Fish as&nbsp;&nbsp;
+
+00:49:35.720 --> 00:49:42.080
+an AI welfare researcher to look at, you know,&nbsp;
+sentience or lack of thereof of future AI models,&nbsp;&nbsp;
+
+00:49:42.080 --> 00:49:45.840
+and whether they might deserve moral&nbsp;
+consideration and protections in the&nbsp;&nbsp;
+
+00:49:45.840 --> 00:49:51.560
+future. If you could talk a bit about that, the&nbsp;
+reasoning for that, and if you have an equivalent&nbsp;&nbsp;
+
+00:49:51.560 --> 00:49:56.240
+human welfare research team going. Thanks.
+AMODEI: Yeah. So this is—this is another&nbsp;&nbsp;
+
+00:49:56.240 --> 00:50:04.680
+one of those topics that’s going to make me sound&nbsp;
+completely insane. So it is actually my view that,&nbsp;&nbsp;
+
+00:50:04.680 --> 00:50:10.800
+you know, if we build these systems and you know,&nbsp;
+they differ in many details from the way the human&nbsp;&nbsp;
+
+00:50:10.800 --> 00:50:17.000
+brain is built, but the count of neurons, the&nbsp;
+count of connections, is strikingly similar. Some&nbsp;&nbsp;
+
+00:50:17.000 --> 00:50:25.080
+of the concepts are strikingly similar. I have&nbsp;
+a—I have a functionalist view of, you know, moral&nbsp;&nbsp;
+
+00:50:27.040 --> 00:50:32.400
+welfare of the nature of experience, perhaps&nbsp;
+even of consciousness. And so I think we should&nbsp;&nbsp;
+
+00:50:32.400 --> 00:50:38.680
+at least consider the question of, if we are&nbsp;
+building these systems and they do all kinds&nbsp;&nbsp;
+
+00:50:38.680 --> 00:50:44.640
+of things like humans as well as humans, and seem&nbsp;
+to have a lot of the same cognitive capacities,&nbsp;&nbsp;
+
+00:50:44.640 --> 00:50:50.360
+if it quacks like a duck and it walks like a duck,&nbsp;
+maybe it’s a duck. And we should really think&nbsp;&nbsp;
+
+00:50:50.360 --> 00:50:58.360
+about, you know, do these things have, you know,&nbsp;
+real experience that’s meaningful in some way.&nbsp;
+
+00:50:58.360 --> 00:51:03.880
+If we’re deploying millions of them and we’re&nbsp;
+not thinking about the experience that they have,&nbsp;&nbsp;
+
+00:51:03.880 --> 00:51:08.800
+and they may not have any. It is a very&nbsp;
+hard question to answer. It’s something we&nbsp;&nbsp;
+
+00:51:08.800 --> 00:51:12.440
+should think about very seriously. And this&nbsp;
+isn’t just a philosophical question. I was&nbsp;&nbsp;
+
+00:51:12.440 --> 00:51:17.800
+surprised to learn there are surprisingly&nbsp;
+practical things you can do. So, you know,&nbsp;&nbsp;
+
+00:51:17.800 --> 00:51:23.880
+something we’re thinking about starting to deploy&nbsp;
+is, you know, when we deploy—when we deploy our&nbsp;&nbsp;
+
+00:51:23.880 --> 00:51:30.040
+models in their deployment environments&nbsp;
+just giving the model a button that says,&nbsp;&nbsp;
+
+00:51:30.040 --> 00:51:35.000
+“I quit this job,” that the model can press,&nbsp;
+right? It’s just some kind of very basic,&nbsp;&nbsp;
+
+00:51:35.000 --> 00:51:41.120
+you know, preference framework where you say,&nbsp;
+if—hypothesizing the model did have experience,&nbsp;&nbsp;
+
+00:51:41.120 --> 00:51:46.160
+and that it hated the job enough, giving it the&nbsp;
+ability to press the button, “I quit this job.”&nbsp;&nbsp;
+
+00:51:46.720 --> 00:51:50.680
+If you find the models pressing this button&nbsp;
+a lot for things that are really unpleasant,&nbsp;&nbsp;
+
+00:51:50.680 --> 00:51:54.560
+you know, maybe you should pay some—it doesn’t&nbsp;
+mean you’re convinced, but maybe you should pay&nbsp;&nbsp;
+
+00:51:54.560 --> 00:51:59.540
+some attention to it. Sounds crazy, I know. It’s&nbsp;
+probably the craziest thing I’ve said so far.&nbsp;
+
+00:51:59.540 --> 00:52:05.240
+FROMAN: Way in the back there. Trooper, yeah.
+Q: Hi. Trooper Sanders.&nbsp;
+
+00:52:05.240 --> 00:52:12.240
+You talked about the excitement of AI and medical&nbsp;
+science, biology, chemistry, et cetera. If you&nbsp;&nbsp;
+
+00:52:12.240 --> 00:52:19.120
+could say what—is there any excitement around the&nbsp;
+social sciences? So, you know, most of health care&nbsp;&nbsp;
+
+00:52:19.120 --> 00:52:24.480
+is done outside of the pill box and the exam room.&nbsp;
+Public health involves a number of other areas.&nbsp;&nbsp;
+
+00:52:24.480 --> 00:52:29.360
+Can you say anything about that side of things?
+AMODEI: Yeah. I mean, if I think about&nbsp;&nbsp;
+
+00:52:29.360 --> 00:52:35.760
+epidemiology, you know, when I was in grad school&nbsp;
+there was a project being done by the Gates&nbsp;&nbsp;
+
+00:52:35.760 --> 00:52:42.880
+Foundation to use kind of, you know, mathematical&nbsp;
+and computational methods around epidemiology. I&nbsp;&nbsp;
+
+00:52:42.880 --> 00:52:48.760
+think they were, you know, planning to use it to&nbsp;
+help eradicate malaria, polio, other areas. The&nbsp;&nbsp;
+
+00:52:48.760 --> 00:52:54.520
+quantity of data that we get and the ability to&nbsp;
+pull all the pieces together and understand what’s&nbsp;&nbsp;
+
+00:52:54.520 --> 00:53:01.640
+going on in an epidemic, I bet that could&nbsp;
+benefit hugely from AI. The clinical trial&nbsp;&nbsp;
+
+00:53:01.640 --> 00:53:07.280
+process. We’ve already seen things like this.
+So actually this is something Anthropic has&nbsp;&nbsp;
+
+00:53:07.280 --> 00:53:15.160
+done with Novo Nordisk, the maker of Ozempic&nbsp;
+and other drugs. At the end of a clinical trial&nbsp;&nbsp;
+
+00:53:15.160 --> 00:53:19.720
+you have to write a clinical study report.&nbsp;
+You know, it summarizes adverse incidents,&nbsp;&nbsp;
+
+00:53:19.720 --> 00:53:25.040
+does all the statistical analysis, to present&nbsp;
+to the FDA or other regulatory agencies for&nbsp;&nbsp;
+
+00:53:25.040 --> 00:53:29.680
+whether to approve the drug. Typically, this&nbsp;
+takes about ten weeks. They’ve started using&nbsp;&nbsp;
+
+00:53:29.680 --> 00:53:34.240
+our model for this. And the model takes about&nbsp;
+ten minutes to write the clinical study report,&nbsp;&nbsp;
+
+00:53:34.240 --> 00:53:40.080
+and humans take about three days to check it.&nbsp;
+And the quality, at least as we’ve seen in early&nbsp;&nbsp;
+
+00:53:40.080 --> 00:53:45.320
+studies—that doesn’t determine everything—has&nbsp;
+been deemed to be comparable to what—to what&nbsp;&nbsp;
+
+00:53:45.320 --> 00:53:50.760
+humans are able to do with the ten-week process.
+So we need to do clinical trials. There’s a lot&nbsp;&nbsp;
+
+00:53:50.760 --> 00:53:55.440
+of social science problems around that. There’s&nbsp;
+a lot of regulatory problems. I write about that&nbsp;&nbsp;
+
+00:53:55.440 --> 00:54:00.080
+a bit in the essay, that I think those things are&nbsp;
+going to—are going to be the thing that that limit&nbsp;&nbsp;
+
+00:54:00.080 --> 00:54:05.400
+the rate of progress. But even within things like&nbsp;
+clinical trials, I think the AI systems will be&nbsp;&nbsp;
+
+00:54:05.400 --> 00:54:13.320
+able to help a lot in, if not dissolving those&nbsp;
+questions, at least radically simplifying them.&nbsp;
+
+00:54:13.320 --> 00:54:19.060
+FROMAN: Yes, right here.&nbsp;
+There’s a microphone coming.&nbsp;
+
+00:54:19.060 --> 00:54:26.640
+Q: I’m Louise Shelley. I’m an expert on the.&nbsp;
+Illicit trade, from George Mason University.&nbsp;
+
+00:54:26.640 --> 00:54:34.520
+Next week there is a global summit of the OECD&nbsp;
+on illicit trade. But what you’ve talked about&nbsp;&nbsp;
+
+00:54:34.520 --> 00:54:40.280
+is not what I expected to hear on this problem&nbsp;
+of smuggling of parts. And it’s on no one’s radar&nbsp;&nbsp;
+
+00:54:40.280 --> 00:54:45.880
+screen. What happens when you’re talking about&nbsp;
+it? Because it’s not reaching the community that&nbsp;&nbsp;
+
+00:54:45.880 --> 00:54:51.480
+is needing to protect this illicit trade.
+AMODEI: I didn’t hear the last part of&nbsp;&nbsp;
+
+00:54:51.480 --> 00:54:53.800
+the question.
+FROMAN: So how&nbsp;&nbsp;
+
+00:54:53.800 --> 00:54:57.280
+come these issues aren’t on the agenda of&nbsp;
+those people concerned about illicit trade?&nbsp;
+
+00:54:57.280 --> 00:55:04.200
+AMODEI: Yeah. You know, yeah. I think, my answer&nbsp;
+to that is, you know, it should be on the radar of&nbsp;&nbsp;
+
+00:55:04.200 --> 00:55:11.760
+those people. You know, again, I have a world view&nbsp;
+here that not everyone shares. And I may be right&nbsp;&nbsp;
+
+00:55:11.760 --> 00:55:17.320
+or I may be wrong. But all I can say is if this&nbsp;
+world view is correct then, you know, we should&nbsp;&nbsp;
+
+00:55:17.320 --> 00:55:22.680
+be worrying a lot more about smuggling these GPUs&nbsp;
+than, you know, we’re worried about smuggling,&nbsp;&nbsp;
+
+00:55:22.680 --> 00:55:32.360
+you know, guns, or even drones, or fentanyl,&nbsp;
+or whatever. Yeah, but—you know, if you were&nbsp;&nbsp;
+
+00:55:32.360 --> 00:55:36.960
+to smuggle five million of these to China—and,&nbsp;
+you know, to be clear, you know, that’s, like,&nbsp;&nbsp;
+
+00:55:36.960 --> 00:55:43.200
+$20 billion of value or something like that—you&nbsp;
+know, that would drastically change the national&nbsp;&nbsp;
+
+00:55:43.200 --> 00:55:47.560
+security balance of the world. I think it’s&nbsp;
+the—I think it’s the most important thing.&nbsp;
+
+00:55:47.560 --> 00:55:52.680
+So, you know, again, this is—this is the dilemma&nbsp;
+of am I just crazy or does the world have a big,&nbsp;&nbsp;
+
+00:55:52.680 --> 00:55:56.360
+big awareness problem here? And if the&nbsp;
+world has a big, big awareness problem&nbsp;&nbsp;
+
+00:55:56.360 --> 00:56:01.080
+here, then a downstream consequence of that is&nbsp;
+we’re focusing on all these other things. And,&nbsp;&nbsp;
+
+00:56:01.080 --> 00:56:05.480
+you know, because when you say illicit trade&nbsp;
+there’s certain things that people have been&nbsp;&nbsp;
+
+00:56:05.480 --> 00:56:09.200
+focusing on for a long time, this is&nbsp;
+a new thing. But that doesn’t mean&nbsp;&nbsp;
+
+00:56:09.200 --> 00:56:15.400
+it’s not the most important thing.
+FROMAN: Ah, so many good questions,&nbsp;&nbsp;
+
+00:56:15.400 --> 00:56:23.240
+I’m sure. This gentleman right here.
+Q: Thank you. Alan Raul. Practicing lawyer,&nbsp;&nbsp;
+
+00:56:23.240 --> 00:56:27.240
+lecturer at Harvard Law School, and&nbsp;
+future useless person. (Laughter.)&nbsp;
+
+00:56:28.440 --> 00:56:31.760
+AMODEI: So are we all.
+Q: So I’d like to follow up on your various&nbsp;&nbsp;
+
+00:56:31.760 --> 00:56:36.160
+comments on national security. You mentioned the&nbsp;
+Artificial Intelligence Security Institute and&nbsp;&nbsp;
+
+00:56:36.160 --> 00:56:43.840
+its testing. The Biden executive order on AI had&nbsp;
+mandatory reporting of acquisition or development&nbsp;&nbsp;
+
+00:56:43.840 --> 00:56:52.480
+of super-capable, and to the 26 FLOP, dual-use&nbsp;
+foundation models. But my question is, how do&nbsp;&nbsp;
+
+00:56:52.480 --> 00:56:58.000
+you engage? How does, you know, Anthropic, the AI&nbsp;
+community, the developers of these super-capable&nbsp;&nbsp;
+
+00:56:58.000 --> 00:57:03.120
+models, how do they engage with, let’s just&nbsp;
+say, the U.S. national security community,&nbsp;&nbsp;
+
+00:57:03.120 --> 00:57:09.080
+the intelligence community? And practically, you&nbsp;
+know, what does that mean for the development of&nbsp;&nbsp;
+
+00:57:09.080 --> 00:57:14.792
+AI? And if you tell me you’d have to kill me,&nbsp;
+I don’t need to know that badly. (Laughter.)&nbsp;
+
+00:57:14.792 --> 00:57:22.080
+AMODEI: Yeah. So I think there are a few things&nbsp;
+here. One is typically Anthropic, in particular,&nbsp;&nbsp;
+
+00:57:22.080 --> 00:57:28.760
+although the other companies have started doing&nbsp;
+similar things, whenever we develop a new model we&nbsp;&nbsp;
+
+00:57:28.760 --> 00:57:32.960
+have a team within Anthropic called the Frontier&nbsp;
+Red Team. Some of this is happening, you know,&nbsp;&nbsp;
+
+00:57:32.960 --> 00:57:37.880
+testing with the AI Safety and Security Institutes&nbsp;
+but, you know, we work in collaboration. We&nbsp;&nbsp;
+
+00:57:37.880 --> 00:57:42.680
+develop some stuff. They develop some stuff. But&nbsp;
+the general flow has been, when we test the models&nbsp;&nbsp;
+
+00:57:42.680 --> 00:57:49.640
+for things like biological risk or cyber risk,&nbsp;
+or, you know, chemical or radiological risk, we’ll&nbsp;&nbsp;
+
+00:57:49.640 --> 00:57:54.320
+typically go to people in the national security&nbsp;
+community and say, hey, this is where the models&nbsp;&nbsp;
+
+00:57:54.320 --> 00:58:01.080
+are at in terms of these particular capabilities.
+You know, you guys should know about this because,&nbsp;&nbsp;
+
+00:58:01.080 --> 00:58:06.600
+you know, you’re the ones who are responsible for&nbsp;
+detecting the bad actors who would—who would do&nbsp;&nbsp;
+
+00:58:06.600 --> 00:58:10.640
+this with the models. You know what they’re&nbsp;
+capable of now. You might therefore have a&nbsp;&nbsp;
+
+00:58:10.640 --> 00:58:16.320
+sense of what the models can do that is additive&nbsp;
+or augmentative to their current capabilities,&nbsp;&nbsp;
+
+00:58:16.320 --> 00:58:20.440
+right? The part of it we miss is, like, you&nbsp;
+know, we’re not counterterrorism experts. We’re&nbsp;&nbsp;
+
+00:58:20.440 --> 00:58:24.920
+not experts on all the bad guys in the world&nbsp;
+and what their—what their capabilities are,&nbsp;&nbsp;
+
+00:58:24.920 --> 00:58:29.560
+and what, you know, large language models&nbsp;
+would add to the picture. And so we’ve had a&nbsp;&nbsp;
+
+00:58:29.560 --> 00:58:35.160
+very productive dialog with them on these issues.
+The other topic which we’ve talked to them about&nbsp;&nbsp;
+
+00:58:35.160 --> 00:58:41.360
+is the security of the—you know, the companies&nbsp;
+themselves. You know, this was one of the things&nbsp;&nbsp;
+
+00:58:41.360 --> 00:58:46.320
+in our kind of OSTP submission of, you know,&nbsp;
+making this more formal, making this something&nbsp;&nbsp;
+
+00:58:46.320 --> 00:58:51.160
+the U.S. government does as a matter of course.&nbsp;
+But, you know, if we’re worried that we’re going&nbsp;&nbsp;
+
+00:58:51.160 --> 00:58:58.800
+to be attacked digitally or, you know—or, you&nbsp;
+know, via a kind of, you know, human means,&nbsp;&nbsp;
+
+00:58:58.800 --> 00:59:04.040
+insider threat, then, you know, we’ll often talk&nbsp;
+to the national security community about that.&nbsp;
+
+00:59:05.040 --> 00:59:09.320
+And I think the—you know, the third&nbsp;
+kind of interaction is, you know,&nbsp;&nbsp;
+
+00:59:09.320 --> 00:59:13.680
+about the national security implications of the&nbsp;
+models, right? We’ve been—you know, these things&nbsp;&nbsp;
+
+00:59:13.680 --> 00:59:18.120
+that I’m saying publicly now, I’ve been—you know,&nbsp;
+I’ve been—I’ve been saying them in some form to&nbsp;&nbsp;
+
+00:59:18.120 --> 00:59:24.480
+some people for quite a while. Then I think the&nbsp;
+fourth thing is there’s an opportunity to apply&nbsp;&nbsp;
+
+00:59:24.480 --> 00:59:31.440
+the models to enhance our national security. This&nbsp;
+is something that I, and Anthropic, have been&nbsp;&nbsp;
+
+00:59:31.440 --> 00:59:35.800
+supportive of, although we want to make sure that&nbsp;
+there’s the right guardrails, right? On one hand,&nbsp;&nbsp;
+
+00:59:35.800 --> 00:59:39.840
+I think, you know, if we don’t apply these&nbsp;
+technologies for our national security, we are&nbsp;&nbsp;
+
+00:59:39.840 --> 00:59:44.640
+going to be defenseless against our adversaries.
+On the other hand, I think everyone believes that&nbsp;&nbsp;
+
+00:59:44.640 --> 00:59:48.600
+there should be limits. You know, I don’t&nbsp;
+think there’s anyone who thinks, you know,&nbsp;&nbsp;
+
+00:59:48.600 --> 00:59:55.440
+we should—we should, you know, hook up the—hook&nbsp;
+up AI systems to nuclear weapons and let them&nbsp;&nbsp;
+
+00:59:55.440 --> 01:00:01.320
+fire nuclear weapons without humans being in the&nbsp;
+loop. That’s the plot of Dr. Strangelove. Yeah,&nbsp;&nbsp;
+
+01:00:01.320 --> 01:00:05.840
+that is—that is literally the plot of Dr.&nbsp;
+Strangelove. So somewhere between there,&nbsp;&nbsp;
+
+01:00:05.840 --> 01:00:11.360
+there is some—like, you know, there’s some ground.&nbsp;
+And, you know, we’re kind of still working on&nbsp;&nbsp;
+
+01:00:11.360 --> 01:00:15.760
+defining that. It’s one of the things where we&nbsp;
+hope to kind of be leaders in defining what the&nbsp;&nbsp;
+
+01:00:15.760 --> 01:00:20.000
+appropriate use of AI for national security&nbsp;
+is. But that’s another area where we’ve had&nbsp;&nbsp;
+
+01:00:20.000 --> 01:00:25.440
+interaction with the national security community.
+FROMAN: Your comment a couple minutes ago about&nbsp;&nbsp;
+
+01:00:25.440 --> 01:00:32.000
+trying to understand the experience of the AI&nbsp;
+models has been sort of sinking in for me. So&nbsp;&nbsp;
+
+01:00:32.000 --> 01:00:38.200
+let me just conclude with one final question.&nbsp;
+Which is, in the world that you envisage,&nbsp;&nbsp;
+
+01:00:38.200 --> 01:00:45.440
+what does it mean to be human?
+AMODEI: Yeah. You know, I think&nbsp;&nbsp;
+
+01:00:45.440 --> 01:00:51.120
+my picture of it—the thing that seems—the&nbsp;
+thing that seems most—there are maybe two&nbsp;&nbsp;
+
+01:00:51.120 --> 01:00:59.160
+things that seem most human to me. The first&nbsp;
+thing that seems most human to me is, you know,&nbsp;&nbsp;
+
+01:00:59.160 --> 01:01:06.840
+struggling through our relationships with other&nbsp;
+humans, our obligations to them, you know,&nbsp;&nbsp;
+
+01:01:06.840 --> 01:01:13.480
+how we have to treat them, the difficulties we&nbsp;
+have in our relationships with other humans and&nbsp;&nbsp;
+
+01:01:13.480 --> 01:01:18.760
+how we overcome those difficulties. You know,&nbsp;
+when I—when I think of, you know, both things&nbsp;&nbsp;
+
+01:01:18.760 --> 01:01:22.480
+that people are proud of doing and the biggest&nbsp;
+mistakes people have made, they almost always&nbsp;&nbsp;
+
+01:01:22.480 --> 01:01:28.640
+relate—they almost always relate to that. And&nbsp;
+AI systems maybe can help us to do that better,&nbsp;&nbsp;
+
+01:01:28.640 --> 01:01:31.960
+but I think that will always be one of the&nbsp;
+quintessential challenges of being human.&nbsp;
+
+01:01:31.960 --> 01:01:39.320
+And I think maybe the second challenge is, you&nbsp;
+know, the ambition to do very difficult things,&nbsp;&nbsp;
+
+01:01:39.320 --> 01:01:46.000
+which, again, I will repeat, I think will&nbsp;
+ultimately be unaffected by the existence of AI&nbsp;&nbsp;
+
+01:01:46.000 --> 01:01:52.040
+systems that are smarter than us and can do things&nbsp;
+that we cannot do. I, again, think of, like, human&nbsp;&nbsp;
+
+01:01:52.040 --> 01:01:59.000
+chess champions are still celebrities. You know,&nbsp;
+I can—you know, I can learn to swim or learn to&nbsp;&nbsp;
+
+01:01:59.000 --> 01:02:03.360
+play tennis, and the fact that I am not the world&nbsp;
+champion does not—does not negate the meaning of&nbsp;&nbsp;
+
+01:02:03.360 --> 01:02:10.640
+those activities. And you know, even things that&nbsp;
+I might do over fifty years, over a hundred years,&nbsp;&nbsp;
+
+01:02:11.800 --> 01:02:18.120
+you know, I want those things to retain their—to&nbsp;
+retain their meaning and, you know, the ability of&nbsp;&nbsp;
+
+01:02:18.120 --> 01:02:27.360
+humans to strive towards these things, not to—not&nbsp;
+to give up. You know, again, I think—I think those&nbsp;&nbsp;
+
+01:02:27.360 --> 01:02:33.000
+two things are maybe what I would identify.
+FROMAN: Please join me in thanking Dario Amodei&nbsp;&nbsp;
+
+01:02:33.000 --> 01:02:37.122
+for spending time with us. (Applause.)
+AMODEI: Thank you for having me.&nbsp;
+
+01:02:37.122 --> 01:02:39.373
+(END)
+This is an uncorrected transcript.
+

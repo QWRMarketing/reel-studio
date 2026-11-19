@@ -1,0 +1,3682 @@
+{
+ "title": "The chip race India started first — part 1",
+ "fps": 25,
+ "width": 1920,
+ "height": 1080,
+ "duration": 70.03,
+ "voice": "projects/chip-race/voice.mp3",
+ "words": [
+  {
+   "text": "The",
+   "start": 0.035,
+   "end": 0.157
+  },
+  {
+   "text": "country",
+   "start": 0.226,
+   "end": 0.609
+  },
+  {
+   "text": "the",
+   "start": 0.661,
+   "end": 0.765
+  },
+  {
+   "text": "whole",
+   "start": 0.852,
+   "end": 1.078
+  },
+  {
+   "text": "world",
+   "start": 1.183,
+   "end": 1.513
+  },
+  {
+   "text": "can't",
+   "start": 1.635,
+   "end": 1.896
+  },
+  {
+   "text": "do",
+   "start": 1.948,
+   "end": 2.087
+  },
+  {
+   "text": "without",
+   "start": 2.122,
+   "end": 2.487
+  },
+  {
+   "text": "could",
+   "start": 2.57,
+   "end": 2.691
+  },
+  {
+   "text": "have",
+   "start": 2.726,
+   "end": 2.813
+  },
+  {
+   "text": "been",
+   "start": 2.848,
+   "end": 2.987
+  },
+  {
+   "text": "India.",
+   "start": 3.039,
+   "end": 3.875
+  },
+  {
+   "text": "In",
+   "start": 4.475,
+   "end": 4.805
+  },
+  {
+   "text": "1987,",
+   "start": 4.84,
+   "end": 5.414
+  },
+  {
+   "text": "we",
+   "start": 5.497,
+   "end": 5.601
+  },
+  {
+   "text": "were",
+   "start": 5.636,
+   "end": 5.775
+  },
+  {
+   "text": "two",
+   "start": 5.862,
+   "end": 6.088
+  },
+  {
+   "text": "years",
+   "start": 6.157,
+   "end": 6.418
+  },
+  {
+   "text": "behind",
+   "start": 6.488,
+   "end": 6.766
+  },
+  {
+   "text": "the",
+   "start": 6.801,
+   "end": 6.888
+  },
+  {
+   "text": "best",
+   "start": 6.94,
+   "end": 7.183
+  },
+  {
+   "text": "chipmakers",
+   "start": 7.236,
+   "end": 7.81
+  },
+  {
+   "text": "on",
+   "start": 7.914,
+   "end": 8.001
+  },
+  {
+   "text": "earth.",
+   "start": 8.053,
+   "end": 8.244
+  },
+  {
+   "text": "TSMC",
+   "start": 8.327,
+   "end": 9.197
+  },
+  {
+   "text": "had",
+   "start": 9.301,
+   "end": 9.44
+  },
+  {
+   "text": "just",
+   "start": 9.562,
+   "end": 9.805
+  },
+  {
+   "text": "been",
+   "start": 9.857,
+   "end": 9.997
+  },
+  {
+   "text": "founded.",
+   "start": 10.066,
+   "end": 10.45
+  },
+  {
+   "text": "Then,",
+   "start": 10.532,
+   "end": 10.776
+  },
+  {
+   "text": "one",
+   "start": 10.858,
+   "end": 10.963
+  },
+  {
+   "text": "night",
+   "start": 11.032,
+   "end": 11.31
+  },
+  {
+   "text": "in",
+   "start": 11.45,
+   "end": 11.745
+  },
+  {
+   "text": "1989,",
+   "start": 11.763,
+   "end": 12.319
+  },
+  {
+   "text": "India's",
+   "start": 12.402,
+   "end": 12.732
+  },
+  {
+   "text": "chip",
+   "start": 12.819,
+   "end": 13.028
+  },
+  {
+   "text": "factory",
+   "start": 13.063,
+   "end": 13.497
+  },
+  {
+   "text": "burned",
+   "start": 13.602,
+   "end": 13.88
+  },
+  {
+   "text": "down.",
+   "start": 13.932,
+   "end": 14.297
+  },
+  {
+   "text": "Nobody",
+   "start": 14.78,
+   "end": 15.076
+  },
+  {
+   "text": "knows",
+   "start": 15.11,
+   "end": 15.337
+  },
+  {
+   "text": "how",
+   "start": 15.371,
+   "end": 15.493
+  },
+  {
+   "text": "it",
+   "start": 15.545,
+   "end": 15.615
+  },
+  {
+   "text": "started.",
+   "start": 15.65,
+   "end": 16.032
+  },
+  {
+   "text": "Everyone",
+   "start": 16.715,
+   "end": 17.097
+  },
+  {
+   "text": "says",
+   "start": 17.15,
+   "end": 17.463
+  },
+  {
+   "text": "Taiwan",
+   "start": 17.567,
+   "end": 18.123
+  },
+  {
+   "text": "won",
+   "start": 18.193,
+   "end": 18.384
+  },
+  {
+   "text": "the",
+   "start": 18.419,
+   "end": 18.489
+  },
+  {
+   "text": "chip",
+   "start": 18.523,
+   "end": 18.732
+  },
+  {
+   "text": "race.",
+   "start": 18.784,
+   "end": 19.028
+  },
+  {
+   "text": "Here's",
+   "start": 19.11,
+   "end": 19.319
+  },
+  {
+   "text": "what",
+   "start": 19.354,
+   "end": 19.476
+  },
+  {
+   "text": "they",
+   "start": 19.51,
+   "end": 19.65
+  },
+  {
+   "text": "skip.",
+   "start": 19.702,
+   "end": 20.015
+  },
+  {
+   "text": "India",
+   "start": 20.097,
+   "end": 20.428
+  },
+  {
+   "text": "and",
+   "start": 20.497,
+   "end": 20.584
+  },
+  {
+   "text": "Taiwan",
+   "start": 20.619,
+   "end": 21.21
+  },
+  {
+   "text": "started",
+   "start": 21.332,
+   "end": 21.732
+  },
+  {
+   "text": "it",
+   "start": 21.767,
+   "end": 21.819
+  },
+  {
+   "text": "together.",
+   "start": 21.906,
+   "end": 22.863
+  },
+  {
+   "text": "In",
+   "start": 23.263,
+   "end": 23.559
+  },
+  {
+   "text": "1976,",
+   "start": 23.611,
+   "end": 23.942
+  },
+  {
+   "text": "Taiwan",
+   "start": 24.024,
+   "end": 24.494
+  },
+  {
+   "text": "signed",
+   "start": 24.546,
+   "end": 24.737
+  },
+  {
+   "text": "a",
+   "start": 24.807,
+   "end": 24.842
+  },
+  {
+   "text": "deal",
+   "start": 24.894,
+   "end": 25.137
+  },
+  {
+   "text": "with",
+   "start": 25.172,
+   "end": 25.311
+  },
+  {
+   "text": "an",
+   "start": 25.346,
+   "end": 25.398
+  },
+  {
+   "text": "American",
+   "start": 25.468,
+   "end": 25.937
+  },
+  {
+   "text": "company",
+   "start": 26.007,
+   "end": 26.355
+  },
+  {
+   "text": "for",
+   "start": 26.424,
+   "end": 26.546
+  },
+  {
+   "text": "chip",
+   "start": 26.616,
+   "end": 26.824
+  },
+  {
+   "text": "technology.",
+   "start": 26.842,
+   "end": 27.503
+  },
+  {
+   "text": "That",
+   "start": 27.585,
+   "end": 27.742
+  },
+  {
+   "text": "same",
+   "start": 27.811,
+   "end": 28.055
+  },
+  {
+   "text": "year,",
+   "start": 28.09,
+   "end": 28.35
+  },
+  {
+   "text": "India's",
+   "start": 28.433,
+   "end": 28.746
+  },
+  {
+   "text": "cabinet",
+   "start": 28.816,
+   "end": 29.251
+  },
+  {
+   "text": "approved",
+   "start": 29.321,
+   "end": 29.703
+  },
+  {
+   "text": "its",
+   "start": 29.756,
+   "end": 29.86
+  },
+  {
+   "text": "own",
+   "start": 30.017,
+   "end": 30.156
+  },
+  {
+   "text": "chip",
+   "start": 30.208,
+   "end": 30.417
+  },
+  {
+   "text": "factory.",
+   "start": 30.451,
+   "end": 30.903
+  },
+  {
+   "text": "Taiwan",
+   "start": 30.986,
+   "end": 31.49
+  },
+  {
+   "text": "sent",
+   "start": 31.543,
+   "end": 31.734
+  },
+  {
+   "text": "19",
+   "start": 31.908,
+   "end": 32.308
+  },
+  {
+   "text": "young",
+   "start": 32.36,
+   "end": 32.551
+  },
+  {
+   "text": "engineers",
+   "start": 32.603,
+   "end": 33.125
+  },
+  {
+   "text": "to",
+   "start": 33.212,
+   "end": 33.317
+  },
+  {
+   "text": "America",
+   "start": 33.369,
+   "end": 33.803
+  },
+  {
+   "text": "to",
+   "start": 33.873,
+   "end": 33.977
+  },
+  {
+   "text": "learn.",
+   "start": 34.012,
+   "end": 34.308
+  },
+  {
+   "text": "They",
+   "start": 34.39,
+   "end": 34.512
+  },
+  {
+   "text": "came",
+   "start": 34.564,
+   "end": 34.79
+  },
+  {
+   "text": "back",
+   "start": 34.843,
+   "end": 35.103
+  },
+  {
+   "text": "and",
+   "start": 35.277,
+   "end": 35.364
+  },
+  {
+   "text": "built",
+   "start": 35.417,
+   "end": 35.643
+  },
+  {
+   "text": "a",
+   "start": 35.696,
+   "end": 35.73
+  },
+  {
+   "text": "factory.",
+   "start": 35.765,
+   "end": 36.235
+  },
+  {
+   "text": "India",
+   "start": 36.317,
+   "end": 36.63
+  },
+  {
+   "text": "built",
+   "start": 36.665,
+   "end": 36.857
+  },
+  {
+   "text": "one",
+   "start": 36.943,
+   "end": 37.065
+  },
+  {
+   "text": "too.",
+   "start": 37.117,
+   "end": 37.378
+  },
+  {
+   "text": "Semiconductor",
+   "start": 37.461,
+   "end": 38.243
+  },
+  {
+   "text": "Complex",
+   "start": 38.296,
+   "end": 38.783
+  },
+  {
+   "text": "Limited,",
+   "start": 38.852,
+   "end": 39.217
+  },
+  {
+   "text": "in",
+   "start": 39.461,
+   "end": 39.53
+  },
+  {
+   "text": "Mohali.",
+   "start": 39.565,
+   "end": 40.035
+  },
+  {
+   "text": "SCL.",
+   "start": 40.117,
+   "end": 40.761
+  },
+  {
+   "text": "By",
+   "start": 40.843,
+   "end": 40.965
+  },
+  {
+   "text": "1984,",
+   "start": 40.983,
+   "end": 41.975
+  },
+  {
+   "text": "SCL",
+   "start": 42.057,
+   "end": 42.492
+  },
+  {
+   "text": "was",
+   "start": 42.527,
+   "end": 42.649
+  },
+  {
+   "text": "making",
+   "start": 42.718,
+   "end": 42.997
+  },
+  {
+   "text": "chips",
+   "start": 43.083,
+   "end": 43.362
+  },
+  {
+   "text": "with",
+   "start": 43.449,
+   "end": 43.588
+  },
+  {
+   "text": "an",
+   "start": 43.64,
+   "end": 43.692
+  },
+  {
+   "text": "American",
+   "start": 43.744,
+   "end": 44.214
+  },
+  {
+   "text": "partner.",
+   "start": 44.266,
+   "end": 44.649
+  },
+  {
+   "text": "By",
+   "start": 44.731,
+   "end": 44.853
+  },
+  {
+   "text": "1987,",
+   "start": 44.975,
+   "end": 45.862
+  },
+  {
+   "text": "India",
+   "start": 45.944,
+   "end": 46.223
+  },
+  {
+   "text": "was",
+   "start": 46.275,
+   "end": 46.414
+  },
+  {
+   "text": "two",
+   "start": 46.518,
+   "end": 46.727
+  },
+  {
+   "text": "years",
+   "start": 46.779,
+   "end": 47.023
+  },
+  {
+   "text": "behind",
+   "start": 47.11,
+   "end": 47.51
+  },
+  {
+   "text": "the",
+   "start": 47.563,
+   "end": 47.65
+  },
+  {
+   "text": "cutting",
+   "start": 47.702,
+   "end": 47.98
+  },
+  {
+   "text": "edge.",
+   "start": 48.102,
+   "end": 48.293
+  },
+  {
+   "text": "That",
+   "start": 48.376,
+   "end": 48.567
+  },
+  {
+   "text": "year,",
+   "start": 48.637,
+   "end": 48.88
+  },
+  {
+   "text": "two",
+   "start": 48.963,
+   "end": 49.137
+  },
+  {
+   "text": "of",
+   "start": 49.189,
+   "end": 49.241
+  },
+  {
+   "text": "Taiwan's",
+   "start": 49.31,
+   "end": 49.832
+  },
+  {
+   "text": "19",
+   "start": 49.971,
+   "end": 50.302
+  },
+  {
+   "text": "engineers",
+   "start": 50.371,
+   "end": 50.91
+  },
+  {
+   "text": "were",
+   "start": 51.137,
+   "end": 51.276
+  },
+  {
+   "text": "running",
+   "start": 51.328,
+   "end": 51.571
+  },
+  {
+   "text": "its",
+   "start": 51.623,
+   "end": 51.745
+  },
+  {
+   "text": "first",
+   "start": 51.832,
+   "end": 52.11
+  },
+  {
+   "text": "chip",
+   "start": 52.18,
+   "end": 52.389
+  },
+  {
+   "text": "company.",
+   "start": 52.441,
+   "end": 52.789
+  },
+  {
+   "text": "And",
+   "start": 52.871,
+   "end": 52.976
+  },
+  {
+   "text": "TSMC",
+   "start": 53.045,
+   "end": 53.95
+  },
+  {
+   "text": "opened",
+   "start": 54.159,
+   "end": 54.42
+  },
+  {
+   "text": "its",
+   "start": 54.455,
+   "end": 54.577
+  },
+  {
+   "text": "doors.",
+   "start": 54.629,
+   "end": 55.029
+  },
+  {
+   "text": "Two",
+   "start": 55.111,
+   "end": 55.285
+  },
+  {
+   "text": "countries.",
+   "start": 55.337,
+   "end": 55.79
+  },
+  {
+   "text": "Same",
+   "start": 55.872,
+   "end": 56.133
+  },
+  {
+   "text": "start.",
+   "start": 56.203,
+   "end": 56.585
+  },
+  {
+   "text": "Same",
+   "start": 56.668,
+   "end": 56.929
+  },
+  {
+   "text": "decade.",
+   "start": 56.981,
+   "end": 57.433
+  },
+  {
+   "text": "Then,",
+   "start": 58.316,
+   "end": 58.577
+  },
+  {
+   "text": "February",
+   "start": 58.659,
+   "end": 59.129
+  },
+  {
+   "text": "7,",
+   "start": 59.356,
+   "end": 60.295
+  },
+  {
+   "text": "1989.",
+   "start": 60.382,
+   "end": 60.886
+  },
+  {
+   "text": "Late",
+   "start": 61.469,
+   "end": 61.677
+  },
+  {
+   "text": "at",
+   "start": 61.712,
+   "end": 61.782
+  },
+  {
+   "text": "night,",
+   "start": 61.851,
+   "end": 62.112
+  },
+  {
+   "text": "a",
+   "start": 62.195,
+   "end": 62.247
+  },
+  {
+   "text": "fire",
+   "start": 62.369,
+   "end": 62.682
+  },
+  {
+   "text": "broke",
+   "start": 62.734,
+   "end": 62.943
+  },
+  {
+   "text": "out",
+   "start": 63.047,
+   "end": 63.169
+  },
+  {
+   "text": "inside",
+   "start": 63.273,
+   "end": 63.638
+  },
+  {
+   "text": "SCL.",
+   "start": 63.847,
+   "end": 64.351
+  },
+  {
+   "text": "Sixty",
+   "start": 64.734,
+   "end": 65.099
+  },
+  {
+   "text": "crore",
+   "start": 65.186,
+   "end": 65.499
+  },
+  {
+   "text": "rupees",
+   "start": 65.534,
+   "end": 65.934
+  },
+  {
+   "text": "of",
+   "start": 66.003,
+   "end": 66.056
+  },
+  {
+   "text": "imported",
+   "start": 66.108,
+   "end": 66.543
+  },
+  {
+   "text": "machines,",
+   "start": 66.596,
+   "end": 67.117
+  },
+  {
+   "text": "destroyed.",
+   "start": 67.2,
+   "end": 67.826
+  }
+ ],
+ "phrases": [
+  {
+   "from": 0,
+   "to": 4,
+   "layout": {
+    "mode": "free",
+    "x": 0.06,
+    "y": 0.2,
+    "align": "left"
+   },
+   "style": {
+    "4": {
+     "size": "L"
+    }
+   },
+   "base": {
+    "size": "M",
+    "mark": "black"
+   }
+  },
+  {
+   "from": 5,
+   "to": 7,
+   "layout": {
+    "mode": "free",
+    "x": 0.94,
+    "y": 0.8,
+    "align": "right"
+   },
+   "style": {
+    "7": {
+     "size": "L"
+    }
+   },
+   "base": {
+    "size": "M",
+    "mark": "black"
+   }
+  },
+  {
+   "from": 8,
+   "to": 10,
+   "layout": {
+    "mode": "free",
+    "x": 0.06,
+    "y": 0.3,
+    "align": "left"
+   },
+   "style": {},
+   "base": {
+    "size": "M"
+   }
+  },
+  {
+   "from": 11,
+   "to": 11,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "11": {
+     "size": "XXL",
+     "slam": true
+    }
+   }
+  },
+  {
+   "from": 12,
+   "to": 13,
+   "layout": {
+    "mode": "free",
+    "x": 0.06,
+    "y": 0.75,
+    "align": "left"
+   },
+   "style": {
+    "13": {
+     "size": "XL",
+     "mark": "black"
+    }
+   },
+   "base": {
+    "size": "M",
+    "mark": "black"
+   }
+  },
+  {
+   "from": 14,
+   "to": 18,
+   "layout": {
+    "mode": "stack",
+    "x": 0.05,
+    "y": 0.5,
+    "align": "left"
+   },
+   "style": {
+    "16": {
+     "size": "L",
+     "color": "black",
+     "mark": "yellow"
+    },
+    "17": {
+     "size": "L",
+     "color": "black",
+     "mark": "yellow"
+    },
+    "18": {
+     "size": "L",
+     "color": "black",
+     "mark": "yellow"
+    }
+   },
+   "base": {
+    "size": "M",
+    "color": "black",
+    "mark": "yellow"
+   }
+  },
+  {
+   "from": 19,
+   "to": 23,
+   "layout": {
+    "mode": "free",
+    "x": 0.5,
+    "y": 0.82,
+    "align": "center"
+   },
+   "style": {
+    "21": {
+     "size": "L"
+    }
+   },
+   "base": {
+    "size": "M",
+    "mark": "black"
+   }
+  },
+  {
+   "from": 24,
+   "to": 28,
+   "layout": {
+    "mode": "free",
+    "x": 0.06,
+    "y": 0.78,
+    "align": "left"
+   },
+   "style": {
+    "24": {
+     "size": "XL",
+     "mark": "black"
+    }
+   },
+   "base": {
+    "size": "M",
+    "mark": "black"
+   }
+  },
+  {
+   "from": 29,
+   "to": 31,
+   "layout": {
+    "mode": "flank",
+    "split": 2,
+    "gap": 0.42,
+    "y": 0.5
+   },
+   "style": {
+    "31": {
+     "size": "L"
+    }
+   },
+   "base": {
+    "size": "M"
+   }
+  },
+  {
+   "from": 32,
+   "to": 33,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "33": {
+     "size": "XXL",
+     "slam": true
+    }
+   },
+   "base": {
+    "size": "M"
+   }
+  },
+  {
+   "from": 34,
+   "to": 38,
+   "layout": {
+    "mode": "free",
+    "x": 0.06,
+    "y": 0.82,
+    "align": "left"
+   },
+   "style": {
+    "37": {
+     "size": "XL",
+     "mark": "red"
+    },
+    "38": {
+     "size": "XL",
+     "mark": "red"
+    }
+   },
+   "base": {
+    "size": "M",
+    "mark": "black"
+   }
+  },
+  {
+   "from": 39,
+   "to": 41,
+   "layout": {
+    "mode": "free",
+    "x": 0.06,
+    "y": 0.25,
+    "align": "left"
+   },
+   "style": {
+    "39": {
+     "size": "XL"
+    }
+   },
+   "base": {
+    "size": "M"
+   }
+  },
+  {
+   "from": 42,
+   "to": 43,
+   "layout": {
+    "mode": "free",
+    "x": 0.94,
+    "y": 0.8,
+    "align": "right"
+   },
+   "style": {
+    "43": {
+     "size": "L",
+     "color": "black",
+     "mark": "yellow"
+    }
+   },
+   "base": {
+    "size": "M",
+    "color": "black",
+    "mark": "yellow"
+   }
+  },
+  {
+   "from": 44,
+   "to": 46,
+   "layout": {
+    "mode": "free",
+    "x": 0.5,
+    "y": 0.82,
+    "align": "center"
+   },
+   "style": {
+    "46": {
+     "size": "L",
+     "color": "black"
+    }
+   },
+   "base": {
+    "size": "M",
+    "color": "black"
+   }
+  },
+  {
+   "from": 47,
+   "to": 50,
+   "layout": {
+    "mode": "free",
+    "x": 0.06,
+    "y": 0.2,
+    "align": "left"
+   },
+   "style": {
+    "50": {
+     "size": "L"
+    }
+   },
+   "base": {
+    "size": "M",
+    "mark": "black"
+   }
+  },
+  {
+   "from": 51,
+   "to": 54,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "54": {
+     "size": "XL",
+     "font": "serif",
+     "color": "black"
+    }
+   },
+   "base": {
+    "size": "M",
+    "color": "black"
+   }
+  },
+  {
+   "from": 55,
+   "to": 57,
+   "layout": {
+    "mode": "flank",
+    "split": 1,
+    "gap": 0.12,
+    "y": 0.85
+   },
+   "style": {
+    "55": {
+     "size": "L",
+     "mark": "black"
+    },
+    "57": {
+     "size": "L",
+     "mark": "black"
+    }
+   },
+   "base": {
+    "size": "M",
+    "mark": "black"
+   }
+  },
+  {
+   "from": 58,
+   "to": 60,
+   "layout": {
+    "mode": "free",
+    "x": 0.5,
+    "y": 0.18,
+    "align": "center"
+   },
+   "style": {
+    "60": {
+     "size": "XL",
+     "color": "black"
+    }
+   },
+   "base": {
+    "size": "M",
+    "color": "black"
+   }
+  },
+  {
+   "from": 61,
+   "to": 62,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "62": {
+     "size": "XXL",
+     "slam": true
+    }
+   },
+   "base": {
+    "size": "M"
+   }
+  },
+  {
+   "from": 63,
+   "to": 66,
+   "layout": {
+    "mode": "free",
+    "x": 0.94,
+    "y": 0.2,
+    "align": "right"
+   },
+   "style": {
+    "66": {
+     "size": "L",
+     "mark": "black"
+    }
+   },
+   "base": {
+    "size": "M",
+    "mark": "black"
+   }
+  },
+  {
+   "from": 67,
+   "to": 70,
+   "layout": {
+    "mode": "free",
+    "x": 0.06,
+    "y": 0.8,
+    "align": "left"
+   },
+   "style": {
+    "69": {
+     "size": "L",
+     "mark": "black"
+    }
+   },
+   "base": {
+    "size": "M",
+    "mark": "black"
+   }
+  },
+  {
+   "from": 71,
+   "to": 73,
+   "layout": {
+    "mode": "free",
+    "x": 0.5,
+    "y": 0.82,
+    "align": "center"
+   },
+   "style": {
+    "73": {
+     "size": "L",
+     "color": "black",
+     "mark": "yellow"
+    }
+   },
+   "base": {
+    "size": "M",
+    "color": "black",
+    "mark": "yellow"
+   }
+  },
+  {
+   "from": 74,
+   "to": 76,
+   "layout": {
+    "mode": "free",
+    "x": 0.94,
+    "y": 0.75,
+    "align": "right"
+   },
+   "style": {
+    "76": {
+     "size": "L"
+    }
+   },
+   "base": {
+    "size": "M"
+   }
+  },
+  {
+   "from": 77,
+   "to": 79,
+   "layout": {
+    "mode": "free",
+    "x": 0.06,
+    "y": 0.78,
+    "align": "left"
+   },
+   "style": {
+    "78": {
+     "size": "L",
+     "mark": "black"
+    },
+    "79": {
+     "size": "XL",
+     "mark": "red"
+    }
+   },
+   "base": {
+    "size": "M",
+    "mark": "black"
+   }
+  },
+  {
+   "from": 80,
+   "to": 83,
+   "layout": {
+    "mode": "free",
+    "x": 0.94,
+    "y": 0.15,
+    "align": "right"
+   },
+   "style": {
+    "83": {
+     "size": "L",
+     "mark": "black"
+    }
+   },
+   "base": {
+    "size": "M",
+    "mark": "black"
+   }
+  },
+  {
+   "from": 84,
+   "to": 87,
+   "layout": {
+    "mode": "free",
+    "x": 0.06,
+    "y": 0.82,
+    "align": "left"
+   },
+   "style": {
+    "84": {
+     "size": "L",
+     "mark": "black"
+    }
+   },
+   "base": {
+    "size": "M",
+    "mark": "black"
+   }
+  },
+  {
+   "from": 88,
+   "to": 92,
+   "layout": {
+    "mode": "stack",
+    "x": 0.05,
+    "y": 0.3,
+    "align": "left"
+   },
+   "style": {
+    "90": {
+     "size": "XL",
+     "mark": "black"
+    }
+   },
+   "base": {
+    "size": "M",
+    "mark": "black"
+   }
+  },
+  {
+   "from": 93,
+   "to": 96,
+   "layout": {
+    "mode": "free",
+    "x": 0.06,
+    "y": 0.15,
+    "align": "left"
+   },
+   "style": {},
+   "base": {
+    "size": "M",
+    "mark": "black"
+   }
+  },
+  {
+   "from": 97,
+   "to": 99,
+   "layout": {
+    "mode": "free",
+    "x": 0.94,
+    "y": 0.82,
+    "align": "right"
+   },
+   "style": {
+    "99": {
+     "size": "L",
+     "mark": "black"
+    }
+   },
+   "base": {
+    "size": "M",
+    "mark": "black"
+   }
+  },
+  {
+   "from": 100,
+   "to": 103,
+   "layout": {
+    "mode": "free",
+    "x": 0.06,
+    "y": 0.78,
+    "align": "left"
+   },
+   "style": {
+    "100": {
+     "size": "L",
+     "mark": "black"
+    },
+    "103": {
+     "size": "L",
+     "mark": "black"
+    }
+   },
+   "base": {
+    "size": "M",
+    "mark": "black"
+   }
+  },
+  {
+   "from": 104,
+   "to": 108,
+   "layout": {
+    "mode": "free",
+    "x": 0.06,
+    "y": 0.8,
+    "align": "left"
+   },
+   "style": {
+    "104": {
+     "size": "L",
+     "mark": "black"
+    },
+    "108": {
+     "size": "L",
+     "mark": "black"
+    }
+   },
+   "base": {
+    "size": "M",
+    "mark": "black"
+   }
+  },
+  {
+   "from": 109,
+   "to": 109,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "109": {
+     "size": "XXL",
+     "slam": true
+    }
+   }
+  },
+  {
+   "from": 110,
+   "to": 113,
+   "layout": {
+    "mode": "free",
+    "x": 0.06,
+    "y": 0.78,
+    "align": "left"
+   },
+   "style": {
+    "111": {
+     "size": "XL",
+     "mark": "black"
+    }
+   },
+   "base": {
+    "size": "M",
+    "mark": "black"
+   }
+  },
+  {
+   "from": 114,
+   "to": 119,
+   "layout": {
+    "mode": "free",
+    "x": 0.5,
+    "y": 0.82,
+    "align": "center"
+   },
+   "style": {
+    "115": {
+     "size": "L",
+     "mark": "black"
+    },
+    "119": {
+     "size": "L",
+     "mark": "black"
+    }
+   },
+   "base": {
+    "size": "M",
+    "mark": "black"
+   },
+   "until": 44.611
+  },
+  {
+   "from": 130,
+   "to": 136,
+   "layout": {
+    "mode": "free",
+    "x": 0.06,
+    "y": 0.82,
+    "align": "left"
+   },
+   "style": {
+    "132": {
+     "size": "L",
+     "mark": "black"
+    },
+    "135": {
+     "size": "L",
+     "mark": "black"
+    }
+   },
+   "base": {
+    "size": "M",
+    "mark": "black"
+   }
+  },
+  {
+   "from": 137,
+   "to": 142,
+   "layout": {
+    "mode": "free",
+    "x": 0.94,
+    "y": 0.8,
+    "align": "right"
+   },
+   "style": {
+    "140": {
+     "size": "L",
+     "mark": "black"
+    },
+    "142": {
+     "size": "L",
+     "mark": "black"
+    }
+   },
+   "base": {
+    "size": "M",
+    "mark": "black"
+   }
+  },
+  {
+   "from": 143,
+   "to": 144,
+   "layout": {
+    "mode": "free",
+    "x": 0.06,
+    "y": 0.78,
+    "align": "left"
+   },
+   "style": {
+    "144": {
+     "size": "XL",
+     "mark": "black"
+    }
+   },
+   "base": {
+    "size": "M",
+    "mark": "black"
+   }
+  },
+  {
+   "from": 145,
+   "to": 147,
+   "layout": {
+    "mode": "center",
+    "y": 0.82
+   },
+   "style": {
+    "147": {
+     "size": "L",
+     "mark": "black"
+    }
+   },
+   "base": {
+    "size": "M",
+    "mark": "black"
+   },
+   "until": 55.031
+  },
+  {
+   "from": 154,
+   "to": 157,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "155": {
+     "size": "L"
+    },
+    "156": {
+     "size": "L"
+    },
+    "157": {
+     "size": "XXL",
+     "slam": true
+    }
+   },
+   "base": {
+    "size": "M"
+   }
+  },
+  {
+   "from": 158,
+   "to": 161,
+   "layout": {
+    "mode": "free",
+    "x": 0.06,
+    "y": 0.2,
+    "align": "left"
+   },
+   "style": {
+    "160": {
+     "size": "L"
+    }
+   },
+   "base": {
+    "size": "M",
+    "mark": "black"
+   }
+  },
+  {
+   "from": 162,
+   "to": 166,
+   "layout": {
+    "mode": "free",
+    "x": 0.06,
+    "y": 0.8,
+    "align": "left"
+   },
+   "style": {
+    "162": {
+     "size": "XL",
+     "mark": "red"
+    },
+    "166": {
+     "size": "L",
+     "mark": "black"
+    }
+   },
+   "base": {
+    "size": "M",
+    "mark": "black"
+   },
+   "until": 64.614
+  },
+  {
+   "from": 173,
+   "to": 173,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "173": {
+     "size": "XXL",
+     "slam": true
+    }
+   },
+   "until": 68.68
+  }
+ ],
+ "shots": [
+  {
+   "start": 0,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/artlist/S18.c.mp4",
+    "trim": 1
+   },
+   "camera": {
+    "scale": [
+     1.06,
+     1.18
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "out"
+   },
+   "look": {
+    "grain": 0.25
+   },
+   "logic": "WORLD: TAIWAN on the map — the country the world needs",
+   "template": "ironyOpen",
+   "end": 0.772
+  },
+  {
+   "start": 0.772,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/artlist/S20.c.mp4",
+    "trim": 4
+   },
+   "camera": {
+    "scale": [
+     1.05,
+     1.15
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut"
+   },
+   "logic": "PLACE: Taipei at night",
+   "template": "place",
+   "end": 1.515
+  },
+  {
+   "start": 1.515,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/receipts/R1c_cts_tsmc1987.mp4",
+    "trim": 22.5
+   },
+   "camera": {
+    "scale": [
+     1.25,
+     1.35
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut"
+   },
+   "look": {
+    "grain": 0.25
+   },
+   "logic": "RECEIPT: TSMC fab, 1987 (CTS news)",
+   "template": "receipt",
+   "end": 2.53
+  },
+  {
+   "start": 2.53,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/artlist/S2.c.mp4",
+    "trim": 3.6
+   },
+   "camera": {
+    "scale": [
+     1.12,
+     1.2
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut"
+   },
+   "logic": "METAPHOR: a match about to strike — \"could have been India\"",
+   "template": "metaphor",
+   "end": 2.959
+  },
+  {
+   "start": 2.959,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/artlist/S2.c.mp4",
+    "trim": 4.7
+   },
+   "camera": {
+    "steps": [
+     {
+      "at": 0,
+      "scale": 1.25,
+      "x": 4,
+      "y": 2
+     }
+    ]
+   },
+   "logic": "METAPHOR: it ignites on \"India.\"",
+   "template": "punchWord",
+   "end": 4.395
+  },
+  {
+   "start": 4.395,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/receipts/R1c_cts_tsmc1987.mp4",
+    "trim": 0.6
+   },
+   "look": {
+    "grain": 0.25
+   },
+   "camera": {
+    "scale": [
+     1.2,
+     1.3
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut"
+   },
+   "tags": [
+    {
+     "style": "label",
+     "text": "Chinese Television System · Feb 1987",
+     "x": 0.055,
+     "y": 0.1,
+     "at": 0.15,
+     "align": "left",
+     "size": 32
+    }
+   ],
+   "logic": "RECEIPT: TSMC founding ceremony, 1987",
+   "template": "receipt",
+   "end": 5.457
+  },
+  {
+   "start": 5.457,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/receipts/R6b_belllabs_chip.mp4",
+    "trim": 6
+   },
+   "look": {
+    "grain": 0.25
+   },
+   "camera": {
+    "scale": [
+     1.42,
+     1.55
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "out"
+   },
+   "logic": "ERA: a chip on a fingertip (Bell Labs film, 1983)",
+   "template": "receipt",
+   "end": 6.86
+  },
+  {
+   "start": 6.86,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/receipts/R6c_belllabs_furnace.mp4",
+    "trim": 6
+   },
+   "look": {
+    "grain": 0.25
+   },
+   "camera": {
+    "scale": [
+     1.42,
+     1.5
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut"
+   },
+   "logic": "ERA: diffusion furnace, the best chipmakers on earth",
+   "template": "receipt",
+   "end": 8.287
+  },
+  {
+   "start": 8.287,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/receipts/R1c_cts_tsmc1987.mp4",
+    "trim": 40
+   },
+   "look": {
+    "grain": 0.25
+   },
+   "camera": {
+    "scale": [
+     1.25,
+     1.4
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "out"
+   },
+   "logic": "RECEIPT: TSMC 1987 — die bonding",
+   "template": "receipt",
+   "end": 9.181
+  },
+  {
+   "start": 9.181,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/receipts/R7_itri_b.mp4",
+    "trim": 139
+   },
+   "look": {
+    "grain": 0.25
+   },
+   "camera": {
+    "scale": [
+     1.15,
+     1.25
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     3,
+     3
+    ],
+    "ease": "inOut"
+   },
+   "tags": [
+    {
+     "style": "label",
+     "text": "TSMC under construction · 1987 · ITRI archive",
+     "x": 0.055,
+     "y": 0.1,
+     "at": 0.1,
+     "align": "left",
+     "size": 32
+    }
+   ],
+   "logic": "RECEIPT: TSMC being built, 1987",
+   "template": "receipt",
+   "end": 10.452
+  },
+  {
+   "start": 10.452,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/artlist/S17.c.mp4",
+    "trim": 1
+   },
+   "transition": "dip",
+   "camera": {
+    "scale": [
+     1,
+     1.15
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "in"
+   },
+   "logic": "METAPHOR: a clock at midnight — \"one night\"",
+   "template": "metaphor",
+   "end": 11.723
+  },
+  {
+   "start": 11.723,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/artlist/S1.c.mp4",
+    "trim": 1
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.08
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut"
+   },
+   "logic": "METAPHOR: one match in the dark — 1989",
+   "template": "metaphor",
+   "end": 12.362
+  },
+  {
+   "start": 12.362,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/ai/AI1_fire_ext.mp4",
+    "trim": 0.2
+   },
+   "transition": "flash",
+   "camera": {
+    "scale": [
+     1.05,
+     1.18
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "in",
+    "shake": [
+     {
+      "at": 1.24,
+      "amp": 9,
+      "dur": 0.4
+     }
+    ]
+   },
+   "look": {
+    "grain": 0.3
+   },
+   "tags": [
+    {
+     "style": "label",
+     "text": "AI reconstruction · SCL Mohali, 7 Feb 1989",
+     "x": 0.055,
+     "y": 0.1,
+     "at": 0.15,
+     "align": "left",
+     "size": 32
+    }
+   ],
+   "logic": "AI RECONSTRUCTION: the fire (labelled)",
+   "template": "payoff",
+   "end": 13.522
+  },
+  {
+   "start": 13.522,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/ai/AI2_fire_int.mp4",
+    "trim": 2
+   },
+   "camera": {
+    "scale": [
+     1.2,
+     1.3
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "in"
+   },
+   "look": {
+    "grain": 0.3
+   },
+   "logic": "AI RECONSTRUCTION: inside, burning",
+   "template": "payoff",
+   "end": 14.74
+  },
+  {
+   "start": 14.74,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/artlist/S2.c.mp4",
+    "trim": 4.4
+   },
+   "camera": {
+    "scale": [
+     1.3,
+     1.42
+    ],
+    "x": [
+     6,
+     6
+    ],
+    "y": [
+     2,
+     2
+    ],
+    "ease": "inOut"
+   },
+   "logic": "METAPHOR: who struck the match?",
+   "template": "question",
+   "end": 15.53
+  },
+  {
+   "start": 15.53,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/artlist/S19.c.mp4",
+    "trim": 1
+   },
+   "camera": {
+    "scale": [
+     1.05,
+     1.15
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut"
+   },
+   "logic": "METAPHOR: the red-thread board — never proved",
+   "template": "question",
+   "end": 16.675
+  },
+  {
+   "start": 16.675,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/artlist/S18.c.mp4",
+    "trim": 5
+   },
+   "camera": {
+    "scale": [
+     1.2,
+     1.35
+    ],
+    "x": [
+     4,
+     4
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "in"
+   },
+   "look": {
+    "grain": 0.25
+   },
+   "logic": "LITERAL: Taiwan",
+   "template": "literal",
+   "end": 18.073
+  },
+  {
+   "start": 18.073,
+   "kind": "footage",
+   "media": {
+    "src": "projects/semiconductors/artlist/A1.c.mp4",
+    "trim": 2
+   },
+   "camera": {
+    "scale": [
+     1.05,
+     1.15
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut"
+   },
+   "logic": "LITERAL: the modern fab — won",
+   "template": "literal",
+   "end": 19.03
+  },
+  {
+   "start": 19.03,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/artlist/S15.c.mp4",
+    "trim": 6
+   },
+   "transition": "glitch",
+   "look": {
+    "texture": "vhs"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.06
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut"
+   },
+   "logic": "METAPHOR: rewind the tape",
+   "template": "turn",
+   "end": 20.017
+  },
+  {
+   "start": 20.017,
+   "kind": "split",
+   "layout": "1x2",
+   "panes": [
+    {
+     "src": "projects/chip-race/receipts/R4_indira1976.mp4",
+     "trim": 8
+    },
+    {
+     "src": "projects/chip-race/receipts/R3_taiwan1970.mp4",
+     "trim": 2
+    }
+   ],
+   "logic": "RECEIPT: India 1976 | Taiwan 1970",
+   "template": "contrastPair",
+   "end": 21.212
+  },
+  {
+   "start": 21.212,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/artlist/S6.c.mp4",
+    "trim": 0.6
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.08
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut"
+   },
+   "logic": "METAPHOR: two runners in the blocks — together",
+   "template": "metaphor",
+   "end": 23.183
+  },
+  {
+   "start": 23.183,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/artlist/S11.c.mp4",
+    "trim": 3
+   },
+   "transition": "light-leak",
+   "camera": {
+    "scale": [
+     1.05,
+     1.15
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut"
+   },
+   "logic": "WORLD: the archive — 1976",
+   "template": "chapterTitle",
+   "end": 23.904
+  },
+  {
+   "start": 23.904,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/artlist/S7.c.mp4",
+    "trim": 0.2
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.1
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut"
+   },
+   "logic": "METAPHOR: the seal on a deal",
+   "template": "metaphor",
+   "end": 25.306
+  },
+  {
+   "start": 25.306,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/receipts/R7_itri_a.mp4",
+    "trim": 167
+   },
+   "look": {
+    "grain": 0.25
+   },
+   "camera": {
+    "scale": [
+     1.3,
+     1.4
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     6,
+     6
+    ],
+    "ease": "inOut"
+   },
+   "tags": [
+    {
+     "style": "label",
+     "text": "RCA · ITRI archive",
+     "x": 0.055,
+     "y": 0.1,
+     "at": 0.1,
+     "align": "left",
+     "size": 32
+    }
+   ],
+   "logic": "RECEIPT: RCA",
+   "template": "receipt",
+   "end": 26.304
+  },
+  {
+   "start": 26.304,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/receipts/R7_itri_a.mp4",
+    "trim": 122
+   },
+   "look": {
+    "grain": 0.25
+   },
+   "camera": {
+    "scale": [
+     1.25,
+     1.4
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     6,
+     6
+    ],
+    "ease": "inOut"
+   },
+   "tags": [
+    {
+     "style": "label",
+     "text": "ITRI–RCA technology transfer agreement · 1976",
+     "x": 0.055,
+     "y": 0.1,
+     "at": 0.1,
+     "align": "left",
+     "size": 32,
+     "ink": true
+    }
+   ],
+   "logic": "RECEIPT: the RCA contract pages",
+   "template": "receipt",
+   "end": 27.465
+  },
+  {
+   "start": 27.465,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/receipts/R4_indira1976.mp4",
+    "trim": 14
+   },
+   "look": {
+    "grain": 0.25
+   },
+   "camera": {
+    "scale": [
+     1.2,
+     1.3
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     6,
+     6
+    ],
+    "ease": "inOut"
+   },
+   "tags": [
+    {
+     "style": "label",
+     "text": "Indira Gandhi · Prime Minister · 1976",
+     "x": 0.055,
+     "y": 0.1,
+     "at": 0.1,
+     "align": "left",
+     "size": 32
+    }
+   ],
+   "logic": "RECEIPT: Indira Gandhi, 1976",
+   "template": "receipt",
+   "end": 28.696
+  },
+  {
+   "start": 28.696,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/receipts/R8_print_indira.mp4",
+    "trim": 7
+   },
+   "look": {
+    "grain": 0.25
+   },
+   "camera": {
+    "scale": [
+     1.25,
+     1.35
+    ],
+    "x": [
+     4,
+     4
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut"
+   },
+   "logic": "RECEIPT: Indira Gandhi (archive still)",
+   "template": "receipt",
+   "end": 29.281
+  },
+  {
+   "start": 29.281,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/artlist/S8.c.mp4",
+    "trim": 1.6
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.08
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut"
+   },
+   "logic": "METAPHOR: APPROVED",
+   "template": "stamp",
+   "end": 29.897
+  },
+  {
+   "start": 29.897,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/receipts/R5_scl_mohali.mp4",
+    "trim": 3
+   },
+   "camera": {
+    "scale": [
+     1.2,
+     1.3
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     4,
+     4
+    ],
+    "ease": "inOut"
+   },
+   "logic": "RECEIPT: its own chip factory (SCL)",
+   "template": "receipt",
+   "end": 30.866
+  },
+  {
+   "start": 30.866,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/receipts/R2c_rca_bw.mp4",
+    "trim": 2
+   },
+   "look": {
+    "grain": 0.25
+   },
+   "camera": {
+    "steps": [
+     {
+      "at": 0,
+      "scale": 1.12,
+      "y": 4
+     },
+     {
+      "at": 1.042,
+      "scale": 1.35,
+      "x": -6,
+      "y": 6
+     }
+    ]
+   },
+   "tags": [
+    {
+     "style": "count",
+     "text": "",
+     "from": 0,
+     "to": 19,
+     "dur": 0.5,
+     "label": "engineers sent to RCA",
+     "x": 0.82,
+     "y": 0.2,
+     "at": 0.992,
+     "size": 150
+    }
+   ],
+   "logic": "RECEIPT: the RCA trainees",
+   "template": "receipt",
+   "end": 32.563
+  },
+  {
+   "start": 32.563,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/artlist/S10.c.mp4",
+    "trim": 1.2
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.08
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut"
+   },
+   "logic": "METAPHOR: the flight to America",
+   "template": "metaphor",
+   "end": 33.249
+  },
+  {
+   "start": 33.249,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/receipts/R7_itri_a.mp4",
+    "trim": 182
+   },
+   "look": {
+    "grain": 0.25
+   },
+   "camera": {
+    "scale": [
+     1.2,
+     1.3
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     5,
+     5
+    ],
+    "ease": "inOut"
+   },
+   "logic": "RECEIPT: Ohio, Somerville — where they trained (ITRI)",
+   "template": "receipt",
+   "end": 34.27
+  },
+  {
+   "start": 34.27,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/receipts/R7_itri_a.mp4",
+    "trim": 232
+   },
+   "look": {
+    "grain": 0.25
+   },
+   "camera": {
+    "scale": [
+     1.2,
+     1.35
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     5,
+     5
+    ],
+    "ease": "out"
+   },
+   "tags": [
+    {
+     "style": "label",
+     "text": "Taiwan’s first IC demonstration fab · 1977 · ITRI",
+     "x": 0.055,
+     "y": 0.1,
+     "at": 0.1,
+     "align": "left",
+     "size": 32
+    }
+   ],
+   "logic": "RECEIPT: the 1977 demo fab",
+   "template": "receipt",
+   "end": 35.377
+  },
+  {
+   "start": 35.377,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/receipts/R2d_watch.mp4",
+    "trim": 10
+   },
+   "look": {
+    "grain": 0.25
+   },
+   "camera": {
+    "scale": [
+     1.1,
+     1.2
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut"
+   },
+   "logic": "RECEIPT: the first chips went into watches",
+   "template": "receipt",
+   "end": 36.197
+  },
+  {
+   "start": 36.197,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/receipts/R5_scl_mohali.mp4",
+    "trim": 12
+   },
+   "camera": {
+    "scale": [
+     1.2,
+     1.3
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     4,
+     4
+    ],
+    "ease": "inOut"
+   },
+   "logic": "RECEIPT: SCL Mohali",
+   "template": "receipt",
+   "end": 37.421
+  },
+  {
+   "start": 37.421,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/receipts/R8_print_scl.mp4",
+    "trim": 11.5,
+    "rate": 0.25
+   },
+   "camera": {
+    "steps": [
+     {
+      "at": 0,
+      "scale": 1.15,
+      "x": -4,
+      "y": 4
+     },
+     {
+      "at": 1.431,
+      "scale": 1.35,
+      "x": -8,
+      "y": 6
+     },
+     {
+      "at": 2.144,
+      "scale": 1.6,
+      "x": -10,
+      "y": 8
+     }
+    ]
+   },
+   "tags": [
+    {
+     "style": "label",
+     "text": "Semiconductor Complex Ltd · Mohali, Punjab",
+     "x": 0.055,
+     "y": 0.1,
+     "at": 0.15,
+     "align": "left",
+     "size": 32
+    }
+   ],
+   "logic": "RECEIPT: the SCL building",
+   "template": "receipt",
+   "end": 40.077
+  },
+  {
+   "start": 40.077,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/receipts/R5_scl_mohali.mp4",
+    "trim": 13
+   },
+   "transition": "flash",
+   "camera": {
+    "steps": [
+     {
+      "at": 0,
+      "scale": 1.45,
+      "x": 0,
+      "y": 4
+     }
+    ]
+   },
+   "look": {
+    "bright": 0.5
+   },
+   "logic": "PUNCH: SCL.",
+   "template": "punchWord",
+   "end": 40.763
+  },
+  {
+   "start": 40.763,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/receipts/R6a_belllabs.mp4",
+    "trim": 12
+   },
+   "look": {
+    "grain": 0.25
+   },
+   "camera": {
+    "scale": [
+     1.42,
+     1.5
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut"
+   },
+   "logic": "ERA: a 1980s cleanroom",
+   "template": "receipt",
+   "end": 41.937
+  },
+  {
+   "start": 41.937,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/receipts/R6c_belllabs_furnace.mp4",
+    "trim": 20
+   },
+   "look": {
+    "grain": 0.25
+   },
+   "camera": {
+    "scale": [
+     1.42,
+     1.5
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut"
+   },
+   "logic": "ERA: furnace",
+   "template": "receipt",
+   "end": 42.638
+  },
+  {
+   "start": 42.638,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/receipts/R6b_belllabs_chip.mp4",
+    "trim": 14
+   },
+   "look": {
+    "grain": 0.25
+   },
+   "camera": {
+    "scale": [
+     1.45,
+     1.6
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "out"
+   },
+   "logic": "ERA: chips",
+   "template": "receipt",
+   "end": 43.664
+  },
+  {
+   "start": 43.664,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/receipts/R6d_belllabs_die.mp4",
+    "trim": 13.5
+   },
+   "look": {
+    "grain": 0.25
+   },
+   "camera": {
+    "scale": [
+     1.42,
+     1.5
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut"
+   },
+   "logic": "ERA: the American process",
+   "template": "receipt",
+   "end": 44.611
+  },
+  {
+   "start": 44.611,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/mm/MM1_gap.mp4",
+    "trim": 0
+   },
+   "camera": {
+    "scale": [
+     1,
+     1
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut"
+   },
+   "logic": "BUILT (motionmaxxing): two years behind",
+   "template": "mechanism",
+   "end": 48.296
+  },
+  {
+   "start": 48.296,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/receipts/R2a_rca_photo.mp4",
+    "trim": 4
+   },
+   "look": {
+    "grain": 0.25
+   },
+   "camera": {
+    "scale": [
+     1.15,
+     1.3
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut"
+   },
+   "logic": "RECEIPT: the RCA trainees, later the founders",
+   "template": "receipt",
+   "end": 49.891
+  },
+  {
+   "start": 49.891,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/receipts/R2b_rca_photo.mp4",
+    "trim": 8
+   },
+   "look": {
+    "grain": 0.25
+   },
+   "camera": {
+    "steps": [
+     {
+      "at": 0,
+      "scale": 1.3,
+      "x": 6,
+      "y": 4
+     },
+     {
+      "at": 0.5,
+      "scale": 1.6,
+      "x": 10,
+      "y": 6
+     }
+    ]
+   },
+   "logic": "RECEIPT: two of the 19",
+   "template": "receipt",
+   "end": 51.097
+  },
+  {
+   "start": 51.097,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/receipts/R7_itri_b.mp4",
+    "trim": 81
+   },
+   "look": {
+    "grain": 0.25
+   },
+   "camera": {
+    "scale": [
+     1.1,
+     1.2
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut"
+   },
+   "tags": [
+    {
+     "style": "label",
+     "text": "Robert Tsao · RCA trainee, UMC president",
+     "x": 0.055,
+     "y": 0.1,
+     "at": 0.1,
+     "align": "left",
+     "size": 32
+    }
+   ],
+   "logic": "RECEIPT: Robert Tsao",
+   "template": "receipt",
+   "end": 51.792
+  },
+  {
+   "start": 51.792,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/receipts/R7_itri_b.mp4",
+    "trim": 63
+   },
+   "look": {
+    "grain": 0.25
+   },
+   "camera": {
+    "scale": [
+     1.15,
+     1.25
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     3,
+     3
+    ],
+    "ease": "inOut"
+   },
+   "tags": [
+    {
+     "style": "label",
+     "text": "UMC · Taiwan’s first chip company",
+     "x": 0.055,
+     "y": 0.1,
+     "at": 0.1,
+     "align": "left",
+     "size": 32
+    }
+   ],
+   "logic": "RECEIPT: UMC",
+   "template": "receipt",
+   "end": 52.751
+  },
+  {
+   "start": 52.751,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/receipts/R1c_cts_tsmc1987.mp4",
+    "trim": 12
+   },
+   "look": {
+    "grain": 0.25
+   },
+   "camera": {
+    "scale": [
+     1.2,
+     1.3
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut"
+   },
+   "logic": "RECEIPT: TSMC opens, 1987",
+   "template": "receipt",
+   "end": 54.079
+  },
+  {
+   "start": 54.079,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/artlist/S12.c.mp4",
+    "trim": 1
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.12
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "in"
+   },
+   "logic": "METAPHOR: the doors open",
+   "template": "metaphor",
+   "end": 55.031
+  },
+  {
+   "start": 55.031,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/mm/MM2_same.mp4",
+    "trim": 0
+   },
+   "camera": {
+    "scale": [
+     1,
+     1
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut"
+   },
+   "logic": "BUILT (motionmaxxing): two countries, same start, same decade",
+   "template": "mechanism",
+   "end": 58.276
+  },
+  {
+   "start": 58.276,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/artlist/S17.c.mp4",
+    "trim": 1.2
+   },
+   "transition": "dip",
+   "camera": {
+    "steps": [
+     {
+      "at": 0,
+      "scale": 1.05
+     },
+     {
+      "at": 1.08,
+      "scale": 1.3,
+      "y": -4
+     }
+    ]
+   },
+   "logic": "METAPHOR: midnight",
+   "template": "turn",
+   "end": 60.342
+  },
+  {
+   "start": 60.342,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/artlist/S1.c.mp4",
+    "trim": 6.2
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.1
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut"
+   },
+   "logic": "METAPHOR: the flame flares — 1989",
+   "template": "punchWord",
+   "end": 61.429
+  },
+  {
+   "start": 61.429,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/ai/AI1_fire_ext.mp4",
+    "trim": 1.4
+   },
+   "camera": {
+    "scale": [
+     1.08,
+     1.22
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut",
+    "shake": [
+     {
+      "at": 0.94,
+      "amp": 8,
+      "dur": 0.5
+     }
+    ]
+   },
+   "look": {
+    "grain": 0.3
+   },
+   "tags": [
+    {
+     "style": "label",
+     "text": "AI reconstruction",
+     "x": 0.055,
+     "y": 0.1,
+     "at": 0.1,
+     "align": "left",
+     "size": 32
+    }
+   ],
+   "logic": "AI RECONSTRUCTION: the fire",
+   "template": "payoff",
+   "end": 62.654
+  },
+  {
+   "start": 62.654,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/ai/AI2_fire_int.mp4",
+    "trim": 0.3
+   },
+   "camera": {
+    "scale": [
+     1.2,
+     1.32
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "in"
+   },
+   "look": {
+    "grain": 0.3
+   },
+   "tags": [
+    {
+     "style": "label",
+     "text": "AI reconstruction",
+     "x": 0.055,
+     "y": 0.1,
+     "at": 0.05,
+     "align": "left",
+     "size": 32
+    }
+   ],
+   "logic": "AI RECONSTRUCTION: inside the fab",
+   "template": "payoff",
+   "end": 63.727
+  },
+  {
+   "start": 63.727,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/receipts/R5_scl_mohali.mp4",
+    "trim": 2.4,
+    "rate": 0.6
+   },
+   "look": {
+    "bw": true,
+    "grain": 0.3,
+    "bright": 0.7
+   },
+   "camera": {
+    "scale": [
+     1.2,
+     1.3
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut"
+   },
+   "overlays": [
+    {
+     "media": {
+      "src": "projects/chip-race/artlist/S14.c.mp4",
+      "trim": 9
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1,
+     "at": 0,
+     "anim": "none",
+     "blend": "screen"
+    }
+   ],
+   "logic": "COMPOSITE: SCL with fire over it",
+   "template": "payoff",
+   "end": 64.614
+  },
+  {
+   "start": 64.614,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/mm/MM3_crore.mp4",
+    "trim": 0
+   },
+   "camera": {
+    "scale": [
+     1,
+     1
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut"
+   },
+   "logic": "BUILT (motionmaxxing): sixty crore",
+   "template": "mechanism",
+   "end": 67.12
+  },
+  {
+   "start": 67.12,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/artlist/S4.c.mp4",
+    "trim": 4
+   },
+   "transition": "flash",
+   "camera": {
+    "scale": [
+     1.05,
+     1.2
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "in"
+   },
+   "logic": "METAPHOR: destroyed",
+   "template": "payoff",
+   "end": 68.726
+  },
+  {
+   "start": 68.726,
+   "kind": "footage",
+   "media": {
+    "src": "projects/chip-race/artlist/S13.c.mp4",
+    "trim": 1
+   },
+   "transition": "dissolve",
+   "overlap": 10,
+   "camera": {
+    "scale": [
+     1,
+     1.08
+    ],
+    "x": [
+     0,
+     0
+    ],
+    "y": [
+     0,
+     0
+    ],
+    "ease": "inOut"
+   },
+   "logic": "END: embers",
+   "template": "close",
+   "end": 70.03
+  }
+ ],
+ "music": {
+  "src": "projects/chip-race/music/left_behind.wav",
+  "db": -15,
+  "trim": 25.824,
+  "voiceDuck": {
+   "db": -5,
+   "attack": 0.05,
+   "release": 0.4
+  },
+  "ducks": [
+   {
+    "from": 55.031,
+    "to": 58.226000000000006,
+    "db": -6
+   },
+   {
+    "from": 58.276,
+    "to": 70.03,
+    "db": 2
+   }
+  ],
+  "fadeOut": {
+   "from": 68.43,
+   "to": 70.03
+  }
+ },
+ "sfx": [
+  {
+   "src": "projects/vibe-code/sfx/impact_1.wav",
+   "at": 0,
+   "db": -20
+  },
+  {
+   "src": "projects/vibe-code/sfx/AL_zoomwhoosh.wav",
+   "at": 1.191,
+   "db": -20
+  },
+  {
+   "src": "projects/vibe-code/sfx/impact_2.wav",
+   "at": 2.989,
+   "db": -15
+  },
+  {
+   "src": "projects/vibe-code/sfx/subdrop_1.wav",
+   "at": 2.989,
+   "db": -15
+  },
+  {
+   "src": "projects/vibe-code/sfx/AS_shutter.wav",
+   "at": 4.325,
+   "db": -16
+  },
+  {
+   "src": "projects/vibe-code/sfx/AL_metalhit.wav",
+   "at": 8.188,
+   "db": -19
+  },
+  {
+   "src": "projects/vibe-code/sfx/AS_tapestop.wav",
+   "at": 10.102,
+   "trim": 2.4,
+   "dur": 0.8,
+   "db": -19
+  },
+  {
+   "src": "projects/vibe-code/sfx/impact_1.wav",
+   "at": 11.753,
+   "db": -16
+  },
+  {
+   "src": "projects/chip-race/sfx/AL_housefire.wav",
+   "at": 12.312,
+   "dur": 2.68,
+   "db": -20
+  },
+  {
+   "src": "projects/vibe-code/sfx/impact_2.wav",
+   "at": 13.632,
+   "db": -16
+  },
+  {
+   "src": "projects/chip-race/sfx/AL_vhs_rewind.wav",
+   "at": 18.98,
+   "dur": 0.99,
+   "db": -18
+  },
+  {
+   "src": "projects/vibe-code/sfx/AS_glitch.wav",
+   "at": 19.009,
+   "db": -18
+  },
+  {
+   "src": "projects/vibe-code/sfx/whoosh_2.wav",
+   "at": 20.822,
+   "db": -19
+  },
+  {
+   "src": "projects/vibe-code/sfx/AL_polaroid.wav",
+   "at": 23.163,
+   "dur": 0.7,
+   "db": -17
+  },
+  {
+   "src": "projects/vibe-code/sfx/impact_2.wav",
+   "at": 23.641,
+   "db": -17
+  },
+  {
+   "src": "projects/vibe-code/sfx/AL_inkstamp.wav",
+   "at": 29.432,
+   "db": -14
+  },
+  {
+   "src": "projects/vibe-code/sfx/AL_zoomwhoosh.wav",
+   "at": 32.239,
+   "db": -19
+  },
+  {
+   "src": "projects/vibe-code/sfx/AS_shutter.wav",
+   "at": 40.007,
+   "db": -14
+  },
+  {
+   "src": "projects/vibe-code/sfx/impact_1.wav",
+   "at": 40.107,
+   "db": -17
+  },
+  {
+   "src": "projects/vibe-code/sfx/AL_metalhit.wav",
+   "at": 44.512,
+   "db": -18
+  },
+  {
+   "src": "projects/vibe-code/sfx/whoosh_1.wav",
+   "at": 53.815,
+   "db": -19
+  },
+  {
+   "src": "projects/vibe-code/sfx/riser_1.wav",
+   "at": 56.476,
+   "db": -17
+  },
+  {
+   "src": "projects/vibe-code/sfx/impact_1.wav",
+   "at": 60.412,
+   "db": -14
+  },
+  {
+   "src": "projects/vibe-code/sfx/subdrop_1.wav",
+   "at": 60.412,
+   "db": -14
+  },
+  {
+   "src": "projects/chip-race/sfx/AL_firerumble.wav",
+   "at": 61.329,
+   "trim": 3,
+   "dur": 8.6,
+   "db": -19
+  },
+  {
+   "src": "projects/chip-race/sfx/AL_housefire.wav",
+   "at": 62.604,
+   "dur": 3.5,
+   "db": -19
+  },
+  {
+   "src": "projects/vibe-code/sfx/impact_2.wav",
+   "at": 67.23,
+   "db": -15
+  },
+  {
+   "src": "projects/vibe-code/sfx/subdrop_1.wav",
+   "at": 67.23,
+   "db": -15
+  }
+ ],
+ "inserts": [],
+ "style": "metromedia",
+ "captionEase": {
+  "enter": 2,
+  "exit": 3,
+  "drift": 0,
+  "blur": false,
+  "shadow": false,
+  "reflow": false
+ },
+ "finish": {
+  "grain": 0.12,
+  "grainPages": 0.06,
+  "vignette": 0.38,
+  "saturation": 0.92,
+  "lift": 8,
+  "gain": 0.92
+ }
+}

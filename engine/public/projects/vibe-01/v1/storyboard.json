@@ -1,0 +1,690 @@
+{
+ "title": "The One Thing AI Can’t Vibe-Code — 01 hook",
+ "fps": 25,
+ "width": 1920,
+ "height": 1080,
+ "duration": 10,
+ "voice": "projects/vibe-01/voice.mp3",
+ "words": [
+  {
+   "text": "India's",
+   "start": 0.037,
+   "end": 0.428
+  },
+  {
+   "text": "biggest",
+   "start": 0.502,
+   "end": 0.78
+  },
+  {
+   "text": "tech",
+   "start": 0.836,
+   "end": 1.04
+  },
+  {
+   "text": "export",
+   "start": 1.114,
+   "end": 1.56
+  },
+  {
+   "text": "is",
+   "start": 1.648,
+   "end": 1.724
+  },
+  {
+   "text": "writing",
+   "start": 1.798,
+   "end": 2.113
+  },
+  {
+   "text": "code.",
+   "start": 2.169,
+   "end": 2.522
+  },
+  {
+   "text": "And",
+   "start": 2.61,
+   "end": 2.703
+  },
+  {
+   "text": "AI",
+   "start": 2.834,
+   "end": 3.168
+  },
+  {
+   "text": "just",
+   "start": 3.242,
+   "end": 3.391
+  },
+  {
+   "text": "learned",
+   "start": 3.428,
+   "end": 3.633
+  },
+  {
+   "text": "to",
+   "start": 3.651,
+   "end": 3.688
+  },
+  {
+   "text": "write",
+   "start": 3.744,
+   "end": 3.93
+  },
+  {
+   "text": "code.",
+   "start": 3.985,
+   "end": 4.319
+  },
+  {
+   "text": "So",
+   "start": 4.407,
+   "end": 4.537
+  },
+  {
+   "text": "what",
+   "start": 4.556,
+   "end": 4.667
+  },
+  {
+   "text": "does",
+   "start": 4.686,
+   "end": 4.835
+  },
+  {
+   "text": "India",
+   "start": 4.909,
+   "end": 5.169
+  },
+  {
+   "text": "sell",
+   "start": 5.225,
+   "end": 5.429
+  },
+  {
+   "text": "next?",
+   "start": 5.484,
+   "end": 5.838
+  },
+  {
+   "text": "There's",
+   "start": 5.926,
+   "end": 6.13
+  },
+  {
+   "text": "one",
+   "start": 6.204,
+   "end": 6.297
+  },
+  {
+   "text": "thing",
+   "start": 6.334,
+   "end": 6.501
+  },
+  {
+   "text": "AI",
+   "start": 6.612,
+   "end": 6.873
+  },
+  {
+   "text": "can't",
+   "start": 6.947,
+   "end": 7.188
+  },
+  {
+   "text": "vibe-code.",
+   "start": 7.226,
+   "end": 7.839
+  },
+  {
+   "text": "And",
+   "start": 7.927,
+   "end": 8.001
+  },
+  {
+   "text": "India",
+   "start": 8.094,
+   "end": 8.502
+  },
+  {
+   "text": "could",
+   "start": 8.651,
+   "end": 8.8
+  },
+  {
+   "text": "own",
+   "start": 8.93,
+   "end": 9.078
+  },
+  {
+   "text": "it.",
+   "start": 9.152,
+   "end": 9.208
+  }
+ ],
+ "phrases": [
+  {
+   "from": 0,
+   "to": 2,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {},
+   "scrim": 0.3
+  },
+  {
+   "from": 3,
+   "to": 3,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "3": {
+     "size": "L"
+    }
+   },
+   "scrim": 0.25
+  },
+  {
+   "from": 4,
+   "to": 6,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "6": {
+     "size": "M"
+    }
+   },
+   "scrim": 0.25
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "8": {
+     "size": "L"
+    }
+   },
+   "scrim": 0.45
+  },
+  {
+   "from": 9,
+   "to": 13,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {},
+   "scrim": 0.45
+  },
+  {
+   "from": 14,
+   "to": 17,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "17": {
+     "size": "M"
+    }
+   },
+   "scrim": 0.25
+  },
+  {
+   "from": 18,
+   "to": 19,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "19": {
+     "size": "L",
+     "font": "serif"
+    }
+   },
+   "scrim": 0.25
+  },
+  {
+   "from": 20,
+   "to": 22,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "21": {
+     "size": "XL",
+     "font": "serif"
+    },
+    "22": {
+     "size": "XL",
+     "font": "serif"
+    }
+   },
+   "scrim": 0.25
+  },
+  {
+   "from": 23,
+   "to": 25,
+   "layout": {
+    "mode": "center",
+    "y": 0.86
+   },
+   "style": {
+    "25": {
+     "size": "L",
+     "fill": "rgb-split"
+    }
+   },
+   "scrim": 0.3
+  },
+  {
+   "from": 26,
+   "to": 27,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "27": {
+     "size": "M"
+    }
+   },
+   "scrim": 0.3
+  },
+  {
+   "from": 28,
+   "to": 30,
+   "layout": {
+    "mode": "center",
+    "y": 0.82
+   },
+   "style": {
+    "29": {
+     "size": "L",
+     "color": "yellow"
+    }
+   },
+   "scrim": 0.3
+  }
+ ],
+ "shots": [
+  {
+   "start": 0,
+   "kind": "footage",
+   "media": {
+    "src": "projects/vibe-01/receipts/R4_infosys.mp4",
+    "trim": 0.4
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.08
+    ]
+   },
+   "template": "ironyOpen",
+   "end": 1.034
+  },
+  {
+   "start": 1.034,
+   "kind": "card",
+   "bg": "black",
+   "card": {
+    "type": "flows",
+    "from": {
+     "lon": 10,
+     "lat": 26,
+     "zoom": 1
+    },
+    "focus": {
+     "lon": 22,
+     "lat": 24,
+     "zoom": 1.06
+    },
+    "origin": [
+     77.59,
+     12.97
+    ],
+    "routes": [
+     {
+      "to": [
+       -122.42,
+       37.77
+      ]
+     },
+     {
+      "to": [
+       -74,
+       40.71
+      ]
+     },
+     {
+      "to": [
+       -79.38,
+       43.65
+      ]
+     },
+     {
+      "to": [
+       -0.13,
+       51.51
+      ]
+     },
+     {
+      "to": [
+       8.68,
+       50.11
+      ]
+     },
+     {
+      "to": [
+       151.21,
+       -33.87
+      ]
+     }
+    ],
+    "highlight": [
+     "India"
+    ],
+    "payload": "code"
+   },
+   "template": "mechanism",
+   "end": 2.49
+  },
+  {
+   "start": 2.49,
+   "kind": "footage",
+   "media": {
+    "src": "projects/vibe-01/receipts/R5_robotyper.mp4",
+    "trim": 0.3
+   },
+   "transition": "flash",
+   "look": {
+    "bw": true,
+    "grain": 0.25
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.1
+    ]
+   },
+   "template": "metaphor",
+   "end": 4.367
+  },
+  {
+   "start": 4.367,
+   "kind": "card",
+   "bg": "black",
+   "card": {
+    "type": "flows",
+    "from": {
+     "lon": 10,
+     "lat": 26,
+     "zoom": 1
+    },
+    "focus": {
+     "lon": 22,
+     "lat": 24,
+     "zoom": 1.06
+    },
+    "origin": [
+     77.59,
+     12.97
+    ],
+    "routes": [
+     {
+      "to": [
+       -122.42,
+       37.77
+      ]
+     },
+     {
+      "to": [
+       -74,
+       40.71
+      ]
+     },
+     {
+      "to": [
+       -79.38,
+       43.65
+      ]
+     },
+     {
+      "to": [
+       -0.13,
+       51.51
+      ]
+     },
+     {
+      "to": [
+       8.68,
+       50.11
+      ]
+     },
+     {
+      "to": [
+       151.21,
+       -33.87
+      ]
+     }
+    ],
+    "highlight": [
+     "India"
+    ],
+    "payload": "code",
+    "mode": "dim",
+    "dimAt": 0.35
+   },
+   "template": "question",
+   "end": 5.846
+  },
+  {
+   "start": 5.846,
+   "kind": "footage",
+   "media": {
+    "src": "projects/vibe-01/artlist/V7.c.mp4",
+    "trim": 8
+   },
+   "transition": "flash",
+   "camera": {
+    "scale": [
+     1,
+     1.08
+    ]
+   },
+   "template": "chapterTitle",
+   "end": 6.532
+  },
+  {
+   "start": 6.532,
+   "kind": "footage",
+   "media": {
+    "src": "projects/vibe-01/img/glyph_chip.mp4"
+   },
+   "template": "metaphor",
+   "end": 7.847
+  },
+  {
+   "start": 7.847,
+   "kind": "footage",
+   "media": {
+    "src": "projects/vibe-01/artlist/V9.c.mp4",
+    "trim": 3.9
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.06
+    ]
+   },
+   "template": "literal",
+   "end": 8.571
+  },
+  {
+   "start": 8.571,
+   "kind": "card",
+   "bg": "black",
+   "card": {
+    "type": "flows",
+    "from": {
+     "lon": 10,
+     "lat": 26,
+     "zoom": 1
+    },
+    "focus": {
+     "lon": 22,
+     "lat": 24,
+     "zoom": 1.06
+    },
+    "origin": [
+     77.59,
+     12.97
+    ],
+    "routes": [
+     {
+      "to": [
+       -122.42,
+       37.77
+      ]
+     },
+     {
+      "to": [
+       -74,
+       40.71
+      ]
+     },
+     {
+      "to": [
+       -79.38,
+       43.65
+      ]
+     },
+     {
+      "to": [
+       -0.13,
+       51.51
+      ]
+     },
+     {
+      "to": [
+       8.68,
+       50.11
+      ]
+     },
+     {
+      "to": [
+       151.21,
+       -33.87
+      ]
+     }
+    ],
+    "highlight": [
+     "India"
+    ],
+    "payload": "chip"
+   },
+   "template": "payoff",
+   "end": 10
+  }
+ ],
+ "music": {
+  "src": "projects/vibe-code/music/signal_to_noise.wav",
+  "db": -14,
+  "trim": 35.924,
+  "voiceDuck": {
+   "db": -5,
+   "attack": 0.04,
+   "release": 0.35
+  },
+  "ducks": [
+   {
+    "from": 5.846,
+    "to": 10,
+    "db": -10.1
+   }
+  ],
+  "fadeOut": {
+   "from": 9.7,
+   "to": 10
+  }
+ },
+ "sfx": [
+  {
+   "src": "projects/vibe-code/sfx/whoosh_2.wav",
+   "at": 0.634,
+   "db": -16
+  },
+  {
+   "src": "projects/vibe-code/sfx/AS_typewriter.wav",
+   "at": 2.49,
+   "trim": 3,
+   "dur": 1.7769999999999997,
+   "db": -17
+  },
+  {
+   "src": "projects/vibe-code/sfx/AS_bell.wav",
+   "at": 3.617,
+   "db": -18
+  },
+  {
+   "src": "projects/vibe-code/sfx/AS_tapestop.wav",
+   "at": 3.417,
+   "db": -17
+  },
+  {
+   "src": "projects/vibe-code/sfx/riser_1.wav",
+   "at": 4.046,
+   "db": -16
+  },
+  {
+   "src": "projects/vibe-code/sfx/AS_shutter.wav",
+   "at": 5.776,
+   "db": -9
+  },
+  {
+   "src": "projects/vibe-code/sfx/impact_1.wav",
+   "at": 5.876,
+   "db": -12
+  },
+  {
+   "src": "projects/vibe-code/sfx/subdrop_1.wav",
+   "at": 5.876,
+   "db": -14
+  },
+  {
+   "src": "projects/vibe-code/sfx/AS_glitch.wav",
+   "at": 7.206,
+   "db": -14
+  },
+  {
+   "src": "projects/vibe-code/sfx/AS_glitch.wav",
+   "at": 7.327,
+   "db": -15
+  },
+  {
+   "src": "projects/vibe-code/sfx/AS_shutter.wav",
+   "at": 8.86,
+   "db": -13
+  }
+ ],
+ "inserts": [],
+ "style": "metromedia",
+ "finish": {
+  "grain": 0.14,
+  "vignette": 0.36,
+  "saturation": 0.75,
+  "lift": 22
+ }
+}

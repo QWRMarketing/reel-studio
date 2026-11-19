@@ -1,0 +1,6 @@
+file './engine/public/projects/gta-world-model/.voice/p0.wav'
+file './engine/public/projects/gta-world-model/.voice/s1.wav'
+file './engine/public/projects/gta-world-model/.voice/s2.wav'
+file './engine/public/projects/gta-world-model/.voice/p3.wav'
+file './engine/public/projects/gta-world-model/.voice/s4.wav'
+file './engine/public/projects/gta-world-model/.voice/p5.wav'

@@ -1,0 +1,3195 @@
+{
+ "title": "flam",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 67.56,
+ "voice": "projects/flam/voice.mp3",
+ "words": [
+  {
+   "text": "Google",
+   "start": 0,
+   "end": 0.33
+  },
+  {
+   "text": "and",
+   "start": 0.435,
+   "end": 0.504
+  },
+  {
+   "text": "Pokémon",
+   "start": 0.539,
+   "end": 1.078
+  },
+  {
+   "text": "GO's",
+   "start": 1.304,
+   "end": 1.461
+  },
+  {
+   "text": "makers",
+   "start": 1.496,
+   "end": 1.879
+  },
+  {
+   "text": "are",
+   "start": 1.962,
+   "end": 2.031
+  },
+  {
+   "text": "racing",
+   "start": 2.066,
+   "end": 2.431
+  },
+  {
+   "text": "to",
+   "start": 2.514,
+   "end": 2.583
+  },
+  {
+   "text": "map",
+   "start": 2.636,
+   "end": 2.827
+  },
+  {
+   "text": "the",
+   "start": 2.862,
+   "end": 2.966
+  },
+  {
+   "text": "entire",
+   "start": 3.018,
+   "end": 3.383
+  },
+  {
+   "text": "world",
+   "start": 3.436,
+   "end": 3.714
+  },
+  {
+   "text": "in",
+   "start": 3.797,
+   "end": 3.866
+  },
+  {
+   "text": "3D.",
+   "start": 4.023,
+   "end": 4.457
+  },
+  {
+   "text": "A",
+   "start": 4.54,
+   "end": 4.592
+  },
+  {
+   "text": "founder",
+   "start": 4.644,
+   "end": 5.01
+  },
+  {
+   "text": "from",
+   "start": 5.044,
+   "end": 5.183
+  },
+  {
+   "text": "Bengaluru",
+   "start": 5.253,
+   "end": 5.81
+  },
+  {
+   "text": "bet",
+   "start": 5.862,
+   "end": 6.053
+  },
+  {
+   "text": "they",
+   "start": 6.136,
+   "end": 6.24
+  },
+  {
+   "text": "are",
+   "start": 6.257,
+   "end": 6.344
+  },
+  {
+   "text": "building",
+   "start": 6.379,
+   "end": 6.71
+  },
+  {
+   "text": "the",
+   "start": 6.762,
+   "end": 6.831
+  },
+  {
+   "text": "wrong",
+   "start": 6.883,
+   "end": 7.11
+  },
+  {
+   "text": "half.",
+   "start": 7.162,
+   "end": 7.44
+  },
+  {
+   "text": "Meet",
+   "start": 7.523,
+   "end": 7.732
+  },
+  {
+   "text": "Shourya",
+   "start": 7.802,
+   "end": 8.271
+  },
+  {
+   "text": "Agarwal.",
+   "start": 8.445,
+   "end": 8.88
+  },
+  {
+   "text": "His",
+   "start": 8.963,
+   "end": 9.102
+  },
+  {
+   "text": "first",
+   "start": 9.137,
+   "end": 9.38
+  },
+  {
+   "text": "startup",
+   "start": 9.415,
+   "end": 9.85
+  },
+  {
+   "text": "made",
+   "start": 10.093,
+   "end": 10.284
+  },
+  {
+   "text": "picture",
+   "start": 10.371,
+   "end": 10.667
+  },
+  {
+   "text": "postcards.",
+   "start": 10.719,
+   "end": 11.329
+  },
+  {
+   "text": "In",
+   "start": 11.411,
+   "end": 11.481
+  },
+  {
+   "text": "2016,",
+   "start": 11.533,
+   "end": 12.559
+  },
+  {
+   "text": "Pokémon",
+   "start": 12.642,
+   "end": 13.094
+  },
+  {
+   "text": "GO",
+   "start": 13.111,
+   "end": 13.285
+  },
+  {
+   "text": "had",
+   "start": 13.32,
+   "end": 13.459
+  },
+  {
+   "text": "millions",
+   "start": 13.511,
+   "end": 13.877
+  },
+  {
+   "text": "chasing",
+   "start": 14.069,
+   "end": 14.399
+  },
+  {
+   "text": "creatures",
+   "start": 14.469,
+   "end": 14.921
+  },
+  {
+   "text": "down",
+   "start": 15.003,
+   "end": 15.212
+  },
+  {
+   "text": "real",
+   "start": 15.282,
+   "end": 15.525
+  },
+  {
+   "text": "streets.",
+   "start": 15.595,
+   "end": 15.908
+  },
+  {
+   "text": "None",
+   "start": 15.99,
+   "end": 16.147
+  },
+  {
+   "text": "of",
+   "start": 16.182,
+   "end": 16.251
+  },
+  {
+   "text": "them",
+   "start": 16.303,
+   "end": 16.495
+  },
+  {
+   "text": "were",
+   "start": 16.686,
+   "end": 16.825
+  },
+  {
+   "text": "there.",
+   "start": 16.86,
+   "end": 17.139
+  },
+  {
+   "text": "Niantic",
+   "start": 17.222,
+   "end": 17.726
+  },
+  {
+   "text": "tried",
+   "start": 17.813,
+   "end": 18.057
+  },
+  {
+   "text": "to",
+   "start": 18.091,
+   "end": 18.143
+  },
+  {
+   "text": "own",
+   "start": 18.265,
+   "end": 18.404
+  },
+  {
+   "text": "that.",
+   "start": 18.457,
+   "end": 18.7
+  },
+  {
+   "text": "Bought",
+   "start": 18.783,
+   "end": 19.026
+  },
+  {
+   "text": "8th",
+   "start": 19.113,
+   "end": 19.304
+  },
+  {
+   "text": "Wall.",
+   "start": 19.374,
+   "end": 19.722
+  },
+  {
+   "text": "AR",
+   "start": 19.804,
+   "end": 20.239
+  },
+  {
+   "text": "in",
+   "start": 20.483,
+   "end": 20.535
+  },
+  {
+   "text": "the",
+   "start": 20.57,
+   "end": 20.639
+  },
+  {
+   "text": "browser.",
+   "start": 20.674,
+   "end": 21.143
+  },
+  {
+   "text": "No",
+   "start": 21.226,
+   "end": 21.417
+  },
+  {
+   "text": "app.",
+   "start": 21.609,
+   "end": 21.8
+  },
+  {
+   "text": "Then",
+   "start": 21.883,
+   "end": 22.057
+  },
+  {
+   "text": "sold",
+   "start": 22.109,
+   "end": 22.335
+  },
+  {
+   "text": "Pokémon",
+   "start": 22.422,
+   "end": 22.962
+  },
+  {
+   "text": "GO",
+   "start": 22.997,
+   "end": 23.136
+  },
+  {
+   "text": "for",
+   "start": 23.17,
+   "end": 23.275
+  },
+  {
+   "text": "$3.85",
+   "start": 23.327,
+   "end": 24.788
+  },
+  {
+   "text": "billion.",
+   "start": 24.857,
+   "end": 25.205
+  },
+  {
+   "text": "Kept",
+   "start": 25.288,
+   "end": 25.497
+  },
+  {
+   "text": "the",
+   "start": 25.549,
+   "end": 25.618
+  },
+  {
+   "text": "map.",
+   "start": 25.67,
+   "end": 25.984
+  },
+  {
+   "text": "This",
+   "start": 26.067,
+   "end": 26.206
+  },
+  {
+   "text": "February,",
+   "start": 26.31,
+   "end": 26.832
+  },
+  {
+   "text": "it",
+   "start": 26.915,
+   "end": 26.984
+  },
+  {
+   "text": "locked",
+   "start": 27.019,
+   "end": 27.28
+  },
+  {
+   "text": "8th",
+   "start": 27.419,
+   "end": 27.576
+  },
+  {
+   "text": "Wall's",
+   "start": 27.628,
+   "end": 27.906
+  },
+  {
+   "text": "logins",
+   "start": 27.958,
+   "end": 28.358
+  },
+  {
+   "text": "for",
+   "start": 28.428,
+   "end": 28.532
+  },
+  {
+   "text": "good.",
+   "start": 28.584,
+   "end": 28.846
+  },
+  {
+   "text": "Google",
+   "start": 28.929,
+   "end": 29.277
+  },
+  {
+   "text": "went",
+   "start": 29.363,
+   "end": 29.555
+  },
+  {
+   "text": "further.",
+   "start": 29.624,
+   "end": 29.99
+  },
+  {
+   "text": "Point",
+   "start": 30.072,
+   "end": 30.281
+  },
+  {
+   "text": "a",
+   "start": 30.316,
+   "end": 30.368
+  },
+  {
+   "text": "phone",
+   "start": 30.42,
+   "end": 30.716
+  },
+  {
+   "text": "at",
+   "start": 30.89,
+   "end": 30.959
+  },
+  {
+   "text": "any",
+   "start": 31.029,
+   "end": 31.168
+  },
+  {
+   "text": "street",
+   "start": 31.237,
+   "end": 31.516
+  },
+  {
+   "text": "it",
+   "start": 31.707,
+   "end": 31.759
+  },
+  {
+   "text": "has",
+   "start": 31.777,
+   "end": 31.864
+  },
+  {
+   "text": "photographed.",
+   "start": 31.934,
+   "end": 32.543
+  },
+  {
+   "text": "It",
+   "start": 32.625,
+   "end": 32.712
+  },
+  {
+   "text": "knows",
+   "start": 32.799,
+   "end": 33.095
+  },
+  {
+   "text": "the",
+   "start": 33.164,
+   "end": 33.251
+  },
+  {
+   "text": "building.",
+   "start": 33.303,
+   "end": 33.721
+  },
+  {
+   "text": "And",
+   "start": 33.803,
+   "end": 33.873
+  },
+  {
+   "text": "which",
+   "start": 33.908,
+   "end": 34.082
+  },
+  {
+   "text": "way",
+   "start": 34.134,
+   "end": 34.36
+  },
+  {
+   "text": "you",
+   "start": 34.464,
+   "end": 34.638
+  },
+  {
+   "text": "are",
+   "start": 34.725,
+   "end": 34.83
+  },
+  {
+   "text": "facing.",
+   "start": 34.9,
+   "end": 35.335
+  },
+  {
+   "text": "Here's",
+   "start": 35.417,
+   "end": 35.661
+  },
+  {
+   "text": "what",
+   "start": 35.696,
+   "end": 35.835
+  },
+  {
+   "text": "both",
+   "start": 35.922,
+   "end": 36.148
+  },
+  {
+   "text": "of",
+   "start": 36.183,
+   "end": 36.235
+  },
+  {
+   "text": "them",
+   "start": 36.287,
+   "end": 36.496
+  },
+  {
+   "text": "skipped.",
+   "start": 36.583,
+   "end": 36.896
+  },
+  {
+   "text": "A",
+   "start": 36.978,
+   "end": 37.03
+  },
+  {
+   "text": "map",
+   "start": 37.083,
+   "end": 37.291
+  },
+  {
+   "text": "tells",
+   "start": 37.361,
+   "end": 37.57
+  },
+  {
+   "text": "the",
+   "start": 37.622,
+   "end": 37.709
+  },
+  {
+   "text": "phone",
+   "start": 37.761,
+   "end": 38.057
+  },
+  {
+   "text": "where",
+   "start": 38.249,
+   "end": 38.405
+  },
+  {
+   "text": "it",
+   "start": 38.44,
+   "end": 38.492
+  },
+  {
+   "text": "is.",
+   "start": 38.597,
+   "end": 38.753
+  },
+  {
+   "text": "It",
+   "start": 38.836,
+   "end": 38.905
+  },
+  {
+   "text": "cannot",
+   "start": 38.94,
+   "end": 39.27
+  },
+  {
+   "text": "put",
+   "start": 39.323,
+   "end": 39.479
+  },
+  {
+   "text": "anything",
+   "start": 39.636,
+   "end": 40.001
+  },
+  {
+   "text": "there.",
+   "start": 40.053,
+   "end": 40.279
+  },
+  {
+   "text": "Shourya",
+   "start": 40.362,
+   "end": 40.797
+  },
+  {
+   "text": "spent",
+   "start": 40.832,
+   "end": 41.058
+  },
+  {
+   "text": "three",
+   "start": 41.145,
+   "end": 41.354
+  },
+  {
+   "text": "years",
+   "start": 41.406,
+   "end": 41.65
+  },
+  {
+   "text": "on",
+   "start": 41.858,
+   "end": 41.91
+  },
+  {
+   "text": "that",
+   "start": 41.945,
+   "end": 42.067
+  },
+  {
+   "text": "problem.",
+   "start": 42.119,
+   "end": 42.502
+  },
+  {
+   "text": "3D",
+   "start": 42.584,
+   "end": 43.123
+  },
+  {
+   "text": "that",
+   "start": 43.332,
+   "end": 43.454
+  },
+  {
+   "text": "opens",
+   "start": 43.593,
+   "end": 43.889
+  },
+  {
+   "text": "from",
+   "start": 43.941,
+   "end": 44.081
+  },
+  {
+   "text": "a",
+   "start": 44.116,
+   "end": 44.15
+  },
+  {
+   "text": "link.",
+   "start": 44.203,
+   "end": 44.463
+  },
+  {
+   "text": "Under",
+   "start": 44.546,
+   "end": 45.05
+  },
+  {
+   "text": "300",
+   "start": 45.12,
+   "end": 45.45
+  },
+  {
+   "text": "milliseconds.",
+   "start": 45.659,
+   "end": 46.268
+  },
+  {
+   "text": "Scan",
+   "start": 46.35,
+   "end": 46.594
+  },
+  {
+   "text": "a",
+   "start": 46.611,
+   "end": 46.698
+  },
+  {
+   "text": "code",
+   "start": 46.75,
+   "end": 47.134
+  },
+  {
+   "text": "on",
+   "start": 47.217,
+   "end": 47.269
+  },
+  {
+   "text": "a",
+   "start": 47.303,
+   "end": 47.321
+  },
+  {
+   "text": "billboard.",
+   "start": 47.373,
+   "end": 47.86
+  },
+  {
+   "text": "The",
+   "start": 47.943,
+   "end": 48.03
+  },
+  {
+   "text": "product",
+   "start": 48.064,
+   "end": 48.499
+  },
+  {
+   "text": "lands",
+   "start": 48.586,
+   "end": 48.899
+  },
+  {
+   "text": "in",
+   "start": 49.143,
+   "end": 49.23
+  },
+  {
+   "text": "front",
+   "start": 49.299,
+   "end": 49.49
+  },
+  {
+   "text": "of",
+   "start": 49.525,
+   "end": 49.577
+  },
+  {
+   "text": "you.",
+   "start": 49.63,
+   "end": 49.821
+  },
+  {
+   "text": "Flam's",
+   "start": 49.903,
+   "end": 50.251
+  },
+  {
+   "text": "campaigns",
+   "start": 50.303,
+   "end": 50.86
+  },
+  {
+   "text": "have",
+   "start": 50.943,
+   "end": 51.064
+  },
+  {
+   "text": "reached",
+   "start": 51.117,
+   "end": 51.36
+  },
+  {
+   "text": "three",
+   "start": 51.43,
+   "end": 51.603
+  },
+  {
+   "text": "hundred",
+   "start": 51.638,
+   "end": 51.899
+  },
+  {
+   "text": "eighty",
+   "start": 52.038,
+   "end": 52.264
+  },
+  {
+   "text": "million",
+   "start": 52.317,
+   "end": 52.63
+  },
+  {
+   "text": "people.",
+   "start": 52.699,
+   "end": 53.012
+  },
+  {
+   "text": "Officially,",
+   "start": 53.095,
+   "end": 53.53
+  },
+  {
+   "text": "Flam",
+   "start": 53.738,
+   "end": 54.017
+  },
+  {
+   "text": "was",
+   "start": 54.051,
+   "end": 54.156
+  },
+  {
+   "text": "still",
+   "start": 54.19,
+   "end": 54.399
+  },
+  {
+   "text": "in",
+   "start": 54.451,
+   "end": 54.538
+  },
+  {
+   "text": "stealth.",
+   "start": 54.608,
+   "end": 54.938
+  },
+  {
+   "text": "One",
+   "start": 55.021,
+   "end": 55.09
+  },
+  {
+   "text": "of",
+   "start": 55.108,
+   "end": 55.143
+  },
+  {
+   "text": "its",
+   "start": 55.195,
+   "end": 55.282
+  },
+  {
+   "text": "customers",
+   "start": 55.351,
+   "end": 55.873
+  },
+  {
+   "text": "was",
+   "start": 55.956,
+   "end": 56.095
+  },
+  {
+   "text": "Google.",
+   "start": 56.199,
+   "end": 56.599
+  },
+  {
+   "text": "This",
+   "start": 56.682,
+   "end": 56.821
+  },
+  {
+   "text": "September,",
+   "start": 56.873,
+   "end": 57.377
+  },
+  {
+   "text": "$40",
+   "start": 57.46,
+   "end": 57.999
+  },
+  {
+   "text": "million.",
+   "start": 58.034,
+   "end": 58.364
+  },
+  {
+   "text": "Shah",
+   "start": 58.447,
+   "end": 58.691
+  },
+  {
+   "text": "Rukh",
+   "start": 58.761,
+   "end": 58.935
+  },
+  {
+   "text": "Khan's",
+   "start": 59.004,
+   "end": 59.37
+  },
+  {
+   "text": "family",
+   "start": 59.491,
+   "end": 59.822
+  },
+  {
+   "text": "office",
+   "start": 59.891,
+   "end": 60.152
+  },
+  {
+   "text": "came",
+   "start": 60.222,
+   "end": 60.43
+  },
+  {
+   "text": "in.",
+   "start": 60.5,
+   "end": 60.639
+  },
+  {
+   "text": "Everyone",
+   "start": 60.722,
+   "end": 61.087
+  },
+  {
+   "text": "is",
+   "start": 61.174,
+   "end": 61.243
+  },
+  {
+   "text": "racing",
+   "start": 61.33,
+   "end": 61.713
+  },
+  {
+   "text": "to",
+   "start": 61.796,
+   "end": 61.883
+  },
+  {
+   "text": "own",
+   "start": 62.004,
+   "end": 62.126
+  },
+  {
+   "text": "the",
+   "start": 62.143,
+   "end": 62.213
+  },
+  {
+   "text": "map.",
+   "start": 62.248,
+   "end": 62.509
+  },
+  {
+   "text": "Shourya",
+   "start": 62.591,
+   "end": 63.043
+  },
+  {
+   "text": "is",
+   "start": 63.13,
+   "end": 63.2
+  },
+  {
+   "text": "selling",
+   "start": 63.235,
+   "end": 63.53
+  },
+  {
+   "text": "what",
+   "start": 63.774,
+   "end": 63.913
+  },
+  {
+   "text": "stands",
+   "start": 63.948,
+   "end": 64.243
+  },
+  {
+   "text": "on",
+   "start": 64.33,
+   "end": 64.417
+  },
+  {
+   "text": "it.",
+   "start": 64.47,
+   "end": 64.557
+  }
+ ],
+ "phrases": [
+  {
+   "from": 0,
+   "to": 8,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {
+    "2": {
+     "box": "white"
+    },
+    "3": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 9,
+   "to": 13,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {}
+  },
+  {
+   "from": 14,
+   "to": 24,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {
+    "17": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 25,
+   "to": 27,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {
+    "26": {
+     "box": "white"
+    },
+    "27": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 28,
+   "to": 33,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {}
+  },
+  {
+   "from": 34,
+   "to": 34,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {}
+  },
+  {
+   "from": 35,
+   "to": 35,
+   "style": {},
+   "dim": 0.3,
+   "stat": {
+    "value": "2016",
+    "size": 190
+   }
+  },
+  {
+   "from": 36,
+   "to": 44,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {}
+  },
+  {
+   "from": 45,
+   "to": 49,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {}
+  },
+  {
+   "from": 50,
+   "to": 54,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {}
+  },
+  {
+   "from": 55,
+   "to": 57,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {
+    "57": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 58,
+   "to": 63,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {
+    "62": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 64,
+   "to": 68,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {
+    "66": {
+     "box": "white"
+    },
+    "67": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 69,
+   "to": 70,
+   "style": {},
+   "dim": 0.4,
+   "stat": {
+    "value": "$3.85",
+    "unit": "billion",
+    "at": [
+     {
+      "x": 0.5,
+      "y": 0.36
+     },
+     {
+      "t": 23.984,
+      "x": 0.5,
+      "y": 0.64
+     },
+     {
+      "t": 24.79,
+      "x": 0.5,
+      "y": 0.42
+     }
+    ]
+   }
+  },
+  {
+   "from": 71,
+   "to": 73,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {}
+  },
+  {
+   "from": 74,
+   "to": 82,
+   "layout": {
+    "mode": "center",
+    "y": 0.7,
+    "wrap": 0.74
+   },
+   "style": {},
+   "pill": 0.72
+  },
+  {
+   "from": 83,
+   "to": 85,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {}
+  },
+  {
+   "from": 86,
+   "to": 94,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {}
+  },
+  {
+   "from": 95,
+   "to": 98,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {}
+  },
+  {
+   "from": 99,
+   "to": 104,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {}
+  },
+  {
+   "from": 105,
+   "to": 110,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {}
+  },
+  {
+   "from": 111,
+   "to": 118,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {}
+  },
+  {
+   "from": 119,
+   "to": 123,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {}
+  },
+  {
+   "from": 124,
+   "to": 130,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {}
+  },
+  {
+   "from": 131,
+   "to": 136,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {}
+  },
+  {
+   "from": 137,
+   "to": 137,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {}
+  },
+  {
+   "from": 138,
+   "to": 139,
+   "style": {},
+   "dim": 0.4,
+   "stat": {
+    "value": "300",
+    "unit": "milliseconds",
+    "from": "0",
+    "at": [
+     {
+      "x": 0.5,
+      "y": 0.36
+     }
+    ]
+   }
+  },
+  {
+   "from": 140,
+   "to": 145,
+   "layout": {
+    "mode": "center",
+    "y": 0.76,
+    "wrap": 0.74
+   },
+   "style": {}
+  },
+  {
+   "from": 146,
+   "to": 152,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {}
+  },
+  {
+   "from": 153,
+   "to": 156,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {}
+  },
+  {
+   "from": 157,
+   "to": 161,
+   "style": {},
+   "dim": 0.4,
+   "stat": {
+    "value": "380",
+    "unit": "million people",
+    "at": [
+     {
+      "x": 0.5,
+      "y": 0.36
+     },
+     {
+      "t": 51.938,
+      "x": 0.5,
+      "y": 0.64
+     },
+     {
+      "t": 52.84,
+      "x": 0.5,
+      "y": 0.42
+     }
+    ]
+   }
+  },
+  {
+   "from": 162,
+   "to": 167,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {
+    "162": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 168,
+   "to": 173,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {
+    "173": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 174,
+   "to": 175,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {
+    "175": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 176,
+   "to": 177,
+   "style": {},
+   "dim": 0.4,
+   "stat": {
+    "value": "$40",
+    "unit": "million",
+    "at": [
+     {
+      "x": 0.5,
+      "y": 0.36
+     }
+    ]
+   }
+  },
+  {
+   "from": 178,
+   "to": 184,
+   "layout": {
+    "mode": "center",
+    "y": 0.76,
+    "wrap": 0.74
+   },
+   "style": {
+    "178": {
+     "box": "white"
+    },
+    "179": {
+     "box": "white"
+    },
+    "180": {
+     "box": "white"
+    }
+   }
+  },
+  {
+   "from": 185,
+   "to": 191,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {}
+  },
+  {
+   "from": 192,
+   "to": 198,
+   "layout": {
+    "mode": "center",
+    "y": 0.6,
+    "wrap": 0.74
+   },
+   "style": {}
+  }
+ ],
+ "shots": [
+  {
+   "start": 0,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R08_geospatial.mp4",
+    "trim": 4,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "line",
+   "end": 0.439
+  },
+  {
+   "start": 0.439,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R06_niantic_a.mp4",
+    "trim": 0.4,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 1.396
+  },
+  {
+   "start": 1.396,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R02_pogo_ar.mp4",
+    "trim": 2,
+    "focus": [
+     55,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 1.966
+  },
+  {
+   "start": 1.966,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R06_niantic_a.mp4",
+    "trim": 11.5,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 2.909
+  },
+  {
+   "start": 2.909,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R07_niantic_b.mp4",
+    "trim": 1,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 3.336
+  },
+  {
+   "start": 3.336,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R06_niantic_a.mp4",
+    "trim": 20,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 3.956
+  },
+  {
+   "start": 3.956,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/artlist/A2.c.mp4",
+    "trim": 3,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 4.507
+  },
+  {
+   "start": 4.507,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R13_shourya_meetup.mp4",
+    "trim": 18,
+    "focus": [
+     70,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "line",
+   "end": 4.944
+  },
+  {
+   "start": 4.944,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R13_shourya_meetup.mp4",
+    "trim": 12,
+    "focus": [
+     60,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 5.948
+  },
+  {
+   "start": 5.948,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/artlist/A8.c.mp4",
+    "trim": 4,
+    "focus": [
+     62,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 6.246
+  },
+  {
+   "start": 6.246,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R07_niantic_b.mp4",
+    "trim": 4,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 6.816
+  },
+  {
+   "start": 6.816,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R06_niantic_a.mp4",
+    "trim": 13,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 7.423
+  },
+  {
+   "start": 7.423,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R10_shourya_a.mp4",
+    "trim": 3.2,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1.55,
+     1.6
+    ],
+    "y": [
+     17,
+     17
+    ]
+   },
+   "template": "name",
+   "end": 8.896
+  },
+  {
+   "start": 8.896,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R12_flamcard_a.mp4",
+    "trim": 0.2,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "line",
+   "end": 9.248
+  },
+  {
+   "start": 9.248,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R14_flamcard_b.mp4",
+    "trim": 6,
+    "focus": [
+     45,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 10.504
+  },
+  {
+   "start": 10.504,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R14_flamcard_b.mp4",
+    "trim": 14,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 11.378
+  },
+  {
+   "start": 11.378,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R01_pogo_map.mp4",
+    "trim": 0.5,
+    "focus": [
+     60,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "year",
+   "end": 12.575
+  },
+  {
+   "start": 12.575,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R02_pogo_ar.mp4",
+    "trim": 1,
+    "focus": [
+     55,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "year",
+   "end": 13.22
+  },
+  {
+   "start": 13.22,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/artlist/A1.c.mp4",
+    "trim": 2,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "year",
+   "end": 14.302
+  },
+  {
+   "start": 14.302,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R03_stampede_a.mp4",
+    "trim": 1,
+    "focus": [
+     45,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "year",
+   "end": 15.391
+  },
+  {
+   "start": 15.391,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R04_stampede_b.mp4",
+    "trim": 2,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "year",
+   "end": 15.89
+  },
+  {
+   "start": 15.89,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R02_pogo_ar.mp4",
+    "trim": 7,
+    "focus": [
+     60,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.035
+    ]
+   },
+   "template": "line",
+   "end": 16.049
+  },
+  {
+   "start": 16.049,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R03_stampede_a.mp4",
+    "trim": 3,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.034
+    ]
+   },
+   "template": "line",
+   "end": 16.203
+  },
+  {
+   "start": 16.203,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R02_pogo_ar.mp4",
+    "trim": 9,
+    "focus": [
+     60,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 16.519
+  },
+  {
+   "start": 16.519,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R04_stampede_b.mp4",
+    "trim": 6,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 16.986
+  },
+  {
+   "start": 16.986,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/artlist/A1.c.mp4",
+    "trim": 9,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 17.155
+  },
+  {
+   "start": 17.155,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R06_niantic_a.mp4",
+    "trim": 0.2,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "line",
+   "end": 17.958
+  },
+  {
+   "start": 17.958,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R06_niantic_a.mp4",
+    "trim": 4.5,
+    "focus": [
+     55,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 18.716
+  },
+  {
+   "start": 18.716,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R05_8thwall.mp4",
+    "trim": 3,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "line",
+   "end": 19.704
+  },
+  {
+   "start": 19.704,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R05_8thwall.mp4",
+    "trim": 13,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "line",
+   "end": 20.403
+  },
+  {
+   "start": 20.403,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R05_8thwall.mp4",
+    "trim": 17,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 21.093
+  },
+  {
+   "start": 21.093,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R05_8thwall.mp4",
+    "trim": 21,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 21.816
+  },
+  {
+   "start": 21.816,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R02_pogo_ar.mp4",
+    "trim": 4,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "stat",
+   "end": 23.984
+  },
+  {
+   "start": 23.984,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R03_stampede_a.mp4",
+    "trim": 5,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "stat",
+   "end": 24.79
+  },
+  {
+   "start": 24.79,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R01_pogo_map.mp4",
+    "trim": 3,
+    "focus": [
+     60,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "stat",
+   "end": 25.188
+  },
+  {
+   "start": 25.188,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R06_niantic_a.mp4",
+    "trim": 14.5,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "line",
+   "end": 25.967
+  },
+  {
+   "start": 25.967,
+   "kind": "card",
+   "card": {
+    "type": "headline",
+    "outlet": "Niantic Spatial · The next chapter for 8th Wall",
+    "title": "February 28, 2026: End of platform access.",
+    "dek": "Developers will no longer be able to create an account, log in, edit or create projects, or export projects or assets.",
+    "highlight": "End of platform access.",
+    "read": 6
+   },
+   "template": "receipt",
+   "end": 28.829
+  },
+  {
+   "start": 28.829,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R08_geospatial.mp4",
+    "trim": 0.5,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "line",
+   "end": 29.972,
+   "transition": "dip"
+  },
+  {
+   "start": 29.972,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R08_geospatial.mp4",
+    "trim": 5,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "line",
+   "end": 30.353
+  },
+  {
+   "start": 30.353,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R08_geospatial.mp4",
+    "trim": 9,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 31.17
+  },
+  {
+   "start": 31.17,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R08_geospatial.mp4",
+    "trim": 12,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 31.816
+  },
+  {
+   "start": 31.816,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R08_geospatial.mp4",
+    "trim": 16,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 32.558
+  },
+  {
+   "start": 32.558,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R09_relocalise.mp4",
+    "trim": 1.5,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "line",
+   "end": 33.703
+  },
+  {
+   "start": 33.703,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R09_relocalise.mp4",
+    "trim": 5.5,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "line",
+   "end": 34.297
+  },
+  {
+   "start": 34.297,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R07_niantic_b.mp4",
+    "trim": 12,
+    "focus": [
+     50,
+     60
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 35.384
+  },
+  {
+   "start": 35.384,
+   "kind": "slate",
+   "bg": "black",
+   "template": "pivot",
+   "end": 36.911
+  },
+  {
+   "start": 36.911,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R07_niantic_b.mp4",
+    "trim": 13,
+    "focus": [
+     50,
+     60
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "line",
+   "end": 37.194
+  },
+  {
+   "start": 37.194,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R07_niantic_b.mp4",
+    "trim": 15,
+    "focus": [
+     50,
+     60
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 37.628
+  },
+  {
+   "start": 37.628,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/artlist/A1.c.mp4",
+    "trim": 5,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 38.463
+  },
+  {
+   "start": 38.463,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/artlist/A1.c.mp4",
+    "trim": 12,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 38.736
+  },
+  {
+   "start": 38.736,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/artlist/A7.c.mp4",
+    "trim": 0.5,
+    "focus": [
+     40,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "line",
+   "end": 40.262
+  },
+  {
+   "start": 40.262,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R11_shourya_b.mp4",
+    "trim": 6,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1.55,
+     1.6
+    ],
+    "y": [
+     17,
+     17
+    ]
+   },
+   "template": "line",
+   "end": 41.239
+  },
+  {
+   "start": 41.239,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R13_shourya_meetup.mp4",
+    "trim": 24,
+    "focus": [
+     74,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 42.517
+  },
+  {
+   "start": 42.517,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R15_airboards.mp4",
+    "trim": 41.2,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "line",
+   "end": 43.232
+  },
+  {
+   "start": 43.232,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R15_airboards.mp4",
+    "trim": 42.2,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 43.774
+  },
+  {
+   "start": 43.774,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R15_airboards.mp4",
+    "trim": 43.2,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 44.131
+  },
+  {
+   "start": 44.131,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R15_airboards.mp4",
+    "trim": 45.5,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 44.513
+  },
+  {
+   "start": 44.513,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R15_airboards.mp4",
+    "trim": 38.2,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "stat",
+   "end": 46.317
+  },
+  {
+   "start": 46.317,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R15_airboards.mp4",
+    "trim": 47.2,
+    "fit": "contain"
+   },
+   "camera": {
+    "scale": [
+     1.2,
+     1.236
+    ]
+   },
+   "template": "line",
+   "end": 47.084
+  },
+  {
+   "start": 47.084,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R15_airboards.mp4",
+    "trim": 48.2,
+    "fit": "contain"
+   },
+   "camera": {
+    "scale": [
+     1.45,
+     1.4935
+    ]
+   },
+   "template": "line",
+   "end": 47.91
+  },
+  {
+   "start": 47.91,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R15_airboards.mp4",
+    "trim": 49.2,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.022
+    ]
+   },
+   "template": "line",
+   "end": 47.964
+  },
+  {
+   "start": 47.964,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R15_airboards.mp4",
+    "trim": 50.3,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 48.486
+  },
+  {
+   "start": 48.486,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/artlist/A3.c.mp4",
+    "trim": 2,
+    "focus": [
+     62,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 49.385
+  },
+  {
+   "start": 49.385,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/artlist/A4.c.mp4",
+    "trim": 1,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.022
+    ]
+   },
+   "template": "line",
+   "end": 49.392
+  },
+  {
+   "start": 49.392,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/artlist/A4.c.mp4",
+    "trim": 5,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 49.836
+  },
+  {
+   "start": 49.836,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R16_flicks.mp4",
+    "trim": 8,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "stat",
+   "end": 51.297
+  },
+  {
+   "start": 51.297,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/artlist/A6.c.mp4",
+    "trim": 1,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "stat",
+   "end": 51.938
+  },
+  {
+   "start": 51.938,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R04_stampede_b.mp4",
+    "trim": 4,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "stat",
+   "end": 52.84
+  },
+  {
+   "start": 52.84,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R03_stampede_a.mp4",
+    "trim": 6,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.034
+    ]
+   },
+   "template": "stat",
+   "end": 52.995
+  },
+  {
+   "start": 52.995,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/artlist/A8.c.mp4",
+    "trim": 3,
+    "focus": [
+     60,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "line",
+   "end": 53.951
+  },
+  {
+   "start": 53.951,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/artlist/A8.c.mp4",
+    "trim": 10,
+    "focus": [
+     55,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 54.351
+  },
+  {
+   "start": 54.351,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/artlist/A5.c.mp4",
+    "trim": 2,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 54.988
+  },
+  {
+   "start": 54.988,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R17_google_director.mp4",
+    "trim": 0.5,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "line",
+   "end": 56.582
+  },
+  {
+   "start": 56.582,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R16_flicks.mp4",
+    "trim": 0.5,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "stat",
+   "end": 57.327
+  },
+  {
+   "start": 57.327,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/artlist/A2.c.mp4",
+    "trim": 20,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "stat",
+   "end": 58.38
+  },
+  {
+   "start": 58.38,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R18_srk_news.mp4",
+    "trim": 3,
+    "fit": "contain"
+   },
+   "camera": {
+    "scale": [
+     1.2,
+     1.236
+    ]
+   },
+   "template": "line",
+   "end": 60.655
+  },
+  {
+   "start": 60.655,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R06_niantic_a.mp4",
+    "trim": 16,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.05
+    ]
+   },
+   "template": "line",
+   "end": 61.502
+  },
+  {
+   "start": 61.502,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R07_niantic_b.mp4",
+    "trim": 2,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 61.904
+  },
+  {
+   "start": 61.904,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/artlist/A2.c.mp4",
+    "trim": 12,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 62.076
+  },
+  {
+   "start": 62.076,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R06_niantic_a.mp4",
+    "trim": 21,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 62.491
+  },
+  {
+   "start": 62.491,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/receipts/R10_shourya_a.mp4",
+    "trim": 7.5,
+    "focus": [
+     50,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1.55,
+     1.6
+    ],
+    "y": [
+     17,
+     17
+    ]
+   },
+   "template": "line",
+   "end": 63.674
+  },
+  {
+   "start": 63.674,
+   "kind": "footage",
+   "media": {
+    "src": "projects/flam/artlist/A3.c.mp4",
+    "trim": 8,
+    "focus": [
+     62,
+     50
+    ]
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.04
+    ]
+   },
+   "template": "line",
+   "end": 67.56
+  }
+ ],
+ "inserts": [],
+ "music": {
+  "src": "projects/flam/music/artificialfuture.mp3",
+  "db": -23.5,
+  "trim": 0,
+  "fadeIn": 0.3,
+  "drops": [
+   {
+    "from": 35.367000000000004,
+    "to": 36.948
+   }
+  ],
+  "voiceDuck": {
+   "db": -5,
+   "attack": 0.04,
+   "release": 0.35
+  },
+  "fadeOut": {
+   "from": 65.56,
+   "to": 67.56
+  }
+ },
+ "sfx": [
+  {
+   "src": "projects/flam/sfx/whoosh_fast.wav",
+   "at": 0,
+   "db": -14
+  },
+  {
+   "src": "projects/flam/sfx/click.wav",
+   "at": 7.782,
+   "db": -12
+  },
+  {
+   "src": "projects/flam/sfx/sub_impact.wav",
+   "at": 11.482999999999999,
+   "db": -12
+  },
+  {
+   "src": "projects/flam/sfx/dark_impact.wav",
+   "at": 23.277,
+   "db": -11
+  },
+  {
+   "src": "projects/flam/sfx/digital_lock.wav",
+   "at": 26.968999999999998,
+   "db": -10
+  },
+  {
+   "src": "projects/flam/sfx/dark_impact.wav",
+   "at": 36.898,
+   "db": -9
+  },
+  {
+   "src": "projects/flam/sfx/whoosh_zip.wav",
+   "at": 42.334,
+   "db": -15
+  },
+  {
+   "src": "projects/flam/sfx/sub_impact.wav",
+   "at": 45.07,
+   "db": -13
+  },
+  {
+   "src": "projects/flam/sfx/click.wav",
+   "at": 46.4,
+   "db": -12
+  },
+  {
+   "src": "projects/flam/sfx/dark_impact.wav",
+   "at": 51.38,
+   "db": -11
+  },
+  {
+   "src": "projects/flam/sfx/sub_impact.wav",
+   "at": 57.410000000000004,
+   "db": -11
+  }
+ ],
+ "style": "edo"
+}

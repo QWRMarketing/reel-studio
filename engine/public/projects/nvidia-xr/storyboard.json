@@ -1,0 +1,1492 @@
+{
+ "title": "nvidia-demo",
+ "fps": 25,
+ "width": 1920,
+ "height": 1080,
+ "duration": 46.42,
+ "voice": "projects/nvidia-demo/voice.mp3",
+ "words": [
+  {
+   "text": "The",
+   "start": 0,
+   "end": 0.207
+  },
+  {
+   "text": "most",
+   "start": 0.231,
+   "end": 0.484
+  },
+  {
+   "text": "valuable",
+   "start": 0.512,
+   "end": 0.95
+  },
+  {
+   "text": "company",
+   "start": 0.999,
+   "end": 1.391
+  },
+  {
+   "text": "on",
+   "start": 1.434,
+   "end": 1.596
+  },
+  {
+   "text": "Earth",
+   "start": 1.614,
+   "end": 1.913
+  },
+  {
+   "text": "started",
+   "start": 1.947,
+   "end": 2.339
+  },
+  {
+   "text": "in",
+   "start": 2.382,
+   "end": 2.544
+  },
+  {
+   "text": "a",
+   "start": 2.561,
+   "end": 2.677
+  },
+  {
+   "text": "Denny's.",
+   "start": 2.69,
+   "end": 3.081
+  },
+  {
+   "text": "His",
+   "start": 3.245,
+   "end": 3.467
+  },
+  {
+   "text": "name",
+   "start": 3.492,
+   "end": 3.763
+  },
+  {
+   "text": "is",
+   "start": 3.793,
+   "end": 3.966
+  },
+  {
+   "text": "Jensen",
+   "start": 3.985,
+   "end": 4.355
+  },
+  {
+   "text": "Huang.",
+   "start": 4.396,
+   "end": 4.766
+  },
+  {
+   "text": "In",
+   "start": 4.928,
+   "end": 5.113
+  },
+  {
+   "text": "1993,",
+   "start": 5.133,
+   "end": 5.425
+  },
+  {
+   "text": "he",
+   "start": 5.457,
+   "end": 5.642
+  },
+  {
+   "text": "and",
+   "start": 5.663,
+   "end": 5.901
+  },
+  {
+   "text": "two",
+   "start": 5.928,
+   "end": 6.166
+  },
+  {
+   "text": "friends",
+   "start": 6.192,
+   "end": 6.642
+  },
+  {
+   "text": "sketched",
+   "start": 6.692,
+   "end": 7.195
+  },
+  {
+   "text": "a",
+   "start": 7.251,
+   "end": 7.383
+  },
+  {
+   "text": "chip",
+   "start": 7.398,
+   "end": 7.689
+  },
+  {
+   "text": "company",
+   "start": 7.722,
+   "end": 8.172
+  },
+  {
+   "text": "in",
+   "start": 8.222,
+   "end": 8.407
+  },
+  {
+   "text": "a",
+   "start": 8.428,
+   "end": 8.56
+  },
+  {
+   "text": "booth",
+   "start": 8.575,
+   "end": 8.919
+  },
+  {
+   "text": "by",
+   "start": 8.957,
+   "end": 9.142
+  },
+  {
+   "text": "the",
+   "start": 9.163,
+   "end": 9.401
+  },
+  {
+   "text": "coffee.",
+   "start": 9.428,
+   "end": 9.877
+  },
+  {
+   "text": "Their",
+   "start": 10.047,
+   "end": 10.401
+  },
+  {
+   "text": "bet",
+   "start": 10.441,
+   "end": 10.686
+  },
+  {
+   "text": "was",
+   "start": 10.713,
+   "end": 10.958
+  },
+  {
+   "text": "simple.",
+   "start": 10.985,
+   "end": 11.448
+  },
+  {
+   "text": "A",
+   "start": 11.499,
+   "end": 11.635
+  },
+  {
+   "text": "CPU",
+   "start": 11.65,
+   "end": 11.895
+  },
+  {
+   "text": "does",
+   "start": 11.922,
+   "end": 12.222
+  },
+  {
+   "text": "one",
+   "start": 12.255,
+   "end": 12.5
+  },
+  {
+   "text": "thing",
+   "start": 12.527,
+   "end": 12.881
+  },
+  {
+   "text": "at",
+   "start": 12.92,
+   "end": 13.111
+  },
+  {
+   "text": "a",
+   "start": 13.132,
+   "end": 13.268
+  },
+  {
+   "text": "time.",
+   "start": 13.283,
+   "end": 13.637
+  },
+  {
+   "text": "A",
+   "start": 13.677,
+   "end": 13.813
+  },
+  {
+   "text": "GPU",
+   "start": 13.828,
+   "end": 14.073
+  },
+  {
+   "text": "does",
+   "start": 14.1,
+   "end": 14.399
+  },
+  {
+   "text": "thousands",
+   "start": 14.433,
+   "end": 15.004
+  },
+  {
+   "text": "at",
+   "start": 15.068,
+   "end": 15.258
+  },
+  {
+   "text": "once.",
+   "start": 15.279,
+   "end": 15.633
+  },
+  {
+   "text": "For",
+   "start": 15.792,
+   "end": 15.995
+  },
+  {
+   "text": "years,",
+   "start": 16.017,
+   "end": 16.31
+  },
+  {
+   "text": "that",
+   "start": 16.342,
+   "end": 16.59
+  },
+  {
+   "text": "only",
+   "start": 16.617,
+   "end": 16.865
+  },
+  {
+   "text": "mattered",
+   "start": 16.892,
+   "end": 17.32
+  },
+  {
+   "text": "for",
+   "start": 17.367,
+   "end": 17.57
+  },
+  {
+   "text": "video",
+   "start": 17.592,
+   "end": 17.885
+  },
+  {
+   "text": "games.",
+   "start": 17.917,
+   "end": 18.255
+  },
+  {
+   "text": "But",
+   "start": 18.412,
+   "end": 18.623
+  },
+  {
+   "text": "in",
+   "start": 18.647,
+   "end": 18.811
+  },
+  {
+   "text": "2012,",
+   "start": 18.829,
+   "end": 19.087
+  },
+  {
+   "text": "three",
+   "start": 19.116,
+   "end": 19.42
+  },
+  {
+   "text": "researchers",
+   "start": 19.454,
+   "end": 20.04
+  },
+  {
+   "text": "trained",
+   "start": 20.105,
+   "end": 20.504
+  },
+  {
+   "text": "an",
+   "start": 20.548,
+   "end": 20.712
+  },
+  {
+   "text": "AI",
+   "start": 20.73,
+   "end": 20.894
+  },
+  {
+   "text": "on",
+   "start": 20.912,
+   "end": 21.077
+  },
+  {
+   "text": "two",
+   "start": 21.095,
+   "end": 21.306
+  },
+  {
+   "text": "Nvidia",
+   "start": 21.329,
+   "end": 21.681
+  },
+  {
+   "text": "gaming",
+   "start": 21.72,
+   "end": 22.071
+  },
+  {
+   "text": "cards,",
+   "start": 22.11,
+   "end": 22.415
+  },
+  {
+   "text": "and",
+   "start": 22.449,
+   "end": 22.66
+  },
+  {
+   "text": "it",
+   "start": 22.683,
+   "end": 22.847
+  },
+  {
+   "text": "crushed",
+   "start": 22.866,
+   "end": 23.264
+  },
+  {
+   "text": "every",
+   "start": 23.308,
+   "end": 23.613
+  },
+  {
+   "text": "rival.",
+   "start": 23.647,
+   "end": 23.998
+  },
+  {
+   "text": "Suddenly",
+   "start": 24.157,
+   "end": 24.603
+  },
+  {
+   "text": "every",
+   "start": 24.652,
+   "end": 24.957
+  },
+  {
+   "text": "lab",
+   "start": 24.991,
+   "end": 25.202
+  },
+  {
+   "text": "on",
+   "start": 25.225,
+   "end": 25.389
+  },
+  {
+   "text": "the",
+   "start": 25.407,
+   "end": 25.618
+  },
+  {
+   "text": "planet",
+   "start": 25.642,
+   "end": 25.993
+  },
+  {
+   "text": "needed",
+   "start": 26.032,
+   "end": 26.384
+  },
+  {
+   "text": "the",
+   "start": 26.423,
+   "end": 26.634
+  },
+  {
+   "text": "same",
+   "start": 26.657,
+   "end": 26.915
+  },
+  {
+   "text": "chip.",
+   "start": 26.944,
+   "end": 27.249
+  },
+  {
+   "text": "Intel",
+   "start": 27.402,
+   "end": 27.699
+  },
+  {
+   "text": "had",
+   "start": 27.732,
+   "end": 27.937
+  },
+  {
+   "text": "the",
+   "start": 27.96,
+   "end": 28.165
+  },
+  {
+   "text": "money.",
+   "start": 28.188,
+   "end": 28.53
+  },
+  {
+   "text": "Nvidia",
+   "start": 28.568,
+   "end": 28.91
+  },
+  {
+   "text": "had",
+   "start": 28.948,
+   "end": 29.153
+  },
+  {
+   "text": "the",
+   "start": 29.176,
+   "end": 29.381
+  },
+  {
+   "text": "software,",
+   "start": 29.404,
+   "end": 29.837
+  },
+  {
+   "text": "CUDA,",
+   "start": 29.886,
+   "end": 30.136
+  },
+  {
+   "text": "built",
+   "start": 30.164,
+   "end": 30.461
+  },
+  {
+   "text": "since",
+   "start": 30.494,
+   "end": 30.79
+  },
+  {
+   "text": "2006.",
+   "start": 30.823,
+   "end": 31.12
+  },
+  {
+   "text": "And",
+   "start": 31.273,
+   "end": 31.506
+  },
+  {
+   "text": "the",
+   "start": 31.532,
+   "end": 31.765
+  },
+  {
+   "text": "chips?",
+   "start": 31.791,
+   "end": 32.128
+  },
+  {
+   "text": "Almost",
+   "start": 32.166,
+   "end": 32.555
+  },
+  {
+   "text": "all",
+   "start": 32.598,
+   "end": 32.831
+  },
+  {
+   "text": "of",
+   "start": 32.857,
+   "end": 33.039
+  },
+  {
+   "text": "them",
+   "start": 33.059,
+   "end": 33.344
+  },
+  {
+   "text": "are",
+   "start": 33.376,
+   "end": 33.609
+  },
+  {
+   "text": "made",
+   "start": 33.635,
+   "end": 33.92
+  },
+  {
+   "text": "in",
+   "start": 33.952,
+   "end": 34.134
+  },
+  {
+   "text": "one",
+   "start": 34.154,
+   "end": 34.387
+  },
+  {
+   "text": "place.",
+   "start": 34.413,
+   "end": 34.802
+  },
+  {
+   "text": "Taiwan.",
+   "start": 34.845,
+   "end": 35.286
+  },
+  {
+   "text": "In",
+   "start": 35.455,
+   "end": 35.6
+  },
+  {
+   "text": "2025,",
+   "start": 35.616,
+   "end": 35.845
+  },
+  {
+   "text": "Nvidia",
+   "start": 35.87,
+   "end": 36.182
+  },
+  {
+   "text": "became",
+   "start": 36.216,
+   "end": 36.528
+  },
+  {
+   "text": "the",
+   "start": 36.562,
+   "end": 36.749
+  },
+  {
+   "text": "first",
+   "start": 36.77,
+   "end": 37.04
+  },
+  {
+   "text": "company",
+   "start": 37.07,
+   "end": 37.423
+  },
+  {
+   "text": "worth",
+   "start": 37.462,
+   "end": 37.732
+  },
+  {
+   "text": "five",
+   "start": 37.762,
+   "end": 37.99
+  },
+  {
+   "text": "trillion",
+   "start": 38.016,
+   "end": 38.41
+  },
+  {
+   "text": "dollars.",
+   "start": 38.454,
+   "end": 38.849
+  },
+  {
+   "text": "The",
+   "start": 39.012,
+   "end": 39.235
+  },
+  {
+   "text": "Denny's",
+   "start": 39.259,
+   "end": 39.629
+  },
+  {
+   "text": "is",
+   "start": 39.67,
+   "end": 39.843
+  },
+  {
+   "text": "still",
+   "start": 39.862,
+   "end": 40.183
+  },
+  {
+   "text": "open.",
+   "start": 40.219,
+   "end": 40.539
+  },
+  {
+   "text": "The",
+   "start": 40.695,
+   "end": 40.94
+  },
+  {
+   "text": "booth",
+   "start": 40.967,
+   "end": 41.321
+  },
+  {
+   "text": "now",
+   "start": 41.36,
+   "end": 41.605
+  },
+  {
+   "text": "has",
+   "start": 41.632,
+   "end": 41.877
+  },
+  {
+   "text": "a",
+   "start": 41.905,
+   "end": 42.041
+  },
+  {
+   "text": "plaque.",
+   "start": 42.056,
+   "end": 42.519
+  },
+  {
+   "text": "Comment",
+   "start": 42.69,
+   "end": 43.095
+  },
+  {
+   "text": "CHIP",
+   "start": 43.14,
+   "end": 43.402
+  },
+  {
+   "text": "for",
+   "start": 43.432,
+   "end": 43.646
+  },
+  {
+   "text": "part",
+   "start": 43.67,
+   "end": 43.932
+  },
+  {
+   "text": "two.",
+   "start": 43.961,
+   "end": 44.223
+  }
+ ],
+ "phrases": [
+  {
+   "from": 0,
+   "to": 4,
+   "layout": {
+    "mode": "row",
+    "y": 0.5
+   },
+   "style": {},
+   "base": {
+    "size": "M"
+   }
+  },
+  {
+   "from": 5,
+   "to": 9,
+   "layout": {
+    "mode": "row",
+    "y": 0.5
+   },
+   "style": {},
+   "base": {
+    "size": "M"
+   }
+  },
+  {
+   "from": 10,
+   "to": 12,
+   "layout": {
+    "mode": "free",
+    "x": 0.5,
+    "y": 0.14
+   },
+   "style": {}
+  },
+  {
+   "from": 13,
+   "to": 14,
+   "layout": {
+    "mode": "flank",
+    "y": 0.5,
+    "split": 1,
+    "gap": 0.4
+   },
+   "style": {
+    "13": {
+     "size": "XL",
+     "font": "condensed"
+    },
+    "14": {
+     "size": "XL",
+     "font": "condensed"
+    }
+   }
+  },
+  {
+   "from": 15,
+   "to": 20,
+   "layout": {
+    "mode": "free",
+    "x": 0.5,
+    "y": 0.08
+   },
+   "style": {}
+  },
+  {
+   "from": 21,
+   "to": 25,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {}
+  },
+  {
+   "from": 26,
+   "to": 30,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {}
+  },
+  {
+   "from": 31,
+   "to": 34,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {}
+  },
+  {
+   "from": 35,
+   "to": 41,
+   "layout": {
+    "mode": "free",
+    "x": 0.5,
+    "y": 0.12
+   },
+   "style": {}
+  },
+  {
+   "from": 42,
+   "to": 48,
+   "layout": {
+    "mode": "free",
+    "x": 0.5,
+    "y": 0.12
+   },
+   "style": {}
+  },
+  {
+   "from": 49,
+   "to": 52,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {}
+  },
+  {
+   "from": 53,
+   "to": 56,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {}
+  },
+  {
+   "from": 57,
+   "to": 62,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "57": {
+     "size": "XL",
+     "font": "serif"
+    }
+   }
+  },
+  {
+   "from": 63,
+   "to": 69,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {}
+  },
+  {
+   "from": 70,
+   "to": 74,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {}
+  },
+  {
+   "from": 75,
+   "to": 79,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {}
+  },
+  {
+   "from": 80,
+   "to": 84,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {}
+  },
+  {
+   "from": 85,
+   "to": 90,
+   "layout": {
+    "mode": "free",
+    "x": 0.5,
+    "y": 0.12
+   },
+   "style": {}
+  },
+  {
+   "from": 91,
+   "to": 96,
+   "layout": {
+    "mode": "free",
+    "x": 0.5,
+    "y": 0.12
+   },
+   "style": {}
+  },
+  {
+   "from": 97,
+   "to": 99,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {}
+  },
+  {
+   "from": 100,
+   "to": 105,
+   "layout": {
+    "mode": "free",
+    "x": 0.5,
+    "y": 0.1
+   },
+   "style": {}
+  },
+  {
+   "from": 106,
+   "to": 109,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {}
+  },
+  {
+   "from": 110,
+   "to": 115,
+   "layout": {
+    "mode": "free",
+    "x": 0.5,
+    "y": 0.84
+   },
+   "style": {
+    "119": {
+     "size": "XL",
+     "color": "green",
+     "build": "chars"
+    }
+   }
+  },
+  {
+   "from": 116,
+   "to": 120,
+   "layout": {
+    "mode": "free",
+    "x": 0.5,
+    "y": 0.84
+   },
+   "style": {
+    "119": {
+     "size": "XL",
+     "color": "green",
+     "build": "chars"
+    }
+   }
+  },
+  {
+   "from": 121,
+   "to": 125,
+   "layout": {
+    "mode": "stack",
+    "align": "left",
+    "x": 0.06,
+    "y": 0.5
+   },
+   "style": {
+    "125": {
+     "size": "XL"
+    }
+   }
+  },
+  {
+   "from": 126,
+   "to": 131,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "131": {
+     "size": "XL"
+    }
+   }
+  },
+  {
+   "from": 132,
+   "to": 136,
+   "layout": {
+    "mode": "center",
+    "y": 0.5
+   },
+   "style": {
+    "133": {
+     "size": "XXL"
+    }
+   },
+   "color": "charcoal"
+  }
+ ],
+ "shots": [
+  {
+   "start": 0,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/B01.png"
+   },
+   "transition": "grid-blocks",
+   "camera": {
+    "scale": [
+     1,
+     1.08
+    ]
+   },
+   "template": "ironyOpen",
+   "end": 2.61
+  },
+  {
+   "start": 2.61,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/B01b.png"
+   },
+   "camera": {
+    "scale": [
+     1.04,
+     1.12
+    ]
+   },
+   "transition": "flash",
+   "template": "ironyOpen",
+   "end": 3.945
+  },
+  {
+   "start": 3.945,
+   "kind": "paper",
+   "items": [
+    {
+     "media": {
+      "src": "projects/nvidia-demo/ph/B02.png"
+     },
+     "x": 0.5,
+     "y": 0.52,
+     "w": 0.34,
+     "frame": "sticker",
+     "rot": -2
+    }
+   ],
+   "transition": "flash",
+   "template": "nameReveal",
+   "end": 4.808
+  },
+  {
+   "start": 4.808,
+   "kind": "card",
+   "bg": "paper",
+   "card": {
+    "type": "timeline",
+    "items": [
+     {
+      "year": 1993,
+      "label": "",
+      "at": 0.3250000000000002
+     }
+    ]
+   },
+   "template": "timeline",
+   "end": 6.612
+  },
+  {
+   "start": 6.612,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/L15.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.06
+    ]
+   },
+   "template": "literal",
+   "end": 7.682,
+   "transition": "dip"
+  },
+  {
+   "start": 7.682,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/L15b.png"
+   },
+   "template": "literal",
+   "end": 8.102
+  },
+  {
+   "start": 8.102,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/L15c.png"
+   },
+   "template": "literal",
+   "end": 8.348
+  },
+  {
+   "start": 8.348,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/L15d.png"
+   },
+   "template": "literal",
+   "end": 9.083
+  },
+  {
+   "start": 9.083,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/L15e.png"
+   },
+   "template": "literal",
+   "end": 9.927
+  },
+  {
+   "start": 9.927,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/B04.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.06
+    ]
+   },
+   "template": "literal",
+   "end": 11.419
+  },
+  {
+   "start": 11.419,
+   "kind": "card",
+   "bg": "black",
+   "card": {
+    "type": "versus",
+    "left": {
+     "label": "CPU",
+     "value": "does one thing at a time"
+    },
+    "right": {
+     "label": "GPU",
+     "value": "does thousands at once"
+    },
+    "winner": "right",
+    "winAt": 3.8599999999999994
+   },
+   "transition": "whip",
+   "template": "versus",
+   "end": 15.752
+  },
+  {
+   "start": 15.752,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/B07.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.06
+    ]
+   },
+   "template": "literal",
+   "end": 16.577
+  },
+  {
+   "start": 16.577,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/B07b.png"
+   },
+   "template": "literal",
+   "end": 17.512
+  },
+  {
+   "start": 17.512,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/B07c.png"
+   },
+   "template": "literal",
+   "end": 18.372
+  },
+  {
+   "start": 18.372,
+   "kind": "slate",
+   "bg": "black",
+   "transition": "invert",
+   "template": "turn",
+   "end": 18.749
+  },
+  {
+   "start": 18.749,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/B08.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.1
+    ]
+   },
+   "template": "turn",
+   "end": 20.428
+  },
+  {
+   "start": 20.428,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/L57.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.06
+    ]
+   },
+   "template": "literal",
+   "end": 21.015
+  },
+  {
+   "start": 21.015,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/L57b.png"
+   },
+   "template": "literal",
+   "end": 21.289
+  },
+  {
+   "start": 21.289,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/L57c.png"
+   },
+   "template": "literal",
+   "end": 21.68
+  },
+  {
+   "start": 21.68,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/L57d.png"
+   },
+   "template": "literal",
+   "end": 22.409
+  },
+  {
+   "start": 22.409,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/B09.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.06
+    ]
+   },
+   "template": "literal",
+   "end": 22.563
+  },
+  {
+   "start": 22.563,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/B09b.png"
+   },
+   "template": "literal",
+   "end": 22.746
+  },
+  {
+   "start": 22.746,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/B09c.png"
+   },
+   "template": "literal",
+   "end": 24.077
+  },
+  {
+   "start": 24.077,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/B10.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.06
+    ]
+   },
+   "template": "literal",
+   "end": 24.572
+  },
+  {
+   "start": 24.572,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/B10b.png"
+   },
+   "template": "literal",
+   "end": 25.562
+  },
+  {
+   "start": 25.562,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/B10c.png"
+   },
+   "template": "literal",
+   "end": 26.343
+  },
+  {
+   "start": 26.343,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/B10d.png"
+   },
+   "template": "literal",
+   "end": 26.537
+  },
+  {
+   "start": 26.537,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/B10e.png"
+   },
+   "template": "literal",
+   "end": 27.282
+  },
+  {
+   "start": 27.282,
+   "kind": "card",
+   "bg": "black",
+   "card": {
+    "type": "versus",
+    "left": {
+     "label": "Intel",
+     "value": "had the money"
+    },
+    "right": {
+     "label": "Nvidia",
+     "value": "had the software, CUDA, built since 2006"
+    },
+    "winner": "right",
+    "winAt": 3.5410000000000004
+   },
+   "transition": "whip",
+   "template": "versus",
+   "end": 31.233
+  },
+  {
+   "start": 31.233,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/B13.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.06
+    ]
+   },
+   "template": "literal",
+   "end": 31.452
+  },
+  {
+   "start": 31.452,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/B13b.png"
+   },
+   "template": "literal",
+   "end": 32.046
+  },
+  {
+   "start": 32.046,
+   "kind": "card",
+   "bg": "black",
+   "card": {
+    "type": "map",
+    "focus": {
+     "lon": 120.97,
+     "lat": 23.74,
+     "zoom": 6
+    },
+    "highlight": [
+     "Taiwan"
+    ],
+    "label": "Taiwan"
+   },
+   "transition": "zoom-blur",
+   "template": "mapFly",
+   "end": 33.912
+  },
+  {
+   "start": 33.912,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/L100.png"
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.06
+    ]
+   },
+   "template": "literal",
+   "end": 35.375
+  },
+  {
+   "start": 35.375,
+   "kind": "card",
+   "bg": "black",
+   "card": {
+    "type": "stat",
+    "value": 5,
+    "from": 0,
+    "prefix": "$",
+    "suffix": "T",
+    "label": "Nvidia became the first company worth five trillion dollars",
+    "color": "green"
+   },
+   "transition": "flash",
+   "template": "numberReveal",
+   "end": 38.972
+  },
+  {
+   "start": 38.972,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/B16.png"
+   },
+   "look": {
+    "bw": true
+   },
+   "camera": {
+    "scale": [
+     1,
+     1.08
+    ]
+   },
+   "template": "mirrorClose",
+   "end": 40.575
+  },
+  {
+   "start": 40.575,
+   "kind": "footage",
+   "media": {
+    "src": "projects/nvidia-demo/ph/B17.png"
+   },
+   "transition": "flash",
+   "camera": {
+    "scale": [
+     1,
+     1.1
+    ]
+   },
+   "template": "mirrorClose",
+   "end": 42.57
+  },
+  {
+   "start": 42.57,
+   "kind": "slate",
+   "bg": "white",
+   "transition": "flash",
+   "template": "cta",
+   "end": 45.02
+  },
+  {
+   "start": 45.02,
+   "kind": "end-card",
+   "bg": "white",
+   "template": "endCard",
+   "end": 46.42
+  }
+ ],
+ "inserts": [],
+ "style": "xr",
+ "finish": {
+  "grain": 0.1,
+  "vignette": 0.38,
+  "saturation": 0.62,
+  "lift": 22
+ }
+}

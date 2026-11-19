@@ -1,0 +1,524 @@
+[
+ {
+  "id": "a01",
+  "label": "Crash a car — R1 GTA VI Trailer 2",
+  "media": "R1",
+  "from": 175,
+  "to": 202,
+  "srcIn": 0,
+  "srcOut": 1.08
+ },
+ {
+  "id": "a02",
+  "label": "whole city — R5 Weazel News aerial",
+  "media": "R5",
+  "from": 202,
+  "to": 217,
+  "srcIn": 0.15,
+  "srcOut": 0.75
+ },
+ {
+  "id": "a03",
+  "label": "reacts — R3 in-game social feed",
+  "media": "R3",
+  "from": 217,
+  "to": 231,
+  "srcIn": 0.85,
+  "srcOut": 1.41
+ },
+ {
+  "id": "a04",
+  "label": "Cops — R4 bodycam raid",
+  "media": "R4",
+  "from": 231,
+  "to": 247,
+  "srcIn": 0.9,
+  "srcOut": 1.54
+ },
+ {
+  "id": "a05",
+  "label": "Crowds — R19 bar crowd",
+  "media": "R19",
+  "from": 247,
+  "to": 261,
+  "srcIn": 1.3,
+  "srcOut": 1.86
+ },
+ {
+  "id": "a06",
+  "label": "Fire — R2 car burning by police",
+  "media": "R2",
+  "from": 261,
+  "to": 280,
+  "srcIn": 1.25,
+  "srcOut": 2.01
+ },
+ {
+  "id": "a07",
+  "label": "Rockstar spent years — R18 the Keys aerial",
+  "media": "R18",
+  "from": 280,
+  "to": 310,
+  "srcIn": 0.3,
+  "srcOut": 1.5
+ },
+ {
+  "id": "a08",
+  "label": "hand-building — Euphoria skeleton to virtual muscles",
+  "media": "EUPH",
+  "from": 310,
+  "to": 335,
+  "srcIn": 55.7,
+  "srcOut": 57.7
+ },
+ {
+  "id": "a09",
+  "label": "every one of those reactions — R15 beach still + boxes",
+  "media": "R15f",
+  "from": 335,
+  "to": 372,
+  "srcIn": null,
+  "srcOut": null
+ },
+ {
+  "id": "a10",
+  "label": "AI is now learning — R6 Genie 3",
+  "media": "R6",
+  "from": 372,
+  "to": 397,
+  "srcIn": 0.4,
+  "srcOut": 1.4
+ },
+ {
+  "id": "a10b",
+  "label": "on its own — R6 Genie 3, a later stroke",
+  "media": "R6",
+  "from": 397,
+  "to": 413,
+  "srcIn": 2.4,
+  "srcOut": 3.04
+ },
+ {
+  "id": "a11",
+  "label": "Just by watching — R9 NVIDIA Cosmos grid",
+  "media": "R9",
+  "from": 413,
+  "to": 434,
+  "srcIn": 0.3,
+  "srcOut": 1.14
+ },
+ {
+  "id": "a12",
+  "label": "world model — R15 wetland, dimmed",
+  "media": "R15",
+  "from": 434,
+  "to": 470,
+  "srcIn": 0.6,
+  "srcOut": 2.04
+ },
+ {
+  "id": "a13",
+  "label": "A simulator inside the AI — R10 Cosmos, Droste dive",
+  "media": "R10",
+  "from": 470,
+  "to": 522,
+  "srcIn": 0.3,
+  "srcOut": 2.38
+ },
+ {
+  "id": "a14",
+  "label": "You have one too — A3 boy, looking glass",
+  "media": "A3",
+  "from": 522,
+  "to": 542,
+  "srcIn": 0.4,
+  "srcOut": 1.2
+ },
+ {
+  "id": "a15",
+  "label": "glass will shatter — A4 falling glass + prediction",
+  "media": "A4",
+  "from": 542,
+  "to": 614,
+  "srcIn": 2.78,
+  "srcOut": 5.66
+ },
+ {
+  "id": "a16",
+  "label": "ChatGPT predicts the next word — C2 laptop",
+  "media": "C2ui",
+  "from": 614,
+  "to": 663,
+  "srcIn": 0,
+  "srcOut": 1.96
+ },
+ {
+  "id": "a17",
+  "label": "next moment — film strip of R16 frames",
+  "media": "strip",
+  "from": 663,
+  "to": 718,
+  "srcIn": null,
+  "srcOut": null
+ },
+ {
+  "id": "a18",
+  "label": "Why now — A27 flip clock",
+  "media": "A27",
+  "from": 718,
+  "to": 732,
+  "srcIn": 1,
+  "srcOut": 1.56
+ },
+ {
+  "id": "a19",
+  "label": "out of internet — R8 Sutskever NeurIPS slide",
+  "media": "R8",
+  "from": 732,
+  "to": 756,
+  "srcIn": 0.5,
+  "srcOut": 1.46
+ },
+ {
+  "id": "a20",
+  "label": "peak data — Ilya Sutskever on a 2015 panel (Commons)",
+  "media": "sutskever",
+  "from": 756,
+  "to": 795,
+  "srcIn": null,
+  "srcOut": null
+ },
+ {
+  "id": "a20b",
+  "label": "we hit peak data — R8 slide, Data is not growing",
+  "media": "R8",
+  "from": 795,
+  "to": 828,
+  "srcIn": 2.6,
+  "srcOut": 3.92
+ },
+ {
+  "id": "a21",
+  "label": "a robot can't learn — A21 robot arm",
+  "media": "A21",
+  "from": 828,
+  "to": 853,
+  "srcIn": 2,
+  "srcOut": 3
+ },
+ {
+  "id": "a22",
+  "label": "crashing — IIHS 1959 vs 2009 crash test",
+  "media": "IIHS",
+  "from": 853,
+  "to": 866,
+  "srcIn": 5.62,
+  "srcOut": 6.14
+ },
+ {
+  "id": "a23",
+  "label": "a million real cars — A32 archive car field",
+  "media": "A32",
+  "from": 866,
+  "to": 897,
+  "srcIn": 0.5,
+  "srcOut": 1.74
+ },
+ {
+  "id": "a24",
+  "label": "rehearse in its head — R9 Cosmos driving",
+  "media": "R9",
+  "from": 897,
+  "to": 951,
+  "srcIn": 2.3,
+  "srcOut": 4.46
+ },
+ {
+  "id": "a25",
+  "label": "This split the biggest names — four portraits",
+  "media": "split",
+  "from": 951,
+  "to": 1003,
+  "srcIn": null,
+  "srcOut": null
+ },
+ {
+  "id": "a26",
+  "label": "And GTA — R14 Ocean Drive",
+  "media": "R14",
+  "from": 1003,
+  "to": 1021,
+  "srcIn": 0.9,
+  "srcOut": 1.62
+ },
+ {
+  "id": "a26b",
+  "label": "explains it perfectly — R11 ocean aerial (into the map)",
+  "media": "R11",
+  "from": 1021,
+  "to": 1049,
+  "srcIn": 0.6,
+  "srcOut": 1.72
+ },
+ {
+  "id": "b01",
+  "label": "Yann LeCun — R13 Lex Fridman #416",
+  "media": "R13",
+  "from": 1415,
+  "to": 1445,
+  "srcIn": 0.1,
+  "srcOut": 1.3
+ },
+ {
+  "id": "b02",
+  "label": "chief AI scientist — France 24 interview",
+  "media": "FR24",
+  "from": 1445,
+  "to": 1479,
+  "srcIn": 178.2,
+  "srcOut": 179.56
+ },
+ {
+  "id": "b03",
+  "label": "quit after twelve years — France 24 anchor + chyron",
+  "media": "FR24",
+  "from": 1479,
+  "to": 1510,
+  "srcIn": 63.5,
+  "srcOut": 64.74
+ },
+ {
+  "id": "b03b",
+  "label": "to prove it — R13 LeCun",
+  "media": "R13",
+  "from": 1510,
+  "to": 1525,
+  "srcIn": 1.35,
+  "srcOut": 1.95
+ },
+ {
+  "id": "b04",
+  "label": "$1.03 billion — count over LeCun",
+  "media": "lecun",
+  "from": 1525,
+  "to": 1592,
+  "srcIn": null,
+  "srcOut": null
+ },
+ {
+  "id": "b05",
+  "label": "AMI Labs — TechCrunch headline",
+  "media": "headline",
+  "from": 1592,
+  "to": 1670,
+  "srcIn": null,
+  "srcOut": null
+ },
+ {
+  "id": "b06",
+  "label": "Fei-Fei Li (Commons)",
+  "media": "feifei",
+  "from": 1670,
+  "to": 1732,
+  "srcIn": null,
+  "srcOut": null
+ },
+ {
+  "id": "b07",
+  "label": "just agreed to sell — stamp (Artlist)",
+  "media": "STAMP",
+  "from": 1732,
+  "to": 1771,
+  "srcIn": 1,
+  "srcOut": 2.56
+ },
+ {
+  "id": "b08",
+  "label": "World Labs to AMD — AMD newsroom",
+  "media": "amd",
+  "from": 1771,
+  "to": 1820,
+  "srcIn": null,
+  "srcOut": null
+ },
+ {
+  "id": "b09",
+  "label": "$8.2 billion — count over R7 Marble",
+  "media": "R7",
+  "from": 1820,
+  "to": 1865,
+  "srcIn": 0,
+  "srcOut": 1.35
+ },
+ {
+  "id": "b10",
+  "label": "to build AI — A2 wireframe city",
+  "media": "A2",
+  "from": 1865,
+  "to": 1890,
+  "srcIn": 6,
+  "srcOut": 7
+ },
+ {
+  "id": "b10b",
+  "label": "understands 3D space — R7 World Labs Marble",
+  "media": "R7",
+  "from": 1890,
+  "to": 1933,
+  "srcIn": 2.2,
+  "srcOut": 2.974
+ },
+ {
+  "id": "b11",
+  "label": "Here's the twist — the GTA map, dimmed and soft",
+  "media": "R18",
+  "from": 1933,
+  "to": 1965,
+  "srcIn": 2,
+  "srcOut": 3.28
+ },
+ {
+  "id": "b12",
+  "label": "In GTA, the whole — R12 bikes + news",
+  "media": "R12",
+  "from": 1965,
+  "to": 1999,
+  "srcIn": 0,
+  "srcOut": 1.224
+ },
+ {
+  "id": "b12b",
+  "label": "reactive world — R17 police lights",
+  "media": "R17",
+  "from": 1999,
+  "to": 2025,
+  "srcIn": 0.1,
+  "srcOut": 1.14
+ },
+ {
+  "id": "b13",
+  "label": "runs on a console — A10 controller",
+  "media": "A10",
+  "from": 2025,
+  "to": 2057,
+  "srcIn": 0.6,
+  "srcOut": 1.88
+ },
+ {
+  "id": "b14",
+  "label": "In real life — A31 street",
+  "media": "A31",
+  "from": 2057,
+  "to": 2128,
+  "srcIn": 5,
+  "srcOut": 7.84
+ },
+ {
+  "id": "b15",
+  "label": "eyes — A1 eye opens",
+  "media": "A1",
+  "from": 2128,
+  "to": 2136,
+  "srcIn": 0.8,
+  "srcOut": 1.28
+ },
+ {
+  "id": "b16",
+  "label": "Cameras — A11 lens",
+  "media": "A11",
+  "from": 2136,
+  "to": 2152,
+  "srcIn": 2.8,
+  "srcOut": 3.44
+ },
+ {
+  "id": "b17",
+  "label": "Sensors — A28 traffic data",
+  "media": "A28",
+  "from": 2152,
+  "to": 2169,
+  "srcIn": 3,
+  "srcOut": 3.68
+ },
+ {
+  "id": "b18",
+  "label": "Machines — welding sparks",
+  "media": "WELD",
+  "from": 2169,
+  "to": 2186,
+  "srcIn": 1,
+  "srcOut": 1.68
+ },
+ {
+  "id": "b19",
+  "label": "Real-world data — A30 crossing + scan",
+  "media": "A30",
+  "from": 2186,
+  "to": 2214,
+  "srcIn": 3,
+  "srcOut": 4.12
+ },
+ {
+  "id": "b20",
+  "label": "Somebody has to build them — A33 workshop",
+  "media": "A33",
+  "from": 2214,
+  "to": 2256,
+  "srcIn": 5.1,
+  "srcOut": 6.78
+ },
+ {
+  "id": "b21",
+  "label": "Comment WORLD — CTA",
+  "media": "cta",
+  "from": 2256,
+  "to": 2308,
+  "srcIn": null,
+  "srcOut": null
+ },
+ {
+  "id": "b22",
+  "label": "AI's eyes — A13 glasses",
+  "media": "A13",
+  "from": 2308,
+  "to": 2350,
+  "srcIn": 2.1,
+  "srcOut": 3.78
+ },
+ {
+  "id": "b23",
+  "label": "where India stands — map",
+  "media": "india",
+  "from": 2350,
+  "to": 2396,
+  "srcIn": null,
+  "srcOut": null
+ },
+ {
+  "id": "b24",
+  "label": "the last revolution — A14 Mumbai night",
+  "media": "A14",
+  "from": 2396,
+  "to": 2437,
+  "srcIn": 4,
+  "srcOut": 5.64
+ },
+ {
+  "id": "b25",
+  "label": "we assembled — A15 workshop",
+  "media": "A15",
+  "from": 2437,
+  "to": 2461,
+  "srcIn": 6.5,
+  "srcOut": 7.46
+ },
+ {
+  "id": "b26",
+  "label": "This one, we can build — end title over hands building",
+  "media": "A33",
+  "from": 2461,
+  "to": 2508,
+  "srcIn": 9,
+  "srcOut": 10.88
+ }
+]

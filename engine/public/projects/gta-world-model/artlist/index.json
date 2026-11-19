@@ -1,0 +1,188 @@
+[
+ {
+  "name": "A1",
+  "file": "projects/gta-world-model/artlist/A1.c.mp4",
+  "source": "A1.mp4",
+  "duration": 7.44
+ },
+ {
+  "name": "A10",
+  "file": "projects/gta-world-model/artlist/A10.c.mp4",
+  "source": "A10.mp4",
+  "duration": 11.32
+ },
+ {
+  "name": "A11",
+  "file": "projects/gta-world-model/artlist/A11.c.mp4",
+  "source": "A11.mp4",
+  "duration": 9.44
+ },
+ {
+  "name": "A12",
+  "file": "projects/gta-world-model/artlist/A12.c.mp4",
+  "source": "A12.mp4",
+  "duration": 24.04
+ },
+ {
+  "name": "A13",
+  "file": "projects/gta-world-model/artlist/A13.c.mp4",
+  "source": "A13.mp4",
+  "duration": 7.04
+ },
+ {
+  "name": "A14",
+  "file": "projects/gta-world-model/artlist/A14.c.mp4",
+  "source": "A14.mp4",
+  "duration": 13
+ },
+ {
+  "name": "A15",
+  "file": "projects/gta-world-model/artlist/A15.c.mp4",
+  "source": "A15.mp4",
+  "duration": 21.72
+ },
+ {
+  "name": "A16",
+  "file": "projects/gta-world-model/artlist/A16.c.mp4",
+  "source": "A16.mp4",
+  "duration": 23.84
+ },
+ {
+  "name": "A17",
+  "file": "projects/gta-world-model/artlist/A17.c.mp4",
+  "source": "A17.mp4",
+  "duration": 7.24
+ },
+ {
+  "name": "A18",
+  "file": "projects/gta-world-model/artlist/A18.c.mp4",
+  "source": "A18.mp4",
+  "duration": 5.16
+ },
+ {
+  "name": "A19",
+  "file": "projects/gta-world-model/artlist/A19.c.mp4",
+  "source": "A19.mp4",
+  "duration": 17.76
+ },
+ {
+  "name": "A2",
+  "file": "projects/gta-world-model/artlist/A2.c.mp4",
+  "source": "A2.mp4",
+  "duration": 14.04
+ },
+ {
+  "name": "A20",
+  "file": "projects/gta-world-model/artlist/A20.c.mp4",
+  "source": "A20.mp4",
+  "duration": 20.56
+ },
+ {
+  "name": "A21",
+  "file": "projects/gta-world-model/artlist/A21.c.mp4",
+  "source": "A21.mp4",
+  "duration": 18.76
+ },
+ {
+  "name": "A22",
+  "file": "projects/gta-world-model/artlist/A22.c.mp4",
+  "source": "A22.mp4",
+  "duration": 10.08
+ },
+ {
+  "name": "A23",
+  "file": "projects/gta-world-model/artlist/A23.c.mp4",
+  "source": "A23.mp4",
+  "duration": 5.04
+ },
+ {
+  "name": "A24",
+  "file": "projects/gta-world-model/artlist/A24.c.mp4",
+  "source": "A24.mp4",
+  "duration": 21.92
+ },
+ {
+  "name": "A25",
+  "file": "projects/gta-world-model/artlist/A25.c.mp4",
+  "source": "A25.mp4",
+  "duration": 15.6
+ },
+ {
+  "name": "A26",
+  "file": "projects/gta-world-model/artlist/A26.c.mp4",
+  "source": "A26.mp4",
+  "duration": 13
+ },
+ {
+  "name": "A27",
+  "file": "projects/gta-world-model/artlist/A27.c.mp4",
+  "source": "A27.mp4",
+  "duration": 10.56
+ },
+ {
+  "name": "A28",
+  "file": "projects/gta-world-model/artlist/A28.c.mp4",
+  "source": "A28.mp4",
+  "duration": 10.72
+ },
+ {
+  "name": "A3",
+  "file": "projects/gta-world-model/artlist/A3.c.mp4",
+  "source": "A3.mp4",
+  "duration": 3.8
+ },
+ {
+  "name": "A30",
+  "file": "projects/gta-world-model/artlist/A30.c.mp4",
+  "source": "A30.mp4",
+  "duration": 11.12
+ },
+ {
+  "name": "A31",
+  "file": "projects/gta-world-model/artlist/A31.c.mp4",
+  "source": "A31.mp4",
+  "duration": 10.76
+ },
+ {
+  "name": "A32",
+  "file": "projects/gta-world-model/artlist/A32.c.mp4",
+  "source": "A32.mp4",
+  "duration": 6.24
+ },
+ {
+  "name": "A4",
+  "file": "projects/gta-world-model/artlist/A4.c.mp4",
+  "source": "A4.mp4",
+  "duration": 23.8
+ },
+ {
+  "name": "A5",
+  "file": "projects/gta-world-model/artlist/A5.c.mp4",
+  "source": "A5.mp4",
+  "duration": 10.68
+ },
+ {
+  "name": "A6",
+  "file": "projects/gta-world-model/artlist/A6.c.mp4",
+  "source": "A6.mp4",
+  "duration": 28.16
+ },
+ {
+  "name": "A7",
+  "file": "projects/gta-world-model/artlist/A7.c.mp4",
+  "source": "A7.mp4",
+  "duration": 12
+ },
+ {
+  "name": "A8",
+  "file": "projects/gta-world-model/artlist/A8.c.mp4",
+  "source": "A8.mp4",
+  "duration": 15.04
+ },
+ {
+  "name": "A9",
+  "file": "projects/gta-world-model/artlist/A9.c.mp4",
+  "source": "A9.mp4",
+  "duration": 17.12
+ }
+]

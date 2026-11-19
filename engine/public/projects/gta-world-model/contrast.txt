@@ -1,0 +1,36 @@
+  0-4   "The most insane thing about               " mean≥ 38 p80≤127 sd 46 → white
+  5-8   "GTA 6 is invisible.                       " mean≥ 78 p80≤161 sd 36 → scrim 0.3
+  9-15  "Shoot at a cop truck, it flips.           " mean≥ 55 p80≤156 sd 52 → scrim 0.3
+ 16-21  "Torch the getaway car, it burns.          " mean≥ 93 p80≤229 sd 60 → scrim 0.5
+ 22-25  "The whole city reacts.                    " mean≥ 85 p80≤168 sd 36 → scrim 0.3
+ 26-34  "Every one of those reactions was built by " mean≥ 78 p80≤189 sd 50 → scrim 0.4
+ 35-39  "None of it was learned.                   " mean≥131 p80≤166 sd 35 → scrim 0.3
+ 40-47  "AI is now learning them on its own.       " mean≥ 64 p80≤189 sd 42 → scrim 0.4
+ 48-50  "Just by watching.                         " mean≥ 64 p80≤ 97 sd 32 → white
+ 56-60  "A simulator inside the AI.                " mean≥ 78 p80≤180 sd 47 → scrim 0.4
+ 61-64  "You have one too.                         " mean≥122 p80≤229 sd 33 → scrim 0.5
+ 65-69  "You know a glass shatters                 " mean≥ 23 p80≤227 sd 46 → scrim 0.5
+ 70-74  "before it hits the floor.                 " mean≥ 22 p80≤ 51 sd 23 → white
+ 75-79  "ChatGPT predicts the next word.           " mean≥ 33 p80≤164 sd 50 → scrim 0.3
+ 80-86  "A world model predicts the next moment.   " mean≥ 36 p80≤149 sd 49 → white
+ 94-94  "internet.                                 " mean≥ 33 p80≤ 34 sd  3 → white
+ 95-100 "And a robot can't learn by                " mean≥ 46 p80≤190 sd 48 → scrim 0.4
+101-105 "crashing a million real cars.             " mean≥ 47 p80≤158 sd 43 → scrim 0.3
+106-113 "It has to rehearse in its head first.     " mean≥ 49 p80≤197 sd 70 → scrim 0.4
+114-120 "This split the biggest names in AI.       " mean≥ 35 p80≤200 sd 69 → scrim 0.4
+121-127 "One camp says, build a bigger map.        " mean≥ 48 p80≤199 sd 51 → scrim 0.4
+137-141 "Zuckerberg is spending up to              " mean≥ 60 p80≤152 sd 51 → scrim 0.3
+142-145 "145 billion this year.                    " mean≥ 62 p80≤133 sd 47 → white
+146-152 "The other camp says a bigger map          " mean≥ 80 p80≤144 sd 53 → white
+153-157 "won't make the world react.               " mean≥ 67 p80≤179 sd 46 → scrim 0.3
+248-252 "they are missing essential components.    " mean≥ 79 p80≤113 sd 36 → white
+160-164 "quit Meta after twelve years              " mean≥ 65 p80≤185 sd 62 → scrim 0.4
+172-178 "Fei-Fei Li, who taught AI to see,         " mean≥135 p80≤181 sd 37 → scrim 0.4
+179-189 "just agreed to sell her lab to AMD for 8.2" mean≥ 97 p80≤136 sd 40 → white
+193-201 "In GTA, the whole world runs on a console." mean≥ 67 p80≤149 sd 52 → white
+202-208 "In real life, it runs on eyes.            " mean≥ 51 p80≤127 sd 50 → white
+209-211 "Cameras. Sensors. Glasses.                " mean≥ 60 p80≤152 sd 48 → scrim 0.3
+212-216 "Someone has to build them.                " mean≥ 82 p80≤146 sd 37 → white
+222-229 "who's building AI's eyes, and where India " mean≥ 57 p80≤156 sd 49 → scrim 0.3
+230-234 "The last revolution, we assembled.        " mean≥ 67 p80≤145 sd 47 → white
+235-238 "This one, we build.                       " mean≥ 73 p80≤151 sd 37 → scrim 0.3

@@ -1,0 +1,15 @@
+A chip company just paid 8.2 billion dollars for forty people who never built a chip.
+Meet Fei-Fei Li.
+Seven years running her family's dry cleaner. Took the customer calls. Only one in the house who spoke English. Princeton physics. Caltech PhD.
+In 2007 she started labeling photographs. Not a model. A dataset.
+Princeton faculty would not join her. So 49,000 workers in 167 countries labeled fourteen million images.
+In 2009 it was a poster at a conference.
+In 2012 a model trained on it beat the field by ten points. The deep learning era started that week.
+She built the exam. Everyone else got famous taking it.
+Then in September, AMD bought her new company for 8.2 billion in stock. Forty employees. Two years old.
+Here is the part nobody wrote down.
+Chips get designed years before the workload exists. You cannot build the road until you know what is driving on it.
+AMD is not buying her 3D tool. They are buying her bet that the next workload is not text.
+She calls today's models wordsmiths in the dark. Eloquent, inexperienced, ungrounded.
+AMD didn't buy a world model. They bought the blueprint for the chip that runs whatever comes after language.
+Send this to someone who still thinks AI is just chatbots.

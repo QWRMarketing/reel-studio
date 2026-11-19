@@ -1,0 +1,5 @@
+- lecun: "Yann LeCun (41208595340).jpg" by Jérémy Barande — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Yann_LeCun_(41208595340).jpg
+- feifei: "Fei-Fei Li at AI for Good 2017.jpg" by ITU Pictures — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Fei-Fei_Li_at_AI_for_Good_2017.jpg
+- sutskever: "Democratizing Deep Learning with Nervana and Google Brain (15105407149).jpg" by Steve Jurvetson from Los Altos, USA — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Democratizing_Deep_Learning_with_Nervana_and_Google_Brain_(15105407149).jpg
+- altman: "Sam Altman November 2022.jpg" by Village Global — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Sam_Altman_November_2022.jpg
+- zuckerberg: "Mark Zuckerberg (2025).jpg" by Jeff Sainlar; Social Producer and Editor, Meta — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mark_Zuckerberg_(2025).jpg

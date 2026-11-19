@@ -1,0 +1,32 @@
+- musk_2015: "Elon Musk 2015.jpg" by Steve Jurvetson — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Elon_Musk_2015.jpg
+- musk_rs: "Elon Musk Royal Society.jpg" by Duncan.Hull — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Elon_Musk_Royal_Society.jpg
+- altman_tc: "Sam Altman TechCrunch SF 2019 Day 2 Oct 3 (cropped).jpg" by TechCrunch — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Sam_Altman_TechCrunch_SF_2019_Day_2_Oct_3_(cropped).jpg
+- altman_ted: "Sam Altman speaking at TED (cropped).jpg" by Steve Jurvetson — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Sam_Altman_speaking_at_TED_(cropped).jpg
+- tablet_receipt: "Cuneiform tablet- receipt for barley, Esagilaya archive MET ME86 11 207.jpg" by unknown — CC0 — https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_receipt_for_barley,_Esagilaya_archive_MET_ME86_11_207.jpg
+- lydian_coins: "Lydian electrum Lion coins - Flickr - brewbooks.jpg" by brewbooks from near Seattle, USA — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Lydian_electrum_Lion_coins_-_Flickr_-_brewbooks.jpg
+- land_drone: "drone flying low over farmland" by Mixkit — Mixkit Free License (commercial OK, no attribution; no raw redistribution) — https://mixkit.co/free-stock-video/drone-flying-low-over-farmland-7708/
+- money_machine: "money counting machine counting up money" by Mixkit — Mixkit Free License (commercial OK, no attribution; no raw redistribution) — https://mixkit.co/free-stock-video/money-counting-machine-counting-up-money-45703/
+- counting_money: "person counting money" by Mixkit — Mixkit Free License (commercial OK, no attribution; no raw redistribution) — https://mixkit.co/free-stock-video/person-counting-money-18302/
+- m_jiaozi: "Jiao zi.jpg" by Unknown authorUnknown author — Public domain — https://commons.wikimedia.org/wiki/File:Jiao_zi.jpg
+- m_greenback: "Greenback 1 dollar.jpg" by US Bureau of Printing — Public domain — https://commons.wikimedia.org/wiki/File:Greenback_1_dollar.jpg
+- m_bitcoin: "2014 Pure Gold Physical Bitcoin China Mint.jpg" by Bits86 — CC0 — https://commons.wikimedia.org/wiki/File:2014_Pure_Gold_Physical_Bitcoin_China_Mint.jpg
+- m_gold: "Gold bullion bars.jpg" by Stevebidmead — CC0 — https://commons.wikimedia.org/wiki/File:Gold_bullion_bars.jpg
+- m_denarius: "Roman Coin, Silver Denarius (FindID 804163).jpg" by The Portable Antiquities Scheme, Garry Crace, 2017-02-21 12:34:18 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Roman_Coin,_Silver_Denarius_(FindID_804163).jpg
+- m_florin: "Medieval coin, florin of the Republic of Florence. (FindID 979201).jpg" by Suffolk County Council, Riccardo Caravello, 2019-11-08 12:44:26 — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Medieval_coin,_florin_of_the_Republic_of_Florence._(FindID_979201).jpg
+- m_phonepay: "P059743-518704.jpg" by European Commission — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:P059743-518704.jpg
+- m_card: "Magnet Stripe Card with coil orientation defect.png" by Matesy — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Magnet_Stripe_Card_with_coil_orientation_defect.png
+- naval_2011: "Naval Ravikant in 2011.jpg" by kris krüg — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Naval_Ravikant_in_2011.jpg
+- naval_2019: "Naval2019.png" by Edmund Hillary Fellowship — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Naval2019.png
+- demis_rs: "Demis Hassabis Royal Society.jpg" by Duncan.Hull — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Demis_Hassabis_Royal_Society.jpg
+- dario_2023: "Dario Amodei in 2023.jpg" by UK Prime Minister — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Dario_Amodei_in_2023.jpg
+- harari_talk: "Yuval Noah Harari giving a talk.jpg" by Alain Herzog — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Yuval_Noah_Harari_giving_a_talk.jpg
+- m2_bill100: "Obverse of the series 2009 $100 Federal Reserve Note.jpg" by Bureau of Engraving and Printing — Public domain — https://commons.wikimedia.org/wiki/File:Obverse_of_the_series_2009_$100_Federal_Reserve_Note.jpg
+- m2_adam: "The Creation Michelangelo.jpg" by Michelangelo — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:The_Creation_Michelangelo.jpg
+- m2_hine: "Lewis Wickes Hines - Harry McShane 1908.jpg" by Lewis Wickes Hine — Public domain — https://commons.wikimedia.org/wiki/File:Lewis_Wickes_Hines_-_Harry_McShane_1908.jpg
+- m2_hine_glass: "Photograph of Glass Factory Worker Rob Kidd - NARA - 523439.jpg" by Lewis Hine — Public domain — https://commons.wikimedia.org/wiki/File:Photograph_of_Glass_Factory_Worker_Rob_Kidd_-_NARA_-_523439.jpg
+- m2_ford: "Stamp of Seychelles - 1976 - Colnect 494194 - Ford Assembly Line 1913.jpeg" by Post of Seychelles — Public domain — https://commons.wikimedia.org/wiki/File:Stamp_of_Seychelles_-_1976_-_Colnect_494194_-_Ford_Assembly_Line_1913.jpeg
+- m2_breadline: "Depression, Breadlines-long line of people waiting to be fed, New York City, in the absence of substantial government... - NARA - 196506.tif" by Unknown authorUnknown author or not provided — Public domain — https://commons.wikimedia.org/wiki/File:Depression,_Breadlines-long_line_of_people_waiting_to_be_fed,_New_York_City,_in_the_absence_of_substantial_government..._-_NARA_-_196506.tif
+- m2_rockefeller: "Portrait of 49-year-old John D. Rockefeller.jpg" by Unknown authorUnknown author — Public domain — https://commons.wikimedia.org/wiki/File:Portrait_of_49-year-old_John_D._Rockefeller.jpg
+- m2_carnegie: "Andrew Carnegie, three-quarter length portrait, seated, facing slightly left, 1913 (cropped).jpg" by Theodore C. Marceau — Public domain — https://commons.wikimedia.org/wiki/File:Andrew_Carnegie,_three-quarter_length_portrait,_seated,_facing_slightly_left,_1913_(cropped).jpg
+- m2_handshake: "HANDSHAKE 2016-07-18 (28351919246).jpg" by EU2016 SK — CC0 — https://commons.wikimedia.org/wiki/File:HANDSHAKE_2016-07-18_(28351919246).jpg
+- m2_hourglass: "Wooden hourglass 3.jpg" by User:S Sepp — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Wooden_hourglass_3.jpg

@@ -1,0 +1,134 @@
+[
+ {
+  "shot": "L1",
+  "query": "cleanroom workers white safety suits",
+  "secs": 2,
+  "note": "B03 'That's Samsung, SK Hynix and Micron… 87% of the world's memory' (reuse from semiconductors A1)"
+ },
+ {
+  "shot": "L2",
+  "query": "semiconductor fab cleanroom yellow light",
+  "secs": 2,
+  "note": "B03/B11 fab interior wide (reuse from semiconductors A2)"
+ },
+ {
+  "shot": "L3",
+  "query": "robotic arm holding silicon wafer",
+  "secs": 2,
+  "note": "B11 'So the factories went to AI' (reuse from semiconductors A3)"
+ },
+ {
+  "shot": "L4",
+  "query": "silicon wafer spinning rainbow",
+  "secs": 2,
+  "note": "B10 'HBM eats three times the factory space' (reuse from semiconductors A5)"
+ },
+ {
+  "shot": "L5",
+  "query": "semiconductor wafer green reflection macro",
+  "secs": 2,
+  "note": "B10 wafer macro (reuse from semiconductors A7)"
+ },
+ {
+  "shot": "L6",
+  "query": "circuit board microchips macro",
+  "secs": 2,
+  "note": "B14 'Regular memory ran short' (reuse from semiconductors A8)"
+ },
+ {
+  "shot": "L7",
+  "query": "hands computer assembly hardware",
+  "secs": 2,
+  "note": "B13 'That's not you.' / B22 send line: a regular person building a PC (reuse from semiconductors A9)"
+ },
+ {
+  "shot": "L8",
+  "query": "classified archive office warm glow",
+  "secs": 2,
+  "note": "B05 'I went through the old Justice Department files.' (reuse from chip-race S11)"
+ },
+ {
+  "shot": "L9",
+  "query": "suspects red thread crime evidence board",
+  "secs": 2,
+  "note": "B06 'In 1999, they quietly agreed on prices…' conspiracy board (reuse from chip-race S19)"
+ },
+ {
+  "shot": "L10",
+  "query": "contract approved stamp hands",
+  "secs": 1,
+  "note": "B02 'pleaded guilty' stamp hit (reuse from chip-race S8)"
+ },
+ {
+  "shot": "M1",
+  "query": "RAM memory module close up",
+  "secs": 2,
+  "note": "B01 hook / B22 send line: a RAM stick, macro, dark background"
+ },
+ {
+  "shot": "M2",
+  "query": "buying smartphone in store price tag",
+  "secs": 2,
+  "note": "B01 'Your next phone costs more because of three companies.' (first frame of the reel: one person, one phone)"
+ },
+ {
+  "shot": "M3",
+  "query": "money counting machine cash",
+  "secs": 1.5,
+  "note": "B04 'this shortage might be the best thing that ever happened to them' / B16 '80 cents of every dollar'"
+ },
+ {
+  "shot": "M4",
+  "query": "vintage 1990s office computer CRT monitor",
+  "secs": 2,
+  "note": "B06 'In 1999… memory going into Dells, Apples and HPs' (period PCs; no modern logos)"
+ },
+ {
+  "shot": "M5",
+  "query": "prison corridor cell door closing",
+  "secs": 1.5,
+  "note": "B07 'a Samsung executive got 14 months in prison'"
+ },
+ {
+  "shot": "M6",
+  "query": "AI server GPU board close up data center",
+  "secs": 2,
+  "note": "B10 'AI runs on a special memory called HBM' (chip with memory stacks around it, if any)"
+ },
+ {
+  "shot": "M7",
+  "query": "data center server racks corridor",
+  "secs": 2,
+  "note": "B19 'To be fair… the AI demand is very real'"
+ },
+ {
+  "shot": "M8",
+  "query": "customer looking at laptop price electronics store",
+  "secs": 2,
+  "note": "B15 'your Mac, your Switch and your next phone all got more expensive' (one person, no visible brand)"
+ },
+ {
+  "shot": "M9",
+  "query": "judge gavel courtroom",
+  "secs": 1.5,
+  "note": "B18 lawsuit / B20 'a court called it…'"
+ },
+ {
+  "shot": "M10",
+  "query": "stock market crash red numbers screen",
+  "secs": 2,
+  "note": "B21 'the AI trade cracked, and Micron lost 17% in a single day'"
+ },
+ {
+  "shot": "M11",
+  "query": "businessmen handshake secret deal dark",
+  "secs": 1.5,
+  "note": "B06 'they quietly agreed on prices' (faces not shown)"
+ },
+ {
+  "shot": "M12",
+  "query": "vintage telephone ringing desk",
+  "secs": 1,
+  "note": "B09 into the pivot 'This time, nobody had to pick up the phone.' (just before the black slate)"
+ }
+]

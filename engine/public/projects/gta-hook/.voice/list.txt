@@ -1,0 +1,5 @@
+file './engine/public/projects/gta-hook/.voice/p0.wav'
+file './engine/public/projects/gta-hook/.voice/s1.wav'
+file './engine/public/projects/gta-hook/.voice/p2.wav'
+file './engine/public/projects/gta-hook/.voice/s3.wav'
+file './engine/public/projects/gta-hook/.voice/p4.wav'
