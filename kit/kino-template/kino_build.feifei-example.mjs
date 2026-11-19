@@ -2,7 +2,7 @@
 // node kino_build.mjs  — writes straight into the Kino mount.
 import { readFileSync, writeFileSync } from "node:fs";
 
-const ROOT = "C:/Users/Asus/Documents/KinoProjects/VX6YzHUiiH";
+const ROOT = process.env.KINO_MOUNT || "<your Kino project mountDir>"; // example from the Fei-Fei reel (project VX6YzHUiiH)
 const VO = "c97d0980-6d21-4dfe-b96f-685b85e9904d"; // Gloom, 71.34 s (Brian removed)
 const CAP = `/captions/${VO}.json`;
 const FPS = 30;

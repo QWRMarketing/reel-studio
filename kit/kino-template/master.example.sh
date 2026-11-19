@@ -2,10 +2,9 @@
 # Master to -14 LUFS / <= -1.5 dBTP: static gain + 4x-oversampled peak limiter (keeps the mix's dynamics, unlike
 # loudnorm's dynamic fallback). Video stream copied untouched. Re-measures and corrects the gain once if off by > 0.3 LU.
 set -euo pipefail
-B=/c/Users/Asus/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-9.0.2-full_build/bin
-FF=$B/ffmpeg; FP=$B/ffprobe
-IN=/c/Users/Asus/Downloads/FeiFei_edo_v1_raw.mp4
-OUT=/c/Users/Asus/Downloads/FeiFei_edo_v1.mp4
+FF=${FF:-ffmpeg}; FP=${FP:-ffprobe}   # ffmpeg 9 on PATH (winget install Gyan.FFmpeg)
+IN="$1"   # raw Kino export
+OUT="$2"  # mastered output
 T=-14
 
 meas() { local af="ebur128=peak=true"; [ -n "${2:-}" ] && af="$2,$af"; "$FF" -hide_banner -nostats -i "$1" -vn -af "$af" -f null - 2>&1 | sed -n "/Summary:/,/Peak:/p"; }
